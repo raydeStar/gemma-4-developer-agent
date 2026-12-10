@@ -71,3 +71,10 @@ Apache 2.0. Each carries a `SOURCE.md` or `NOTICE.md` naming the author and what
 [`research/external/LINKS.md`](research/external/LINKS.md) links the originals. Much of the code and
 many of the reports were written with AI coding assistants under my direction; the reports say which
 model wrote them where it mattered.
+
+## License
+
+My own code and writing in this repository are released under the [Apache License 2.0](LICENSE).
+Bundles adapted from other competitors keep their original Apache 2.0 terms and the credit in their
+`SOURCE.md` or `NOTICE.md`. No Kaggle competition data is included, and nothing here grants any
+right to it.
