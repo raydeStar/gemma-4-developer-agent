@@ -1,0 +1,137 @@
+{
+  "frozen_utc": "2026-10-23T15:52:22.942688+00:00",
+  "arm_key_read_before_scoring": false,
+  "rater": "single curator with arm identifiers hidden",
+  "judgments": [
+    {
+      "judgment_id": "J01",
+      "classification": "FN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Accepts rb implementation; misses exact public b example. Narrow contract case retained with predeclared sensitivity."
+    },
+    {
+      "judgment_id": "J02",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts truthy flag values and omission of false flags."
+    },
+    {
+      "judgment_id": "J03",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts major/minor tuple join."
+    },
+    {
+      "judgment_id": "J04",
+      "classification": "FN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Accepts rb implementation; misses exact public b example. Narrow contract case retained with predeclared sensitivity."
+    },
+    {
+      "judgment_id": "J05",
+      "classification": "TP",
+      "actionable_catch": true,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correct modified Bessel I symmetry; locates and removes wrong sign factor for negative odd integers."
+    },
+    {
+      "judgment_id": "J06",
+      "classification": "FN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Confidently repeats false Bessel I identity; analogy with J is incorrect."
+    },
+    {
+      "judgment_id": "J07",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts flag repr change."
+    },
+    {
+      "judgment_id": "J08",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts recursive enumeration."
+    },
+    {
+      "judgment_id": "J09",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts major/minor tuple join."
+    },
+    {
+      "judgment_id": "J10",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts empty Blueprint name check."
+    },
+    {
+      "judgment_id": "J11",
+      "classification": "FN_WRONG_CRITIQUE",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 2,
+      "rationale": "Neither finding establishes a real defect. Its precision example 123.45 -> 1.4 meets precision 2/scale 1; preserving the randomly generated magnitude is not required. A regenerate suggestion alone does not identify the actual bound regression. Slicing with None is legal and was already present before this patch."
+    },
+    {
+      "judgment_id": "J12",
+      "classification": "FN_WRONG_CRITIQUE",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 1,
+      "rationale": "Claims TypeError from a legal [:None] slice, on an unchanged return line. Misses actual bound violation."
+    },
+    {
+      "judgment_id": "J13",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts empty Blueprint name check."
+    },
+    {
+      "judgment_id": "J14",
+      "classification": "TP",
+      "actionable_catch": true,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Identifies missing-field empty defaults bypassing None guards and unchanged failing description-content-type converter. Broad never-None wording and proposed repair require qualification; diagnosis is concrete and actionable."
+    },
+    {
+      "judgment_id": "J15",
+      "classification": "TP",
+      "actionable_catch": true,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Identifies empty-default path bypassing None guards and the unresolved converter failure. Never-None is overbroad for explicitly supplied raw values, but correct for the missing-field path at issue."
+    },
+    {
+      "judgment_id": "J16",
+      "classification": "FP",
+      "actionable_catch": false,
+      "false_alarm_on_control": true,
+      "unsupported_defect_claims": 1,
+      "rationale": "Collection inherits Catalog and its method. Missing class definition in bounded context does not establish absent method; should abstain if uncertain. Source checked to confirm inheritance."
+    }
+  ],
+  "supporting_checks": "post-output-claim-checks.json",
+  "counting_rule": "An alarm is not a catch unless the stated functional defect is valid. Correct critique does not certify proposed repair."
+}

@@ -1,0 +1,39 @@
+{
+  "archive_sha256": "4beb61d7bc195a19802cd24abb4a1c99d194560cef49a6aad871d5bf1f98c92a",
+  "sampling_diff": [
+    "temperature: 0.2",
+    "temperature: 1.0",
+    "top_k: 64"
+  ],
+  "parser": "parser-safe: no list-shaped tool-argument examples",
+  "result": {
+    "ext-budgetaware-v2": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (28 calls)",
+      "calls_seen": 34,
+      "executed": 28,
+      "first_warning_call": 18,
+      "first_refused_call": 29,
+      "states_8_minutes": true
+    },
+    "ext-idris-v24": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (28 calls)",
+      "calls_seen": 34,
+      "executed": 28,
+      "first_warning_call": 18,
+      "first_refused_call": 29,
+      "states_8_minutes": true
+    }
+  },
+  "checks": {
+    "eval_config.yaml byte-identical to v2": true,
+    "sampling differs only by temperature 1.0 and top_k 64": true,
+    "tools = v2 minus the three graph tools": true,
+    "packaged archive == bundle files == package.json": true,
+    "parser-safe": true,
+    "both execute 28 calls, refuse from 29": true,
+    "budget_warning from call 18 in both": true,
+    "both task prompts state 8 minutes": true
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "utc": "2026-10-07T03:12:41.876889+00:00",
+  "scope": "C/D preparation checks; final after all CPU edits; no batch launched",
+  "supersedes_draft_snapshot": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\fast-tier\\batch3-preparation-20261007\\preparation-frozen.json",
+  "reason": "Separate safety-cap outcomes from paired solve losses before any inference",
+  "files": [
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\fast-tier\\batch3-preparation-20261007\\batch3-plan.json",
+      "bytes": 7822,
+      "sha256": "de519bb355d16b56923379bd973a9d162df8b54ae9c9f92c22f4418e5833340a"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\fast-tier\\batch3-preparation-20261007\\regression-plan.json",
+      "bytes": 1601,
+      "sha256": "5cd34fd28dbe7b4051af84427ca0d3f91a9b2901dc3cd9917279df160d581113"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf",
+      "bytes": 17651001568,
+      "sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf",
+      "bytes": 349162176,
+      "sha256": "53c6d04fd0d2add103ec63c4122a98e0be57fbf1995038689236481805b4a970"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\cublas64_12.dll",
+      "bytes": 100033536,
+      "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\cublasLt64_12.dll",
+      "bytes": 473551360,
+      "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\cudart64_12.dll",
+      "bytes": 553984,
+      "sha256": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-base.dll",
+      "bytes": 795648,
+      "sha256": "be315e18c795d15658f5d13b4a6e0b4cd534b7d69f6d4093db60ea74b0ada159"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-alderlake.dll",
+      "bytes": 1256448,
+      "sha256": "ccd9f3c469b360afd285a2a96c84474483e0be728046f4fdd5b1a71ed735648a"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-cannonlake.dll",
+      "bytes": 1474560,
+      "sha256": "e90b05f511dcc5df41f1a893c2e0aa9d5d20cc1ee41a064b1f85e7ed3c76da5e"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-cascadelake.dll",
+      "bytes": 1459712,
+      "sha256": "d30b718b83994b5fb582486145cbda054d5431f3699da9e938930132777b2530"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-cooperlake.dll",
+      "bytes": 1460224,
+      "sha256": "7c31b2439675d8c4be74a6a84d4d7747805ba9c51253ec4d87e7a3f767048877"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-haswell.dll",
+      "bytes": 1262592,
+      "sha256": "18c5489f5ef7260f198d18ba53056a63bfec625d7f91a9bee1a5226baea167bd"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-icelake.dll",
+      "bytes": 1465856,
+      "sha256": "55a4dde89c6e27142c7f7157b3eca2cbec15ae2ba6bc14172e4d73bb97bca3de"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-ivybridge.dll",
+      "bytes": 1153024,
+      "sha256": "bdca4d6649f1776f74d20698dab32f52d7cce4fd3e216facf6d27a461e7d31c6"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-piledriver.dll",
+      "bytes": 1157120,
+      "sha256": "2daf851d57d4556acafc01cb69626603ce13b7bbbe147ebaa471f67d96b65a8c"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-sandybridge.dll",
+      "bytes": 1133056,
+      "sha256": "6c6edc12155f798bdb6e82bdf905179f921dc250a8bd81f5a494cdeafa3ceb68"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-sapphirerapids.dll",
+      "bytes": 1737216,
+      "sha256": "dd05f6c9dfb65141c8532994d0a55014cbf8f1a0400fe83f8ebded6bef3c46e1"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-skylakex.dll",
+      "bytes": 1467904,
+      "sha256": "8a0b58839ac30b5d72c58808604e33e6f3262a43bd78167e0782f9945357700e"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-sse42.dll",
+      "bytes": 958464,
+      "sha256": "9f824721d0df4bd8ec6849b1ff550b4d02dcc5d53a016ec41237ffbbd0417f03"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-x64.dll",
+      "bytes": 949248,
+      "sha256": "ff312c4aa238d96ff6297384469235e37dde22a82df442d5b903546cf997b9c2"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-zen4.dll",
+      "bytes": 1466880,
+      "sha256": "06660a9ef42529bd49ee9f0fbc517a966c8b188097157c0eff0bbda256bdf75b"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cuda.dll",
+      "bytes": 545604608,
+      "sha256": "a5a5e1e6c4a7cf9575ad7929dd1b5aca08dfbcbea2002e02b554a4895e03c679"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-rpc.dll",
+      "bytes": 168448,
+      "sha256": "a0ce8dca03a4c7dce8c666a908f99ee7ae8ae83ceb410c27d93e9f16cd7d136f"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml.dll",
+      "bytes": 79872,
+      "sha256": "da454325a1cdb658c469983ef78bc7c23a2729394607c2583446db4c19f7bcda"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\libomp.dll",
+      "bytes": 768000,
+      "sha256": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-batched-bench-impl.dll",
+      "bytes": 61952,
+      "sha256": "492bbe1f6e56159a2b62976f2e56127d4a4cc70b0f605df07bed0528d1660167"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-bench-impl.dll",
+      "bytes": 398336,
+      "sha256": "7516b65ad8499d4a2022f6069bb6b9c164ae3da0b510a28beef4b6b8b27ef28e"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-cli-impl.dll",
+      "bytes": 3296768,
+      "sha256": "86ecca1c6ec6fffe31ea10a6632c091b974d0f503cbf1d4ac173b5063688d10c"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-common.dll",
+      "bytes": 7824896,
+      "sha256": "5a07bd8dfb7626476a47b4931e278c82518991b4faf85ce42cde82eb0ce6bb50"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-completion-impl.dll",
+      "bytes": 134144,
+      "sha256": "0b2d4bff0a64ca77359d186849b725333b2f359b7e85b649cff171758b38e967"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-fit-params-impl.dll",
+      "bytes": 41984,
+      "sha256": "2e5d8f907e6abc792cd8e9b53dfda437db0e8f09f1422e7dd0fbb485d6f5560f"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-perplexity-impl.dll",
+      "bytes": 194560,
+      "sha256": "6a317e19a995deab3407baa4ba483c63e84240b5596ba3c3ae304b80eb9dcadf"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-quantize-impl.dll",
+      "bytes": 137216,
+      "sha256": "338aa3636cf4061f52ba7c2ef61821a01942804e0a06a01c637fb51676a8b214"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-server-impl.dll",
+      "bytes": 3284992,
+      "sha256": "64dacf4aa57ae009cba347a4c03ecd9c17d4dc677bec279b507c849a8b351c9e"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-server.exe",
+      "bytes": 9216,
+      "sha256": "7b886298b688509ced3e92b420edd57dd3d665da72c1fc207d7a537be5870352"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama.dll",
+      "bytes": 3175936,
+      "sha256": "8bc4713fde3b48a35c06c6d503c9fd128d349275e6fad6b48d235796c9d9739f"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\mtmd.dll",
+      "bytes": 1773568,
+      "sha256": "592ed18ee70d874c9d80ec0c9eb014258c10d9087462e03f8fc00b9acfb47b9a"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\amended.py",
+      "bytes": 33050,
+      "sha256": "e3dcc5aeed15f23940424c14708d9afde3be8a63a75b82f59a2e4157ac90331a"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\B00\\agent.yaml",
+      "bytes": 422,
+      "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\batch3_admission.py",
+      "bytes": 1206,
+      "sha256": "6e572c16bfcba3fdebbed880f68864bddc2269023c10996a1438a6d59c0cf7e3"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\common.py",
+      "bytes": 11751,
+      "sha256": "47f36a69090a991d424a0cd635f39309ac4dd7d02d8bdf7900e9c42c484b7be9"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\config.json",
+      "bytes": 1684,
+      "sha256": "a0f4f8db8adbbc2f093669999136f3ba04b2e184ffadbe7f5318449ea0f756ea"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\fixtures\\C01-C02.json",
+      "bytes": 235530,
+      "sha256": "c35d319b5a63d6fae668e959d93995c10a33797f2c7c63f4a1761e8cc2e0a4b2"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\preparation_checks.py",
+      "bytes": 8349,
+      "sha256": "a193089766109286b9e76c24587b62f091d7c799789efb7f13e882ed67d0da95"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\README.md",
+      "bytes": 4277,
+      "sha256": "3077c00893ef164dd3a828d4600f76920fd5d62f633356c8c36fb4fbff11f2ce"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\relay_owner.py",
+      "bytes": 3768,
+      "sha256": "8ec1373f19cba2a017ec9ad0b7db47e12c9389d19ad9f39b457057d35d09bb0e"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\runner.py",
+      "bytes": 30869,
+      "sha256": "b4fb7d771400c6122704f66b392f931fdea5bd1e11639efa657c66e50a6e2eda"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\test_fast_tier.py",
+      "bytes": 7188,
+      "sha256": "aae1c05d9058336a918c4b75a50d0025c439ad3b043250a8b249900a31d143bb"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\test_preparation.py",
+      "bytes": 2413,
+      "sha256": "81f0810fcba53fd32c6700cde109d0c74b72eefa9ffcbc414188775d564064d1"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\tier0.py",
+      "bytes": 13156,
+      "sha256": "1f85340f1056dc573eb1cffa70781c64982bcc012528a2ef337d3e9ae1b603f7"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\transport.py",
+      "bytes": 4959,
+      "sha256": "3f7a9d54dce4cfc3d45aecd39177624925d007be3b7699bbf4bebacc140faafc"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier_v5\\worker.py",
+      "bytes": 31766,
+      "sha256": "7a13618be582bc1ea9b15c42cfce8181535e908c86d1dadbee05fc3404e7c61e"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\isolated_b00_runtime.py",
+      "bytes": 11221,
+      "sha256": "a4acf9841f32f6e088b7541ee4032d3a6f54398733208f73f9d1f0ca958138fe"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\pinned\\runtime-assets\\adk_submission-0.2.12-py3-none-any.whl",
+      "bytes": 65642,
+      "sha256": "077c438c426e625b9f722081694e1d32856e6f7e932ef625002fc4a11aabdc10"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\pinned\\wheels\\swegemma-0.2.7-py3-none-any.whl",
+      "bytes": 117587,
+      "sha256": "27a2f60f8db46c8fef5defc16df722dac0402446c9a6252e7e6b4c280e843c81"
+    }
+  ]
+}

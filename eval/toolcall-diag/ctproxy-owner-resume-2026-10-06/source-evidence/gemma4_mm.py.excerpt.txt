@@ -1,0 +1,84 @@
+204:                 f"models that include an audio_config "
+205:                 f"(i.e., models that include an audio_config)."
+206:             )
+207:         super().validate_num_items(modality, num_items)
+208: 
+209:     def get_supported_mm_limits(self) -> Mapping[str, int | None]:
+210:         limits: dict[str, int | None] = {"image": None}
+211:         if self.get_hf_config().audio_config is not None:
+212:             limits["audio"] = None
+213:         limits["video"] = None
+214:         return limits
+215: 
+216:     def get_mm_max_tokens_per_item(
+217:         self, seq_len: int, mm_counts: Mapping[str, int]
+218:     ) -> Mapping[str, int] | None:
+219:         config = self.get_hf_config()
+220:         # Upper bound: the pooler outputs default_output_length slots
+221:         # per image (280).  After padding is stripped the actual count
+222:         # is ≤ this value, but vLLM needs the max for memory planning.
+223:         tokens_per_image = config.vision_config.default_output_length
+224:         tokens: dict[str, int] = {"image": tokens_per_image}
+225:         if config.audio_config is not None:
+226:             # Audio max tokens from the processor's audio_seq_length.
+227:             processor = self.get_hf_processor()
+228:             tokens["audio"] = processor.audio_seq_length
+229:         # Video: each frame ≤ 70 soft tokens + boi + eoi + ~6 ts tokens.
+230:         tokens["video"] = _VIDEO_MAX_FRAMES * (_VIDEO_MAX_SOFT_TOKENS + 2 + 6)
+231:         return tokens
+926:         self.config = config
+927:         self.quant_config = quant_config
+928:         self.multimodal_config = multimodal_config
+929: 
+930:         # ---- Vision tower (shared by image and video) ----
+931:         with self._mark_tower_model(vllm_config, {"image", "video"}):
+932:             self.vision_tower = AutoModel.from_config(config=config.vision_config)
+933:             self.embed_vision = Gemma4MultimodalEmbedder(
+934:                 config.vision_config, config.text_config
+935:             )
+936: 
+937:         # ---- Audio tower (variants with audio_config) ----
+938:         if config.audio_config is not None:
+939:             with self._mark_tower_model(vllm_config, "audio"):
+940:                 self.audio_tower = AutoModel.from_config(config=config.audio_config)
+941:                 # AutoModel.from_config does NOT call post_init(),
+942:                 # which is needed to initialize buffers that are absent
+943:                 # from the checkpoint (e.g. inv_timescales for relative
+944:                 # position embeddings, softcap, gradient_clipping).
+945:                 self.audio_tower.post_init()
+946:                 self.embed_audio = Gemma4MultimodalEmbedder(
+947:                     config.audio_config, config.text_config
+948:                 )
+949:         else:
+950:             self.audio_tower = None
+951:             self.embed_audio = None
+952: 
+953:         # ---- Language model (vLLM optimised) ----
+1336: 
+1337:     # ------------------------------------------------------------------ #
+1338:     # Weight loading
+1339:     # ------------------------------------------------------------------ #
+1340: 
+1341:     def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+1342:         # Some checkpoints have vestigial embed_vision.embedding and
+1343:         # embed_audio.embedding weights from the Gemma3n architecture
+1344:         # that are not used by Gemma4's MultimodalEmbedder (which only
+1345:         # has embedding_projection + embedding_post_projection_norm).
+1346:         ignore_prefixes = [
+1347:             "embed_vision.embedding.",
+1348:             "embed_audio.embedding.",
+1349:         ]
+1350:         # Models without audio tower should skip
+1351:         # audio weights entirely.
+1352:         if self.audio_tower is None:
+1353:             ignore_prefixes.extend(
+1354:                 [
+1355:                     "audio_tower.",
+1356:                     "embed_audio.",
+1357:                 ]
+1358:             )
+1359:         loader = AutoWeightsLoader(
+1360:             self,
+1361:             ignore_unexpected_prefixes=ignore_prefixes,
+1362:         )
+1363:         return loader.load_weights(weights, mapper=self.hf_to_vllm_mapper)

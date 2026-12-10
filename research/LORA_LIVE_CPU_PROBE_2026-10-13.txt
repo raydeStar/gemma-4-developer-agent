@@ -1,0 +1,60 @@
+Synthetic Docker recovery probe — ready for one owner decision
+
+The executable entrypoint is dev/lora/recovery_live_probe.py. It has not run
+against real Docker containers. Eleven CPU tests pass using fake Docker,
+scripted model responses, actual Git, tokenizers, compiled agent tools and pytest.
+Earlier fake-runtime failures remain in separate logs.
+
+Learning question
+Can the existing recovery controller capture and restore a real, idle Docker
+environment, accept one scripted corrective edit, continue, and independently
+verify the patch from the original clean image? What storage and time does this
+consume on this host?
+
+Concrete execution
+Use the already-present, registry-pinned frictionless1047 source image as a
+runtime only. Create a separate toy repository at /workspace/gemma-recovery-probe.
+Never read its actual task/answer/evaluator inputs. Preserve the source image.
+Construct a clean toy image, execute one simulated failed edit, save its full
+container image, restore, apply one scripted correction and continue. Finally,
+run one toy fail-to-pass and one pass-to-pass test from the original toy image.
+
+Resources and side effects
+- Four containers created sequentially; at most one active.
+- One CPU core, 4 GiB RAM, no network, no GPU, no inference or paid calls.
+- No downloads, installs, image pulls, unrelated container deletion or pruning.
+- At most two derived images and one exported image retained as evidence.
+- Export cap 8 GiB; working allowance 24 GiB including that export.
+- Require 56 GiB free initially (working allowance plus 32 GiB reserve).
+- Recheck shared C: capacity before each container and final verification.
+- Docker layers have no hard write quota. Host free-space changes can also
+  reflect unrelated work, so report them separately from exact export size.
+- Twenty-minute interrupt deadline. Cleanup/API completion can extend elapsed
+  time. No automatic rerun; uncertain cleanup remains an explicit failure.
+- Created containers are removed once with exact ownership checks. Images and
+  evidence are retained. Existing source images and other projects are untouched.
+
+Launch after explicit approval, from WSL using the existing harness interpreter:
+
+/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/bin/python \
+  '/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/dev/lora/recovery_live_probe.py' \
+  --execute-reviewed-plan-sha256 d24a33e84e8cbe3b98013776f675f52ab07b0aba6d40eb2a6fc40bb0d5fca992
+
+Frozen plan:
+eval/lora/recovery-review-20261012/live-cpu-probe-20261013/plan.json
+Public run directory (must not exist before the one attempt):
+eval/lora/recovery-review-20261012/live-cpu-probe-run-20261013/
+Full initial-image identity and synthetic evaluator evidence:
+/home/raydestar/gemma4-recon/synthetic-recovery-probe-20261013/
+
+Why this needs a separate decision
+AGENTS.md says: "Do not run inference, start model services or Docker tasks,
+consume fresh tasks, or upload merely to check process code. Use synthetic
+CPU-only tests." The prior approval covered five actual environment follow-ups,
+all already completed. This proposed real-Docker process probe was not included.
+
+What a pass would mean
+One synthetic Docker lifecycle and its measured storage worked on this host.
+It would not validate real model tokens/thinking, teacher quality, repository
+repair lift, the remaining five environments, or any training-data admission.
+The 4090 hold remains active.

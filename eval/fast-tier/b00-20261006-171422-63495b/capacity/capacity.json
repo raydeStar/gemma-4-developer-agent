@@ -1,0 +1,24 @@
+{
+ "label": "TIER1-PROXY",
+ "attempts": [
+  {
+   "slots": 1,
+   "outcome": "READY",
+   "context_each": 32768,
+   "peak_MiB": 21771,
+   "wall_seconds": 8.125
+  },
+  {
+   "slots": 2,
+   "outcome": "ERROR",
+   "error": "[removed: competition task data]",
+   "peak_MiB": 23912
+  }
+ ],
+ "max_measured_slots": 1,
+ "slot_ceiling": 8,
+ "maximum_established": true,
+ "context_each": 32768,
+ "KV": "f16",
+ "limitation": "Startup allocation and simultaneous short generation, not full-context stress"
+}

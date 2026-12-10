@@ -1,0 +1,15 @@
+{
+  "profile": "archived",
+  "phase": "dependency import, before synthetic cases",
+  "exit_code": 1,
+  "completed_cases": 0,
+  "classification": "fixture infrastructure error",
+  "exception": "TypeError: 'function' object is not subscriptable",
+  "cause": "The subprocess.Popen guard was a function. MCP imports annotate subprocess.Popen[bytes], requiring a class-compatible guard.",
+  "preserved_script": "probe-r1.py",
+  "correction": "Use a Popen subclass with an execution-blocking constructor. Remove an unnecessary invalid SimpleNamespace code-executor substitution; the actual executor accepts the fake sandbox. Compare decoded JSON arguments rather than whitespace.",
+  "next_receipts": ["archived-r2.json", "v28-r2.json"],
+  "upstream_changes": 0,
+  "inference_calls": 0,
+  "real_sandbox_commands": 0
+}

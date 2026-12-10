@@ -1,0 +1,47 @@
+{
+  "at_utc": "2026-10-22T15:30:14.123117+00:00",
+  "task": {
+    "slug": {
+      "ownerSlug": "raydestar",
+      "taskSlug": "gemma-context-pair-20261022-0901",
+      "versionNumber": 1
+    },
+    "url": "/benchmarks/tasks/raydestar/gemma-context-pair-20261022-0901/1",
+    "creationState": "BENCHMARK_TASK_VERSION_CREATION_STATE_ERRORED",
+    "createTime": "2026-10-22T15:08:40.276Z",
+    "creationErrorMessage": "The task code doesn't contain any statement to use the `kbench.llm` model, this usually means that you hard-coded a model in the code. Please revise the task code to use `kbench.llm` instead. More examples: https://github.com/Kaggle/kaggle-benchmarks/blob/ci/cookbook.md",
+    "isPublic": false,
+    "sourceKernelId": 140231772,
+    "isBackingNotebookPublished": false
+  },
+  "runs": [
+    {
+      "taskSlug": {
+        "ownerSlug": "raydestar",
+        "taskSlug": "gemma-context-pair-20261022-0901"
+      },
+      "modelVersionSlug": "gemini-3.8-flash",
+      "id": 5339436,
+      "state": "BENCHMARK_TASK_RUN_STATE_ERRORED",
+      "startTime": "2026-10-22T15:08:40.341Z",
+      "endTime": "2026-10-22T15:29:40.095Z",
+      "errorMessage": "The task code doesn't contain any statement to use the `kbench.llm` model, this usually means that you hard-coded a model in the code. Please revise the task code to use `kbench.llm` instead. More examples: https://github.com/Kaggle/kaggle-benchmarks/blob/ci/cookbook.md"
+    }
+  ],
+  "quota": {
+    "quotaBalances": [
+      {
+        "quotaUsed": 0.029431649999999365,
+        "totalQuotaAllowed": 10,
+        "refillPeriod": "DAILY",
+        "refillTime": "2026-10-23T15:09:40.461Z"
+      },
+      {
+        "quotaUsed": 20.317853255000003,
+        "totalQuotaAllowed": 100,
+        "refillPeriod": "MONTHLY",
+        "refillTime": "2026-11-08T02:16:33.153Z"
+      }
+    ]
+  }
+}

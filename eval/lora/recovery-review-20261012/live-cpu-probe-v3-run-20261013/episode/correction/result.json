@@ -1,0 +1,118 @@
+{
+ "action": {
+  "arguments": {
+   "filepath": "source.py",
+   "new_string": "corrected = True",
+   "old_string": "initial = True"
+  },
+  "id": "teacher-edit",
+  "name": "edit_file",
+  "payload_sha256": "e1ff5155b18f9858534df97f00b7f4f5721cf2c8e0e566035a4e105785e6781d",
+  "raw_response_sha256": "2907af05be8bb7d7c95ad61d3caea77c0979c4088f55e7588e3017d0e8524329"
+ },
+ "artifact_bindings": {
+  "after.bin": {
+   "bytes": 17,
+   "sha256": "a405dcb1a3cba000643143ca4efdff98b9737a8ad8983f4dee3c500ebb5e5c42"
+  },
+  "before.bin": {
+   "bytes": 15,
+   "sha256": "c5e692aa379fbbf86e8c1c6c59fdd2c5e16392dd2bc13f9cca545c0567967078"
+  },
+  "command-0000-stderr.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0000-stdout.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0001-stderr.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0001-stdout.bin": {
+   "bytes": 42,
+   "sha256": "60aefbac9a684aecc27aff0e4c48fcaf9849e4f330d9c12b435bcc080e83b838"
+  },
+  "command-0002-stderr.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0002-stdout.bin": {
+   "bytes": 42,
+   "sha256": "60aefbac9a684aecc27aff0e4c48fcaf9849e4f330d9c12b435bcc080e83b838"
+  },
+  "command-0003-stderr.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0003-stdout.bin": {
+   "bytes": 42,
+   "sha256": "60aefbac9a684aecc27aff0e4c48fcaf9849e4f330d9c12b435bcc080e83b838"
+  },
+  "command-0004-stderr.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0004-stdout.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0005-stderr.bin": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "command-0005-stdout.bin": {
+   "bytes": 42,
+   "sha256": "60aefbac9a684aecc27aff0e4c48fcaf9849e4f330d9c12b435bcc080e83b838"
+  },
+  "journal.json": {
+   "bytes": 3539,
+   "sha256": "39348aa763467eef52efd7920b1e909444d2d9919ca25448197277d0f8a89b31"
+  },
+  "observation.json": {
+   "bytes": 213,
+   "sha256": "1ab905eed7263e9d08389ff5665ccf19143299d4850527f4f8c17384a495e08f"
+  },
+  "render.json": {
+   "bytes": 77570,
+   "sha256": "fd47f0d593dcbbe2eb820625273f8f779ae061b002e653afa8f7bf781ae9d034"
+  },
+  "start.json": {
+   "bytes": 802,
+   "sha256": "4d95298f16099939f3222ad9c7341cecd249e6734c740b0778c1712d5d74169a"
+  },
+  "teacher-response.bin": {
+   "bytes": 531,
+   "sha256": "2907af05be8bb7d7c95ad61d3caea77c0979c4088f55e7588e3017d0e8524329"
+  }
+ },
+ "budget": {
+  "max_model_calls": 80,
+  "max_tool_calls": 36,
+  "model_calls_used": 2,
+  "remaining_calls": 78,
+  "remaining_seconds": 479.13753273899783,
+  "remaining_tool_calls": 33,
+  "tool_calls_used": 3
+ },
+ "capsule_manifest_sha256": "826b09ce0ff1d0c124ff66201705baefcbc61eb83ac7335d119cc7869e0f2b0b",
+ "observation": {
+  "diff": "[removed: competition task data]",
+  "filepath": "source.py",
+  "is_truncated": false,
+  "occurrences": 1,
+  "status": "ok",
+  "strategy": "exact"
+ },
+ "state": "CORRECTION_EXECUTED",
+ "training_admission": false,
+ "verification": {
+  "effect_verified": true,
+  "execution_verified": false,
+  "final_repair_verified": false,
+  "reason": "EXACT_LITERAL_EDIT_BYTES",
+  "tool_accepted": true
+ }
+}

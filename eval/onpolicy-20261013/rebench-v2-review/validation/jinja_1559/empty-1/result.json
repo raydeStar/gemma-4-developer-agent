@@ -1,0 +1,107 @@
+{
+ "task_id": "jinja_1559",
+ "resolved": false,
+ "status": "SUCCESS",
+ "duration_seconds": 2.164153897999995,
+ "cost_usd": 0.0,
+ "total_tokens": 0,
+ "total_llm_calls": 0,
+ "error_message": null,
+ "trace_path": null,
+ "metadata": {},
+ "repo": "pallets/jinja",
+ "test_output": "[removed: competition task data]",
+ "test_exit_code": 1,
+ "trace": null,
+ "tool_calls": 0,
+ "task_index": null,
+ "arm": "empty",
+ "wall_seconds": 2.1711,
+ "targeted_test_files": [
+  "tests/test_ext.py"
+ ],
+ "runtime": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4",
+  "pytest": "8.3.5"
+ },
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "network_namespace": "net:[4026532232]",
+ "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+ "commands": [
+  {
+   "command": "ls /wheels/*.whl 2>/dev/null | wc -l",
+   "exit_code": 0,
+   "duration_seconds": 0.0032
+  },
+  {
+   "command": "(tar --no-same-owner -I pigz -xf /tmp/jinja_1559.tgz -C /workspace 2>/dev/null || tar --no-same-owner -xzf /tmp/jinja_1559.tgz -C /workspace) && rm -f /tmp/jinja_1559.tgz",
+   "exit_code": 0,
+   "duration_seconds": 0.4067
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0148
+  },
+  {
+   "command": "mkdir -p /workspace/.git/info && printf \"__pycache__/\\n*.pyc\\n.pytest_cache/\\n*.egg-info/\\nbuild/\\ndist/\\n.coverage\\n.adk_exec_*.py\\n\" >> /workspace/.git/info/exclude",
+   "exit_code": 0,
+   "duration_seconds": 0.0045
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0148
+  },
+  {
+   "command": "cd /workspace && git add -A && git commit -m \"eval_baseline\" --allow-empty -q && git tag -f _swegemma_baseline",
+   "exit_code": 0,
+   "duration_seconds": 0.0109
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.007
+  },
+  {
+   "command": "cd /workspace && git clean -f -- tests/test_ext.py conftest.py pytest.ini sitecustomize.py usercustomize.py _swegemma_stubs.py 2>/dev/null || true",
+   "exit_code": 0,
+   "duration_seconds": 0.003
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0181
+  },
+  {
+   "command": "rm -f /tmp/tmpo6o91h_s.patch*",
+   "exit_code": 0,
+   "duration_seconds": 0.003
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0125
+  },
+  {
+   "command": "rm -f /tmp/_swegemma_junit_1be4152894d6.xml",
+   "exit_code": 0,
+   "duration_seconds": 0.0029
+  },
+  {
+   "command": "cd /workspace && PYTHONSAFEPATH=1 PYTHONNOUSERSITE=1 python3 -s -m pytest tests/test_ext.py --junitxml=/tmp/_swegemma_junit_1be4152894d6.xml -p no:anyio -o timeout=0 -o python_classes=\"Test* *Test\" -q",
+   "exit_code": 1,
+   "duration_seconds": 0.2471,
+   "stdout": "[removed: competition task data]",
+   "stderr": "",
+   "workspace": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/sandboxes/swegemma_sandbox_f6b4f76b-081/workspace",
+   "tests": 49,
+   "failures": 2,
+   "errors": 0,
+   "skipped": 0
+  }
+ ]
+}

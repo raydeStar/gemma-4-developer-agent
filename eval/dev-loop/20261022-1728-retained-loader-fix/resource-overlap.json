@@ -1,0 +1,16 @@
+{
+  "observed_event": {
+    "at": "2026-10-22T17:33:43.1891391-06:00",
+    "gpu": "24016, 100",
+    "unrelated_unreal": [
+      {
+        "Id": 11920,
+        "StartTime": "2026-10-22T17:32:12.1562818-06:00"
+      }
+    ],
+    "note": "Unreal reopened after fresh admission. Preserve unrelated work; user has stated they will pause Unreal. Frozen running attempt and timeouts unchanged."
+  },
+  "timing_comparison_valid": false,
+  "first_prefill_seconds": 86.6328,
+  "note": "Unreal started after initial GPU admission and overlapped the first model request. User paused it; it was absent at completion. No unrelated process was stopped. Do not attribute measured timing solely to the experimental condition."
+}

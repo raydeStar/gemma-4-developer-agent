@@ -1,0 +1,48 @@
+{
+  "at_utc": "2026-10-13T21:54:30.859280+00:00",
+  "lane": "C",
+  "state": "CPU_PREPARATION_COMPLETE",
+  "qualified_frozen_tasks": 202,
+  "repositories": 20,
+  "environment_recipes": 21,
+  "manifest": {
+    "path": "eval\\onpolicy-20261013\\prepared-2150\\manifest.json",
+    "sha256": "4644ffce780b7562f2507b14911125e91ff3f344f297bdd8a204a84e1d087cdb"
+  },
+  "synthetic_cpu_checks": {
+    "artifact_consistency": 5,
+    "selector_accounting_and_reservation": 7,
+    "mock_provider_to_token_render": 3,
+    "exact_token_loss_masks": 3
+  },
+  "offline_compile": {
+    "bundle": "v4-locate-guard",
+    "tools": 13,
+    "archive_members": 11,
+    "model_calls": 0
+  },
+  "code_hashes": {
+    "onpolicy_artifacts.py": "ea41913afd951444ec0cb6cc23ef23a3a3d2f6c3ea83173087841cbdc3595361",
+    "onpolicy_provider.py": "7d3097ecc889a5601c2423a3c378ced8c7bc9abcb92d7d92863e29b0c51ea1e2",
+    "onpolicy_binding.py": "1b5f208022827fd47f5c3a53d0e937adfc4b8b4b54340a7c6adc2484d9b51ce5",
+    "select_onpolicy_attempts.py": "55ae5eab7a34c880df970c52a1d41eb04332eba7523a5826f8ff2a3e10437fca",
+    "export_onpolicy_examples.py": "c5ca3c40b1b4a68c624a57b7e933c3fb2e37c9d65f0483d9113aa85194fad89c",
+    "render_sft.py": "1249c03fd99c7eb5d0d4639393f66b1b3f480ae6c5ce077b5a7af54ba5e693e6",
+    "freeze_onpolicy_plan.py": "717666151acece626b8dbbb2c9b35c545e418984e202f2fde6f3aa0308cbf8fe",
+    "audit_onpolicy_controls.py": "48b1b89a04c0a96fb4a7cd06f2bf6a0b2a4fedd3d31090953b4a63d66ca2b0aa"
+  },
+  "original_outcomes_retained": true,
+  "additional_controls_stopped": "STOPPED_AFTER_TARGET",
+  "paid_compute_launched": false,
+  "teacher_calls": 0,
+  "other_model_sft_added": false,
+  "planned_generation_estimate_cu": {
+    "3": 140.9,
+    "6": 72.14
+  },
+  "remaining_before_paid_launch": [
+    "Integrate provider with official episode runner and final patch verification.",
+    "Verify collector fidelity and port the qualified environments on the exact remote engine.",
+    "Resolve cost: the planned three attempts exceed the original 50-unit generation budget."
+  ]
+}

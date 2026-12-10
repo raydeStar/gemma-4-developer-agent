@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-10-12T12:50:01.493834+00:00",
+  "outcomes_seen": "Only aggregate completion progress and healthy server logs; no per-model probe2 summary or response rows read.",
+  "scope": "Development screen for whether to spend on the authorized v9 exact-engine evaluation, not evidence of solve improvement or promotion.",
+  "expected": {
+    "models": [
+      "base",
+      "v8b",
+      "v9"
+    ],
+    "contexts": 40,
+    "samples_per_context": 2,
+    "attempts_per_model": 80
+  },
+  "interpretation_of_near_base": {
+    "long_generation_threshold_tokens": 2000,
+    "v9_long_count_max_over_base": 2,
+    "maximum_v9_grounded_edit_rate_drop_percentage_points": 5,
+    "require_positive_edit_count_for_base_and_v9": true,
+    "require_base_and_v9_errors": 0,
+    "require_complete_80_rows_each": true
+  },
+  "decision": "Run exact-engine v9 only if these checks pass; otherwise distinguish v9 regression from infrastructure/incomplete evidence and do not retry or tune the probe. Grounded/edit rate and edit counts both reported. Small denominator remains explicit."
+}

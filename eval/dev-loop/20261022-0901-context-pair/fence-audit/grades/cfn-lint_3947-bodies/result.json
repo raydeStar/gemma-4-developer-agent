@@ -1,0 +1,39 @@
+{
+  "task": "cfn-lint_3947",
+  "arm": "bodies",
+  "state": "FAIL",
+  "historically_resolved": false,
+  "json_valid": true,
+  "proposed_edits": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "mutations": [
+    {
+      "status": "ok",
+      "filepath": "src/cfnlint/rules/resources/properties/StringLength.py",
+      "occurrences": 1,
+      "strategy": "exact",
+      "is_truncated": false
+    }
+  ],
+  "edits_applied": true,
+  "patch_sha256": "b472eb6aedc1ddd66857661257030bbc39518e90b863836d05b7556e2c51f39f",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "test_output_sha256": "ad56d4a5214e4e349126c07e575dc7dee143e007c00b8d4413e2de77c05cbac1",
+    "summary_counts": [
+      "2 failed",
+      "42 passed"
+    ],
+    "collection_error": false
+  },
+  "seconds": 12.636495136
+}

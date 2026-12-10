@@ -1,0 +1,78 @@
+Container state capture and restoration: CPU fixture evidence
+2026-10-12 23:13 UTC
+
+Fifteen distinct CPU tests pass. The new container-capsule implementation connects
+the prepared runtime to the existing raw request/response capture. In the combined
+test, the installed swegemma/ADK/LiteLLM/OpenAI stack sends one mocked provider
+request, serializes but does not send the nominated next request, captures a
+filesystem/config snapshot, closes the provider and original fixture container,
+and restores the snapshot into another owned fixture.
+
+Scope of evidence
+The Docker API is fake. Its image round trip uses real temporary POSIX files,
+Git and tar archives; the actual state-probe program is tested against virtualized
+system paths. No live Docker commit/load/restore was executed. This is integration
+and artifact-integrity evidence, not proof of Docker runtime fidelity.
+
+The round trip preserves files outside the repository, modified and ignored files,
+Git state, hardlinks, symlinks, executable permissions and opaque bytes. Command
+stdout/stderr are saved exactly, with control-command origin recorded separately.
+The retained request, prior request, prior response and complete causal prefix
+are hash-bound to the same snapshot. The fixture API credential is absent.
+
+Capture conditions
+The container must be owned and match the prepared runtime. Only the idle
+init/sleep process shape is supported; process identities must match before and
+after pause. Image layers/config, host runtime identity and complete image archive
+bytes are bound. Mounted volumes and unsupported host settings are rejected.
+The probe records supported mount layout, generated Docker files, init binary
+digest, Git state and empty shared-memory/message-queue state.
+
+Docker commits exclude mounted-volume data. Generated /etc/hosts, /etc/hostname
+and /etc/resolv.conf are therefore preserved separately and recreated before
+comparing the restored probe. Changed generated files or live IPC at the capture
+boundary reject the example. A snapshot does not preserve process memory, kernel
+state, clock, PIDs or entropy; this code does not claim universal bit-exact replay.
+
+Maximum image export is8GiB, with an additional32GiB free-space requirement.
+Capture seals the original manager against further commands. Unknown unpause
+outcomes do not trigger a retry or produce a successful manifest. Failed restore
+cleans up only its newly created owned container. Corrupted archives/journals and
+changed Docker-host identities are rejected before restoration proceeds.
+
+Test history
+First10tests passed. Adding actual probe checks produced13passes/1error: the
+virtualized fixture exposed a dictionary key derived from the mapped host path.
+The probe now keys init digests by the declared container path. The final15tests,
+including the installed-stack integration case, all passed. Earlier failures are
+retained in the receipt. No real task was retried.
+
+What remains
+Prepare and bind actual initial images without evaluator-only files; validate
+live Docker behavior as part of a separately admitted data-collection episode;
+execute one teacher correction and any continuation with the remaining original
+budget; validate the actual bundle, serving engine and tokenizer; resolve the
+five incomplete environments and the teacher/provider/cost bounds.
+
+Restoration currently returns an already started manager at the captured boundary.
+It must not be passed through a fresh base run or receive new model/time budgets.
+The continuation driver still needs implementation. No dataset release or model
+training is authorized by these fixture results.
+
+Current environment status remains11/16 tasks across7repositories. Newly
+admitted training examples:0. New real containers/model calls/paid calls/GPU
+calls in this step:0. The owner's GPU hold remains active.
+
+Evidence:
+  eval/lora/recovery-review-20261012/container-capsule-check-20261012.json
+  dev/lora/recovery_container_capsule.py
+  dev/lora/test_recovery_container_capsule.py
+Forty prior workspace file bindings and five installed source bindings still match.
+Installed Docker SDK inspected:7.2.0.
+
+Primary references:
+  https://docs.docker.com/reference/cli/docker/container/commit/
+  https://docker-py.readthedocs.io/en/stable/containers.html
+  https://docker-py.readthedocs.io/en/stable/images.html
+
+The packing list now includes the dependencies; the real voyage remains ahead.

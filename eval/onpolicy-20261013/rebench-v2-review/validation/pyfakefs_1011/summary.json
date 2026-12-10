@@ -1,0 +1,152 @@
+{
+  "instance_id": "pyfakefs_1011",
+  "source_instance_id": "pytest-dev__pyfakefs-1011",
+  "repo": "pytest-dev/pyfakefs",
+  "base_commit": "d11b848ad7921d88f20232f59aaeb87e5f3a5705",
+  "created_at": "2024-05-04 14:03:09",
+  "version": "unspecified",
+  "environment": "pyfakefs",
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pyfakefs_1011",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.580766338999979,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pytest-dev/pyfakefs",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.5882,
+      "targeted_test_files": [
+        "pyfakefs/tests/fake_pathlib_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532393]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.4317,
+      "artifact": "validation/pyfakefs_1011/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "pyfakefs_1011",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.413849533999951,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pytest-dev/pyfakefs",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.4244,
+      "targeted_test_files": [
+        "pyfakefs/tests/fake_pathlib_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532231]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.6946,
+      "artifact": "validation/pyfakefs_1011/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "pyfakefs_1011",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.681786934999991,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pytest-dev/pyfakefs",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.6901,
+      "targeted_test_files": [
+        "pyfakefs/tests/fake_pathlib_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532256]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.6842,
+      "artifact": "validation/pyfakefs_1011/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "pyfakefs_1011",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.762135715999989,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pytest-dev/pyfakefs",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.7701,
+      "targeted_test_files": [
+        "pyfakefs/tests/fake_pathlib_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532230]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.6348,
+      "artifact": "validation/pyfakefs_1011/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 1225,
+  "snapshot_sha256": "c309a6c0e1501d3a3d67c9ad17cd82b024aaffb6347fce25f66f1a5a68b2de42"
+}

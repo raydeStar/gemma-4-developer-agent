@@ -1,0 +1,49 @@
+{
+  "at_utc": "2026-10-13T16:58:30.726893+00:00",
+  "prior_segment_integrity_verified": true,
+  "source_result_rows": 76,
+  "completed_pairs": 38,
+  "interrupted_pair_retained": "sqlfluff_2573",
+  "gate_decision": "Pending complete current segment and local candidate",
+  "cpu_tests": {
+    "readout": 7,
+    "segmented_merge": 7,
+    "evidence_recovery": 3
+  },
+  "runtime_metadata_recovery": "all worker environments and one bench.log startup line",
+  "runtime_identity": {
+    "packages": {
+      "vllm": "0.19.1",
+      "torch": "2.10.0+cu128",
+      "swegemma": "0.2.11",
+      "adk-submission": "0.2.13",
+      "adk-eval-core": "0.1.0",
+      "google-adk": "1.36.1",
+      "litellm": "1.82.4",
+      "transformers": "5.13.1"
+    },
+    "parser_functions": {
+      "_parse_gemma4_value": "945bfcb104e2b3db074e4c02c81ca1d0905ea3803740c1739ecfad8761f32ea8",
+      "_parse_gemma4_args": "b1018c1c482f3843c32bd34c6234cf0ca09e056b7a5165623fc24bd5d311a175",
+      "_parse_gemma4_array": "0b2278184051a948b177a49d55f8195f444335ca592e8f8ad8f2b3dfefeca2d4"
+    }
+  },
+  "sources": {
+    "eval\\day-20261013\\colab-attempt2-return-v12\\summary.json": "d9135cbd6cc048ae927ceb046500fe9b4ccadb83dbba1ab343bec727a36fd664",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\download-receipt.json": "315e5144302dffb808b546fbafafbc2140d2d320f529594410af6e133fe4f5c2",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\groups\\marshmallow\\summary.json": "bf1718586118ff6212b6b726272efd83558b9427ea54b9408fbbadcbf01742e3",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\groups\\pvlib\\summary.json": "dd621b6e28a927551397f11b594e5a085c2fbc6dd38007482d6281f807842c04",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\groups\\pydicom\\summary.json": "10a5e6e4f270a18319ec3e49521da5adbfc9faa24b6278aeee8ddbc80f3ac15b",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\groups\\sqlfluff_2419\\summary.json": "7a5fa127de6c77b540644ea6337648d10339d12d843dc4b3c113419c49b04f59",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\groups\\sqlfluff_2509\\summary.json": "9b61b70394f3ee4dbbf5980c825d6e9a5122639dc0f95d4396f084be0176ae80",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\groups\\sqlfluff_2573\\summary.json": "f70d76d9974e8629ae7c1bcd8b99bfe7b81fc2d9f252e2be303d39487ca8d09c",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\time-cap.json": "9f25f75bedc794c19069afbe86169456e84c15fa62bf9750353997bb222ed6fe",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\runtime-identity.json": "ae8ad2b6c1a4529b01b6d3dfaf6cd06f9d62a0f5fafd9b4a72aaaeeabde6b979",
+    "eval\\day-20261013\\colab-attempt2-return-v12\\bench.log": "aa94aa83b4f7d270f0035e37bef194cfe37798f88c9849056ee1f1200f3f9599"
+  },
+  "reader_sha256": {
+    "colab_segments.py": "c2e34fda130853233dd0f3df51c50265ce842254692d8e1c820a0f63a819ff10",
+    "read_a_gates.py": "c169557d4f7cd5c407f5cd880257b05150eee3565e3a51b5123951f96fceabb4",
+    "recover_colab_evidence.py": "84b1fb656168fe078e6046ff742f4c7145fa2cfd6dfb7ce8fb45dfada38d97e0"
+  }
+}

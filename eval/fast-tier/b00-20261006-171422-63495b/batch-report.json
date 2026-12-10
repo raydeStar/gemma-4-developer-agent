@@ -1,0 +1,159 @@
+{
+  "label": "TIER1-PROXY",
+  "batch_id": "b00-20261006-171422-63495b",
+  "started_utc": "2026-10-06T23:14:22.268994+00:00",
+  "budget_hours": 12.0,
+  "status": "STOPPED",
+  "completed_stages": [
+    "TIER0"
+  ],
+  "episodes": [],
+  "no_submission": true,
+  "tier0": {
+    "label": "TIER0-MOCK",
+    "status": "PASS",
+    "wall_seconds": 1.7224683009990258,
+    "inference_calls": 0,
+    "fixtures_sha256": "c35d319b5a63d6fae668e959d93995c10a33797f2c7c63f4a1761e8cc2e0a4b2",
+    "cases": [
+      {
+        "case": "slot-01-C01-pylint-dev__astroid-1196",
+        "model_calls": 45,
+        "recorded_responses": 41,
+        "responses_consumed": 41,
+        "error": "Agent exceeded turns budget (45 turns)",
+        "patch_bytes": 2973,
+        "cleanup_verified": true,
+        "recorded_shell_commands_executed": 0
+      },
+      {
+        "case": "slot-02-C02-pylint-dev__astroid-1196",
+        "model_calls": 45,
+        "recorded_responses": 41,
+        "responses_consumed": 41,
+        "error": "Agent exceeded turns budget (45 turns)",
+        "patch_bytes": 2945,
+        "cleanup_verified": true,
+        "recorded_shell_commands_executed": 0
+      },
+      {
+        "case": "slot-03-C02-pydicom__pydicom-1694",
+        "model_calls": 45,
+        "recorded_responses": 41,
+        "responses_consumed": 41,
+        "error": "Agent exceeded turns budget (45 turns)",
+        "patch_bytes": 1833,
+        "cleanup_verified": true,
+        "recorded_shell_commands_executed": 0
+      },
+      {
+        "case": "slot-04-C01-pydicom__pydicom-1694",
+        "model_calls": 20,
+        "recorded_responses": 20,
+        "responses_consumed": 20,
+        "error": null,
+        "patch_bytes": 1689,
+        "cleanup_verified": true,
+        "recorded_shell_commands_executed": 0
+      },
+      {
+        "case": "explicit-submit",
+        "model_calls": 6,
+        "recorded_responses": 6,
+        "responses_consumed": 6,
+        "error": null,
+        "patch_bytes": 135,
+        "cleanup_verified": true,
+        "recorded_shell_commands_executed": 0
+      },
+      {
+        "case": "fallback-recovery",
+        "model_calls": 8,
+        "recorded_responses": 5,
+        "responses_consumed": 5,
+        "error": null,
+        "patch_bytes": 135,
+        "cleanup_verified": true,
+        "recorded_shell_commands_executed": 0
+      }
+    ],
+    "invalid_edits_rejected": 31,
+    "real_dispatch": true,
+    "real_recovery": true,
+    "real_patch_extraction": true,
+    "real_submit_path": true,
+    "recorded_shell_commands_executed": 0
+  },
+  "compile_preflight": {
+    "status": "PASS",
+    "label": "TIER1-PROXY",
+    "model_calls": 0,
+    "runtime": {
+      "agent_runner": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/agent_runner.py",
+      "verifier": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/verification.py",
+      "compiler": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/runtime-assets/adk_submission-0.2.12-py3-none-any.whl/adk_submission/compiler.py",
+      "versions": {
+        "google-adk": "1.36.1",
+        "swegemma": "0.2.7",
+        "adk-submission": "0.2.12"
+      }
+    },
+    "sampling": {
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "top_k": 64.0,
+      "max_output_tokens": 16384,
+      "thinking_config": {
+        "include_thoughts": true,
+        "thinking_budget": 4096
+      }
+    },
+    "tools": [
+      "run_command",
+      "read_file",
+      "edit_file",
+      "write_file",
+      "get_status",
+      "submit_patch"
+    ],
+    "budget": {
+      "time_minutes": 1,
+      "tool_calls": 10,
+      "turns": 50,
+      "cost_usd": null,
+      "total_tokens": null
+    },
+    "compiled_instruction_sha256": "3e57dc807badb255691edcb75821621c7fe549b39a0ec012a9ca851b223c1468",
+    "synthetic_prompt_sha256": "3d4f427bed29b3514baa53ba58b3cf6756e1b1b380325c25ce3136670dd2791f",
+    "source": {
+      "sample_evaluation": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/official/competition/sample_submission/eval_config.yaml",
+      "retained_B00": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier/B00/agent.yaml"
+    },
+    "cleanup_verified": true
+  },
+  "dataset": {
+    "label": "TIER1-PROXY",
+    "dataset": "SWE-bench/SWE-bench",
+    "revision": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+    "dataset_sha256": "7812438935be9cbe36049b93c73412d523fb07251bd255813168c38c5fc92454",
+    "count": 225,
+    "burned": [
+      "marshmallow-code__marshmallow-1343",
+      "pydicom__pydicom-1256",
+      "pydicom__pydicom-1694",
+      "pylint-dev__astroid-1196"
+    ],
+    "eligible_before_qualification": 221,
+    "source_url": "https://huggingface.co/datasets/SWE-bench/SWE-bench/resolve/c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2/data/dev-00000-of-00001.parquet"
+  },
+  "freeze_sha256": "68432101692de7bd0adc5ebe189cdcb09be9a4f9b29427257152d556e20b0416",
+  "exact_blocker": "SERVER_CRASH: 'C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf'\n0.00.532.410 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden\n0.00.532.680 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden\n0.00.567.585 W load: special_eog_ids contains '<|tool_response>', removing '</s>' token from EOG list\n0.06.160.299 I cmn          init: llama threadpool init, n_threads = 8\n0.06.329.076 I common_speculative_init_result: loading draft model 'C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf'\n0.06.696.263 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden\n0.06.696.534 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden\n0.06.724.448 W load: special_eog_ids contains '<|tool_response>', removing '</s>' token from EOG list\n0.06.799.289 E llama_model_load: error loading model: invalid vector subscript\n0.06.799.299 E llama_model_load_from_file_impl: failed to load model\n0.06.799.301 E common_speculative_init_result: failed to load draft model, 'C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf'\n0.06.799.303 E srv    load_model: failed to load draft model, 'C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf'\n0.06.799.309 I srv   operator (): operator (): cleaning up before exit...\n0.06.800.704 E srv  llama_server: exiting due to model loading error\n",
+  "wall_seconds": 46.84300000000076,
+  "episodes_per_hour": null,
+  "cleanup": {
+    "owned_ids_remaining": [],
+    "cleanup_verified": true,
+    "retained_files": true
+  },
+  "frozen_files_unchanged": true
+}

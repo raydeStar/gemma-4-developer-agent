@@ -1,0 +1,21 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-20261016",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+    "attrs_888"
+  ],
+  "patch_validation": true,
+  "bundles": [
+    "gold",
+    "empty"
+  ],
+  "group_parallel": 2,
+  "max_bench_minutes": 360,
+  "sandbox_root": "/content/heldout-sandboxes",
+  "patch_network_isolation": true,
+  "note": "LoRA pool CPU control: gold must resolve and empty must not. No model.",
+  "_heldout_worker": true
+}

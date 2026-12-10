@@ -1,0 +1,25 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261013",
+  "tasks": [
+    "sqlfluff_4051",
+    "sqlfluff_4151",
+    "sqlfluff_4753",
+    "sqlfluff_4778",
+    "sqlfluff_4834",
+    "sqlfluff_4997",
+    "sqlfluff_5074",
+    "sqlfluff_5206"
+  ],
+  "bundles": [
+    "v4-editguard-12b-day20261013"
+  ],
+  "max_bench_minutes": 112,
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "note": "PROPOSAL awaiting owner extension: one missing-task completion, up to 14.0 additional CU. No launch authorization; preserve all prior outcomes and no automatic retry."
+}

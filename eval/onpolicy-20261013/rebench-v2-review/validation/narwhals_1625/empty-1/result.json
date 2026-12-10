@@ -1,0 +1,108 @@
+{
+ "task_id": "narwhals_1625",
+ "resolved": false,
+ "status": "SUCCESS",
+ "duration_seconds": 3.035757682000053,
+ "cost_usd": 0.0,
+ "total_tokens": 0,
+ "total_llm_calls": 0,
+ "error_message": null,
+ "trace_path": null,
+ "metadata": {},
+ "repo": "narwhals-dev/narwhals",
+ "test_output": "[removed: competition task data]",
+ "test_exit_code": 1,
+ "trace": null,
+ "tool_calls": 0,
+ "task_index": null,
+ "arm": "empty",
+ "wall_seconds": 3.0445,
+ "targeted_test_files": [
+  "tests/expr_and_series/dt/datetime_attributes_test.py",
+  "tests/expr_and_series/is_nan_test.py"
+ ],
+ "runtime": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4",
+  "pytest": "8.3.5"
+ },
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "network_namespace": "net:[4026532228]",
+ "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+ "commands": [
+  {
+   "command": "ls /wheels/*.whl 2>/dev/null | wc -l",
+   "exit_code": 0,
+   "duration_seconds": 0.0069
+  },
+  {
+   "command": "(tar --no-same-owner -I pigz -xf /tmp/narwhals_1625.tgz -C /workspace 2>/dev/null || tar --no-same-owner -xzf /tmp/narwhals_1625.tgz -C /workspace) && rm -f /tmp/narwhals_1625.tgz",
+   "exit_code": 0,
+   "duration_seconds": 0.4621
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0157
+  },
+  {
+   "command": "mkdir -p /workspace/.git/info && printf \"__pycache__/\\n*.pyc\\n.pytest_cache/\\n*.egg-info/\\nbuild/\\ndist/\\n.coverage\\n.adk_exec_*.py\\n\" >> /workspace/.git/info/exclude",
+   "exit_code": 0,
+   "duration_seconds": 0.0028
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0126
+  },
+  {
+   "command": "cd /workspace && git add -A && git commit -m \"eval_baseline\" --allow-empty -q && git tag -f _swegemma_baseline",
+   "exit_code": 0,
+   "duration_seconds": 0.0134
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.005
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0025
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0185
+  },
+  {
+   "command": "rm -f /tmp/tmpmsfyo_03.patch*",
+   "exit_code": 0,
+   "duration_seconds": 0.003
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0128
+  },
+  {
+   "command": "rm -f /tmp/_swegemma_junit_80accc4e2f69.xml",
+   "exit_code": 0,
+   "duration_seconds": 0.002
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 1,
+   "duration_seconds": 0.9861,
+   "stdout": "[removed: competition task data]",
+   "stderr": "",
+   "workspace": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/sandboxes/swegemma_sandbox_e907a0b0-206/workspace",
+   "tests": 165,
+   "failures": 33,
+   "errors": 0,
+   "skipped": 8
+  }
+ ]
+}

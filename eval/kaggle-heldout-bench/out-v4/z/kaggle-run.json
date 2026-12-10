@@ -1,0 +1,77 @@
+{
+  "label": "kaggle-l4-ext-budgetfit-v5-vs-v5l-bflimits",
+  "started_unix": 1792205186.1935706,
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "phases": [
+    "full54"
+  ],
+  "gpu": "NVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB",
+  "host": {
+    "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+    "executable": "/usr/bin/python3",
+    "nproc": "46",
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\noverlay         8.0T  7.0T  1.1T  87% /\n/dev/loop2       20G  176K   20G   1% /kaggle/working\noverlay         8.0T  7.0T  1.1T  87% /",
+    "mem": "total        used        free      shared  buff/cache   available\nMem:             188           1         182           0           4         185\nSwap:              0           0           0",
+    "python312": "/usr/bin/python3.12\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'ensurepip'",
+    "input_listing": "/kaggle/input:\ngemma-4-developer-agent\ngemma-4-developer-agent-wheelhouse\ngemma-day-20261014\ngemma-heldout\ngemma-offline-wheels-20261016\nmodels\n\n/kaggle/input/gemma-4-developer-agent:\ndocker\nembeddings\ngraphs\nHARNESS_README.md\nsample_submission\nsandbox\nsnapshots\ntasks.jsonl\nwheels\n\n/kaggle/input/gemma-4-developer-agent-wheelhouse:\nadk_eval_core-0.1.0-py3-none-any.whl\nadk_submission-0.2.13-py3-none-any.whl\nanthropic-1.4.0-py3-none-any.whl\napache_tvm_ffi-0.1.13.post3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl\nastor-0.8.1-py2.py3-none-any.whl\nbitsandbytes-0.46.1-py3-none-manylinux_2_24_x86_64.whl\ncbor2-6.1.4-cp312-cp312-manylinux_2_28_x86_64.whl\ncompressed_tensors-0.15.0.1-py3-none-any.whl\ndepyf-0.20.0-py3-none-any.whl\ndiskcache-5.6.3-py3-none-any.whl\nflashinfer_cubin-0.6.6-py3-none-any.whl\nflashinfer_python-0.6.6-py3-none-any.whl\ngguf-0.19.0-py3-none-any.whl\ngoogle_adk-1.36.1-py3-none-any.whl\ngoogle_genai-2.11.0-py3-none-any.whl\nijson-3.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl\ninteregular-0.3.3-py37-none-any.whl\nllguidance-1.3.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl\nlm_format_enforcer-0.11.3-py3-none-any.whl\nloguru-0.7.3-py3-none-any.whl"
+  },
+  "members_sha256": {
+    "bench_config.json": "9833fada7e6175ed1abf3a0d91b175bdd8315c29756f82bb08b477bd5f453f47",
+    "bench_entry_gemma.py": "f85de91d681691668e4044fa8f5446ee57794552fe697388e3c28594e6722d97",
+    "bench_heldout.py": "d69381e4621cb9054ff8396ea35300b46ea77226db51cc0b91031a1bf2c4148e",
+    "bench_main_gemma.py": "5abbe199925400715ee9187d633473e37cb43d9d92f21c4a0ceb4d9c83703607",
+    "ext-budgetfit-v5__agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "ext-budgetfit-v5__configs-SLASH-sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "ext-budgetfit-v5__eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "ext-budgetfit-v5__prompts-SLASH-system.md": "475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4",
+    "ext-budgetfit-v5__SOURCE.md": "0c508a82d16400b9d988b14b744f292541523dbe45ef4bfdae4c9e11a6a288e5",
+    "kaggle_image_overrides.txt": "750589f0bbb6609a5518b47577e5c5600b818b26d73de16fe6f434a6093463b4",
+    "launch.py": "297119761ea8b35e3479bb464eeb52e8609086d71df6bd6e90ea0a5557870aef",
+    "queue.json": "56bb539e9bd988ca9a6a312cda295881c3fcdc711a79bd1bc8f61c9cd4053bee",
+    "run_bench.py": "1edd66bdfad38eff699d61ff6a745bfa50cc18dc3ff7bbf1bf4019285524d55d",
+    "setup_download.py": "2645c704534462a7f0c4dddfa89e8630fb8e1e9008160f6a9c817c2706095021",
+    "setup_install.py": "0fb5c93e23091fec2d08adc5b1a24f5de0d9eadabadb6353a217befe1b2877c2",
+    "v5l-bflimits__agent.yaml": "ce5476dcf1e085a5613fb934aaf16c7239177deef46951a60caf60f4394fbffe",
+    "v5l-bflimits__configs-SLASH-sampling.yaml": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a",
+    "v5l-bflimits__eval_config.yaml": "5161f8e7d46cc8e2030b4509454c4ab52f1833458d8c5fdd6dd39b8ac6178a8d",
+    "v5l-bflimits__prompts-SLASH-system.md": "886a55e7e8053edafc98925ea56fe6c36baeceae11cf4d275dd065e04fa5e0c5",
+    "v5l-bflimits__skills-SLASH-g4-edit-SLASH-NOTICE.md": "dc363cfadce66260c4abf2defbcdf70115a65ceb3d13e1fd8e0d7213edfa3efb",
+    "v5l-bflimits__skills-SLASH-g4-edit-SLASH-scripts-SLASH-g4edit.py": "47d5a6e1f2be633494c793bd537eb24f0b4aee9c21560b5bced200930112b066",
+    "v5l-bflimits__skills-SLASH-g4-edit-SLASH-scripts-SLASH-install.py": "e37b95d3edf8f430a2c474eaac1339b8f142af376df361fa1f3dd517455c67b9",
+    "v5l-bflimits__skills-SLASH-g4-edit-SLASH-SKILL.md": "b16d236fdb75116c58a70cd95a34d5f3df11348c72a9330f0ab184f16f225037",
+    "v5l-bflimits__skills-SLASH-verify-fix-SLASH-scripts-SLASH-diffcheck.py": "c15ca3d09d0c24733b812e482957a30b56b01a844188467dc9faa94e0b8a7275",
+    "v5l-bflimits__skills-SLASH-verify-fix-SLASH-SKILL.md": "c2fbdc82bd67c9e44e9820cbf07b88d9b23460ff61f20091308ee5ca25b7bac9"
+  },
+  "bench_code_patch": {
+    "original_sha256": "d69381e4621cb9054ff8396ea35300b46ea77226db51cc0b91031a1bf2c4148e",
+    "patched_sha256": "7c362c0b836f00a48f1aee4c7819090eab59ae81889d9f4de41e81d50e8057a2"
+  },
+  "layout": {
+    "/content/kaggle_input/datasets/raydestar/gemma-heldout": "/kaggle/input/gemma-heldout",
+    "/content/kaggle_input/datasets/metric/gemma-4-developer-agent-wheelhouse": "/kaggle/input/gemma-4-developer-agent-wheelhouse",
+    "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "/content/working": "/kaggle/working/kaggle-l4-ext-budgetfit-v5-vs-v5l-bflimits/working"
+  },
+  "heldout_data": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "ensurepip_present": false,
+  "install_minutes": 2.4,
+  "bench_python": "/usr/bin/python3",
+  "phase_results": {
+    "full54": {
+      "returncode": 0,
+      "cutoff": false,
+      "rows": 108,
+      "complete": true,
+      "infrastructure_rows": 1,
+      "resolved": {
+        "ext-budgetfit-v5": 3,
+        "v5l-bflimits": 2
+      },
+      "minutes_since_start": 356.6
+    }
+  },
+  "env_smoke_minutes": 1.6,
+  "verdict": "full54: incomplete/infrastructure result; later phases not launched",
+  "finished_unix": 1792226579.4413195,
+  "session_minutes": 356.6
+}

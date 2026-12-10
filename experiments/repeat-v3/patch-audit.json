@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-09-25T21:52:35.926960+00:00",
+  "campaign_id": "B00-E01-repeat-v3",
+  "runs_audited": 6,
+  "runs": [
+    {
+      "run_id": "gguf-bench-repeat-v2-capped-rich_4077-r2-20260925t21240300",
+      "task_id": "rich_4077",
+      "arm": "capped",
+      "pass_fail": "FAIL",
+      "patch_present": true,
+      "actual_file_count": 1,
+      "ledger_file_count": 1,
+      "actual_paths": [
+        {
+          "path": "rich/console.py",
+          "added": "7",
+          "removed": "2",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": false
+        }
+      ],
+      "repository_source_file_count": 1,
+      "tool_text_path_count": 0,
+      "scratch_candidate_count": 0
+    },
+    {
+      "run_id": "gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001",
+      "task_id": "rich_4077",
+      "arm": "neutral",
+      "pass_fail": "PASS",
+      "patch_present": true,
+      "actual_file_count": 5,
+      "ledger_file_count": 5,
+      "actual_paths": [
+        {
+          "path": "repro.py",
+          "added": "12",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        },
+        {
+          "path": "repro_no_isatty.py",
+          "added": "21",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        },
+        {
+          "path": "rich/console.py",
+          "added": "1",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": false
+        },
+        {
+          "path": "rich/file_proxy.py",
+          "added": "3",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": false
+        },
+        {
+          "path": "test_fix.py",
+          "added": "42",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        }
+      ],
+      "repository_source_file_count": 2,
+      "tool_text_path_count": 0,
+      "scratch_candidate_count": 3
+    },
+    {
+      "run_id": "gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002",
+      "task_id": "rich_4006",
+      "arm": "neutral",
+      "pass_fail": "FAIL",
+      "patch_present": true,
+      "actual_file_count": 6,
+      "ledger_file_count": 6,
+      "actual_paths": [
+        {
+          "path": "reproduce_issue.py",
+          "added": "21",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        },
+        {
+          "path": "rich/cells.py",
+          "added": "2",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": false
+        },
+        {
+          "path": "test_fm.py",
+          "added": "7",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        },
+        {
+          "path": "test_fm_unicode.py",
+          "added": "7",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        },
+        {
+          "path": "test_zwj.py",
+          "added": "7",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        },
+        {
+          "path": "test_zwsp.py",
+          "added": "8",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        }
+      ],
+      "repository_source_file_count": 1,
+      "tool_text_path_count": 0,
+      "scratch_candidate_count": 5
+    },
+    {
+      "run_id": "gguf-bench-repeat-v3-capped-rich_4006-r2-20260925t21285003",
+      "task_id": "rich_4006",
+      "arm": "capped",
+      "pass_fail": "FAIL",
+      "patch_present": false,
+      "actual_file_count": 0,
+      "ledger_file_count": 0,
+      "actual_paths": [],
+      "repository_source_file_count": 0,
+      "tool_text_path_count": 0,
+      "scratch_candidate_count": 0
+    },
+    {
+      "run_id": "gguf-bench-repeat-v3-capped-fastapi_12942-r2-20260925t21285004",
+      "task_id": "fastapi_12942",
+      "arm": "capped",
+      "pass_fail": "FAIL",
+      "patch_present": false,
+      "actual_file_count": 0,
+      "ledger_file_count": 0,
+      "actual_paths": [],
+      "repository_source_file_count": 0,
+      "tool_text_path_count": 0,
+      "scratch_candidate_count": 0
+    },
+    {
+      "run_id": "gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005",
+      "task_id": "fastapi_12942",
+      "arm": "neutral",
+      "pass_fail": "PASS",
+      "patch_present": true,
+      "actual_file_count": 2,
+      "ledger_file_count": 2,
+      "actual_paths": [
+        {
+          "path": "fastapi/_compat.py",
+          "added": "3",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": false
+        },
+        {
+          "path": "reproduction.py",
+          "added": "44",
+          "removed": "0",
+          "tool_text_in_path": false,
+          "top_level_scratch_candidate": true
+        }
+      ],
+      "repository_source_file_count": 1,
+      "tool_text_path_count": 0,
+      "scratch_candidate_count": 1
+    }
+  ]
+}

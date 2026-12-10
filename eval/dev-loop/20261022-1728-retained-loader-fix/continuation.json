@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-10-22T23:27:13.260931+00:00",
+  "authority": "User authorized fixing the draft loader and one frozen retained-source control if checks pass; backend unchanged.",
+  "schedule": [
+    "retained"
+  ],
+  "prior_path": "eval/dev-loop/20261022-1625-actual-compaction",
+  "prior_gpu_seconds_today": 2623.2858481407166,
+  "daily_gpu_limit_seconds": 14400,
+  "allocation_seconds": 900,
+  "no_inference_after_utc": "2026-10-23T03:30:00+00:00",
+  "max_physical_requests": 12,
+  "max_tool_calls": 28,
+  "max_agent_seconds": 480,
+  "retries": 0,
+  "vertex_usd": 0,
+  "api_usd": 0,
+  "full_panel_parked": true,
+  "execution_change": "Only server loader allocation explicitly uses tensor-split 1 on the sole GPU; verbosity 4 records loading. Same model, draft, binary/DLLs, GPU layers, MTP, KV, context, sampling and frozen diagnostic. No repeat or backend switch.",
+  "comparison_rule": "Compare source availability, model-selected reads, first edit, failures, budget use, submission and independent grade. Preserve earlier cap-finalization error and report one fixed-order synthetic pair without causal-certainty or performance claims.",
+  "max_server_launches": 1,
+  "max_agent_episodes": 1,
+  "fix_flags": [
+    "--tensor-split",
+    "1",
+    "-lv",
+    "4"
+  ]
+}

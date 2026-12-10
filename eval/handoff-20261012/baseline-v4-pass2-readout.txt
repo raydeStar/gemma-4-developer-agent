@@ -1,0 +1,23 @@
+A = C:\Users\Ayric\Documents\ChatGPT\Gemma 4 31B harness comp\eval/dev-loop\20261012-0228-ts25-heldout-v4-r2
+B = C:\Users\Ayric\Documents\ChatGPT\Gemma 4 31B harness comp\eval/dev-loop\20261012-0228-ts25-heldout-v4-r2
+paired tasks: 53 (A has 53, B has 53)
+
+== A
+repo           n resolved timeout no-edit edit@call  edit@s rej.edits spiral
+marshmallow    3        1       0       1       6.0      29         0     19
+pvlib         18        5       4       0       4.5      41        24      4
+pydicom       15        2       1       3       8.0      30        67     48
+sqlfluff      17        3       2       2       7.0      29        30     14
+ALL           53       11       7       6       7.0      38       121     85
+
+== B
+repo           n resolved timeout no-edit edit@call  edit@s rej.edits spiral
+marshmallow    3        1       0       1       6.0      29         0     19
+pvlib         18        5       4       0       4.5      41        24      4
+pydicom       15        2       1       3       8.0      30        67     48
+sqlfluff      17        3       2       2       7.0      29        30     14
+ALL           53       11       7       6       7.0      38       121     85
+
+B wins 0 []
+B losses 0 []
+sign test p=1.000

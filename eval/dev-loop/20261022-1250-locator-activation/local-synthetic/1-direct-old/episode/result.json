@@ -1,0 +1,28 @@
+{
+  "task": "synthetic_activation_direct",
+  "arm": "old",
+  "state": "PASS",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 18.237811459,
+  "agent_error": "Agent exceeded turns budget (8 turns)",
+  "patch_sha256": "09bda653bdce59599de833d5ae4506d41b859ffacebd7937e9b556b6e1584b0d",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "2 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "0b213251f15c41b8009a15dac13d78e0394812290f07655f1a465521d7f41690"
+  },
+  "seconds": 19.958890034000007
+}

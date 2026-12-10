@@ -1,0 +1,54 @@
+{
+  "instance_id": "pydicom_1458",
+  "source_instance_id": "pydicom__pydicom-1458",
+  "repo": "pydicom/pydicom",
+  "base_commit": "8da0b9b215ebfad5756051c891def88e426787e7",
+  "version": "2.2",
+  "gold_files": [
+    "pydicom/pixel_data_handlers/numpy_handler.py"
+  ],
+  "changed_lines": 18,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pydicom_1458",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.1382500420004362,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pydicom/pydicom",
+      "test_exit_code": 2,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1494,
+      "targeted_test_files": [
+        "pydicom/tests/test_numpy_pixel_data.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.5287,
+      "artifact": "validation/pydicom_1458/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1405,
+  "snapshot_sha256": "a30dd14dca421bfefe1fe8f3ffda548fd58b17fd9292311eb7182bf4561dcc19"
+}

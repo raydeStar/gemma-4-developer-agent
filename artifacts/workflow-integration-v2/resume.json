@@ -1,0 +1,85 @@
+{
+  "status": "MATCH",
+  "changed": [],
+  "changed_artifacts": [],
+  "data_boundaries_recorded": true,
+  "workspace_status_changed": false,
+  "claims_are_current_proof": false,
+  "brief": {
+    "objective": "Resume Gemma from verified CPU preparation with project controls unchanged",
+    "completed": [
+      {
+        "summary": "Explicit tool binding verified; 45 promotion tests and sealed CPU preflight passed",
+        "evidence": "artifacts/workflow-integration-v2/checks.json"
+      },
+      {
+        "summary": "Empty synthetic run evidence still BLOCKED and protected identities match",
+        "evidence": "artifacts/workflow-integration-v2/empty-evidence-gate.json and preservation.json"
+      }
+    ],
+    "unresolved": [
+      "No real model, task performance, private-set lift or promotion evidence produced",
+      "GPU execution still awaits separate user authorization"
+    ],
+    "rejected": [
+      "Treating synthetic fixtures or check PASS as qualification"
+    ],
+    "next_action": "Review CPU package; only after explicit GPU-ready authorization rerun frozen R2 preflight and execute the unchanged synthetic adherence probe under its runbook. No repository-task efficacy or upload follows automatically.",
+    "authoritative_refs": [
+      "AGENTS.md",
+      "PROMOTION_POLICY.md",
+      "official/probes/promotion_gate.py",
+      "experiments/replay-adherence-2026-10-03-r2/runbook.json"
+    ],
+    "data_boundaries": {
+      "consumed": [
+        "Public engineering source and already-public synthetic fixtures"
+      ],
+      "untouched": [
+        "All competition task bodies, sealed/holdout/quarantine and hidden test material"
+      ]
+    },
+    "artifacts": [
+      {
+        "path": "artifacts/workflow-integration-v2/plan.json",
+        "sha256": "8743421dc94b64a96ec34d8ce6bdd00a84ac8bd552fdd18d611b196cccf7311e"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/checks.json",
+        "sha256": "2c60be256fa9fe58a636da069fb06935d396c51608bd866af4efba4d1027f588"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/empty-evidence-gate.json",
+        "sha256": "8b0d004357706f230cf45ec46e949d28aed04730f5f150e4beaaebb152230677"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/preservation.json",
+        "sha256": "c94f02d6cf2b14e79de4ad6650cf9fe74e428b59469a847dedf27ac767bfe1d9"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/decision.json",
+        "sha256": "52a1146dfba5a56538801312300648d015ccfd8392f00e193574059de622aedf"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/commands.json",
+        "sha256": "c5c232c58047c5460914c0b395bebf291d91e182aa78bf8b5ce5a809b3f80693"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/checks.json.logs/promotion-contracts.stdout.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/checks.json.logs/promotion-contracts.stderr.txt",
+        "sha256": "1c5f4b0c34bae1a491893d0306a9caf851a1221b5c3100650d47059b6a672227"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/checks.json.logs/prepared-preflight.stdout.txt",
+        "sha256": "7c62b55f9474bf8675bc9e86eecc5f2246399c86a6d00cd86c48e9d26b1e82d1"
+      },
+      {
+        "path": "artifacts/workflow-integration-v2/checks.json.logs/prepared-preflight.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  }
+}

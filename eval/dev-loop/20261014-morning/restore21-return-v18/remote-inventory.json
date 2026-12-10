@@ -1,0 +1,985 @@
+{
+  "source": "raydestar/gemma-colab-bench/18",
+  "files": [
+    {
+      "name": "error.txt",
+      "size": 347
+    },
+    {
+      "name": "structural-attempt.json",
+      "size": 71
+    },
+    {
+      "name": "structural-restore21.log",
+      "size": 7836
+    },
+    {
+      "name": "working/pip_freeze.txt",
+      "size": 8322
+    },
+    {
+      "name": "working/restore21/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/bench_config.json",
+      "size": 938
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/console.log",
+      "size": 32364
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/results/v4-editguard/logs/marshmallow_1524.log",
+      "size": 7459
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/results/v4-editguard/logs/marshmallow_1702.log",
+      "size": 9334
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/results/v4-editguard/logs/marshmallow_1810.log",
+      "size": 10641
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/results/v4-editguard/traces/trace_marshmallow_1524.json",
+      "size": 65054
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/results/v4-editguard/traces/trace_marshmallow_1702.json",
+      "size": 118670
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/results/v4-editguard/traces/trace_marshmallow_1810.json",
+      "size": 100122
+    },
+    {
+      "name": "working/restore21/groups/marshmallow/summary.json",
+      "size": 17846
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/console.log",
+      "size": 12962
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/results/v4-editguard/logs/sqlfluff_2419.log",
+      "size": 10231
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/results/v4-editguard/traces/trace_sqlfluff_2419.json",
+      "size": 114987
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2419/summary.json",
+      "size": 6525
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/console.log",
+      "size": 16261
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/results/v4-editguard/logs/sqlfluff_2509.log",
+      "size": 15202
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/results/v4-editguard/traces/trace_sqlfluff_2509.json",
+      "size": 195210
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2509/summary.json",
+      "size": 9785
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/console.log",
+      "size": 10774
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/results/v4-editguard/logs/sqlfluff_2573.log",
+      "size": 7806
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/results/v4-editguard/traces/trace_sqlfluff_2573.json",
+      "size": 102759
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2573/summary.json",
+      "size": 8496
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/console.log",
+      "size": 18395
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/results/v4-editguard/logs/sqlfluff_2625.log",
+      "size": 16072
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/results/v4-editguard/traces/trace_sqlfluff_2625.json",
+      "size": 155438
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2625/summary.json",
+      "size": 11222
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/console.log",
+      "size": 15478
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/results/v4-editguard/logs/sqlfluff_2641.log",
+      "size": 14151
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/results/v4-editguard/traces/trace_sqlfluff_2641.json",
+      "size": 152016
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2641/summary.json",
+      "size": 9669
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/console.log",
+      "size": 16247
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/results/v4-editguard/logs/sqlfluff_2998.log",
+      "size": 15317
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/results/v4-editguard/traces/trace_sqlfluff_2998.json",
+      "size": 133152
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_2998/summary.json",
+      "size": 9784
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/console.log",
+      "size": 18354
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/results/v4-editguard/logs/sqlfluff_3354.log",
+      "size": 17147
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/results/v4-editguard/traces/trace_sqlfluff_3354.json",
+      "size": 180210
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3354/summary.json",
+      "size": 8983
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/console.log",
+      "size": 15676
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/results/v4-editguard/logs/sqlfluff_3411.log",
+      "size": 14469
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/results/v4-editguard/traces/trace_sqlfluff_3411.json",
+      "size": 147356
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3411/summary.json",
+      "size": 9935
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/console.log",
+      "size": 16818
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/results/v4-editguard/logs/sqlfluff_3435.log",
+      "size": 14366
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/results/v4-editguard/traces/trace_sqlfluff_3435.json",
+      "size": 186954
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_3435/summary.json",
+      "size": 14366
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/console.log",
+      "size": 16182
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/results/v4-editguard/logs/sqlfluff_4041.log",
+      "size": 14754
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/results/v4-editguard/traces/trace_sqlfluff_4041.json",
+      "size": 177459
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4041/summary.json",
+      "size": 9834
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/console.log",
+      "size": 11356
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/results/v4-editguard/logs/sqlfluff_4051.log",
+      "size": 8134
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/results/v4-editguard/traces/trace_sqlfluff_4051.json",
+      "size": 94724
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4051/summary.json",
+      "size": 9824
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/console.log",
+      "size": 13491
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/results/v4-editguard/logs/sqlfluff_4151.log",
+      "size": 11180
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/results/v4-editguard/traces/trace_sqlfluff_4151.json",
+      "size": 125213
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4151/summary.json",
+      "size": 6886
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/console.log",
+      "size": 10297
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/results/v4-editguard/logs/sqlfluff_4753.log",
+      "size": 7425
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/results/v4-editguard/traces/trace_sqlfluff_4753.json",
+      "size": 68557
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4753/summary.json",
+      "size": 7584
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/console.log",
+      "size": 16026
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/results/v4-editguard/logs/sqlfluff_4778.log",
+      "size": 15105
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/results/v4-editguard/traces/trace_sqlfluff_4778.json",
+      "size": 187422
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4778/summary.json",
+      "size": 10315
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/console.log",
+      "size": 15114
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/results/v4-editguard/logs/sqlfluff_4834.log",
+      "size": 14048
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/results/v4-editguard/traces/trace_sqlfluff_4834.json",
+      "size": 147968
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4834/summary.json",
+      "size": 11201
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/console.log",
+      "size": 15520
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/results/v4-editguard/logs/sqlfluff_4997.log",
+      "size": 12778
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/results/v4-editguard/traces/trace_sqlfluff_4997.json",
+      "size": 170346
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_4997/summary.json",
+      "size": 12164
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/console.log",
+      "size": 16232
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/results/v4-editguard/logs/sqlfluff_5074.log",
+      "size": 14591
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/results/v4-editguard/traces/trace_sqlfluff_5074.json",
+      "size": 121410
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5074/summary.json",
+      "size": 9548
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/agents/v4-editguard/DERIVED_FROM.md",
+      "size": 322
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/agents/v4-editguard/agent.yaml",
+      "size": 360
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/agents/v4-editguard/configs/sampling.yaml",
+      "size": 119
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/agents/v4-editguard/eval_config.yaml",
+      "size": 94
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/agents/v4-editguard/prompts/system.md",
+      "size": 6174
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/agents/v4-editguard/skills/verify-fix/SKILL.md",
+      "size": 1917
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/agents/v4-editguard/skills/verify-fix/scripts/diffcheck.py",
+      "size": 15437
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/bench_config.json",
+      "size": 887
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/console.log",
+      "size": 15318
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/results/v4-editguard/logs/sqlfluff_5206.log",
+      "size": 13458
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/results/v4-editguard/traces/trace_sqlfluff_5206.json",
+      "size": 181404
+    },
+    {
+      "name": "working/restore21/groups/sqlfluff_5206/summary.json",
+      "size": 11654
+    },
+    {
+      "name": "working/restore21/summary.json",
+      "size": 161569
+    },
+    {
+      "name": "working/runtime-identity.json",
+      "size": 588
+    }
+  ]
+}

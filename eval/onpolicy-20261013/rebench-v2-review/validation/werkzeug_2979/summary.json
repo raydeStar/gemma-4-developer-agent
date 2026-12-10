@@ -1,0 +1,152 @@
+{
+  "instance_id": "werkzeug_2979",
+  "source_instance_id": "pallets__werkzeug-2979",
+  "repo": "pallets/werkzeug",
+  "base_commit": "862cb193c2b13db860d886725fa4235173d0dfcd",
+  "created_at": "2024-10-30 02:25:14",
+  "version": "unspecified",
+  "environment": "werkzeug",
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "werkzeug_2979",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.484209925000016,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pallets/werkzeug",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.4967,
+      "targeted_test_files": [
+        "tests/test_datastructures.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532231]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.486,
+      "artifact": "validation/werkzeug_2979/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "werkzeug_2979",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.424823267000022,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pallets/werkzeug",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.4359,
+      "targeted_test_files": [
+        "tests/test_datastructures.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532471]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.3372,
+      "artifact": "validation/werkzeug_2979/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "werkzeug_2979",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.264479582999968,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pallets/werkzeug",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.2755,
+      "targeted_test_files": [
+        "tests/test_datastructures.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532228]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.2844,
+      "artifact": "validation/werkzeug_2979/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "werkzeug_2979",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.387073009000005,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pallets/werkzeug",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.3991,
+      "targeted_test_files": [
+        "tests/test_datastructures.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532232]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.334,
+      "artifact": "validation/werkzeug_2979/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 5693,
+  "snapshot_sha256": "5cd51a4be95e2ef98403605ea2df5c4522c6c9afd87305d6edcd43adc605da25"
+}

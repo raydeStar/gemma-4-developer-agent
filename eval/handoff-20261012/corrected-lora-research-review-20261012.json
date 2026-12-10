@@ -1,0 +1,59 @@
+{
+  "at_utc": "2026-10-12T20:25:40.548951+00:00",
+  "decision": "ADOPT_RESEARCH_DIRECTION_WITH_LOCAL_CORRECTIONS; NO_DATASET_ADMISSION_OR_MODEL_LAUNCH",
+  "incoming_research": {
+    "path": "C:\\Users\\Ayric\\.codex\\attachments\\b5fea804-26f2-4ba8-93b1-a0b8ea797c6d\\Pasted text.txt",
+    "sha256": "86059faf4f6752d2d14d398f23c0491c94b993dcd52e839002c893e24670f3a9"
+  },
+  "progress": [
+    "Metadata-only scan of 50,295 Open-SWE rows found the exact task/trajectory once and one different trajectory on the same task; different trajectory is not a conflicting identity.",
+    "Source reports AweAI-Team/Scale-SWE as underlying task dataset. Its pinned converted schema exposes parent_commit and image_url. Exact task scan remains running in exec session47035; first file returned one match.",
+    "CPU exposure reconstruction matches 57/57 recorded last-example token counters; epoch1 227 processed/224 applied/3 pending. Historical execution is still not proven.",
+    "Corrected research adjudicated against completed admission and masking audits, actual Kaggle proxy code, current trainer and saved log."
+  ],
+  "synthetic_checks": {
+    "metadata_projection": 3,
+    "exposure_accounting": 3,
+    "passed": 6
+  },
+  "remaining": [
+    "Complete exact task metadata scan and bind any candidate metadata without claiming historical source-revision equivalence.",
+    "Resolve container digest/verifier provenance and write a concrete replay plan.",
+    "Specify the proposed collection pilot event selection, restoration, continuation and all budgets before selecting new compute."
+  ],
+  "constraints": {
+    "new_inference": false,
+    "new_training": false,
+    "paid_calls": false,
+    "docker_launched": false,
+    "dataset_admission": false,
+    "upload": false,
+    "overall_goal_complete": false
+  },
+  "evidence": [
+    {
+      "path": "research\\LORA_CORRECTED_PLAN_REVIEW_2026-10-12.txt",
+      "sha256": "2dbeeb96eda9d416d4f23ffe584e0f1e96974aa8d322b76c72f9a0206aeedb65"
+    },
+    {
+      "path": "eval\\handoff-20261012\\v9-exposure-reconstruction-20261012.json",
+      "sha256": "93d90e9f9e83719ef0643a9d0e086a68af4657b5830162544323973c6e364a19"
+    },
+    {
+      "path": "eval\\handoff-20261012\\v9-exposure-reconstructed-draws-20261012.jsonl",
+      "sha256": "f0ecfe79b999a832c92713e8f3f7e9856c61b9ee34fd9c33c42eda6b6c207039"
+    },
+    {
+      "path": "eval\\handoff-20261012\\v9-training-admission-audit-20261012.json",
+      "sha256": "0e111ddd24234a77b869eab10516e2bb0368f7ebb5175e1e86097dc9b0565c71"
+    },
+    {
+      "path": "eval\\lora\\recovery-review-20261012\\decision-prefix-review\\upstream-metadata\\identity-scan-result.json",
+      "sha256": "885d4b7952e3e685ce69240a64961f4adb8dcc35d61625787977c03dc682aefb"
+    },
+    {
+      "path": "eval\\lora\\recovery-review-20261012\\decision-prefix-review\\upstream-metadata\\dataset-preview-exposure-20261012.json",
+      "sha256": "5be52a78bfdceea725ff635511483a2be16c04646d1363b0094d08b9c7e84bd4"
+    }
+  ]
+}

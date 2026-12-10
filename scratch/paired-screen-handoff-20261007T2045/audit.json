@@ -1,0 +1,166 @@
+{
+  "utc": "2026-10-07T20:46:00.806838+00:00",
+  "decision": "NOT_READY_TO_TEST; no submitted-candidate or active-runner changes",
+  "frozen_paired_manifest": {
+    "path": "scratch/challenger-prep-20261007T1848/paired-screen-manifest.json",
+    "sha256": "654402f7318ce3fe47b25843e4345c012cf50adf8a50d9a9963ec54c741a845b"
+  },
+  "selected_tasks": [
+    {
+      "task_id": "rich_4006",
+      "repository": "Textualize/rich",
+      "saved_verifier_qualified": true,
+      "verifier_receipt": "runs/dev-verifier-rich_4006-20260925T195119977267Z/receipt.json",
+      "unchanged_test_exit_code": 124,
+      "reference_test_exit_code": 0,
+      "in_known_13_task_exclusion_floor": false,
+      "exposure": "PREVIOUSLY_CONSUMED_DESIGN_EXPOSED_DEVELOPMENT_ONLY",
+      "fresh_validation_eligible": false,
+      "existing_eligibility_blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "current_development_admission": "UNVERIFIED: opaque holdout exclusion and complete source reconciliation absent"
+    },
+    {
+      "task_id": "fastapi_14786",
+      "repository": "fastapi/fastapi",
+      "saved_verifier_qualified": true,
+      "verifier_receipt": "runs/dev-verifier-fastapi_14786-20260925T194641469981Z/receipt.json",
+      "unchanged_test_exit_code": 1,
+      "reference_test_exit_code": 0,
+      "in_known_13_task_exclusion_floor": false,
+      "exposure": "PREVIOUSLY_CONSUMED_DESIGN_EXPOSED_DEVELOPMENT_ONLY",
+      "fresh_validation_eligible": false,
+      "existing_eligibility_blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "current_development_admission": "UNVERIFIED: opaque holdout exclusion and complete source reconciliation absent"
+    }
+  ],
+  "source_hashes": {
+    "scratch/challenger-prep-20261007T1848/paired-screen-manifest.json": "654402f7318ce3fe47b25843e4345c012cf50adf8a50d9a9963ec54c741a845b",
+    "experiments/b00-localization-audit/manifest.json": "82043d6b4b9b541ce6ac64374c38bc8e64a609a6c1465e5cb35a49225618b382",
+    "experiments/public-contract-2026-10-03/eligibility-reconciliation.json": "6ec586a1ae8a78010a6904c978be2d7818f8361faec45be872116fd50dff4aa5",
+    "benchmarks/dev-v2.json": "887a10c04eddadaa59bb8b0945013ebef82c59c06a6e03c7cfde97a9de2f0cca",
+    "runs/repair-screen-audit-20261007T1604/tier0-final-verification.json": "b20c2ae58766cb4a0bf1dc82874e947f58337e30ccae05728e200ba0f698ca96",
+    "runs/dev-verifier-rich_4006-20260925T195119977267Z/receipt.json": "884a0cdea74b735208ddec096c079bb2996f7a489d39adb4f196548365d8a52a",
+    "runs/dev-verifier-fastapi_14786-20260925T194641469981Z/receipt.json": "3a51a4a681796d48a64cc3f4e32458c392a6790ac1963f16b1dd01d735c8e2e9",
+    "tools/fast_tier_v6/worker.py": "a3788a20e8f29b81ffeb3d8072ca85056d5152b56a51d96eb8553235ba8a1ab2",
+    "tools/fast_tier_v6/runner.py": "68808004b03e20387c2bf844c740d12a25df52fd0e46c48dce39dbce4392e577",
+    "tools/fast_tier_v6/B00/agent.yaml": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+    "official/probes/bench_ledger.py": "ddc871666ec538fd7a293c72fdf4df35a840733cfe281f93630d20c7aee6078a",
+    "PROMOTION_POLICY.md": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf",
+    "tools/fast_tier_v6/config.json": "e42d54fc635a9c5c9719710b836691f84cbed0bab3e05661ec718a8dcfa764d9"
+  },
+  "retained_v25_sources": [
+    {
+      "wheel": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-runtime-2026-10-06\\wheelhouse-v25\\adk_submission-0.2.11-py3-none-any.whl",
+      "wheel_sha256": "d14f7d31e724f507322c763bc7c1ed56ac603085b3709afed954e50006b494a8",
+      "member": "adk_submission/resolvers/generation.py",
+      "source_sha256": "e54d0995488e57011d6daeae327bd7ed0555c230703dfd29feb80da4bc7e5434",
+      "copied_source": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\scratch\\paired-screen-handoff-20261007T2045\\v25-source\\adk_submission\\resolvers\\generation.py"
+    },
+    {
+      "wheel": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-runtime-2026-10-06\\wheelhouse-v25\\adk_submission-0.2.11-py3-none-any.whl",
+      "wheel_sha256": "d14f7d31e724f507322c763bc7c1ed56ac603085b3709afed954e50006b494a8",
+      "member": "adk_submission/limits.py",
+      "source_sha256": "afde5056f2df1fd77b53e0495712d03f60b3e246d4393617dd800d970f7482e2",
+      "copied_source": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\scratch\\paired-screen-handoff-20261007T2045\\v25-source\\adk_submission\\limits.py"
+    },
+    {
+      "wheel": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-runtime-2026-10-06\\wheelhouse-v25\\swegemma-0.2.7-py3-none-any.whl",
+      "wheel_sha256": "2b74d402dc95a615f3b36c56fd3f9ba11ddbfb7db8a5a32ec259369a0f559d98",
+      "member": "swegemma/config.py",
+      "source_sha256": "f035916218f895796c4d39f1f9ec25284152a6df57cf6de1fea4931165d2349f",
+      "copied_source": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\scratch\\paired-screen-handoff-20261007T2045\\v25-source\\swegemma\\config.py"
+    }
+  ],
+  "new_cpu_check": {
+    "name": "V25 numeric thinking-budget request dataflow",
+    "status": "PASS",
+    "case_count": 3,
+    "source_isolated": true,
+    "configuration_inputs_synthetic": true,
+    "real_ADK_compilation": "NOT_RUN",
+    "observations": [
+      {
+        "input_thinking_budget": 4096,
+        "request_arguments": {
+          "seed": 17,
+          "extra_body": {
+            "cache_prompt": true,
+            "top_k": 64,
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            }
+          }
+        }
+      },
+      {
+        "input_thinking_budget": 8192,
+        "request_arguments": {
+          "seed": 17,
+          "extra_body": {
+            "cache_prompt": true,
+            "top_k": 64,
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            }
+          }
+        }
+      }
+    ],
+    "externally_supplied_cap_preserved": {
+      "seed": 17,
+      "extra_body": {
+        "cache_prompt": true,
+        "top_k": 64,
+        "reasoning_budget_tokens": 4096,
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        }
+      }
+    },
+    "meaning": "Positive numeric budgets do not become numeric request caps in this V25 mapper; caller-added arguments are retained. Runtime enforcement and consumption remain UNKNOWN."
+  },
+  "correction": "B00 omits thinking_budget, but V25 supplies a 4096 default; the omission alone is not a runtime difference.",
+  "launch_findings": {
+    "single_episode_worker_exists": true,
+    "four_attempt_batch_CLI_exists": false,
+    "v6_ADK_pin": "0.2.12",
+    "V25_ADK_pin": "0.2.11",
+    "v6_explicit_transport_field": "reasoning_budget_tokens=4096",
+    "v6_runtime": {
+      "label": "TIER1-PROXY",
+      "server": "official/local-compat-bundle/e03i-live-key-runtime/llama-server.exe",
+      "model": "official/gguf-standin/gemma-4-31B_q4_0-it.gguf",
+      "draft": "official/gguf-standin/qat-assistant-q4_0.gguf"
+    },
+    "v6_existing_batch": "225 task qualifications plus broad baseline/candidate scheduling, not the frozen four attempts",
+    "legacy_slice_validator": "Reads holdout-v1 and raw task rows; not admissible for this metadata-only preparation"
+  },
+  "preserved_tests": {
+    "path": "runs/repair-screen-audit-20261007T1604/tier0-final-verification.json",
+    "tests_passed": 26,
+    "rerun": false
+  },
+  "next_action": "Track approved official submission 56920172. Before any local screen, obtain opaque task admission, freeze the approved runtime/evaluator, and expose only the four planned attempts with the existing 2700-second cap.",
+  "new_gpu_sessions": 0,
+  "new_model_requests": 0,
+  "graders": 0,
+  "containers": 0,
+  "software_installations": 0,
+  "submissions": 0,
+  "hidden_or_holdout_content_read": false,
+  "quip": "The pantry is indexed; no oven has been lit."
+}

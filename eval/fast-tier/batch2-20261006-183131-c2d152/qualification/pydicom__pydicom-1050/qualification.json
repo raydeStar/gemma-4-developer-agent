@@ -1,0 +1,61 @@
+{
+  "instance_id": "pydicom__pydicom-1050",
+  "repo": "pydicom/pydicom",
+  "base_commit": "00c248441ffb8b7d46c6d855b723e696a8f5aada",
+  "version": "1.4",
+  "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1050:latest",
+  "validation_eligible": false,
+  "exclusion_reason": null,
+  "qualification": "PREPARATION_ERROR",
+  "preparation_error": {
+    "label": "TIER1-PROXY",
+    "status": "ERROR",
+    "operation": "prepare",
+    "diagnostic_phase": "IMAGE_LOOKUP_PULL",
+    "error_type": "ImageNotFound",
+    "error_sha256": "95ccc643b7957e5d34c46204d1a269f512959f72cd1ac3cda5b5cf4089307276",
+    "error_code": "OPAQUE_EXCEPTION",
+    "frames": [
+      {
+        "file": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v4/worker.py",
+        "line": 480,
+        "function": "<module>"
+      },
+      {
+        "file": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v4/worker.py",
+        "line": 167,
+        "function": "prepare_task"
+      },
+      {
+        "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/models/images.py",
+        "line": 464,
+        "function": "pull"
+      },
+      {
+        "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/api/image.py",
+        "line": 429,
+        "function": "pull"
+      },
+      {
+        "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/api/client.py",
+        "line": 277,
+        "function": "_raise_for_status"
+      },
+      {
+        "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/errors.py",
+        "line": 39,
+        "function": "create_api_error_from_http_exception"
+      }
+    ]
+  },
+  "conditions": {},
+  "binding": {
+    "image_id": null,
+    "registry_digests": null,
+    "source_sha256": null,
+    "control_sha256": null,
+    "source_tree": null,
+    "error_code": "OPAQUE_EXCEPTION",
+    "error_type": "ImageNotFound"
+  }
+}

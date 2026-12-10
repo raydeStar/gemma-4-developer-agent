@@ -1,0 +1,80 @@
+{
+  "at_utc": "2026-10-14T00:03:32.887995+00:00",
+  "state": "PREPARED_NOT_LAUNCHED",
+  "authorization": "Owner invoked evening command step 3: test on exact engine in completion session if capacity allows, otherwise next.",
+  "config": {
+    "mode": "bench",
+    "task_source": "heldout",
+    "bench_dataset": "raydestar/gemma-day-20261013",
+    "tasks": [
+      "marshmallow_1524",
+      "pvlib_1140",
+      "pydicom_1000",
+      "sqlfluff_2419",
+      "marshmallow_1702",
+      "pvlib_1154",
+      "pydicom_1033",
+      "sqlfluff_2509",
+      "marshmallow_1810",
+      "pvlib_1160",
+      "pydicom_1050",
+      "sqlfluff_2573"
+    ],
+    "bundles": [
+      "v4-editguard",
+      "v4-repeatguard"
+    ],
+    "max_bench_minutes": 60,
+    "heldout_work": "/content/heldout-runtime",
+    "concurrency": 2,
+    "task_parallel": 3,
+    "time_scale": 1.0,
+    "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "note": "Owner evening step 3: one 12-task/four-repository paired repeatguard development screen. Both arms contemporaneous. No automatic retry, upload or promotion."
+  },
+  "label": "repeatguard-evening-20261013",
+  "members": {
+    "bench_config.json": "6b97547ed6e70b53e1ee9c23fe31d0d3887b16f855c49e0cabccec74aff77911",
+    "bench_entry_gemma.py": "b010bb0ad5b2e09c58e41760c973c8ceed5aa35508671e72c73df5ffad79af55",
+    "bench_heldout.py": "b1546d89bc40399d82fe68e554d74f718b8f607bde1220a4aee12087742b0f32",
+    "bench_main_gemma.py": "5abbe199925400715ee9187d633473e37cb43d9d92f21c4a0ceb4d9c83703607",
+    "kaggle_image_overrides.txt": "750589f0bbb6609a5518b47577e5c5600b818b26d73de16fe6f434a6093463b4",
+    "v4-editguard__agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+    "v4-editguard__configs-SLASH-sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "v4-editguard__DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "v4-editguard__eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+    "v4-editguard__prompts-SLASH-system.md": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a",
+    "v4-editguard__skills-SLASH-verify-fix-SLASH-scripts-SLASH-diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+    "v4-editguard__skills-SLASH-verify-fix-SLASH-SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+    "v4-repeatguard__agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+    "v4-repeatguard__configs-SLASH-sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "v4-repeatguard__DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "v4-repeatguard__eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+    "v4-repeatguard__prompts-SLASH-system.md": "3f640b5da4374d0cd6aca8be2f8400a1d1d8d7db9d7a2a6fcee76caf2d5e42aa",
+    "v4-repeatguard__skills-SLASH-verify-fix-SLASH-scripts-SLASH-diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+    "v4-repeatguard__skills-SLASH-verify-fix-SLASH-SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+  },
+  "launch_sha256": "c3f438163ccaf3ef543fc07b3fbe4b301862bd749a04627cdfecfaae5fb221b9",
+  "selection_readout": {
+    "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\evening-20261013\\deploy-decision\\decision.json",
+    "sha256": "555cbdc6872740d6134590afe5c5067ff058e4c2a1dfc971828668f8031c4cd8"
+  },
+  "predeclared_screen": {
+    "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\evening-20261013\\evening-plan.json",
+    "sha256": "55ee048d411884065023c2f195ae33570d6b52d6e47e17b83ce994440c5c5737"
+  },
+  "screen_pairs": 12,
+  "screen_repositories": 4,
+  "budget": {
+    "max_rate_cu_h": 6.8,
+    "execution_minutes": 99,
+    "hard_cell_minutes": 103,
+    "allocation_reserve_minutes": 2,
+    "max_estimated_cu": 11.9,
+    "ceiling_cu": 12,
+    "basis": "Before launch: observed 12B completion setup about 25 minutes, larger 31B download possible, and up to 48 task minutes for three non-SQL groups plus three single-task SQL groups. Replaces the unlaunched 8.5-CU draft budget; task/model settings and the frozen screen are unchanged.",
+    "scope": "Step 3 repeatguard study, separate from the 10-unit step 1 completion ceiling."
+  },
+  "automatic_retry": false,
+  "qualification": "Exposed development screen, not fresh validation or promotion."
+}

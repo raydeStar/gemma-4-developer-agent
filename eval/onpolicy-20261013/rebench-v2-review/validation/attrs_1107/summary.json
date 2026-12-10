@@ -1,0 +1,152 @@
+{
+  "instance_id": "attrs_1107",
+  "source_instance_id": "python-attrs__attrs-1107",
+  "repo": "python-attrs/attrs",
+  "base_commit": "359c2db460f4410e86782a99eef06dabbfd96d34",
+  "created_at": "2023-02-28 09:41:01",
+  "version": "unspecified",
+  "environment": "attrs",
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "attrs_1107",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.2276467749999256,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "python-attrs/attrs",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.2352,
+      "targeted_test_files": [
+        "tests/test_next_gen.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532314]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.9402,
+      "artifact": "validation/attrs_1107/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "attrs_1107",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.0449960850000934,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "python-attrs/attrs",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.0522,
+      "targeted_test_files": [
+        "tests/test_next_gen.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532231]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.1585,
+      "artifact": "validation/attrs_1107/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "attrs_1107",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.202410414000042,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "python-attrs/attrs",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.2111,
+      "targeted_test_files": [
+        "tests/test_next_gen.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532290]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.9908,
+      "artifact": "validation/attrs_1107/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "attrs_1107",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.105579110000008,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "python-attrs/attrs",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1143,
+      "targeted_test_files": [
+        "tests/test_next_gen.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532291]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8972,
+      "artifact": "validation/attrs_1107/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 1273,
+  "snapshot_sha256": "0cc556a81a8d3254ff66714b3c6a81409697e170e544511537c472b93a30290c"
+}

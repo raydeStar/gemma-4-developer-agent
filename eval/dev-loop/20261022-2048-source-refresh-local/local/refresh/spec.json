@@ -1,0 +1,31 @@
+{
+ "task": {
+  "instance_id": "synthetic_compaction_ranges_20261022",
+  "repo": "synthetic/compaction-ranges",
+  "base_commit": "synthetic-initial",
+  "problem_statement": "[removed: competition task data]",
+  "patch": "",
+  "test_patch": "",
+  "FAIL_TO_PASS": [
+   "tests/test_delivery.py::test_packet",
+   "tests/test_delivery.py::test_separators",
+   "tests/test_delivery.py::test_channels",
+   "tests/test_delivery.py::test_bytes",
+   "tests/test_delivery.py::test_error_and_empty"
+  ],
+  "PASS_TO_PASS": [
+   "tests/test_delivery.py::test_diagnostic_unchanged"
+  ]
+ },
+ "arm": "compacted",
+ "condition": "refresh",
+ "local_only": true,
+ "preserve_source": false,
+ "cpu_scripted_only": false,
+ "out": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261022-2048-source-refresh-local/local/refresh/episode",
+ "base_url": "http://127.0.0.1:33391/v1",
+ "tasks_path": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261022-2048-source-refresh-local/fixture/task.json",
+ "snapshot": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261022-2048-source-refresh-local/fixture/toy.tgz",
+ "bundle": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/submissions/v2-source-refresh-20261022",
+ "sandbox_root": "/tmp/source-refresh-local-20261022/refresh"
+}

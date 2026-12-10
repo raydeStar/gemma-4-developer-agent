@@ -1,0 +1,198 @@
+Process 18945: /content/py312/bin/python -m vllm.entrypoints.openai.api_server --model /content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2 --host 127.0.0.1 --port 8000 --max-model-len 32768 --dtype bfloat16 --gpu-memory-utilization 0.9 --enable-auto-tool-choice --tool-call-parser gemma4 --reasoning-parser gemma4 --reasoning-config {"reasoning_start_str": "<|channel>", "reasoning_end_str": "<channel|>"} --default-chat-template-kwargs {"enable_thinking": true} --no-scheduler-reserve-full-isl
+Python v3.12.3 (/usr/bin/python3.12)
+
+Thread 18945 (active+gil): "MainThread"
+    _parse_gemma4_array (vllm/tool_parsers/gemma4_tool_parser.py:276)
+        Arguments:
+            arr_str: "`["None", "return_type", "routing.py"]`"
+        Locals:
+            partial: False
+            items: ["`["None"", ""return_type"", ""routing.py"", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ...]
+            i: 37
+            n: 39
+            val_start: 37
+    _parse_gemma4_args (vllm/tool_parsers/gemma4_tool_parser.py:196)
+        Arguments:
+            args_str: "args:[`["None", "return_type", "routing.py"]`],file_path:<|"|>scripts/lookup.py<|"|>,skill_name:<|"|>lookup<|"|>"
+        Locals:
+            partial: False
+            result: {}
+            i: 46
+            n: 112
+            key_start: 0
+            key: "args"
+            depth: 0
+            arr_start: 6
+    extract_tool_calls (vllm/tool_parsers/gemma4_tool_parser.py:427)
+        Arguments:
+            self: <Gemma4ToolParser at 0x7f65003527b0>
+            model_output: "<|tool_call>call:run_skill_script{args:[`["None", "return_type", "routing.py"]`],file_path:<|"|>scripts/lookup.py<|"|>,skil..."
+            request: <ChatCompletionRequest at 0x7f64b279c5a0>
+        Locals:
+            matches: [("run_skill_script", ...)]
+            tool_calls: []
+            func_name: "run_skill_script"
+            args_str: "args:[`["None", "return_type", "routing.py"]`],file_path:<|"|>scripts/lookup.py<|"|>,skill_name:<|"|>lookup<|"|>"
+    _parse_tool_calls_from_content (vllm/entrypoints/openai/engine/serving.py:936)
+        Arguments:
+            request: <ChatCompletionRequest at 0x7f64b279c5a0>
+            tokenizer: <CachedGemmaTokenizer at 0x7f650bd0c140>
+            enable_auto_tools: True
+            tool_parser_cls: 0
+            content: "<|tool_call>call:run_skill_script{args:[`["None", "return_type", "routing.py"]`],file_path:<|"|>scripts/lookup.py<|"|>,skil..."
+        Locals:
+            function_calls: []
+            tool_parser: <Gemma4ToolParser at 0x7f65003527b0>
+    chat_completion_full_generator (vllm/entrypoints/openai/chat_completion/serving.py:1389)
+        Arguments:
+            self: <OpenAIServingChat at 0x7f650dc368d0>
+            request: <ChatCompletionRequest at 0x7f64b279c5a0>
+            result_generator: <async_generator at 0x7f64faad1ad0>
+            request_id: "chatcmpl-b6bc3dcdbc888818"
+            model_name: "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+            conversation: ?
+            tokenizer: <CachedGemmaTokenizer at 0x7f650bd0c140>
+            request_metadata: <RequestResponseMetadata at 0x7f64b279c820>
+            reasoning_parser: <Gemma4ReasoningParser at 0x7f65003513a0>
+        Locals:
+            MistralTokenizer: 0
+            created_time: 1791725722
+            final_res: <RequestOutput at 0x7f6502af63c0>
+            res: <RequestOutput at 0x7f6502af63c0>
+            choices: []
+            history_tool_call_cnt: 0
+            role: "assistant"
+            output: <CompletionOutput at 0x7f6502af63f0>
+            token_ids: [100, 45518, 107, 818, 2430, 8150, 531, 2174, 2165, 9336, 236929, 618, 496, 994, 1722, 573, 21328, 107992, 13630, 528, ...]
+            out_logprobs: None
+            tool_call_info: None
+            logprobs: None
+            reasoning: "The user wants to allow `None` as a return type for bodiless responses in FastAPI.\nSpecifically, if the return annotation ..."
+            content: "<|tool_call>call:run_skill_script{args:[`["None", "return_type", "routing.py"]`],file_path:<|"|>scripts/lookup.py<|"|>,skil..."
+            auto_tools_called: False
+    create_chat_completion (vllm/entrypoints/openai/chat_completion/serving.py:343)
+        Arguments:
+            self: <OpenAIServingChat at 0x7f650dc368d0>
+            request: <ChatCompletionRequest at 0x7f64b279c5a0>
+            raw_request: <Request at 0x7f6502af7b90>
+        Locals:
+            tokenizer: <CachedGemmaTokenizer at 0x7f650bd0c140>
+            reasoning_parser: <Gemma4ReasoningParser at 0x7f65003513a0>
+            chat_template_kwargs: {"enable_thinking": True}
+            result: ?
+            conversation: ?
+            engine_inputs: [{"type": "token", ...}]
+            request_id: "chatcmpl-b6bc3dcdbc888818"
+            request_metadata: <RequestResponseMetadata at 0x7f64b279c820>
+            lora_request: None
+            model_name: "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+            data_parallel_rank: None
+            max_model_len: 32768
+            generators: [<async_generator at 0x7f64faad1ad0>]
+            i: 0
+            engine_input: {"type": "token", ...}
+            prompt_token_ids: [2, 105, 9731, 107, 98, 107, 3048, 659, 614, 7710, 37213, 5368, 19042, 13720, 531, 14245, 614, 4186, 528, 496, 20387, ...]
+            sub_request_id: "chatcmpl-b6bc3dcdbc888818"
+            max_tokens: 8192
+            sampling_params: <SamplingParams at 0x7f64faa4f230>
+            trace_headers: None
+            generator: <async_generator at 0x7f64faad1ad0>
+            reasoning_ended: False
+            result_generator: <async_generator at 0x7f64faad1ad0>
+    create_chat_completion (vllm/entrypoints/openai/chat_completion/api_router.py:61)
+        Arguments:
+            request: <ChatCompletionRequest at 0x7f64b279c5a0>
+            raw_request: <Request at 0x7f6502af7b90>
+        Locals:
+            metrics_header_format: ""
+            handler: <OpenAIServingChat at 0x7f650dc368d0>
+    wrapper (vllm/entrypoints/utils.py:116)
+        Locals:
+            args: ()
+            kwargs: {"request": <ChatCompletionRequest at 0x7f64b279c5a0>, "raw_request": <Request at 0x7f6502af7b90>}
+            raw_request: <Request at 0x7f6502af7b90>
+    run (asyncio/runners.py:118)
+        Arguments:
+            self: <Runner at 0x7f65df638440>
+            coro: <coroutine at 0x7f65df3b3100>
+        Locals:
+            context: <_contextvars.Context at 0x7f65df441dc0>
+            task: <_asyncio.Task at 0x7f65df3c6140>
+            sigint_handler: <functools.partial at 0x7f6548ce2070>
+    run (asyncio/runners.py:194)
+        Arguments:
+            main: <coroutine at 0x7f65df3b3100>
+        Locals:
+            debug: None
+            loop_factory: <function at 0x7f65dfe29ee0>
+            runner: <Runner at 0x7f65df638440>
+    run (uvloop/__init__.py:96)
+        Arguments:
+            main: <cell at 0x7f65df667af0>
+        Locals:
+            loop_factory: <function at 0x7f65dfe29ee0>
+            debug: None
+            run_kwargs: {}
+            wrapper: <function at 0x7f6548ce6520>
+            vi: (3, 12)
+    <module> (vllm/entrypoints/openai/api_server.py:712)
+    _run_code (<frozen runpy>:88)
+        Arguments:
+            code: <code at 0xa766550>
+            run_globals: {"__name__": "__main__", "__doc__": None, "__package__": "vllm.entrypoints.openai", ...}
+            init_globals: None
+            mod_name: "__main__"
+            mod_spec: <ModuleSpec at 0x7f65dfe89df0>
+            pkg_name: "vllm.entrypoints.openai"
+            script_name: None
+        Locals:
+            loader: <SourceFileLoader at 0x7f65dfe89ee0>
+            fname: "/content/py312/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py"
+            cached: "/content/py312/lib/python3.12/site-packages/vllm/entrypoints/openai/__pycache__/api_server.cpython-312.pyc"
+    _run_module_as_main (<frozen runpy>:198)
+        Arguments:
+            mod_name: "vllm.entrypoints.openai.api_server"
+            alter_argv: True
+        Locals:
+            mod_spec: <ModuleSpec at 0x7f65dfe89df0>
+            code: <code at 0xa766550>
+            main_globals: {"__name__": "__main__", "__doc__": None, "__package__": "vllm.entrypoints.openai", ...}
+Thread 20054 (idle): "ThreadPoolExecutor-2_0"
+    _worker (concurrent/futures/thread.py:89)
+        Arguments:
+            executor_reference: <weakref.ReferenceType at 0x7f651052eb10>
+            work_queue: <_queue.SimpleQueue at 0x7f651b11a980>
+            initializer: None
+            initargs: ()
+    run (threading.py:1010)
+        Arguments:
+            self: <Thread at 0x7f651054a5d0>
+    _bootstrap_inner (threading.py:1073)
+        Arguments:
+            self: <Thread at 0x7f651054a5d0>
+    _bootstrap (threading.py:1030)
+        Arguments:
+            self: <Thread at 0x7f651054a5d0>
+Thread 20165 (idle): "AnyIO worker thread"
+    wait (threading.py:355)
+        Arguments:
+            self: <Condition at 0x7f650039b950>
+            timeout: None
+        Locals:
+            waiter: <_thread.lock at 0x7f650539b680>
+            saved_state: None
+            gotit: False
+    get (queue.py:171)
+        Arguments:
+            self: <Queue at 0x7f650039a4b0>
+            block: True
+            timeout: None
+    run (anyio/_backends/_asyncio.py:1089)
+        Arguments:
+            self: <WorkerThread at 0x7f6502b08950>
+    _bootstrap_inner (threading.py:1073)
+        Arguments:
+            self: <WorkerThread at 0x7f6502b08950>
+    _bootstrap (threading.py:1030)
+        Arguments:
+            self: <WorkerThread at 0x7f6502b08950>

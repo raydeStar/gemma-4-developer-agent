@@ -1,0 +1,189 @@
+R17: FROM MISSED REVIEW FINDINGS TO EXECUTABLE CONTRACT CHECKS
+2026-10-23. Analysis and proposed next diagnostic only; zero new model calls.
+Owner confirmed that the R16 independent-review version should be parked.
+
+Decision
+Keep the R16 two-stage independent prose reviewer parked. The five misses
+suggest testing whether Gemma can generate a small discriminating behavioral
+check. Recommend a new ten-call diagnostic, followed by twenty CPU executions.
+Do not launch another broad review panel, increase the old budget, or train.
+
+The evidence is narrower than 'five defects went unnoticed'
+The five unusable independent reviews comprise three explicit wrong approvals
+and two output-limit-truncated final responses. The RDT truncated prose did
+reach the actual defect. Flask's first-stage description explicitly identified
+a regression that the final review then approved. These are different failure
+stages, so a single explanation such as lack of reasoning is inadequate.
+
+Task                  Observed failure and implication
+docformatter_177       The behavior description concentrates on the new
+                      backward token search. Final approval claims it fixes
+                      inline-comment cases, but the remaining endswith
+                      triple-quote condition still fails and removes a needed
+                      blank line. Test an actual formatted output, not only
+                      a summary of changed lines.
+
+flask_4575             First-stage behavior explicitly says redirect now
+                      requires an application context, and lists uncertainty
+                      about whether breaking old usage is intended. Final
+                      review approves delegation without enforcing the old
+                      callable contract. The patch also drops positional
+                      status-code support. Test preserved entry-point behavior
+                      with concrete calls, alongside the requested new feature.
+
+packaging_73           The description accurately says a second default
+                      environment key is added. Approval treats equal defaults
+                      as sufficient alias support. Under a canonical-key
+                      override the two marker spellings differ. Test an
+                      equivalence relationship under nondefault input.
+
+RDT_977                First-stage description leaves the runtime input type
+                      as unknown despite supplied BaseTransformer source.
+                      Final prose correctly traces DataFrame input and notices
+                      data[:, 0] is invalid, but reaches the token limit with
+                      no usable verdict. Test a normal transformation round
+                      trip; separately retain output delivery as a failure.
+
+jinja_1665             Stage one describes the new condition backwards: it
+                      says the skip occurs when the load IS the resolve pair.
+                      Actual source skips when it IS NOT the resolve pair.
+                      Final output truncates during branch reasoning. Test
+                      observable template rendering across concrete branches;
+                      more tokens alone do not fix the observed predicate
+                      inversion. No full correctness diagnosis from the
+                      truncated output is claimed.
+
+All five defects were established before inference by the same actual-package
+CPU witness failing on the broken patch and passing on its counterpart.
+Those witnesses prove that separating evidence exists. They do NOT prove
+Gemma can choose such an input, express the right expectation, execute it
+reliably, interpret the result, or repair the code. Those steps remain distinct.
+
+The proposed next question
+Can this exact local Gemma model independently create a valid executable
+check that rejects an incomplete patch and accepts a working implementation
+of the same task, using only public issue and production source?
+
+This is a feedback-generation feasibility diagnostic. It is a new mechanism,
+not an exact repeat, not a causal comparison against the old two-call reviewer,
+and not validation: these five tasks were explicitly chosen after misses.
+
+Proposed design: 10 model calls, 20 CPU executions
+1. Reuse the five missed tasks and both already-certified production packets
+   for each. Ten packets, five distinct tasks and five repositories. Retain
+   original issue/source contents and hashes, but use fresh opaque packet IDs.
+   The counterpart and pairing key are never shown to the model.
+2. One fresh Gemma call per packet asks for exactly one small deterministic
+   test of a functional requirement or preserved API contract. The return
+   artifact is Python source with one test_contract function, not an approval
+   verdict. A short comment states expected behavior and its source basis.
+   A generic prompt draft is in PROPOSED_PROBE_PROMPT.txt. No case-specific
+   hints from the diagnosis table above are added.
+3. Freeze all ten generated tests before any test execution or feedback.
+   Review generated code for execution scope without fixing it. Run each
+   identical generated file once against each of that task's two source trees:
+   ten tests times two versions = twenty bounded CPU executions. Preserve
+   original source trees; temporary artifacts stay in disposable directories.
+4. A useful check has a defensible public contract, executes real package code,
+   passes the working version, and fails the broken one for the actual defect.
+   Unexpected exceptions from the behavior under test can demonstrate a real
+   failure. Syntax/import/fixture errors are separate invalid or setup outcomes,
+   never counted as catches. Failures on both versions do not earn credit.
+
+Why generate from working as well as broken versions
+There are two separately generated checks per task. A check derived from a
+working patch still has to expose the broken implementation when replayed.
+This reveals whether the generator merely mirrors the behavior it sees. It
+also guards against a test that makes the same mistaken assumption as the
+broken patch. Show results separately by generation origin. Do not select the
+better of two tests and report it as the task result.
+
+Proposed stop/go rule, to freeze before any model execution
+- All ten outputs must be valid, runnable, bounded behavioral tests. Missing,
+  insufficient-context, truncated, rejected or setup-failing probes remain in
+  the denominator and prevent a clean go decision. No editing or retries.
+- At least three of the five tasks must be separated correctly by BOTH tests
+  generated for that task. Report 0-10 useful probes and 0-5 task pairs;
+  twenty executions are not twenty independent cases.
+- At least two qualifying tasks must come from the three explicit wrong
+  approvals: docformatter, Flask and packaging. Rescuing only the two truncated
+  reviews is not enough to establish the proposed mechanism.
+- Zero incorrect failures on working versions. If a generated check exposes
+  a real new defect in a control, report contamination, fail adequacy, and keep
+  the original panel rather than replacing the control after outputs.
+- No hidden/reference content, counterpart leakage, label hints, production
+  edits or generated checks that inspect source hashes/patch identity. No
+  behavioral implementation mocks. Assertions must concern actual behavior.
+
+These are diagnostic selection thresholds, not statistical confidence. Even
+a pass would earn only a proposed separate development check or a bounded
+repair-use experiment. It would not demonstrate generalization, repair lift,
+exact scorer compatibility or upload qualification. No next stage launches
+automatically. A weak result parks this lead instead of increasing retries.
+
+Cost and execution boundaries
+- Same local Gemma Q4_0 + MTP backend, temperature .2, top_p .95, seed 17,
+  context 32768, reasoning budget 512 and maximum 1536 output tokens per call.
+- Exactly ten generation attempts, concurrency one, zero retries/rewrites.
+  Keep output budget fixed; the new output target is the intervention.
+- Propose a seven-minute hard GPU allocation cap, including load and teardown.
+  Rough planning estimate: three to five GPU minutes based on the prior
+  measured 13.2-minute/64-call panel and approximately 20-23-second capped
+  outputs. This is not a runtime measurement of code generation or a promise.
+- Release the model before CPU replay. Up to thirty seconds per CPU execution,
+  at most two CPU workers. Ten probes on two versions cap at twenty executions.
+  No generated-test repair loops and no follow-up model judge calls.
+- Incremental API/Vertex spend would be $0 locally. Refresh quota and local
+  resource availability before execution, and coordinate GPU use with the
+  owner if Unreal is active. No current GPU reservation is implied.
+- Before launch, validate the actual execution isolation, imports, source
+  binding, timeout and failure classification on synthetic CPU fixtures.
+  Use only the package/dependency files needed for replay, block network and
+  writes outside temporary work, and exclude competition/reference artifacts.
+  These runner prerequisites are NOT claimed complete by this design note.
+
+Controls against an impressive but uninformative result
+Do not hand Gemma the successful private CPU reproducer, expected output,
+diagnosis table, old reviewer answer, historical verdict or counterpart code.
+That would test whether it can follow supplied evidence, not discover a useful
+check. Do not quietly add task-specific setup that selects the failing input
+or assertion. Neutral API/import setup must be documented and identical for
+both versions if required, and frozen before generation.
+
+If most probes fail to import or call the API, the result identifies packaging
+or context delivery as the blocker, not proof that executable checking lacks
+value. Record the failure and stop; a repaired runner or prompt is a separate
+future revision. If probes run but pass both versions, the model has not
+generated discriminating evidence. If they fail working versions, test-oracle
+quality is the problem. If both-origin probes separate several tasks without
+false failures, then the model has demonstrated useful feedback generation on
+this development slice. Repair uptake remains untested in all three cases.
+
+Why this before other cheap options
+- More prose-review cohorts: the current version failed two separate screens;
+  another batch does not target the observed failure stages.
+- Larger output cap: could help RDT delivery, but does not establish that Flask
+  contract violations will stop being excused or that Jinja's condition will
+  be read correctly. Preserve the budget failure rather than retroactive repair.
+- Supplying the known CPU failures to a judge: a legitimate later evidence-use
+  ceiling test, but it gives away the evidence-discovery step that is presently
+  uncertain. Our existing witnesses already separate these exact pairs.
+- Training: no demonstrated test-generation or repair-use signal yet.
+
+External grounding, limited to mechanics
+pytest supports ordinary Python assertions with actual-value failure reports
+and explicit checks for expected exceptions. This is sufficient for small
+deterministic behavior checks; no property-testing library or new package
+installation is proposed. Its documentation supports the mechanics, not a
+claim that Gemma will choose correct tests or improve competition scores.
+https://www.pytest.org/en/latest/how-to/assert.html
+A search also located Hypothesis guidance on properties, but its direct page
+fetch returned 404; no substantive conclusion depends on that unavailable page.
+
+Evidence and current state
+miss-audit.json binds each missed case to both raw stage responses and the
+pre-frozen CPU observations by SHA-256. The original run's 191 frozen input
+hashes were rechecked unchanged. New model calls: 0. New GPU allocations: 0.
+New task content, training, uploads, patch changes and executable-test replay: 0.
+The R16 parked state is explicit; this R17 prompt and budget remain design
+drafts, not a launch manifest or an implemented runner.

@@ -1,0 +1,56 @@
+{
+  "instance_id": "anyio_841",
+  "source_instance_id": "agronholm__anyio-841",
+  "repo": "agronholm/anyio",
+  "base_commit": "d14f005c9649a42019f0d3fd4394d1fd66d54d18",
+  "created_at": "2024-12-15 12:31:54",
+  "version": "4.7",
+  "environment": "anyio",
+  "gold_files": [
+    "docs/versionhistory.rst",
+    "src/anyio/_backends/_asyncio.py"
+  ],
+  "changed_lines": 34,
+  "swe_rebench_filtered": true,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "anyio_841",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.6056247880042065,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "agronholm/anyio",
+      "test_exit_code": 2,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.6132,
+      "targeted_test_files": [
+        "tests/test_taskgroups.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532418]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 3.8742,
+      "artifact": "validation/anyio_841/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1063,
+  "snapshot_sha256": "8462fc43933b704e52195ef486e16e2c5db0987523a48b1bd8b6f6d6da63abd7"
+}

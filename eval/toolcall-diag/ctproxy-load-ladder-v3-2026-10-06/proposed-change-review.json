@@ -1,0 +1,10 @@
+{
+  "label": "CT-PROXY",
+  "status": "PROPOSED_ONLY_NOT_APPLIED",
+  "current_sha256": "4a1eb9c0b0dd00a1a80aba88002712507e0361630efc873594e9d4b613c312d2",
+  "proposed_sha256": "70f6608434b57fdfe7f5086ce55852f59c68cf813c21e271ec26359ce3d017aa",
+  "maximum_wait_seconds": 30,
+  "reason": "Immediate group-presence assertion stopped v3 although later read-only verification found the group absent. Member states at assertion were not captured.",
+  "changes": "Wait for owned group disappearance after existing SIGKILL; record wait duration and inclusive rung seconds. Keep assertion, signals, failure classes, admission, flags and stages unchanged.",
+  "tests": "NOT_RUN; proposal not executable/applied; no new GPU attempt authorized"
+}

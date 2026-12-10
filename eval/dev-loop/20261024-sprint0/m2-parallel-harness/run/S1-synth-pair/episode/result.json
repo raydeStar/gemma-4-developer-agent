@@ -1,0 +1,43 @@
+{
+  "task": "m2synth_slug_20261024",
+  "scenario": "S1-synth-pair",
+  "state": "PASS",
+  "budget": {
+    "timeout_seconds": 240,
+    "max_tool_calls": 48,
+    "max_time_minutes": 8,
+    "max_turns": 120
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_start_epoch": 1792852853.8126485,
+  "agent_end_epoch": 1792852946.1095712,
+  "agent_seconds": 95.00011321900001,
+  "agent_error": null,
+  "live_tasks_at_return": [
+    "<coroutine object LoggingWorker._worker_loop at 0x77c0bd2ae110>"
+  ],
+  "live_tasks_after_20s": [
+    "<coroutine object LoggingWorker._worker_loop at 0x77c0bd2ae110>"
+  ],
+  "trace_saved": true,
+  "patch_sha256": "8f34873d48f6b36d3ae0a72f582428b9e3b16de97da39566cb52a0435ed9c43c",
+  "patch_nonempty": true,
+  "patch_files": [
+    "textkit/slug.py"
+  ],
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "6 passed"
+    ]
+  },
+  "seconds": 116.67591794599997
+}

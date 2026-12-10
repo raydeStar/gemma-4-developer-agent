@@ -1,0 +1,39 @@
+{
+  "recorded_at_utc": "2026-10-05T14:33:22.055654+00:00",
+  "user_quote": "ok lets rock",
+  "context": "Reply to prepared and sealed R3 package, bounded GPU panel and GPU-ready execution hold",
+  "authorized_scope": "One frozen R3 synthetic first panel and conditional exact repeat under its existing gates; no automatic retry, repository tasks, upload or promotion",
+  "seal": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/seal.json",
+    "sha256": "6b30272f34315fa563356ea42fdf53571915008ad6e5e1d822eaab2d1a2d0000"
+  },
+  "plan": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/plan.json",
+    "sha256": "6209e8ccb122642bada6b2431b80ff284b491a274ae5f207deb140124f8b98c3"
+  },
+  "runbook": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/runbook.json",
+    "sha256": "a67833a9cc55e3561db41c76c75e7c2951642d902f4a8dac34ea9e4de55f698c"
+  },
+  "package": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/study-package.zip",
+    "sha256": "ae6b75ecb66c174517eaf54c051f1155d6f63583740458b05c93896671f77de6"
+  },
+  "command": [
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Scripts\\python.exe",
+    "-u",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-05-r3\\launch.py",
+    "--execute",
+    "--gpu-ready-authorized"
+  ],
+  "limits": {
+    "requests_first_panel": 12,
+    "requests_conditional_repeat": 12,
+    "aggregate_request_seconds": 480,
+    "setup_seconds": 120,
+    "cleanup_seconds": 30,
+    "max_completion_tokens": 384,
+    "maximum_completion_tokens": 9216,
+    "provider_retries": 0
+  }
+}

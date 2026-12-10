@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "label": "TIER1-PROXY",
+  "model_calls": 0,
+  "runtime": {
+    "agent_runner": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/agent_runner.py",
+    "verifier": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/verification.py",
+    "compiler": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/runtime-assets/adk_submission-0.2.12-py3-none-any.whl/adk_submission/compiler.py",
+    "versions": {
+      "google-adk": "1.36.1",
+      "swegemma": "0.2.7",
+      "adk-submission": "0.2.12"
+    }
+  },
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "top_k": 64.0,
+    "max_output_tokens": 16384,
+    "thinking_config": {
+      "include_thoughts": true,
+      "thinking_budget": 4096
+    }
+  },
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "budget": {
+    "time_minutes": 60,
+    "tool_calls": null,
+    "turns": 40,
+    "cost_usd": null,
+    "total_tokens": null
+  },
+  "compiled_instruction_sha256": "3e57dc807badb255691edcb75821621c7fe549b39a0ec012a9ca851b223c1468",
+  "synthetic_prompt_sha256": "4740cbb9e4ec2ec116b3cfc2c4ee03a76d3a1f74e0bc7113c80f6b85d2fe9650",
+  "source": {
+    "sample_evaluation": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/official/competition/sample_submission/eval_config.yaml",
+    "retained_B00": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v5/B00/agent.yaml"
+  },
+  "cleanup_verified": true
+}

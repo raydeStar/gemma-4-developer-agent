@@ -1,0 +1,52 @@
+[
+    {
+        "Architecture": "amd64",
+        "Config": {
+            "Cmd": [
+                "sleep",
+                "infinity"
+            ],
+            "Env": [
+                "CUDA_VISIBLE_DEVICES=",
+                "NVIDIA_VISIBLE_DEVICES=void",
+                "OMP_NUM_THREADS=1",
+                "PATH=/usr/local/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.local/bin/",
+                "LANG=C.UTF-8",
+                "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+                "PYTHON_VERSION=3.11.14",
+                "PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+                "TZ=Etc/UTC"
+            ],
+            "Labels": {
+                "desktop.docker.io/ports.scheme": "v2",
+                "desktop.docker.io/wsl-distro": "Ubuntu-22.04",
+                "gemma.recovery.owner": "synthetic-cpu-probe-builder",
+                "gemma.recovery.role": "initial-image-preparation",
+                "gemma.recovery.task": "synthetic_lifecycle_probe"
+            },
+            "WorkingDir": "/workspace/gemma-recovery-probe"
+        },
+        "Created": "2026-10-13T02:32:22.797488942Z",
+        "Descriptor": {
+            "digest": "sha256:59767ea3ff54c3e75a4737c1242affb13612fc43b9451ebe1587d10a9967fbd9",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 755
+        },
+        "Id": "sha256:59767ea3ff54c3e75a4737c1242affb13612fc43b9451ebe1587d10a9967fbd9",
+        "Metadata": {
+            "LastTagTime": "2026-10-13T02:32:22.878738847Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+        "RepoDigests": [],
+        "RepoTags": [],
+        "RootFS": {
+            "Layers": [
+                "sha256:0e9c0d844f6d4a687f708198121d012754eb997e0726b7a8cfb8e2ba888bf98f",
+                "sha256:0ade6ddcc4ebae17ef4b83f871defe78acf622fb378addb2cf284f279b1cafac"
+            ],
+            "Type": "layers"
+        },
+        "Size": 1033311140
+    }
+]

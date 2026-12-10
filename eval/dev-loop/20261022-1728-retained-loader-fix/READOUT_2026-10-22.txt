@@ -1,0 +1,94 @@
+Retained-source control with loader repair — October 22, 2026
+
+Result: RETAINED CONTROL PASS; COMPACTION CONTRIBUTION PLAUSIBLE
+One previously missing retained-source episode ran, once. No agent retries,
+server relaunches after allocation, second condition, full panel, cloud or Vertex.
+The frozen fixture, agent bundle, episode/proxy/evaluator code and caps remained
+unchanged. The earlier failed startup and compacted result are preserved.
+
+Loader repair and proof
+The b11146 source uses free-memory weights for default GPU splitting. At zero
+free memory the sum is zero, producing NaN and an out-of-range device index.
+This is a documented upstream failure matching the old draft-loader symptom:
+https://github.com/ggml-org/llama.cpp/issues/27454
+https://github.com/ggml-org/llama.cpp/issues/28964
+The old log lacks a stack or CUDA free-memory sample at draft load, so that
+historical root-cause attribution remains probable, not directly observed.
+Exact tag source and hashes are saved in loader-research.json/upstream-source/.
+
+The launcher now adds --tensor-split 1 and -lv 4. The former explicitly sets the
+same single-GPU allocation produced by a healthy default calculation; the latter
+only increases logging. No model, draft, quantization, executable/DLL, device,
+GPU-layer count, KV type, context, MTP, thread count or sampling change was made.
+58 backend/model file entries were checked; installed binaries and DLLs match
+the original hashed release archives and the failed attempt's DLL snapshot.
+A compiled CPU test reproduced the zero-free failure, proved explicit selection
+safe, and matched healthy placement in 264 layer/free-memory comparisons.
+Startup then loaded target 61/61 and draft 5/5 layers on CUDA0. Serving defaults
+matched the prior run. Live MTP generated 1308 draft tokens and accepted 1088;
+MTP was not disabled as a workaround. One successful startup does not prove that
+all future loader failures are eliminated.
+
+The first CPU source scan hit Windows default encoding; UTF-8 was made explicit
+before inference and the failure receipt is kept. A host-resource check deferred
+startup while Unreal was active, before any GPU allocation or model request.
+CPU receipt refresh was made safe without rewriting the original receipt.
+
+Frozen comparison: one synthetic task, two observed conditions, zero repeats
+                                    Compacted (earlier)       Retained (new)
+Source present at first live call   no                       yes, both source tools
+Real compaction requests            2                        0
+First successful source edit        none                     call 22
+Executed source edits               0                        calls 22 and 23
+Agent verification after edit       none                     call 24, all six pass
+Submitted source patch              empty                    two source files
+Independent grade                   5 fail / 1 pass          6 pass / 0 fail
+Physical requests                   12                       7
+Output tokens                       9433                     1524
+Input tokens                        99503                    140606
+Harness state                       INFRASTRUCTURE_ERROR     PASS
+
+Both episodes executed the same 20 scripted read/search tools against the same
+clean synthetic snapshot. Those setup calls count against 28 charged tool calls.
+The retained condition kept exact source in context and did not reread it after
+the prelude. It ran baseline tests at 21, successfully replaced exact source at
+22 and 23, verified at 24, inspected the diff at 25 and submitted at 26. The
+seventh live request produced the terminal response. There were no rejected
+edits, protocol errors, transport errors or request-cap denials. The patch removes
+exactly the five redundant scopes; tests and unrelated diagnostic code are intact.
+
+The earlier compacted episode reread both source files at 22 and 23, then kept
+inspecting until its charged tool budget was gone. It submitted an empty patch
+before its later 13th-request denial. Its infrastructure classification remains;
+this is not relabeled as a clean complete paired screen. The longer Werkzeug
+fabricated-old_string/rejected-edit chain was not reproduced in either live arm.
+
+Interpretation and next action
+The retained condition avoided the no-edit loop in this observed continuation and
+enabled exact edits from the existing history. This supports compaction as a
+contributor to the earlier failure. Disabling compaction changes summaries,
+history length and attention as well as source availability; those mechanisms
+are not isolated here. The compacted model also had the source again by call 23,
+so source absence alone is not a sufficient explanation for its later decisions.
+One fixed-order synthetic pair with stochastic generation, a scripted prelude
+and a local Q4_0/MTP stand-in does not prove broad causality or competition lift.
+No locator promotion, permanent compaction disable, backend switch or larger
+panel is justified. Cheapest next evidence: a separately authorized exact
+synthetic pair on the repaired launcher, preserving caps and recording all errors.
+No repeat is launched by this readout.
+
+Resource overlap and release
+Unreal was absent and GPU use below 2 GiB at admission. It reopened after that
+check and overlapped the first request; the user's follow-up gave this diagnostic
+priority. No unrelated process was stopped. First prefill took 86.63 seconds;
+do not use wall-time differences as a speed result. The episode itself finished
+in 111.22 seconds, inside its original eight-minute cap, and passed independent
+verification. The 15-minute process-handle release guard stayed armed throughout.
+New owned GPU allocation: 135.34 seconds (2.26 minutes).
+Today: 45.98/240 minutes; 194.02 minutes remain.
+Additional API/Vertex/cloud cost: $0. No new Kaggle or Colab use.
+Owned server/guard exited, no port 8022 listener remains, GPU memory returned to
+desktop levels. Full panel stays PARK. Evidence and restart instructions are
+saved locally; nothing depends on overnight execution.
+
+The loader has been given explicit directions; the denominator remains one.

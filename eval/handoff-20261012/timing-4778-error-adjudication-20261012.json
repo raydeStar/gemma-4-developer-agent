@@ -1,0 +1,39 @@
+{
+  "at_utc": "2026-10-12T17:16:47.888248+00:00",
+  "task": "sqlfluff_4778",
+  "run": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1",
+  "source_result": {
+    "instance_id": "sqlfluff_4778",
+    "repo": "sqlfluff/sqlfluff",
+    "resolved": false,
+    "agent_patch_size": 0,
+    "test_exit_code": -1,
+    "duration_seconds": 91.1,
+    "error": "Sandbox execution error: Unterminated string starting at: line 1 column 53 (char 52)",
+    "tool_calls": 5,
+    "total_llm_calls": 5,
+    "task_index": 1
+  },
+  "references": [
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4778/task_results.jsonl",
+      "sha256": "cac376de1827324653b321fd4c4613c966e7f1e7cdddfee067bef40b76cf892f"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4778/console.log",
+      "sha256": "f830c8664865c443b2d348e6e27fa82499024f7d57300fca2595c16738363ade"
+    }
+  ],
+  "classification": "ERROR: model tool-argument JSON decoding failed in the Google ADK LiteLLM response adapter",
+  "timing_reviewer_bucket": "infrastructure_error_rows; preserved without relabeling or exclusion",
+  "observed_failure_stage": "json.loads(tool_call.function.arguments) before the next tool execution",
+  "not_established": [
+    "The malformed argument bytes and their producing cause are not established by this traceback.",
+    "This is not evidence for the separate hosted vLLM parser hypothesis.",
+    "No common environment failure or source/runtime drift is established by this single row."
+  ],
+  "effect": "The completed timing review must retain this error and cannot establish upload eligibility. No replacement or additional timing run is authorized.",
+  "next_independent_work": "After the timing controller ends and the model service is stopped, review this error and fresh preflight before continuing the original already-authorized frozen bf-locate panel. Do not alter its candidate, settings, cohort or runtime.",
+  "retry_authorized": false,
+  "upload_authorized": false
+}

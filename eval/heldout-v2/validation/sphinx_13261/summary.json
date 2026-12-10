@@ -1,0 +1,162 @@
+{
+  "instance_id": "sphinx_13261",
+  "source_instance_id": "sphinx-doc__sphinx-13261",
+  "repo": "sphinx-doc/sphinx",
+  "base_commit": "019a6661f4b4ae6bffcfe015387e90d8b0190c8b",
+  "created_at": "2025-01-23 02:57:43",
+  "version": "8.1",
+  "environment": "sphinx",
+  "gold_files": [
+    "CHANGES.rst",
+    "sphinx/util/typing.py"
+  ],
+  "changed_lines": 24,
+  "swe_rebench_filtered": true,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sphinx_13261",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 3.6707896500010975,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.6998,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_autodoc_configs.py",
+        "tests/test_util/test_util_typing.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.1852,
+      "artifact": "validation/sphinx_13261/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "sphinx_13261",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.9577970310056116,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.9874,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_autodoc_configs.py",
+        "tests/test_util/test_util_typing.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532418]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.4799,
+      "artifact": "validation/sphinx_13261/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "sphinx_13261",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 3.644006595015526,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.6737,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_autodoc_configs.py",
+        "tests/test_util/test_util_typing.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532438]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.2375,
+      "artifact": "validation/sphinx_13261/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "sphinx_13261",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.722440067009302,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.7515,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_autodoc_configs.py",
+        "tests/test_util/test_util_typing.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532419]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.2789,
+      "artifact": "validation/sphinx_13261/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 21777,
+  "snapshot_sha256": "ef5375960f7761821d4893509d139cd8b4f3f3068e0f1ea8baeb90272f2ea5a2"
+}

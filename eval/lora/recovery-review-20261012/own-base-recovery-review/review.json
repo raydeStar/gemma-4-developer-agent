@@ -1,0 +1,626 @@
+{
+  "at_utc": "2026-10-12T20:42:39.131247+00:00",
+  "state": "CPU_BASE_TRACE_REVIEW_COMPLETE",
+  "totals": {
+    "traces_reviewed": 29,
+    "selected_targets": 11,
+    "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED": 11,
+    "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY": 18
+  },
+  "rows": [
+    {
+      "task": "fastapi_13537",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "d64d3a69ffe999b61ea3371bb2c1121b1fd6b06462f1bdccc14347e3e4b2634c",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": {
+        "target_step_index": 18,
+        "failure_step_indices": [
+          12
+        ],
+        "filepath": "fastapi/dependencies/utils.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_13713",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "c58daeb938bfbe835ec5bc91abdd1174d58e47622a675cc3de3606d65fa48561",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 26,
+        "failure_step_indices": [
+          20
+        ],
+        "filepath": "fastapi/applications.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_13786",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "d6c7d8f0501d87d43a48eb08ff56315263b52fa9df2ec919d13e2906adb12a13",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 16,
+        "failure_step_indices": [
+          14
+        ],
+        "filepath": "fastapi/security/api_key.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_13920",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "986c222d45e84fe26d1697381d48e66b95b86b4a5ed67ffd6976cf54a6ff2862",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14186",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "c76ff61822d52a8d93289ce86b989a7f3c30250e3502d6b589d91e57d9adffff",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 2,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14258",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "b6b14a9828a8bdd3201545761594244315669af243a17a9b4a9f21476f583075",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14262",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "a6743a4b96ef8b5234e6d71dfb1988aa1c697b925e9714d264bea03c895a7c6f",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 2,
+      "target": {
+        "target_step_index": 18,
+        "failure_step_indices": [
+          14
+        ],
+        "filepath": "fastapi/params.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_14266",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "78fb061f127479589f4f8aac7d902388edb9ab58f5ca7ff3d2c8737e55948a9b",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14297",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "3d4a897cfe56cbe2fc201f705a34df2aeedbef2b3ae7095da8d198df2ec0eb4d",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 1,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14303",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "13be0aad7cb246dbeb3d6f032f7b350fd25fd19391011efc7d4c464c01a75faf",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14306",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "e1ca88172b046b4a9f103c7fc342ff2d37b3b95a640068974f5392c8a0affe2b",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 35,
+        "failure_step_indices": [
+          31
+        ],
+        "filepath": "fastapi/routing.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_14360",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "2f564d1038b07302353a48fc11908f89a8353d88010947f3af38db47e9d614c5",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14371",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "323dcdeb88f23ec7705c0984ea36dfeb6478880d288d167ec10d97d583df28d5",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14419",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "0f1ca1db195982df10752f992a44fe483cfde94279206fdb44c7b33940674e68",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 41,
+        "failure_step_indices": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "filepath": "fastapi/types.py",
+        "target_tool": "write_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 9,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_14430",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "80f612be3fc8478b018b241f76ef2f695747f6cfa84abfd40a4375815992a870",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14448",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "8f5ef3cae05568568c8e7bf6a61a3c8668f1f4d38979b95447f48f3ec67b7349",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14455",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "8761a4f88d3f2f6532678bfa986472e2c8b5eebc5162ce3541f872dce969fd49",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14459",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "492c24a518280ddfedf9a8aa78ee4539138a9e6bd6b7bf5fb98b33f8d5075ffc",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_14485",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "8237475059ed23da798b5535b5acd0f91554caf92bd06ef848282dad8fcf7b53",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "fastapi_15589",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "371caca537e0a30facd564251e9d1919524eb5d440a7742e35e3f53b214a7496",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 19,
+        "failure_step_indices": [
+          18
+        ],
+        "filepath": "reproduce_issue.py",
+        "target_tool": "write_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_5624",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "048551f18187835bbe8f20985eb49580efd01d4660b03a9185abe52ce17edc2a",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 23,
+        "failure_step_indices": [
+          21
+        ],
+        "filepath": "fastapi/dependencies/utils.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "fastapi_9753",
+      "repo": "fastapi/fastapi",
+      "trace_sha256": "e120516b7973a53d4b91453585dc3ff34524ddb6bf35613eda88b18398f6d0f6",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "rich_3006",
+      "repo": "Textualize/rich",
+      "trace_sha256": "5e3b6f7bf617811bd594df8c0444298872ee14e382c3622733c92c323d225d7e",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "rich_3052",
+      "repo": "Textualize/rich",
+      "trace_sha256": "54ae2a74a18070bb7679742201d835d1a8a5b1227df355cca56d3dc7842fd36e",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "rich_3180",
+      "repo": "Textualize/rich",
+      "trace_sha256": "7d4126e8bd44c9df5f73807c20512dc79b4acea5e6ab05f284b144ef62045c7b",
+      "recorded_final_outcome": "FAIL_TIMEOUT",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": -1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 0,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "rich_3454",
+      "repo": "Textualize/rich",
+      "trace_sha256": "9546167bc6f5fcf632117961416da42378ea521c614c2455913b48827f68b54a",
+      "recorded_final_outcome": "PASS",
+      "recorded_final_resolved": true,
+      "recorded_final_test_exit_code": 0,
+      "target": {
+        "target_step_index": 10,
+        "failure_step_indices": [
+          7,
+          8,
+          9
+        ],
+        "filepath": "rich/highlighter.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 3,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "rich_3468",
+      "repo": "Textualize/rich",
+      "trace_sha256": "a06b1b04ef1ea1f3edc708240bbc2afba00781d17ebce361b059171ea0bb7557",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 28,
+        "failure_step_indices": [
+          25
+        ],
+        "filepath": "rich/console.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "task": "rich_4075",
+      "repo": "Textualize/rich",
+      "trace_sha256": "58a286da09ae9679441b262d393940ded48ec8b9669355dadb22795f08c7439f",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": null,
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY"
+    },
+    {
+      "task": "rich_4079",
+      "repo": "Textualize/rich",
+      "trace_sha256": "e1a5b557519c8b21ea9ab5c5d6a670038709db1ed6aecd5959a8b094d65eba73",
+      "recorded_final_outcome": "FAIL",
+      "recorded_final_resolved": false,
+      "recorded_final_test_exit_code": 1,
+      "target": {
+        "target_step_index": 22,
+        "failure_step_indices": [
+          21
+        ],
+        "filepath": "rich/table.py",
+        "target_tool": "edit_file"
+      },
+      "diagnostics_through_first_target_or_end": {
+        "edit_errors": 1,
+        "pathless_edit_errors": 0,
+        "unknown_edit_outcomes": 0
+      },
+      "new_independent_replay": false,
+      "training_admission": false,
+      "state": "PREFIX_RECONSTRUCTION_OR_RENDER_REJECTED",
+      "error_type": "AssertionError",
+      "reason": ""
+    }
+  ],
+  "training_admission": false,
+  "plan_sha256": "1bc218a03338dba033f75d666c3c8d00aeab025ef4c9d95c8727b263e0b8c249",
+  "execution_sha256": "a07bd3b12a01d251d12e34122bd82107c250237fcb29f73e4d75c521b099e0f3",
+  "draft_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "limitations": [
+    "Preserves ATIF-retained strings and parsed tool args, not raw served request bytes.",
+    "ATIF assigns call IDs and strips outer whitespace from thought/text events.",
+    "No code-state snapshot, tool replay or fresh final-repair verification performed.",
+    "Final source grader outcomes are reported separately from local edit observations.",
+    "Two repositories and already exposed development tasks; not broad validation.",
+    "No teacher labels, fresh inference, paid calls, training or source-pool refill."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "as_of_utc": "2026-10-21T12:36:29.292632+00:00",
+  "budget_limit_usd": 175.0,
+  "prices": {
+    "as_of": "2026-10-18",
+    "vertex_ondemand_machine": 4.425248914,
+    "ce_ondemand_machine": 3.673385,
+    "ce_spot_machine": 2.20401,
+    "vertex_a100_mgmt_fee": 0.4400862,
+    "pd_ssd_gib_hour": 0.000267808,
+    "increment_seconds": 30
+  },
+  "hourly_spot_usd": {
+    "low": 2.7244,
+    "high": 3.0362
+  },
+  "summary": {
+    "jobs": 8,
+    "hours": 29.884,
+    "usd_low": 81.42,
+    "usd_high": 90.74,
+    "active": 0,
+    "committed_worst_usd": 90.74
+  },
+  "jobs": [
+    {
+      "id": "2562607638911123456",
+      "run": "full54-v2act-vs-v2-r2-vertex-20261019",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-20T02:45:00Z",
+      "end": "2026-10-20T02:45:31Z",
+      "hours": 0.017,
+      "usd_low": 0.05,
+      "usd_high": 0.05,
+      "worst_remaining_usd": 0.0
+    },
+    {
+      "id": "8826270295653351424",
+      "run": "full54-v2act-vs-v2-r2-vertex-20261019",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-20T03:36:19Z",
+      "end": "2026-10-20T08:03:36Z",
+      "hours": 4.458,
+      "usd_low": 12.15,
+      "usd_high": 13.54,
+      "worst_remaining_usd": 0.0
+    },
+    {
+      "id": "4806517357155450880",
+      "run": "full54-locator-probe-vs-v2-r1-vertex-20261020",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-20T13:49:39Z",
+      "end": "2026-10-20T13:51:41Z",
+      "hours": 0.042,
+      "usd_low": 0.11,
+      "usd_high": 0.13,
+      "worst_remaining_usd": 0.0
+    },
+    {
+      "id": "9162905571706273792",
+      "run": "full54-locator-probe-vs-v2-r1b-vertex-20261020",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-20T14:14:13Z",
+      "end": "2026-10-20T19:18:31Z",
+      "hours": 5.075,
+      "usd_low": 13.83,
+      "usd_high": 15.41,
+      "worst_remaining_usd": 0.0
+    },
+    {
+      "id": "2966445065653714944",
+      "run": "full54-temp-vs-v2-r1-vertex-20261020",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-20T17:28:43Z",
+      "end": "2026-10-20T22:28:30Z",
+      "hours": 5.0,
+      "usd_low": 13.62,
+      "usd_high": 15.18,
+      "worst_remaining_usd": 0.0
+    },
+    {
+      "id": "4038424922270203904",
+      "run": "lora-rft-v2gen-a-vertex-20261020",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-20T22:55:45Z",
+      "end": "2026-10-21T04:07:12Z",
+      "hours": 5.192,
+      "usd_low": 14.14,
+      "usd_high": 15.76,
+      "worst_remaining_usd": 0.0
+    },
+    {
+      "id": "4173532911091318784",
+      "run": "lora-rft-v2gen-b-vertex-20261020",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-20T22:56:10Z",
+      "end": "2026-10-21T04:02:22Z",
+      "hours": 5.108,
+      "usd_low": 13.92,
+      "usd_high": 15.51,
+      "worst_remaining_usd": 0.0
+    },
+    {
+      "id": "1662353906367201280",
+      "run": "full54-cproof-vs-v2-r1-vertex-20261020",
+      "state": "JOB_STATE_FAILED",
+      "start": "2026-10-21T00:08:56Z",
+      "end": "2026-10-21T05:08:20Z",
+      "hours": 4.992,
+      "usd_low": 13.6,
+      "usd_high": 15.16,
+      "worst_remaining_usd": 0.0
+    }
+  ]
+}

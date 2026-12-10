@@ -1,0 +1,86 @@
+{
+  "instance_id": "narwhals_1272",
+  "source_instance_id": "narwhals-dev__narwhals-1272",
+  "repo": "narwhals-dev/narwhals",
+  "base_commit": "e718d1f100bc38f8fa84112ef0e589d37fdb4717",
+  "created_at": "2024-10-28 12:48:22",
+  "version": "unspecified",
+  "environment": "narwhals",
+  "status": "dropped",
+  "reason": "infrastructure_error",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "narwhals_1272",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.366184503999989,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "narwhals-dev/narwhals",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.3746,
+      "targeted_test_files": [
+        "tests/dependencies/is_pandas_index_test.py",
+        "tests/translate/from_native_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532231]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.0399,
+      "artifact": "validation/narwhals_1272/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "narwhals_1272",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.578896046999944,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "narwhals-dev/narwhals",
+      "test_exit_code": 2,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.5877,
+      "targeted_test_files": [
+        "tests/dependencies/is_pandas_index_test.py",
+        "tests/translate/from_native_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532228]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.4456,
+      "artifact": "validation/narwhals_1272/empty-1"
+    }
+  ],
+  "snapshot_commit_count": 1934,
+  "snapshot_sha256": "7d8d426c2f4448a155fa98c0fb938344babefd5cd74bc11567b8c1abfe1103da"
+}

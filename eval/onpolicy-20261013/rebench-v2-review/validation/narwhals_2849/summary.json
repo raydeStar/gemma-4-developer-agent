@@ -1,0 +1,53 @@
+{
+  "instance_id": "narwhals_2849",
+  "source_instance_id": "narwhals-dev__narwhals-2849",
+  "repo": "narwhals-dev/narwhals",
+  "base_commit": "25d99a1a1a9b9e243b397a4d4376825927e69d1a",
+  "created_at": "2025-07-18 13:29:35",
+  "version": "unspecified",
+  "environment": "narwhals",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "narwhals_2849",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.375362279000001,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "narwhals-dev/narwhals",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.3891,
+      "targeted_test_files": [
+        "tests/dtypes_test.py",
+        "tests/expr_and_series/cast_test.py",
+        "tests/frame/schema_test.py",
+        "tests/v1_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532251]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.3338,
+      "artifact": "validation/narwhals_2849/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2998,
+  "snapshot_sha256": "76c669e1ec31bcb4d638f4ef7325eb5a53c342b6bdbe15dd080a1665a3bf03e9"
+}

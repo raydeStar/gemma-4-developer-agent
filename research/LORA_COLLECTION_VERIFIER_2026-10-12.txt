@@ -1,0 +1,22 @@
+Recovery collection: environment and verification audit
+2026-10-12
+
+Why live state capture is not yet certified
+The installed swegemma subprocess manager can link its Python executable outside the task root and expose host site-packages through a .pth file. Its task root also includes tmp, wheels and venv directories outside the repository workspace. The command helper creates a process session and kills its process group in finally, including normal completion, but that source evidence does not establish absence of detached processes. A repository-only capsule cannot establish complete runtime restoration. No live process freeze or complete environment restoration was performed in this checkpoint. The collection plan must either bind and verify all external runtime state or use a fully isolated task container with complete filesystem capture and independently established quiescence.
+
+Source dataset environment requirements
+The pinned Scale-SWE README describes explicit pre_commands for the base checkout, and distinguishes the reference patch, added test patch, synthetic test script, F2P tests and P2P tests. Those test artifacts belong only in a fresh verification environment after the agent has finished. The README's evaluator URL was stale (awe_agent versus current aweagent). The corrected source is pinned to AweAgent commit b38414e5dc9c7c51f2ec48318b718af0c8852060. The source setup code removes future Git refs and reflogs, but failures of setup commands only warn. Our admission must stop on any failed setup and independently confirm the base tree and unreachable future history; it must not inherit that permissive behavior.
+
+Verification finding
+The unmodified pinned run_tests_with_runner accepts three contradictory synthetic inputs: a success marker with timeout exit124; a summary of one passed test for two expected tests with no XML; and a success marker when one test was skipped. These are reproducible acceptance paths, not evidence of the historical frequency of bad labels or an explanation of our LoRA regression. Historical evidence stays unchanged.
+
+New strict checks
+recovery_verification.py collects actual pytest node IDs and setup/call/teardown outcomes. Acceptance requires exactly the expected test identities, no duplicate phases, no skips/xfails, valid fixture phases, a bound fresh receipt and matching process/pytest exit codes. Valid failing test calls remain FAIL; collection, fixture and exit inconsistencies remain ERROR; absent or skipped required tests remain INCOMPLETE. Initial controls additionally require every declared F2P test to fail on the baseline and pass on the repaired/reference state, while P2P tests pass on both. A failure elsewhere is not an environment control pass. This module is not yet connected to real pilot tasks and does not prove repeat stability.
+
+Validation
+Four CPU tests pass. One test executes four real pytest fixtures in an isolated new venv (pass, assertion failure, skip, absent test selector). The initial attempt exposed that the pinned harness runtime has no pytest. Its environment was preserved; a separate CPU-only venv was created and exact downloaded versions/hashes are retained in the pip report. These new tests do not rerun the earlier ADK suites or claim live container/model verification.
+
+Remaining launch gates
+Bind and verify the 16 initial environments, opaque test artifacts and evaluator results; reconstruct the three missing image environments; establish live state capture/restore; bind model/tokenizer/serving details, teacher action and total cost. No task or patch bodies were read during this audit, no task container was launched, and no inference/training occurred. The owner GPU hold remains in force.
+
+Receipt: eval/lora/recovery-review-20261012/collection-verifier-check-20261012.json

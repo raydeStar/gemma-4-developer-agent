@@ -1,0 +1,55 @@
+{
+  "at_utc": "2026-10-13T01:23:04.2367073Z",
+  "state": "READ_ONLY_HOST_STORAGE_OBSERVED",
+  "script_sha256": "1fc0025d636edff3ba651fe655309438e29901d899936e10d01f0329d9c7472f",
+  "host_volume": {
+    "size_bytes": 3999701086208,
+    "root": "C:\\",
+    "filesystem": "NTFS",
+    "free_bytes": 100614242304
+  },
+  "vhdx_files": [
+    {
+      "path": "C:\\Users\\Ayric\\AppData\\Local\\Docker\\wsl\\disk\\docker_data.vhdx",
+      "file_length_bytes": 334827094016,
+      "physically_allocated_bytes": 334827094016,
+      "attributes": "Archive",
+      "host_volume_root": "C:\\"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\AppData\\Local\\Docker\\wsl\\main\\ext4.vhdx",
+      "file_length_bytes": 100663296,
+      "physically_allocated_bytes": 100663296,
+      "attributes": "Archive",
+      "host_volume_root": "C:\\"
+    },
+    {
+      "path": "C:\\Users\\Ayric\\AppData\\Local\\Packages\\CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc\\LocalState\\ext4.vhdx",
+      "file_length_bytes": 197774016512,
+      "physically_allocated_bytes": 197477728256,
+      "attributes": "Archive, SparseFile",
+      "host_volume_root": "C:\\"
+    }
+  ],
+  "wsl_registrations": [
+    {
+      "DistributionName": "Ubuntu-22.04",
+      "BasePath": "C:\\Users\\Ayric\\AppData\\Local\\Packages\\CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc\\LocalState",
+      "VhdFileName": null
+    },
+    {
+      "DistributionName": "docker-desktop",
+      "BasePath": "\\\\?\\C:\\Users\\Ayric\\AppData\\Local\\Docker\\wsl\\main",
+      "VhdFileName": "ext4.vhdx"
+    }
+  ],
+  "physical_allocation_method": "GetCompressedFileSizeW; file length is separately reported.",
+  "limitations": [
+    "File allocation is a current observation, not a reservation or a reclaim guarantee.",
+    "VHDX internal free blocks may be reusable without host growth, but were not measured here."
+  ],
+  "files_deleted": 0,
+  "vhdx_compactions": 0,
+  "services_stopped": 0,
+  "containers_created": 0
+}

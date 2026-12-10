@@ -1,0 +1,40 @@
+Codex review of the corrected recovery-data research
+2026-10-12
+
+Decision: useful research direction, with implementation details still to freeze. The report corrects the project identity and supports continuing the LoRA investigation. It does not establish the cause of v9's regression, admit a new dataset, or authorize a training/collection launch.
+
+Adopt for CPU preparation
+1. Preserve complete decision prefixes. Keep earlier actions and observations as context, supervise only the chosen next action, and keep thoughts masked under the existing v9 policy. Reject overlength prefixes in the first version rather than deleting causal context.
+2. Separate publisher success, judge approval, local action verification and independently verified final repair. A successful edit is not a solved repository task.
+3. Require known source status where labels depend on it. A valid grep no-match is not automatically a bad action. Do not infer exit 0 from a missing footer.
+4. Record example draws, repeated exposures, supervised tokens and repository sampling mass separately. A token mixture is not the current per-example loss objective.
+5. Measure accepted, verified yield before expanding collection. A 16-task/eight-repository pilot is a proposal to make concrete, not an admitted roster or a demonstrated optimal sample size.
+
+Work already completed; do not repeat it merely because the report requests it
+- The admission audit reconciles 303 selected training records: 299 currently eligible rendered records, including 227 admitted and 72 overlength; four currently reserved records are accounted for using metadata only and stored overlength status. Reopening their content is not permitted. Historical per-example execution remains unproven.
+- The current 227-example label/boundary audit covers 5,478 prefixes and matches saved input IDs/labels. It found no supervised overlap with tool response payloads/closing markers, system/user turns or thought blocks. This is artifact evidence, not optimizer or serving proof.
+- The Scale status fallback is quantified, the legacy converter archived, and future conversion fails on missing recognized exit metadata. Wholesale removal of the 124 affected examples would also remove six of ten recorded edit-recovery events. Historical datasets stay unchanged; a future release must re-derive or explicitly quarantine uncertain supervision.
+- The frozen nine-example Open-SWE pool has already produced four complete correction prefixes. Two fit 16K; only one has a parent passing both historical judges. That candidate is 13,104 tokens with 110 supervised tokens, source-grounded to the retained stage-one cache, not independently repair-verified.
+
+Corrections and remaining design questions
+A. Kaggle AI is not a hypothetical service in this workspace. The existing Benchmarks proxy and runner map to google/gemma-4-31b and deliberately drop unsupported temperature/top_p/top_k fields. Prior runs are recorded locally. Those records do not establish today's allowance, an immutable model revision, adapter support, or scorer parity. Public documentation gaps should not erase observed local capability; equally, old price comments are not current quotations.
+B. A historical exposure ledger cannot be manufactured from a seed and today's data. Reconstruct an expected order, bind current file/script hashes, and compare its available token-count checkpoints with the saved log. Call it reconstructed, including all assumptions. The trainer seeds Python before library/model setup, so intervening RNG use is another uncertainty.
+C. Epoch 1 is saved after 227 examples but 28 optimizer steps. The current code leaves three accumulated examples unapplied at that checkpoint and carries their gradients into the following epoch. This was already identified by the admission audit. It affects checkpoint exposure accounting; it is not an established explanation for seven lost repairs. Future training needs an explicitly frozen checkpoint/accumulation policy, not a retroactive rewrite of v9.
+D. The proposed pilot must define exactly when to stop/branch, how to preserve the correction-boundary state, which eligible event wins if several occur, and whether a target-model continuation follows the teacher action. It also needs per-call token limits, tool/time limits, environment/verifier limits, and a hard total cost ceiling. Any continuation is extra inference and belongs in the cost model. No automatic retries or refilling rejected tasks.
+E. Define two acceptance tiers: verified local correction and verified completed repair. A failed final repair does not erase a correctly verified local action, but that action must never acquire a final-success label. Freeze which tiers may enter each training experiment.
+F. A same-stack save/reload comparison on an existing adapter tests current serialization consistency. It cannot recover missing historical pre-save logits. For NF4 versus W4A16, measure both base and adapter within each backend; otherwise ordinary base-model quantization differences can be mistaken for adapter-specific damage. Backend and quantization remain bundled unless an additional controlled intermediate is feasible.
+G. Replacing ordinary examples with recovery examples at fixed draw count is a valid package-level comparison, but also changes target length, context length, task/repository mix and possibly difficulty. Match or report these quantities and describe the tested package honestly; do not claim a pure recovery-content mechanism from draw-count matching alone.
+H. The exposed 32-task development panel contains only two repositories. It remains useful for paired regression checks, but cannot support a reliable broad repository-level uncertainty claim. Preserve existing promotion rules and the untouched reserved set.
+
+Next bounded work
+1. Finish metadata-only recovery of the existing candidate's task identity, immutable parent commit and container reference; do not fetch reference/test bodies. Resolve image identity and verifier provenance before an execution plan.
+2. Produce a reconstructed optimizer exposure audit from eligible retained metadata/token counts, explicitly distinguishing processed examples, applied optimizer batches and pending gradients at checkpoints.
+3. Prepare a pilot specification with state capture, event selection, teacher-action validation, optional continuation and separately budgeted verification. Screen task/environment metadata before freezing a roster. No paid calls, GPU training, Docker launch, retry or upload follows from this document.
+4. Use the resulting verified yield to decide whether to collect more data or revise representation. Do not commit to a 100-task campaign on the strength of scenario arithmetic.
+
+Source checks
+- DAgger v3, https://arxiv.org/abs/1011.0686v3 : supports learner-induced state distribution as motivation, with assumptions; not proof that this LoRA will improve.
+- SWE-smith README at 9b74ac08118a85c39c356802f7961893af73e07f, https://raw.githubusercontent.com/SWE-bench/SWE-smith/9b74ac08118a85c39c356802f7961893af73e07f/README.md : executable environment/task tooling; no accepted-yield claim for this workspace.
+- SWE-Gym README at b681068ca20628c6987b7416cc4cf03f06b77ba5, https://raw.githubusercontent.com/SWE-Gym/SWE-Gym/b681068ca20628c6987b7416cc4cf03f06b77ba5/README.md : executable task environments and published training results; not a prediction for our recipe.
+
+Operational note: while following the existing candidate's upstream identity, a dataset landing page unexpectedly returned five sample patch/test previews. The route was stopped and an exposure receipt records the visible task IDs; none matched current reserved metadata. No preview content was put into a dataset or candidate. Use file-inventory APIs and allowlisted Parquet columns for further intake; do not use dataset viewers for provenance inspection.

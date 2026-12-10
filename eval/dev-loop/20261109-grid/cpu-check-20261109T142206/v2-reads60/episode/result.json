@@ -1,0 +1,42 @@
+{
+  "task": "m2synth_slug_20261024",
+  "scenario": "v2-reads60",
+  "state": "FAIL",
+  "budget": {
+    "timeout_seconds": 240,
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "max_turns": 80
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_start_epoch": 1794259330.3708932,
+  "agent_end_epoch": 1794259334.5146978,
+  "agent_seconds": 4.1438062040000005,
+  "agent_error": "Agent exceeded tool call budget (28 calls)",
+  "live_tasks_at_return": [
+    "<coroutine object LoggingWorker._worker_loop at 0x71b66fcd9210>"
+  ],
+  "live_tasks_after_20s": [
+    "<coroutine object LoggingWorker._worker_loop at 0x71b66fcd9210>"
+  ],
+  "trace_saved": true,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_nonempty": false,
+  "patch_files": [],
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "4 failed",
+      "2 passed"
+    ]
+  },
+  "seconds": 26.242187784000002
+}

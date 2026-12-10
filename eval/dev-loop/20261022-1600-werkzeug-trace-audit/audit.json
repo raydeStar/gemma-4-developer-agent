@@ -1,0 +1,341 @@
+{
+ "at_utc": "2026-10-22T22:04:42.370263+00:00",
+ "scope": "Existing exposed Werkzeug traces only; no new inference, task attempt, hidden-test inspection or replay execution.",
+ "current_control": {
+  "task": "werkzeug_2692",
+  "arm": "control",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+   "swegemma": "0.2.11",
+   "adk-submission": "0.2.13",
+   "adk-eval-core": "0.1.0",
+   "google-adk": "1.36.1",
+   "litellm": "1.82.4"
+  },
+  "agent_seconds": 110.52743905199998,
+  "agent_error": null,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_nonempty": false,
+  "verdict": {
+   "resolved": false,
+   "test_exit_code": 1,
+   "has_error": false,
+   "summary_counts": [
+    "1 failed",
+    "71 passed"
+   ],
+   "collection_error": false,
+   "test_output_sha256": "1104392660f1b4ae229cd65dd4663438720bcbdb1dbef44a8659d08805091641"
+  },
+  "seconds": 113.13930113000004,
+  "name": "4-werkzeug_2692-control",
+  "trace_sha256": "521b9fa59458adc0409ecbdc681024a91f1f9860c96b23fc7432c09cc8939987",
+  "transport_sha256": "c60edc0c7654dcfee9da8080c2447dfc4899cb9a067ec9b7a7f172fe4cc30b24",
+  "tool_exchanges": 30,
+  "read_file_calls": 17,
+  "grep_search_calls": 9,
+  "compactions": [
+   {
+    "physical_request": 18,
+    "input_tokens": 4198,
+    "output_tokens": 398,
+    "response_sha256": "9d7f99374ed19aec8980c05342dad7694046fc4e5b8bdff62a78dd6b3c63fdfe"
+   }
+  ],
+  "physical_requests": 32,
+  "input_tokens": 279335,
+  "output_tokens": 7747,
+  "transport_errors": 0,
+  "errors": [
+   {
+    "call": 21,
+    "tool": "edit_file",
+    "error_type": "FileEditError",
+    "message": "Failed to replace: old_string not found. Ensure you're not escaping content incorrectly and check whitespace, indentation, and context."
+   },
+   {
+    "call": 29,
+    "tool": "run_command",
+    "error_type": "BudgetExceeded",
+    "message": "Tool call budget exhausted (28 calls)"
+   }
+  ]
+ },
+ "current_candidate": {
+  "task": "werkzeug_2692",
+  "arm": "candidate",
+  "state": "PASS",
+  "attempt": 1,
+  "packages": {
+   "swegemma": "0.2.11",
+   "adk-submission": "0.2.13",
+   "adk-eval-core": "0.1.0",
+   "google-adk": "1.36.1",
+   "litellm": "1.82.4"
+  },
+  "agent_seconds": 114.92147327999999,
+  "agent_error": null,
+  "patch_sha256": "42cad58de83ce42ed54a497c8112549bdf9cb42ac593f1f83308c4e2ba0dfbf7",
+  "patch_nonempty": true,
+  "verdict": {
+   "resolved": true,
+   "test_exit_code": 0,
+   "has_error": false,
+   "summary_counts": [
+    "72 passed"
+   ],
+   "collection_error": false,
+   "test_output_sha256": "abcbfa0e76f14526ca4e20dd4ce41a585a2938716ea885851f9d45548585c502"
+  },
+  "seconds": 116.723384001,
+  "name": "3-werkzeug_2692-candidate",
+  "trace_sha256": "2987555dd13f44a06a6c2e2076eabbe75286272578b928065ba3d0a697f526fa",
+  "transport_sha256": "bfc5d8f20f68cc1ec22f3eab1f004ba4c9340664d04252380291b7940ca4a407",
+  "tool_exchanges": 31,
+  "read_file_calls": 18,
+  "grep_search_calls": 5,
+  "compactions": [
+   {
+    "physical_request": 11,
+    "input_tokens": 2151,
+    "output_tokens": 560,
+    "response_sha256": "93cb7a94952f180726472d6a7d19480a10b9d2099d04e946a3ac5c2e14269bb7"
+   },
+   {
+    "physical_request": 23,
+    "input_tokens": 3086,
+    "output_tokens": 884,
+    "response_sha256": "15c84f0ad23f739a917fa652cfb323a862223c3fab37292bd78e85e91f28dfe5"
+   }
+  ],
+  "physical_requests": 34,
+  "input_tokens": 307993,
+  "output_tokens": 8078,
+  "transport_errors": 0,
+  "errors": [
+   {
+    "call": 28,
+    "tool": "run_command",
+    "error_type": "CommandError",
+    "message": "/bin/bash: -c: line 6: syntax error near unexpected token `)'\n/bin/bash: -c: line 6: `        (374, 376, \"        with warnings.catch_warnings():\\n            warnings.filterwarnings(\\\"ignore\\\", \\\"\\'werkzeug\\\", DeprecationWarning)\"),'\n"
+   },
+   {
+    "call": 30,
+    "tool": "run_command",
+    "error_type": "BudgetExceeded",
+    "message": "Tool call budget exhausted (28 calls)"
+   }
+  ]
+ },
+ "prior_local_control": {
+  "task": "werkzeug_2692",
+  "arm": "control",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+   "swegemma": "0.2.11",
+   "adk-submission": "0.2.13",
+   "adk-eval-core": "0.1.0",
+   "google-adk": "1.36.1",
+   "litellm": "1.82.4"
+  },
+  "agent_seconds": 101.031705848,
+  "agent_error": null,
+  "patch_sha256": "7329c4ee56831ace6ebd20f217f17219a15b9637013ceef12346f51f92fd5663",
+  "patch_nonempty": true,
+  "verdict": {
+   "resolved": false,
+   "test_exit_code": 1,
+   "has_error": false,
+   "summary_counts": [
+    "1 failed",
+    "71 passed"
+   ],
+   "collection_error": false,
+   "test_output_sha256": "c5279256767117e914e6a46f319ae3a09e6bdb33555e24e679b03c6ea2ab8dab"
+  },
+  "seconds": 102.989738456,
+  "name": "4-werkzeug_2692-control",
+  "trace_sha256": "038180bd43d2bdfe899f948da38bb9bef617828953f658f7907afe963ad89c85",
+  "transport_sha256": "72442220039b16c96de05e4dfa72a8d21d28e8587ea7a6bfc7ee752d9b732bdb",
+  "tool_exchanges": 30,
+  "read_file_calls": 16,
+  "grep_search_calls": 6,
+  "compactions": [
+   {
+    "physical_request": 20,
+    "input_tokens": 4188,
+    "output_tokens": 812,
+    "response_sha256": "fecf63f2215219e4c4d7491964e28c7beae38e4c994d3391793af4e36c8a0e80"
+   }
+  ],
+  "physical_requests": 32,
+  "input_tokens": 262341,
+  "output_tokens": 6680,
+  "transport_errors": 0,
+  "errors": [
+   {
+    "call": 22,
+    "tool": "edit_file",
+    "error_type": "FileEditError",
+    "message": "No changes to apply. old_string and new_string are identical."
+   },
+   {
+    "call": 28,
+    "tool": "run_command",
+    "error_type": "CommandError",
+    "message": "[removed: competition task data]"
+   },
+   {
+    "call": 29,
+    "tool": "run_command",
+    "error_type": "BudgetExceeded",
+    "message": "Tool call budget exhausted (28 calls)"
+   }
+  ]
+ },
+ "prior_inactive_locator_candidate": {
+  "task": "werkzeug_2692",
+  "arm": "candidate",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+   "swegemma": "0.2.11",
+   "adk-submission": "0.2.13",
+   "adk-eval-core": "0.1.0",
+   "google-adk": "1.36.1",
+   "litellm": "1.82.4"
+  },
+  "agent_seconds": 98.05379680800002,
+  "agent_error": null,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_nonempty": false,
+  "verdict": {
+   "resolved": false,
+   "test_exit_code": 1,
+   "has_error": false,
+   "summary_counts": [
+    "1 failed",
+    "71 passed"
+   ],
+   "collection_error": false,
+   "test_output_sha256": "b25ce7fccf86f19e98de96b6996b3d7ffc2b545fd55980420aab233226ca0a18"
+  },
+  "seconds": 100.08114221700004,
+  "name": "3-werkzeug_2692-candidate",
+  "trace_sha256": "ace108071d6fe9b9f2faa978d6cbfc5ab21a6ae79af07841e22778e02d7d15f2",
+  "transport_sha256": "948cc6af4e43aef223c6f5ebaca03721dc526d1000830488e84aec080f488225",
+  "tool_exchanges": 30,
+  "read_file_calls": 15,
+  "grep_search_calls": 6,
+  "compactions": [
+   {
+    "physical_request": 22,
+    "input_tokens": 4395,
+    "output_tokens": 882,
+    "response_sha256": "aca3b0887d53d818f0b7a9cabdf740d38570cb3ffe433b5c853722afcb218597"
+   }
+  ],
+  "physical_requests": 32,
+  "input_tokens": 284461,
+  "output_tokens": 6485,
+  "transport_errors": 0,
+  "errors": [
+   {
+    "call": 10,
+    "tool": "run_command",
+    "error_type": "CommandError",
+    "message": "[removed: competition task data]"
+   },
+   {
+    "call": 14,
+    "tool": "run_command",
+    "error_type": "CommandError",
+    "message": "Traceback (most recent call last):\n  File \"<string>\", line 14, in <module>\n  File \"<string>\", line 12, in __new__\nTypeError: _T.__new__() got an unexpected keyword argument 'other'\n"
+   }
+  ]
+ },
+ "source_grounding": {
+  "control_correct_files_identified_at_call": 2,
+  "control_actual_url_parse_body_read_at_call": 8,
+  "control_first_edit_attempt_call": 21,
+  "control_failed_old_string_matches_in_previous_body": 0,
+  "control_fabricated_return_name_seen_in_prior_tool_results": false,
+  "control_real_return_present_in_tool_messages_at_first_edit": false,
+  "control_compaction_before_first_edit_physical_request": 18,
+  "control_post_failed_edit_reads_or_searches": [
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "control_fallback_write_call": 29,
+  "control_fallback_rejected": true,
+  "candidate_lookup_call": 4,
+  "candidate_full_bodies_returned_earlier_than_control": true,
+  "candidate_failed_rewrite_call": 28,
+  "candidate_successful_rewrite_call": 29,
+  "candidate_successful_rewrite_charged_action": 28,
+  "candidate_real_return_present_in_tool_messages_before_successful_write": true,
+  "candidate_post_lookup_read_file_calls": 18,
+  "candidate_successful_in_agent_validation_after_write": false,
+  "candidate_post_write_diff_rejected": true
+ },
+ "static_syntax_checks": {
+  "control_denied_final_script": {
+   "command_sha256": "198ee716721ebe9485f6fec185a0de0b8b1c73c1fed5fc9e3b0f0092d8cb7f8c",
+   "exit_code": 2,
+   "diagnostic_first_line": "/bin/bash: line 6: syntax error near unexpected token `('",
+   "mode": "bash --noprofile --norc -n; parse only, no execution"
+  },
+  "candidate_failed_script": {
+   "command_sha256": "5dd72323d48ba12022b76ce931117fe789641cc913ac3305a166d52c0a98b8ed",
+   "exit_code": 2,
+   "diagnostic_first_line": "/bin/bash: line 6: syntax error near unexpected token `)'",
+   "mode": "bash --noprofile --norc -n; parse only, no execution"
+  },
+  "candidate_successful_script": {
+   "command_sha256": "d6eb998f79867c2b0cae8924d491e7728c52c14216c9b74071b778e96cd87b23",
+   "exit_code": 0,
+   "diagnostic_first_line": "",
+   "mode": "bash --noprofile --norc -n; parse only, no execution"
+  }
+ },
+ "candidate_over_control_ratios": {
+  "agent_seconds": 1.0397551437515236,
+  "physical_requests": 1.0625,
+  "input_tokens": 1.1025936599423631,
+  "output_tokens": 1.0427262165999742
+ },
+ "candidate_patch_review": {
+  "source_files": [
+   "src/werkzeug/urls.py",
+   "src/werkzeug/wsgi.py"
+  ],
+  "removed_catch_warnings_lines": 9,
+  "hunks": 9,
+  "tests_touched": false,
+  "scope": "Broad removal across both source files, with indentation normalization in multiline calls; grade PASS does not prove a minimal patch or broader compatibility."
+ },
+ "verdict": "REAL_SINGLE_TASK_WIN_WITH_WEAK_CAUSAL_ATTRIBUTION; retain PARK/no-repeat decision",
+ "alternative_explanation": "Both agents located the cause early. The candidate spent one fewer charged action on retrieval and got a working structural rewrite on its final action; the control used a fabricated exact-match replacement and exhausted recovery calls. Locator, downstream sampling and edit strategy remain confounded.",
+ "mechanism_refutation": "No evidence here for fewer read_file calls, fewer compactions, lower total tokens, faster completion, or earlier successful mutation on Werkzeug.",
+ "next_step": {
+  "immediate": "CPU-only measurement/fixture work: detect writelines and distinguish observed source from compaction summaries; construct a small synthetic post-compaction edit-recovery fixture with apostrophes/newlines and an intentional old-string mismatch.",
+  "acceptance": "The synthetic diagnostic must require a nonempty source-grounded edit and one successful verification within eight model requests; preserve missing edits, quoting failures and budget denials.",
+  "followup_if_cpu_ready": "A separately scoped few-minute local synthetic tool-use comparison focused on editing reliability; no selective real-Werkzeug rerun, panel repeat or paid backend escalation is earned by this audit.",
+  "do_not_do": "Do not buy more tool calls merely to execute the already malformed fallback; do not tune the candidate to the Werkzeug answer or claim leaderboard lift."
+ },
+ "resource_use": {
+  "new_model_requests": 0,
+  "new_gpu_seconds": 0,
+  "api_usd": 0,
+  "vertex_usd": 0,
+  "verification_reruns": 0,
+  "shell_parse_checks": 3
+ }
+}

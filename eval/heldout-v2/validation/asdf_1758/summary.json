@@ -1,0 +1,63 @@
+{
+  "instance_id": "asdf_1758",
+  "source_instance_id": "asdf-format__asdf-1758",
+  "repo": "asdf-format/asdf",
+  "base_commit": "d46fb6b3e327dfd4318891cf2c1cf39c5dd36222",
+  "created_at": "2024-02-15 15:25:43",
+  "version": "3.2",
+  "environment": "asdf",
+  "gold_files": [
+    "CHANGES.rst",
+    "asdf/_asdf.py",
+    "asdf/exceptions.py"
+  ],
+  "changed_lines": 50,
+  "swe_rebench_filtered": false,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "asdf_1758",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.9852003540145233,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "asdf-format/asdf",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.0011,
+      "targeted_test_files": [
+        "asdf/_tests/test_api.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532490]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.6772,
+      "artifact": "validation/asdf_1758/gold-1"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 4023,
+  "base_build_receipt": "snapshots/asdf_1758.base-build.json",
+  "base_build_receipt_sha256": "ac9b55eca3d0974dc91c450d90eccf7c3ea8f1159b0b77d434a7c04eb611ea33",
+  "snapshot_sha256": "e966e246127bf3724aa9cafd64d1546c0015ce94204dbe03789d3c7b75a61b08"
+}

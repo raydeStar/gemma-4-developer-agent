@@ -1,0 +1,155 @@
+{
+  "version": 2,
+  "kind": "engineering-handoff",
+  "observed_utc": "2026-10-05T14:23:06.247939+00:00",
+  "snapshot": {
+    "root": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp",
+    "project": "gemma-competition",
+    "head": null,
+    "branch": "master",
+    "config_sha256": "ba2aa2df115d4324fe2da9bf33190b288669b8e8e1657b04aa965985adb1b416",
+    "files": {
+      "AGENTS.md": {
+        "sha256": "6d8885330d994272b0dcbebd0a3fba706f732d483d591f07d9b2226a58452507",
+        "index": "",
+        "status": "?? AGENTS.md"
+      },
+      "PROMOTION_POLICY.md": {
+        "sha256": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf",
+        "index": "",
+        "status": "?? PROMOTION_POLICY.md"
+      },
+      "CONFIDENCE_RUBRIC.md": {
+        "sha256": "7a9219d616884509440f47a70a0613fcff3de9b9a9f3ef1cb7c8bc425d2ce5ee",
+        "index": "",
+        "status": "?? CONFIDENCE_RUBRIC.md"
+      },
+      "experiments/process-v1/policy.json": {
+        "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+        "index": "",
+        "status": "?? experiments/process-v1/policy.json"
+      },
+      "official/probes/promotion_gate.py": {
+        "sha256": "36c1cd4346e8d25138fade5a9f8a735ef08b8a29c468546903e36dc86cce9128",
+        "index": "",
+        "status": "?? official/probes/promotion_gate.py"
+      },
+      "official/probes/submit_qualified_candidate.py": {
+        "sha256": "e234ef9d1ba230cfe80e35d5061034eb5ed06aa48f9bc2317cd0c416ccfd92ce",
+        "index": "",
+        "status": "?? official/probes/submit_qualified_candidate.py"
+      },
+      "dev/workflow.ps1": {
+        "sha256": "413683bf98bb82c38ceba423b03aa1a08b822b62254f78f597d82f0937a2b769",
+        "index": "",
+        "status": "?? dev/workflow.ps1"
+      },
+      "dev/workflow.json": {
+        "sha256": "ba2aa2df115d4324fe2da9bf33190b288669b8e8e1657b04aa965985adb1b416",
+        "index": "",
+        "status": "?? dev/workflow.json"
+      },
+      "DEVELOPMENT_WORKFLOW.md": {
+        "sha256": "c85d29c5e26a6bfc6aa25ec36bcbd7847bbed5d63ba0a6fe9088b95de3ce8a1e",
+        "index": "",
+        "status": "?? DEVELOPMENT_WORKFLOW.md"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/launch.py": {
+        "sha256": "5e0b3b8300f2c2483193f72bca6b6ea389e59ae766ab3cd1758a90fb41054a4e",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/launch.py"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/runbook.json": {
+        "sha256": "4494386ab0a4d384f13587ceafba0adbcc4a1e0ed47eec0cc48e0424185447f7",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/runbook.json"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/seal.json": {
+        "sha256": "f221218f9db959f63c4b895260dfc10b5c500b0e44d9df19f0d5abe1378a373b",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/seal.json"
+      }
+    },
+    "dirty": true,
+    "status_sha256": "9e68084bc8c9598e17e028e83c484fecc223fb62ee481f42c7ff458c7ff2fc6f"
+  },
+  "brief": {
+    "objective": "Run one bounded R3 synthetic adherence continuation after a separate GPU-ready decision",
+    "completed": [
+      {
+        "summary": "Exact v28 archive compilation, 26 native transport checks, 15 owner checks and sealed CPU launch preflight passed",
+        "evidence": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-05-r3\\readiness.json"
+      },
+      {
+        "summary": "91 protected files, 137 prior artifacts, 36 R2 sealed inputs and 82 transport-audit entries preserved",
+        "evidence": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-05-r3\\preservation-receipt.json"
+      }
+    ],
+    "unresolved": [
+      "Live HTTP transport/generation remain unrun",
+      "Rubric remains 14/25; repository-task benefit and leaderboard gain unknown",
+      "Old prepared-preflight configuration points to terminal R2; use R3 explicit launcher"
+    ],
+    "rejected": [
+      "Automatic reuse/retry of R2",
+      "Claiming CPU instrument repair as candidate efficacy"
+    ],
+    "next_action": "Read R3 REPORT.md and runbook.json. Await explicit R3 GPU-ready continuation decision; then fresh preflight and one frozen launch with no automatic retries.",
+    "authoritative_refs": [
+      "AGENTS.md",
+      "PROMOTION_POLICY.md",
+      "CONFIDENCE_RUBRIC.md",
+      "experiments/replay-adherence-2026-10-05-r3/runbook.json"
+    ],
+    "data_boundaries": {
+      "consumed": [
+        "Previously invented synthetic continuations and pinned local runtime source/tokenizer metadata"
+      ],
+      "untouched": [
+        "Real competition task bodies, hidden tests, holdout and quarantine content"
+      ]
+    },
+    "artifacts": [
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/plan.json",
+        "sha256": "6209e8ccb122642bada6b2431b80ff284b491a274ae5f207deb140124f8b98c3"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runtime.json",
+        "sha256": "74c1eb2693a3256b5ef194aa686608d4bd7f5853eeef88f9194ec593277e7e76"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/seal.json",
+        "sha256": "6b30272f34315fa563356ea42fdf53571915008ad6e5e1d822eaab2d1a2d0000"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/readiness.json",
+        "sha256": "20d88b372f59d4667e017714ed789d154f811a6604a49586f142b08e0e6f1713"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/REPORT.md",
+        "sha256": "c27aba81badb26664fdf13ae2bc96725f3d44b885c5d7c84f3d188a7877d6300"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runbook.json",
+        "sha256": "a67833a9cc55e3561db41c76c75e7c2951642d902f4a8dac34ea9e4de55f698c"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu-receipt.json",
+        "sha256": "fd211db83dc5a2a8cf77158a22246449c00bce74015a8ef911447b63f4169a03"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/preservation-receipt.json",
+        "sha256": "cc92db442cb6a36fb4c4785a58b3deb792029d359408ee6593312240cefce721"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/package-manifest.json",
+        "sha256": "776f0a64cf862f4a59a279dd7f98e59cd6159968e67e4823ecf1f29df5969a34"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-05-r3/study-package.zip",
+        "sha256": "ae6b75ecb66c174517eaf54c051f1155d6f63583740458b05c93896671f77de6"
+      }
+    ]
+  }
+}

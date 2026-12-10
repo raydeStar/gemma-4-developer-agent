@@ -1,0 +1,62 @@
+{
+  "at_utc": "2026-10-12T22:38:52.126261+00:00",
+  "state": "PROPOSED_AWAITING_EXPLICIT_OWNER_CPU_REMEDIATION_APPROVAL",
+  "task_ids": [
+    "frictionlessdata_frictionless-py_pr1047",
+    "more-itertools_more-itertools_pr1095",
+    "more-itertools_more-itertools_pr503",
+    "dbt-labs_dbt-common_pr314",
+    "dbt-labs_dbt-common_pr323"
+  ],
+  "prior_execution_markers": {
+    "frictionlessdata_frictionless-py_pr1047": {
+      "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/execution-start.json": "96362216eaa9ff456b83bb6aac08dce9c0944ffb422037284ce5a96d43857208"
+    },
+    "more-itertools_more-itertools_pr1095": {
+      "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr1095/execution-start.json": "bd400a3b55ef8a918820a64173bcf4900bee6845b499ed8335aeec987637baf0"
+    },
+    "more-itertools_more-itertools_pr503": {
+      "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr503/execution-start.json": "7aa3715c7af979c201fac7d24a28086dc2a5ffcae799d09c1c63897d413e01ce"
+    },
+    "dbt-labs_dbt-common_pr314": {},
+    "dbt-labs_dbt-common_pr323": {}
+  },
+  "source_hashes": {
+    "dev/lora/collection_environment_control_v3.py": "52345f4b41982d28d83167e37262bcd9aa57c90f694bef9064944a33e1566ce8",
+    "dev/lora/prepare_recovery_cpu_remediation.py": "ddf46371a15b8c4da75d7286d64c46fdf6f672e0d62a1ffb121eec140a3a68c4",
+    "dev/lora/collection_patch_paths.py": "596d312f82e1409fa3c6939bac4d773ce53658e088d00707437bbeaef0f772fe",
+    "dev/lora/recovery_verification_v2.py": "d61e7675edbb5fcb9993c573d5526deed77015e9d87121a774129c376d008a5d",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/path-filter-v3-20261012/result.json": "f0317aabaad71cfaffb0c18d3114a9145759c13e4d219e5fbdafe0faf7409c1c",
+    "eval/lora/recovery-review-20261012/collection-environment-closeout-20261012.json": "bc1ba9cb91542d1ce8c1dd13f2e7d3e44ab306ba602439715dfbf150af570665"
+  },
+  "purpose": "One separately authorized environment verification attempt per listed task after identified tooling corrections. No agent inference, candidate selection or training.",
+  "corrections": [
+    "Verified Docker manifest/config identity binding for frictionless1047.",
+    "Record explicit report classes/subtest contexts for both more-itertools tasks.",
+    "Use Git-parsed paths in both directions for dbt patch filtering."
+  ],
+  "unchanged": [
+    "Original task IDs, source bytes, image digests, base commits, test identities, setup scripts and 300-second test cap.",
+    "All earlier failed and incomplete attempts remain in the original sixteen-task denominator."
+  ],
+  "cpu_cores_per_container": 1,
+  "memory_bytes_per_container": 4294967296,
+  "max_concurrent_containers": 1,
+  "max_new_task_containers": 10,
+  "max_test_invocations": 10,
+  "test_timeout_seconds": 300,
+  "gpu_devices": 0,
+  "model_calls": 0,
+  "paid_calls": 0,
+  "training": false,
+  "network_inside_containers": "none",
+  "automatic_retries": false,
+  "cohort_replacements": false,
+  "time_estimate": "Approximately 10-20 minutes including remaining image downloads; an estimate, not a promised wall-time cap.",
+  "approval_reason": "AGENTS.md says: No automatic retries. These are explicit revisits of prior infrastructure/preparation failures.",
+  "owner_gpu_hold": "Unchanged; no local GPU access.",
+  "execution_condition": "Execution CLI requires a separate owner-authorization.json matching this proposal hash and exact task list, written only after the owner explicitly approves."
+}

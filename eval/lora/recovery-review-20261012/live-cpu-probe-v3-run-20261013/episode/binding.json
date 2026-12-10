@@ -1,0 +1,466 @@
+{
+  "agent_input_sha256": "2e300429cc15cd84d33f9fa2d657e1707e501157142800ed7a8a1a532c947a6f",
+  "base_commit": "9f907d0ddf3171801520f1fbeb784d34d641f13d",
+  "configuration": {
+    "budget": {
+      "cost_usd": null,
+      "time_minutes": 8,
+      "tool_calls": 36,
+      "total_tokens": null,
+      "turns": 80
+    },
+    "embeddings_dir": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings",
+    "enable_sandbox_testing": true,
+    "generation_constraints": {
+      "allowed_fields": null,
+      "allowed_response_mime_types": null,
+      "defaults": {
+        "max_output_tokens": 16384,
+        "thinking_config": {
+          "thinking_budget": 4096
+        }
+      },
+      "frequency_penalty": null,
+      "max_output_tokens": {
+        "max": 32768,
+        "min": 1
+      },
+      "max_stop_sequences": null,
+      "presence_penalty": null,
+      "temperature": null,
+      "thinking_budget": {
+        "max": 32768,
+        "min": 0
+      },
+      "top_k": null,
+      "top_p": null
+    },
+    "graph_dir": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs",
+    "harness": {
+      "command_timeout_seconds": 240,
+      "max_file_chars": 10000,
+      "max_file_lines": 150,
+      "max_stdout_chars": 5000
+    },
+    "limits": {
+      "adapter_extensions": [
+        ".safetensors"
+      ],
+      "allowed_file_extensions": [
+        ".json",
+        ".md",
+        ".py",
+        ".safetensors",
+        ".txt",
+        ".yaml",
+        ".yml"
+      ],
+      "max_agents": 500,
+      "max_file_count": 10000,
+      "max_instruction_chars": 1000000,
+      "max_loop_iterations": 500,
+      "max_skill_size_bytes": 52428800,
+      "max_skills": 1000,
+      "max_sub_agent_depth": 50,
+      "max_total_instruction_chars": 10000000,
+      "max_total_size_bytes": 3221225472,
+      "max_yaml_files": 1000,
+      "max_yaml_size_bytes": 52428800
+    },
+    "submission": {
+      "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+      "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+      "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+      "prompts/system.md": "a3902c80dc1fb44a6b0c7bde394b2ecfe998f90ad3f7360fd52797d2d5cd2d80"
+    }
+  },
+  "continue_after_accepted_correction": true,
+  "endpoint": "http://synthetic.invalid/v1/chat/completions",
+  "evaluator_inputs_sha256": "94911054510501174e8bb615743d2c6636bcf43d1a7b39a4a22336ead1bdab67",
+  "final_verification_deferred": true,
+  "graph_assets": {
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings/gemma-recovery-probe.npz": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings/gemma-recovery-probe_9f907d0ddf3171801520f1fbeb784d34d641f13d.npz": "02af19c46f3304b76d58ff51abca68ef1d32c52bc273d55d2aff52abe648d7d6",
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings/synthetic/gemma-recovery-probe.npz": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings/synthetic/gemma-recovery-probe_9f907d0ddf3171801520f1fbeb784d34d641f13d.npz": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings/synthetic_gemma-recovery-probe.npz": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings/synthetic_gemma-recovery-probe_9f907d0ddf3171801520f1fbeb784d34d641f13d.npz": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs/gemma-recovery-probe.json": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs/gemma-recovery-probe_9f907d0ddf3171801520f1fbeb784d34d641f13d.json": "9a759d12ef26059ec9c4d6c8a0821c9dceac6eedb3df9227172d28cea7dc9d16",
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs/synthetic/gemma-recovery-probe.json": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs/synthetic/gemma-recovery-probe_9f907d0ddf3171801520f1fbeb784d34d641f13d.json": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs/synthetic_gemma-recovery-probe.json": null,
+    "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs/synthetic_gemma-recovery-probe_9f907d0ddf3171801520f1fbeb784d34d641f13d.json": null
+  },
+  "graph_sources": {
+    "modules": {
+      "cachetools": "525ba807fed4af10744f068b5f9b81710903b6f73ee897469d3bf615847e2bd0",
+      "networkx": "1bc359b4d01d991c0e61956ea6aff993988b9bcba5063289fd20b09ff036f74a",
+      "numpy": "09295a80660f17925ae23765ce8cbd7ff7ceae968d5f2f89349f1cb74c0b9e11",
+      "swegemma.graph.embedding_utils": "c0970058b7e069bd4493bd86beb68d29047eb0e51d38814a1a146c428e243bf0",
+      "swegemma.graph.graph_utils": "ab2fc0349207baf0c37423f9a28a550923a0ac553c4de2cf0e58447e96ad3050",
+      "swegemma.graph.retrieval_utils": "65fbdddccef339ee74b6434f254e6a94a5d878aab1cc16a432906944e9dcb8e7",
+      "swegemma.tools.base": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281",
+      "swegemma.tools.graph": "74b74d151925f99ffa37fd68513c234e25b74136369c3a3b072519d36af577cd"
+    },
+    "versions": {
+      "cachetools": "7.2.0",
+      "networkx": "3.7",
+      "numpy": "2.5.3"
+    }
+  },
+  "learner": {
+    "compiled_agent": {
+      "additional_args": {
+        "extra_body": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "thinking_token_budget": 4096
+        }
+      },
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "disallow_transfer_to_parent": false,
+      "disallow_transfer_to_peers": false,
+      "generation": {
+        "max_output_tokens": 8192,
+        "temperature": 0.2,
+        "thinking_config": {
+          "include_thoughts": true,
+          "thinking_budget": 4096
+        },
+        "top_p": 0.95
+      },
+      "global_instruction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "include_contents": "default",
+      "instruction_sha256": "a3902c80dc1fb44a6b0c7bde394b2ecfe998f90ad3f7360fd52797d2d5cd2d80",
+      "model": "openai/gemma-4-31b-it-qat-w4a16-ct",
+      "name": "swe_agent",
+      "tools": [
+        {
+          "function": {
+            "description": "Execute a shell command inside the repository sandbox.\n\n        You can run any shell command (Python scripts, tests, git commands, etc.).\n        The command runs in the repository workspace. No network access.\n\n        Args:\n            command: Shell command to execute (e.g., \"pytest tests/\", \"python3 script.py\").\n        ",
+            "name": "run_command",
+            "parameters": {
+              "properties": {
+                "command": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "command"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Read the contents of a file from the repository workspace.\n\n        Supports reading specific line ranges using start_line and end_line (1-indexed).\n        To avoid overwhelming the context window, large files are automatically truncated\n        to a maximum number of lines (default: 150 lines).\n\n        Args:\n            filepath: Relative path within the workspace directory (e.g., \"fastapi/main.py\", \"pyproject.toml\").\n            start_line: Optional starting line number (1-indexed, inclusive).\n            end_line: Optional ending line number (1-indexed, inclusive).\n\n        Returns:\n            Dictionary containing file content, line range, and truncation status.\n        ",
+            "name": "read_file",
+            "parameters": {
+              "properties": {
+                "end_line": {
+                  "nullable": true,
+                  "type": "integer"
+                },
+                "filepath": {
+                  "type": "string"
+                },
+                "start_line": {
+                  "nullable": true,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "filepath"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Replace a contiguous block of text in an existing file.\n\n        More token-efficient than write_file for targeted changes. Provide 2-4 lines of unique\n        surrounding context in old_string to ensure an unambiguous match.\n\n        Args:\n            filepath: Relative path to the target file.\n            old_string: Text block to replace.\n            new_string: Replacement text block.\n            allow_multiple: Replace all occurrences of old_string if True.\n\n        Returns:\n            Dictionary containing file status, occurrences count, match strategy, and unified diff.\n        ",
+            "name": "edit_file",
+            "parameters": {
+              "properties": {
+                "allow_multiple": {
+                  "default": false,
+                  "type": "boolean"
+                },
+                "filepath": {
+                  "type": "string"
+                },
+                "new_string": {
+                  "type": "string"
+                },
+                "old_string": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "filepath",
+                "old_string",
+                "new_string"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Create or overwrite a file in the workspace.\n\n        Args:\n            filepath: Relative path to the file to create or overwrite.\n            content: Full content of the file.\n        ",
+            "name": "write_file",
+            "parameters": {
+              "properties": {
+                "content": {
+                  "type": "string"
+                },
+                "filepath": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "filepath",
+                "content"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Check active budget details (time, tool calls) and active patch details.",
+            "name": "get_status",
+            "parameters": {
+              "properties": {},
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Capture the current working tree modifications as the agent's submission.\n\n        This generates a unified git diff against the baseline commit. The agent\n        can submit multiple times; only the final submission is evaluated.\n        ",
+            "name": "submit_patch",
+            "parameters": {
+              "properties": {},
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Discover structural code graph neighbors (callers and callees) for a given code node.\n\n        Args:\n            node: Dotted symbol path or suffix of the function, method, or class node (e.g. 'pkg.module.Class.method', 'Class.method', or 'parse_request').\n            edge_type: Optional edge relation filter (e.g. 'calls', case-insensitive).\n            max_neighbors: Maximum number of neighbor nodes to return (default: 50).\n\n        Returns:\n            Dictionary with list of neighbor node names and count.\n        ",
+            "name": "get_code_neighbors",
+            "parameters": {
+              "properties": {
+                "edge_type": {
+                  "nullable": true,
+                  "type": "string"
+                },
+                "max_neighbors": {
+                  "default": 50,
+                  "type": "integer"
+                },
+                "node": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "node"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Find semantically similar code functions and classes using precomputed graph embeddings.\n\n        Args:\n            query: Dotted symbol path or suffix of a function/method/class in the repository (e.g. 'pkg.module.Class.method', 'Class.method', or 'func_name') to find similar code for. Falls back to lexical keyword matching if no symbol matches.\n            k: Number of most similar code nodes to return (default: 10).\n\n        Returns:\n            Dictionary containing matching node names, code snippets, and similarity scores.\n        ",
+            "name": "search_similar_code",
+            "parameters": {
+              "properties": {
+                "k": {
+                  "default": 10,
+                  "type": "integer"
+                },
+                "query": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "query"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "description": "Extract the relationship graph (nodes and connecting edges) for a focal set of code elements.\n\n        Args:\n            nodes: List of dotted symbol paths or suffix names (e.g. ['pkg.mod.Class.method', 'helper_fn']) to include in the induced subgraph.\n\n        Returns:\n            Dictionary detailing the subgraph nodes and connecting directed edges.\n        ",
+            "name": "get_code_subgraph",
+            "parameters": {
+              "properties": {
+                "nodes": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "nodes"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        }
+      ]
+    },
+    "compiler_and_model_sources": {
+      "adk_submission.compiler": "39cc4884699faf147ca1b326664e888c1861f750fe36525b840b5f812d593eed",
+      "adk_submission.registry": "c17f9770c2f3663309dd61807d2ae4e7d75bbd06b7c674847f655d218e82cf7a",
+      "google.adk.agents.llm_agent": "7d0a8b71724536898ca7f347038dbbc1cf0eeb38d1d6f9e1077b8cfeb9461c0b",
+      "google.adk.models.lite_llm": "2f28c6afa110006e0fdec46c9ac7c6b614d74c81e0d0bf6fda2b0d6353111098",
+      "google.adk.tools.function_tool": "3d74d850137e959804f74d3cf81f964745d6f08ce161d8b5994d8788cc1f950b",
+      "swegemma.config": "f035916218f895796c4d39f1f9ec25284152a6df57cf6de1fea4931165d2349f",
+      "swegemma.tools": "e19d1e81d90976fda93f346104d7f34f74018747ac81838a363de2e357358c31"
+    },
+    "configuration": {
+      "budget": {
+        "cost_usd": null,
+        "time_minutes": 8,
+        "tool_calls": 36,
+        "total_tokens": null,
+        "turns": 80
+      },
+      "embeddings_dir": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/embeddings",
+      "enable_sandbox_testing": true,
+      "generation_constraints": {
+        "allowed_fields": null,
+        "allowed_response_mime_types": null,
+        "defaults": {
+          "max_output_tokens": 16384,
+          "thinking_config": {
+            "thinking_budget": 4096
+          }
+        },
+        "frequency_penalty": null,
+        "max_output_tokens": {
+          "max": 32768,
+          "min": 1
+        },
+        "max_stop_sequences": null,
+        "presence_penalty": null,
+        "temperature": null,
+        "thinking_budget": {
+          "max": 32768,
+          "min": 0
+        },
+        "top_k": null,
+        "top_p": null
+      },
+      "graph_dir": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/graphs",
+      "harness": {
+        "command_timeout_seconds": 240,
+        "max_file_chars": 10000,
+        "max_file_lines": 150,
+        "max_stdout_chars": 5000
+      },
+      "limits": {
+        "adapter_extensions": [
+          ".safetensors"
+        ],
+        "allowed_file_extensions": [
+          ".json",
+          ".md",
+          ".py",
+          ".safetensors",
+          ".txt",
+          ".yaml",
+          ".yml"
+        ],
+        "max_agents": 500,
+        "max_file_count": 10000,
+        "max_instruction_chars": 1000000,
+        "max_loop_iterations": 500,
+        "max_skill_size_bytes": 52428800,
+        "max_skills": 1000,
+        "max_sub_agent_depth": 50,
+        "max_total_instruction_chars": 10000000,
+        "max_total_size_bytes": 3221225472,
+        "max_yaml_files": 1000,
+        "max_yaml_size_bytes": 52428800
+      },
+      "submission": {
+        "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+        "prompts/system.md": "a3902c80dc1fb44a6b0c7bde394b2ecfe998f90ad3f7360fd52797d2d5cd2d80"
+      }
+    },
+    "live_fidelity_verified": false,
+    "model_calls": 0,
+    "model_registry": {
+      "alias": "gemma-4-31b-it-qat-w4a16-ct",
+      "model": "openai/gemma-4-31b-it-qat-w4a16-ct",
+      "overrides": {}
+    },
+    "tools_executed": 0
+  },
+  "maximum_capsule_bytes": 8589934592,
+  "minimum_free_bytes": 34359738368,
+  "model": "openai/gemma-4-31b-it-qat-w4a16-ct",
+  "prepared_config_sha256": "f7d0eb768b3fed3ce0d31702b407230f21d203029f41c363d0bf72f66d4326e6",
+  "prepared_image_id": "sha256:5e467827dad3bc10076e02dba31ee9dd6176eb0af8af3ad19c114c60e2c3aa1a",
+  "prepared_image_identity_sha256": "f086afaf2fac7d77b6c92ae288b1803b70a4853e2f1670f089ca056597483675",
+  "prepared_receipt_sha256": "dd0419f28664485c10c04bae8d06b984cffeb2b6ff2394e6ee4f8fe05f5929e8",
+  "repo": "synthetic/gemma-recovery-probe",
+  "root": "/workspace/gemma-recovery-probe",
+  "runtime_sources": {
+    "swegemma.context": "97f06280c50df3132d1af7ef6126884b66b48887a1cf94b293af01e5907dc2a7",
+    "swegemma.harness.agent_runner": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+    "swegemma.harness.verification": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+    "swegemma.tools.base": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281",
+    "swegemma.tools.execution": "ff4df981ae1070334665ce8ab726c231e139ac5cf34bb5ebc4660eada28a7b2d",
+    "swegemma.tools.workspace": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6"
+  },
+  "sources": {
+    "collection_patch_paths.py": "596d312f82e1409fa3c6939bac4d773ce53658e088d00707437bbeaef0f772fe",
+    "recovery_attempts.py": "f665acf6bbf30d3a2faaebda973bf21721768cf2fd902ec7ce4521d36c7839d5",
+    "recovery_boundary.py": "fa32095d21bfcfa03a3b4afccf8e00b2ba7eda2a8ef5161504f794928114de1d",
+    "recovery_container_capsule.py": "6be4a32ba7c3d578b0d533b24af665cccbafc65e4ce00a07e5a896cc7573ab90",
+    "recovery_continuation.py": "e20bd7d4930b1177184a3688fc3277531d6b519423f6bf5c79cdef0082b7c2cf",
+    "recovery_correction.py": "1589424820081ce61c9b18593796f50646e43ea7724da0ad69b6b6a92048252b",
+    "recovery_episode.py": "1b6a18a18db09f19b7c874b3f610a1a8a910cb94fd9e2e416ddbc34b48848a1f",
+    "recovery_episode_v2.py": "952681865faaf751c482ed6f3a60166593126a9c607ba130df5a4caf3be18f56",
+    "recovery_final_verification.py": "3f72d13049d8af2eea59395600495a038292666a20eb2eaed84a32da231e2f62",
+    "recovery_graph_runtime.py": "5960db1fe40b1fc8fee29e457a6508aac04e6ba5ece43048aeb5477bbdb85b56",
+    "recovery_graph_state.py": "e05fad504da1508b48ff2f5579b33b36f598ac1a3e338f15042a6b2d2d954f92",
+    "recovery_initial_image.py": "0163163007c21b77e016e88246c8aa21a6a756dbdb37d03e8ca4ff0d0081e42f",
+    "recovery_learner.py": "6a010970df029dfcd1f63551cbe58641cb9f90bcc549f75c31805b08618f4da2",
+    "recovery_prepared_runtime.py": "4b011549494da79ff2043eaa3e7d29c7efb83062591f9aa6ba3247360f0508eb",
+    "recovery_provider.py": "52adcb7c0b9c616c36e185c9a23ef00179908c72e8e169565d1118b59dc89df3",
+    "recovery_runner.py": "a44bd91789b72758d62b31bfa78e5130c67bfa449ebca5fab99300ae526caa18",
+    "recovery_runner_v2.py": "c39647120fe1fcaaed27b4b7dc26f28aa5bc684edf3aa41986f17657b11a65a0",
+    "recovery_teacher.py": "412de60eacf032056d59a9fb09b66ad6b292d3ef0c0da5f35ec54026f76b12fc",
+    "recovery_verification_v2.py": "d61e7675edbb5fcb9993c573d5526deed77015e9d87121a774129c376d008a5d",
+    "recovery_wire.py": "2c2d16413a465ef8833405e13ee116d6287db3a3851915102803925130bdde2e",
+    "render_sft.py": "7f5074f71f282063cfb1007804d0d844dbef7d7447b41d070b52b057a0ac58d0"
+  },
+  "state": "EPISODE_INPUTS_BOUND_NOT_ADMITTED",
+  "task_id": "synthetic_lifecycle_probe",
+  "teacher_actions": 1,
+  "training_admission": false
+}

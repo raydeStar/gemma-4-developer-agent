@@ -1,0 +1,63 @@
+{
+  "at_utc": "2026-10-12T14:26:33.245464+00:00",
+  "goal": "ACTIVE; timing, v9 and locate still required",
+  "local_guard": {
+    "state": "complete",
+    "run": "eval/dev-loop/20261012-1156-ts25-heldout-editguard-r1",
+    "readout": "eval/handoff-20261012/editguard-readout.json",
+    "all_returned": 54,
+    "resolved": 13,
+    "matched_returned": 53,
+    "matched_resolved": 12,
+    "baseline_matched_resolved": 11,
+    "timeouts": 9,
+    "baseline_timeouts": 7,
+    "prepared_rule": false
+  },
+  "local_controller": {
+    "session_id": 35081,
+    "script": "eval/handoff-20261012/continue_priority_sequence.py",
+    "journal": "eval/handoff-20261012/priority-sequence-events.jsonl",
+    "state": "single timing run active; original locate launches afterward if checks pass",
+    "do_not_duplicate": true
+  },
+  "local_timing": {
+    "run": "eval/dev-loop/20261012-1423-ts25-heldout-timefit5-r1",
+    "bundle": "submissions\\v4-fit5",
+    "started_utc": "2026-10-12T14:23:47.332561+00:00",
+    "scheduled_tasks": 54,
+    "settings_verified": true,
+    "runtime_identity_matches_pass2": true,
+    "run_initial_sha256": "44c4b392b7643b17124086cd5155e1ecaac8b48c1fde2c54059f954b013fb24f"
+  },
+  "colab": {
+    "notebook": "https://colab.research.google.com/drive/1Mp_FzGC_t4-0LhJDOUIvqlEMx4vPwTpl",
+    "tab_id": "1286687916",
+    "browser_id": "3",
+    "cell_id": "kOnBKOHFezjL",
+    "state": "First benchmark attempt running; vLLM ready after271.5s; at14:26UTC metrics6running requests/11737generated tokens.",
+    "benchmark_pid": 18132,
+    "vllm_pid": 18211,
+    "engine_pid": 18403,
+    "start_utc_approx": "2026-10-12T13:14:00Z",
+    "benchmark_start_utc_approx": "2026-10-12T14:19:00Z",
+    "cleanup_target_utc": "2026-10-12T16:55:00Z",
+    "revised_study_estimate_units": [
+      20,
+      25.1
+    ],
+    "prior_probe_units_estimate": 6.7,
+    "recovery_receipt": "eval/handoff-20261012/exact-engine-preparation/launch-recovery-20261012T1420.json"
+  },
+  "heldout_v2": "READY82/13, no inference/upload",
+  "next": [
+    "Do not rerun either failed Colab pre-launch cell; corrected cell is now doing inference.",
+    "Check current notebook metrics/results periodically; recover outputs and delete A100 on completion or by16:55UTC.",
+    "Watch controller35081 for timing completion/projections and locate launch; do not manually launch duplicate jobs.",
+    "Audit all54 timing outcomes and no missing/zero duration; compare exact unrounded129-task,2min-overhead projection to10.5h.",
+    "If5min fails prepare samecandidate4min fallback using existing timing projection only.",
+    "Prepare exact archive and missing-gate/cost/learning-question record before requesting separate upload approval.",
+    "Close original locate comparison; record conditional heldout-v9 budget decision."
+  ],
+  "upload_authorized": false
+}

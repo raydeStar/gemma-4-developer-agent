@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-10-22T18:50:21.683080+00:00",
+  "old_bundle": "submissions/v2-locator-bodies-20261022",
+  "new_bundle": "submissions/v2-locator-activation-20261022",
+  "old_members": {
+    "agent.yaml": "4fe30fdb7bbc18103ad03abca4b5282a1722656b09de0579cc2ac95f01523617",
+    "BASE_SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "2aa4cd20d68bd41bf6d2dcd199753afa65a66e5bfdcd2f0f74f7c053148f3a16",
+    "skills/g4-locate/scripts/install.py": "3117f53d74650c91801556963d19581e55cefc4b962ad091a89b25b3d721f2a4",
+    "skills/g4-locate/SKILL.md": "cd19d5b9f53b8a124a94a2c395765de975f4bfad71963f978974c451b1b6fc52",
+    "SOURCE.md": "823b121b471aae565235f56ff691e74b7a4eb00fca483c21c6b275a577463592"
+  },
+  "new_members": {
+    "ACTIVATION_CHANGE.txt": "571879a27c2e14d78fd9fd8ff3d857f544b0374e4a59d95b0d3c1f87cdb164c8",
+    "agent.yaml": "4fe30fdb7bbc18103ad03abca4b5282a1722656b09de0579cc2ac95f01523617",
+    "BASE_SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7a4ebffbfca9e10d91c41e40dcd2ec6106306e710b13af8a8e3fa91a0805ce72",
+    "skills/g4-locate/scripts/install.py": "3117f53d74650c91801556963d19581e55cefc4b962ad091a89b25b3d721f2a4",
+    "skills/g4-locate/SKILL.md": "31e7aff1340d31d12959bf2ee56a185830cc9fbb84ce064e56b4bfcf236fef10",
+    "SOURCE.md": "823b121b471aae565235f56ff691e74b7a4eb00fca483c21c6b275a577463592"
+  },
+  "unchanged_baseline": {
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf"
+  },
+  "fixtures": [
+    {
+      "name": "direct",
+      "source_path": "widget.py",
+      "symbol": "clamp_widget",
+      "files": {
+        "task.json": "c6aa4f15fd13d1bb37515121cd652f1cc0705a1d137d6886013ef82fd9ac1547",
+        "toy.tgz": "f415bdcaa95c89b5e5efc5b34f0dbe6e4360fc494acfbe1d838dbbda7e58e31a"
+      }
+    },
+    {
+      "name": "symbol",
+      "source_path": "library/levels.py",
+      "symbol": "bounded_level",
+      "files": {
+        "task.json": "cc25734ce6ce5b03b855f46f04d78137ca73e9548b2bd7d852e818eac599ab9f",
+        "toy.tgz": "c875222983730b0b60e2ae7e339dae6ff1381430ecf8c65ba41923122209ca50"
+      }
+    }
+  ],
+  "schedule": [
+    [
+      "direct",
+      "old"
+    ],
+    [
+      "direct",
+      "new"
+    ],
+    [
+      "symbol",
+      "new"
+    ],
+    [
+      "symbol",
+      "old"
+    ]
+  ],
+  "max_model_requests_per_episode": 8,
+  "max_tool_calls": 28,
+  "max_minutes_per_episode": 8,
+  "concurrency": 1,
+  "retries": 0,
+  "test_allocation_seconds": 1800,
+  "prior_gpu_seconds_today": 1138.2103641033173,
+  "daily_gpu_limit_seconds": 14400,
+  "vertex_usd": 0,
+  "api_usd": 0,
+  "repository_attempts": 0,
+  "automatic_panel_launch": false,
+  "acceptance": "Both new-arm episodes must grade PASS, select load_skill then successful install then body-returning lookup as the first three tool calls, use that body before a successful source edit, and have zero transport/protocol errors. Report old-arm behavior separately; this is synthetic activation proof only."
+}

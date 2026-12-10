@@ -1,0 +1,112 @@
+OCTOBER 22, 2026 — BODY-LOCATOR DIAGNOSTIC
+Decision: INCONCLUSIVE. Closed before midnight; no further compute queued.
+
+The experiment did not reach the four-task paired screen. Both eight-request local
+synthetic episodes produced passing source patches, but the driver then failed in
+its pre-panel exclusion-ledger check. A Windows relative path containing backslashes
+was interpreted literally on WSL. The owned model service was released automatically.
+This is a runner defect, not a candidate loss or a model-performance result.
+
+The defect is repaired and CPU-verified on WSL, across all four snapshots, dependency
+locks, bundle identities and metadata-only exclusion records. The real WSL preflight
+now runs before GPU allocation. No inference or job was relaunched after the defect,
+in accordance with today's explicit no-relaunch rule.
+
+SCOPE AND BINDINGS
+Comparator: unchanged ext-budgetaware-v2. B00 was not modified.
+Candidate: v2-locator-bodies-20261022; baseline plus body-returning locator skill
+and instruction. Ranking logic retained. Whole bodies have paths/ranges; oversized
+bodies receive RANGE_ONLY. Actual output cap is 4,800 characters, safely below the
+approved 8,000 maximum and the unchanged run_command 5,000-character transport cap.
+Installation and lookup consume normal tools; there are no free locator calls.
+
+Baseline content-manifest SHA256: d88e6e5835958aaed8b6be3fbe9944db0f77a789de99aa33287157703207cedc
+Candidate content-manifest SHA256: a0803531c552e40e6ce86cb756cbe1105a00a9b012b354287d5fb8f997020881
+Individual file hashes: candidate-build-v2.json. These are content-manifest hashes,
+not competition archive hashes. No archive was selected for submission.
+
+Eligible exposed roster and final states (control / candidate):
+  click_2397         NOT_RUN / NOT_RUN
+  werkzeug_2692      NOT_RUN / NOT_RUN
+  cfn-lint_3947      NOT_RUN / NOT_RUN
+  cfn-lint_4023      NOT_RUN / NOT_RUN
+Distinct task pairs graded: 0 of 4; repository agent attempts: 0 of 8.
+Wins/losses/ties and repeated wins: not evaluated, denominator zero.
+Repeat and competition-runtime confirmation: not earned; not run.
+This same exposed roster would not constitute disjoint validation.
+
+READINESS EVIDENCE
+16 unit cases passed: 10 locator/transport/budget cases plus 6 gate cases.
+Two deterministic official-harness mock episodes passed, including actual skill
+installation, complete-body lookup, source edit and final verification.
+Two additional mock budget episodes each executed 28 calls and rejected four more;
+the candidate's installation and lookup were included in the 28. The first assertion
+misclassified the skill wrapper's status=success as different from command status=ok;
+the correction reread preserved traces without rerunning those episodes.
+Independent Windows cutoff was exercised on an owned sleeping CPU child and passed.
+The gate requires the exact frozen order and checks all three cost ratios separately
+for every jointly solved pair; averaging cannot conceal one expensive regression.
+
+KAGGLE API READINESS
+Private task gemma-body-agent-smoke-20261022 version 1 registered a no-op kernel
+using the platform's default-model metadata. Its code made ZERO model requests;
+neither Gemini nor Gemma inference was dispatched by this task today.
+The kernel and downloaded run artifact completed, but benchmark registration
+remained RUNNING after 30 minutes. The single authorized fallback was taken at
+10:32 MDT, before the noon latest cutoff. This was an early bounded readiness exit,
+not a switch prompted by any repository-task outcome. No registration was relaunched.
+Underlying kernel raydestar/new-benchmark-task-c94ac is confirmed COMPLETE.
+Evidence: smoke-status-163156.json, remote-closeout.json, remote-output/5342949/.
+Official route documentation:
+https://github.com/Kaggle/kaggle-cli/blob/main/docs/benchmarks.md
+
+LOCAL LIVE SMOKE
+Control: PASS, 8 model requests, 666 output tokens, first edit at tool 4,
+14.10 seconds agent time. Candidate: PASS, 8 requests, 723 output tokens,
+first edit at tool 5, 16.11 seconds agent time. Both hit the eight-turn smoke limit;
+both final patches passed the synthetic verifier. Neither had transport/protocol errors.
+The candidate did NOT use the locator. Thus the live smoke establishes normal-tool
+transport and grading, not locator adoption or a retrieval benefit. The deterministic
+CPU episode establishes helper functionality. Neither supports a solve-rate claim.
+
+Serving was local llama.cpp Q4_0 with the hashed Gemma 4 31B file and MTP assistant,
+not the competition QAT W4A16/vLLM stack. Native metadata reports 30,697,345,596
+parameters and Q4_0. The alias matches the harness but does not imply checkpoint parity.
+Recorded requests: temperature 0.2, top_p 0.95, max output 8192, streaming off.
+Server configuration: thinking budget 4096, context 32768, one slot. Server defaults
+include top_k 64 and min_p 0.05; these are serving differences. Responses contain
+reasoning_content and draft-token timings. Model/template/server hashes and observed
+settings are in local-runtime.json and local-serving-observation.json.
+Pinned harness: swegemma 0.2.11, adk-submission 0.2.13, adk-eval-core 0.1.0,
+google-adk 1.36.1, litellm 1.82.4. Repository panel limits remain 28 tools/eight minutes,
+80 turns and concurrency one; no repository inference reached those settings today.
+
+RESOURCES AND CLOSEOUT
+Additional Kaggle API spend: $0.00000 of the $2 allowance. Morning's separate
+$0.02943165 experiment remains recorded; it is not charged twice here.
+Current Kaggle API room: $9.97056835 daily, $79.682146745 monthly.
+Owned local GPU allocation: 52.17 seconds (0.87 minutes),
+including loading and teardown, against four hours. Sixteen model requests total.
+New Kaggle GPU, Colab and Vertex use: zero. Colab: 186.98 CU and zero active sessions.
+Google Cloud: $211.04 active credits ($171.04 trial + $40 developer benefit).
+October displayed gross usage: $114.52; credits/savings: $114.52; net bill: $0.
+Separate Vertex experiment ledger: $122.56–$136.59 estimated used of $175,
+conservative room $38.41, zero active jobs. Billing/credits/job estimates can lag
+and must not be equated. Today's Vertex allocation remains zero.
+
+The GPU process and its listener are gone; local-closeout.json records memory
+returned to 1,860 MiB. No cloud confirmation/runtime was allocated. No automatic
+retry, new model service, submission, promotion, LoRA run or protected-task use
+is pending. All earlier failures and the original traceback are retained.
+
+NEXT JUSTIFIED ACTION / RESTART NOTE
+Use a fresh, explicitly authorized continuation for the unchanged four-task screen
+after the repaired WSL preflight. Preserve the candidate/comparator hashes, order,
+budgets and gates; do not repeat the smoke merely to obtain a prettier result.
+The current launcher intentionally refuses a second allocation. The locator's
+non-use in the toy smoke is a mechanism caveat to track, not evidence of a gain.
+No separate research chat is needed. Tidy and LoRA remain parked. Best reported
+competition score remains 0.15; this diagnostic provides no leaderboard improvement.
+
+Saved UTC: 2026-10-22T16:40:38.854324+00:00
+The denominator remains zero, however well polished the silver.

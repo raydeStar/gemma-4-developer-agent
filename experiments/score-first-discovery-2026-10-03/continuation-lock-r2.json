@@ -1,0 +1,119 @@
+{
+  "sealed_at_utc": "2026-10-03T17:53:06.502446+00:00",
+  "scope": "BOOKKEEPING_ONLY_NO_AGENT_OR_CANDIDATE_CHANGE",
+  "prior_execution_lock": {
+    "path": "experiments/score-first-discovery-2026-10-03/execution-lock.json",
+    "sha256": "d294ce1826003fe1bb3701d7ce886c6958d3584a22286de67287e8cfcf332776"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/discovery_r2.py",
+      "sha256": "ebe3c5d32c9566927b45b2a6deb0fa2e680a86693443b9a5f01381a54fd37f34"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/launch_r2.py",
+      "sha256": "ea25981b1d8d0a39c6505c071fdc835739a98def0345ca333da0895d18b62dc8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/test_bookkeeping_r2.py",
+      "sha256": "b940ec27cd1bec6aa2a51637fda037421446fec6729fcfdf6560fd9cd16f1edc"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/CONTINUATION_R2.md",
+      "sha256": "11588485b90bbc7afcb3dc7f8cb4e07b1c631f795a32d8ccc5468b576453807e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/bookkeeping-r2-receipt.json",
+      "sha256": "63816d87641cdbfe0a7a6ec801d0792a83ab9eee938d4fd3f1092778ebb2f1c1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/bookkeeping-r2.log",
+      "sha256": "8dd09402edb1163780a329a100fde9d490d887a8850fd7034f5262930186903c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/adjudication-r2.json",
+      "sha256": "2f003775cfe3b14f6e430d5c0da04f7435c3793f82700774c9f00c4ed4291534"
+    }
+  ],
+  "original_b00_receipt": {
+    "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/receipt.json",
+    "sha256": "e0aebc1a786bf1c4ec41bd50a5adc0848d05670076c91ba10bfa0290d45f0bb4"
+  },
+  "candidate_archives_unchanged": {
+    "b00": {
+      "directory": "experiments/score-first-discovery-2026-10-03/bundles/b00",
+      "archive": {
+        "path": "experiments/score-first-discovery-2026-10-03/bundles/b00/submission.zip",
+        "sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d"
+      },
+      "members": {
+        "agent.yaml": {
+          "path": "experiments/score-first-discovery-2026-10-03/bundles/b00/agent.yaml",
+          "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+        },
+        "eval_config.yaml": {
+          "path": "experiments/score-first-discovery-2026-10-03/bundles/b00/eval_config.yaml",
+          "sha256": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+        }
+      },
+      "limits": {
+        "timeout_seconds": 60,
+        "max_tool_calls": 60,
+        "max_time_minutes": 4,
+        "max_turns": 40
+      }
+    },
+    "time6": {
+      "directory": "experiments/score-first-discovery-2026-10-03/bundles/time6",
+      "archive": {
+        "path": "experiments/score-first-discovery-2026-10-03/bundles/time6/submission.zip",
+        "sha256": "5c2993694b313263e6e2d961f3da9087936e37fc2daf796a3d185a96db423b28"
+      },
+      "members": {
+        "agent.yaml": {
+          "path": "experiments/score-first-discovery-2026-10-03/bundles/time6/agent.yaml",
+          "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+        },
+        "eval_config.yaml": {
+          "path": "experiments/score-first-discovery-2026-10-03/bundles/time6/eval_config.yaml",
+          "sha256": "f9cb774da0d851612e0c6b95098c6118d4611d80b3d04beb9de3e81f496dc4c6"
+        }
+      },
+      "limits": {
+        "timeout_seconds": 60,
+        "max_tool_calls": 60,
+        "max_time_minutes": 6,
+        "max_turns": 40
+      }
+    },
+    "turns80": {
+      "directory": "experiments/score-first-discovery-2026-10-03/bundles/turns80",
+      "archive": {
+        "path": "experiments/score-first-discovery-2026-10-03/bundles/turns80/submission.zip",
+        "sha256": "6ff0d182e3e0fc7c8da9fcfa09bde44313dfd6b2adf9362158113e9fcd359372"
+      },
+      "members": {
+        "agent.yaml": {
+          "path": "experiments/score-first-discovery-2026-10-03/bundles/turns80/agent.yaml",
+          "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+        },
+        "eval_config.yaml": {
+          "path": "experiments/score-first-discovery-2026-10-03/bundles/turns80/eval_config.yaml",
+          "sha256": "2de5e929c90f81027c7908875aadeae48dc56b12ebc86b2813b2511ff5213074"
+        }
+      },
+      "limits": {
+        "timeout_seconds": 60,
+        "max_tool_calls": 60,
+        "max_time_minutes": 4,
+        "max_turns": 80
+      }
+    }
+  },
+  "task_worker_unchanged": {
+    "path": "experiments/score-first-discovery-2026-10-03/task_worker.py",
+    "sha256": "e2f54b43af57b5c79c632caf2fa4ca8154082bd99cc383320945ead156020494"
+  },
+  "new_physical_model_requests": 0,
+  "no_task_retry": true
+}

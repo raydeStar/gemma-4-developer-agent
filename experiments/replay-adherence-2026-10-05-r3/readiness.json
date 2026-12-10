@@ -1,0 +1,95 @@
+{
+  "kind": "R3_CPU_READY_GPU_HELD",
+  "created_at_utc": "2026-10-05T14:19:31.988590+00:00",
+  "preflight": {
+    "ready": true,
+    "kind": "CPU_ONLY_PREFLIGHT",
+    "inference_requests": 0,
+    "archive_sha256": "07a9ecada28fa61003249d93ed201d744c7c93148a4cc4ecd13c8e33112df40c",
+    "first_panel": 12,
+    "conditional_repeat": 12,
+    "aggregate_request_seconds": 480,
+    "output": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-05-r3\\runs",
+    "new_competition_tasks": 0,
+    "gpu_execution_held_until_user_ok": true,
+    "native_cpu_transport_passed": true,
+    "live_transport_requests_planned": 24,
+    "live_transport_qualified": false
+  },
+  "preflight_command": [
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Scripts\\python.exe",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-05-r3\\launch.py"
+  ],
+  "preflight_exit_code": 0,
+  "execution_hold_exit_code": 1,
+  "execution_hold_verified": true,
+  "verification_wall_seconds": 17.124154400022235,
+  "archive_compile_checks": 10,
+  "native_transport_cases": 26,
+  "owner_contract_methods": 15,
+  "protected_files": 91,
+  "prior_artifacts": 137,
+  "transport_audit_inventory_entries": 82,
+  "seal": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/seal.json",
+    "sha256": "6b30272f34315fa563356ea42fdf53571915008ad6e5e1d822eaab2d1a2d0000"
+  },
+  "real_model_requests": 0,
+  "model_services_started": 0,
+  "repository_task_runs": 0,
+  "live_transport_qualified": false,
+  "leaderboard_gain": null,
+  "gpu_execution_authorized": false,
+  "rubric": {
+    "scores": [
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "total": 14
+  },
+  "receipts": [
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/cpu-receipt.json",
+      "sha256": "9490390398ab7884a2cc8e413ec7be835319e84fe052b9f8e3d1c849a1cd02fd"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/compiler-identity-receipt.json",
+      "sha256": "f7c080143a95cc669266be9054cf9d45b9f61ead442297a1af56040de4733610"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/cpu-owner-receipt.json",
+      "sha256": "47bcbfeded228628989849e9b9dc0de3a297204e93f581eb9ac3680d9cde21d6"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu-receipt.json",
+      "sha256": "fd211db83dc5a2a8cf77158a22246449c00bce74015a8ef911447b63f4169a03"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/preservation-receipt.json",
+      "sha256": "cc92db442cb6a36fb4c4785a58b3deb792029d359408ee6593312240cefce721"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/promotion-gate-cpu-receipt.json",
+      "sha256": "a9cb1df79445e0d54308d0abeefacd87243369bb0b1175e46145b3c755f6a98a"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/preflight.stdout.json",
+      "sha256": "cddad1fc02f874da0c88361b4db8f21b0c7f77e73ef5ff0f050cef6afa0682e1"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/preflight.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/execution-held.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/execution-held.stderr.txt",
+      "sha256": "1d2d01a499df5f0bf955f162a1fd3c5eb896ebc8a6537cc2e3faffb064c7cefe"
+    }
+  ]
+}

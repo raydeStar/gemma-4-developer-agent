@@ -1,0 +1,21 @@
+Scheduled each: 54 Common returned: 53
+
+== pass2
+repo           n resolved timeout no-edit edit@call  edit@s rej.edits spiral
+marshmallow    3        1       0       1       6.0      29         0     19
+pvlib         18        5       4       0       4.5      41        24      4
+pydicom       15        2       1       3       8.0      30        67     48
+sqlfluff      17        3       2       2       7.0      29        30     14
+ALL           53       11       7       6       7.0      38       121     85
+
+== locate
+repo           n resolved timeout no-edit edit@call  edit@s rej.edits spiral
+marshmallow    3        1       0       0       6.0      71        13      0
+pvlib         18        7       7       2       5.0      52        36     21
+pydicom       15        4       6       0      12.0      75         4      4
+sqlfluff      17        4       9       2       9.0      43        62     27
+ALL           53       16      22       4      10.0      60       115     52
+Missing baseline: ['sqlfluff_4753']
+Missing candidate: []
+Wins: ['marshmallow_1524', 'pvlib_1193', 'pvlib_1349', 'pydicom_1050', 'pydicom_965', 'sqlfluff_4151', 'sqlfluff_4834'] Losses: ['marshmallow_1810', 'sqlfluff_5206']
+Prepared matched signal: False ; promotion qualification: false

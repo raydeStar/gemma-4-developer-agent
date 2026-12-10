@@ -1,0 +1,13 @@
+2026-10-22: First CPU-only prototype check, preserved before repair.
+
+11 tests attempted: 8 passed, 3 errored while decoding the carry block.
+Error: JSONDecodeError, Expecting value, line 1 column 227 (char 226).
+
+Cause: escaping every square bracket after JSON serialization also escaped
+structural array brackets. The repair escapes only the private source marker
+prefixes inside string values. Exact source round trips, including marker-like
+source text, are covered by the repaired CPU tests.
+
+The actual ADK compaction test reached compaction and then failed in the probe
+decoder. No fixture episode or model inference ran in this failed version.
+All original prototype scripts, the initial freeze, and results are retained here.

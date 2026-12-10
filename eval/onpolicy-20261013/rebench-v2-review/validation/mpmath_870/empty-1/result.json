@@ -1,0 +1,104 @@
+{
+ "task_id": "mpmath_870",
+ "resolved": false,
+ "status": "SUCCESS",
+ "duration_seconds": 282.46137196199993,
+ "cost_usd": 0.0,
+ "total_tokens": 0,
+ "total_llm_calls": 0,
+ "error_message": null,
+ "trace_path": null,
+ "metadata": {},
+ "repo": "mpmath/mpmath",
+ "test_output": "STDOUT:\n...........F........\nSTDERR:\n",
+ "test_exit_code": 124,
+ "trace": null,
+ "tool_calls": 0,
+ "task_index": null,
+ "arm": "empty",
+ "wall_seconds": 282.4717,
+ "targeted_test_files": [
+  "mpmath/tests/test_format.py",
+  "mpmath/tests/test_rootfinding.py"
+ ],
+ "runtime": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4",
+  "pytest": "8.3.5"
+ },
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "network_namespace": "net:[4026532231]",
+ "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+ "commands": [
+  {
+   "command": "ls /wheels/*.whl 2>/dev/null | wc -l",
+   "exit_code": 0,
+   "duration_seconds": 0.0065
+  },
+  {
+   "command": "(tar --no-same-owner -I pigz -xf /tmp/mpmath_870.tgz -C /workspace 2>/dev/null || tar --no-same-owner -xzf /tmp/mpmath_870.tgz -C /workspace) && rm -f /tmp/mpmath_870.tgz",
+   "exit_code": 0,
+   "duration_seconds": 0.3598
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0153
+  },
+  {
+   "command": "mkdir -p /workspace/.git/info && printf \"__pycache__/\\n*.pyc\\n.pytest_cache/\\n*.egg-info/\\nbuild/\\ndist/\\n.coverage\\n.adk_exec_*.py\\n\" >> /workspace/.git/info/exclude",
+   "exit_code": 0,
+   "duration_seconds": 0.0026
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0132
+  },
+  {
+   "command": "cd /workspace && git add -A && git commit -m \"eval_baseline\" --allow-empty -q && git tag -f _swegemma_baseline",
+   "exit_code": 0,
+   "duration_seconds": 0.0187
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0048
+  },
+  {
+   "command": "cd /workspace && git clean -f -- mpmath/tests/test_format.py mpmath/tests/test_rootfinding.py conftest.py pytest.ini sitecustomize.py usercustomize.py _swegemma_stubs.py 2>/dev/null || true",
+   "exit_code": 0,
+   "duration_seconds": 0.0025
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0196
+  },
+  {
+   "command": "rm -f /tmp/tmp_iib1aly.patch*",
+   "exit_code": 0,
+   "duration_seconds": 0.0024
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0137
+  },
+  {
+   "command": "rm -f /tmp/_swegemma_junit_04f8702a8fd9.xml",
+   "exit_code": 0,
+   "duration_seconds": 0.0031
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 124,
+   "duration_seconds": 280.0286,
+   "stdout": "...........F........",
+   "stderr": "",
+   "workspace": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/sandboxes/swegemma_sandbox_d4707c3c-555/workspace"
+  }
+ ]
+}

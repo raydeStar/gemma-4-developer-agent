@@ -1,0 +1,163 @@
+{
+  "instance_id": "sympy_27512",
+  "source_instance_id": "sympy__sympy-27512",
+  "repo": "sympy/sympy",
+  "base_commit": "7f0b42c29807be66eb3bc181c818a431f211ffd4",
+  "created_at": "2025-01-26 08:51:38",
+  "version": "1.13",
+  "environment": "sympy",
+  "gold_files": [
+    "sympy/assumptions/handlers/ntheory.py",
+    "sympy/stats/drv_types.py",
+    "sympy/tensor/array/expressions/from_array_to_matrix.py"
+  ],
+  "changed_lines": 31,
+  "swe_rebench_filtered": true,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sympy_27512",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 47.76620335999178,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sympy/sympy",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 47.8086,
+      "targeted_test_files": [
+        "sympy/assumptions/tests/test_query.py",
+        "sympy/stats/tests/test_discrete_rv.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532513]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 50.6094,
+      "artifact": "validation/sympy_27512/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "sympy_27512",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 45.0184567339893,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sympy/sympy",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 45.0549,
+      "targeted_test_files": [
+        "sympy/assumptions/tests/test_query.py",
+        "sympy/stats/tests/test_discrete_rv.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532419]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 47.7,
+      "artifact": "validation/sympy_27512/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "sympy_27512",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 48.15963204498985,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sympy/sympy",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 48.1993,
+      "targeted_test_files": [
+        "sympy/assumptions/tests/test_query.py",
+        "sympy/stats/tests/test_discrete_rv.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532440]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 51.0032,
+      "artifact": "validation/sympy_27512/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "sympy_27512",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 44.09795163499075,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sympy/sympy",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 44.1362,
+      "targeted_test_files": [
+        "sympy/assumptions/tests/test_query.py",
+        "sympy/stats/tests/test_discrete_rv.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532416]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 46.9044,
+      "artifact": "validation/sympy_27512/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 59463,
+  "snapshot_sha256": "0dd5bf24596785e6a3ec52d5ac6d755e123585caaad806384ca62671a0b98bae"
+}

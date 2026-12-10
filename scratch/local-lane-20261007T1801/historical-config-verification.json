@@ -1,0 +1,78 @@
+{
+  "lane_start_utc": "2026-10-07T18:01:34Z",
+  "branch": "A_EXACT_HISTORICAL_CONFIGURATION",
+  "artifacts": {
+    "B00": {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\runs\\kaggle-neutral-package-20260926T115010522469Z\\submission.zip",
+      "archive_sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d",
+      "archive_bytes": 567,
+      "member_sha256": {
+        "agent.yaml": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+        "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+      },
+      "expected_archive_match": true,
+      "expected_agent_match": true,
+      "members_opened": [
+        "agent.yaml",
+        "eval_config.yaml"
+      ]
+    },
+    "grounded-repro-v1": {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\runs\\kaggle-grounded-repro-package-20260928T032745967177Z\\submission.zip",
+      "archive_sha256": "aa52794b7cdf76ef7296b0f5b7a2b5c106953ea3e4add296e2aa219b14e321cb",
+      "archive_bytes": 707,
+      "member_sha256": {
+        "agent.yaml": "310b2bc8dfd34c74e6cb8754885814a5b2cf7656bdfe77330f1f5d36aa415eeb",
+        "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+      },
+      "expected_archive_match": true,
+      "expected_agent_match": true,
+      "members_opened": [
+        "agent.yaml",
+        "eval_config.yaml"
+      ]
+    }
+  },
+  "changed_fields": [
+    "agent.yaml:instruction"
+  ],
+  "eval_config_equal": true,
+  "instruction": {
+    "B00": "Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch.",
+    "grounded-repro-v1": "Resolve the supplied repository issue. For any reproduction you choose to write, instantiate the relevant concrete repository type using its declared constructor or one existing repository usage rather than inventing a mock interface. Stub only unrelated dependencies, not the behavior under repair. Make the necessary code changes, then call submit_patch."
+  },
+  "unchanged_agent_fields": {
+    "agent_class": "LlmAgent",
+    "name": "baseline",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "tools": [
+      "run_command",
+      "read_file",
+      "edit_file",
+      "write_file",
+      "get_status",
+      "submit_patch"
+    ],
+    "generate_content_config": {
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "top_k": 64,
+      "max_output_tokens": 16384,
+      "thinking_config": {
+        "include_thoughts": true
+      }
+    }
+  },
+  "eval_config": {
+    "evaluation": {
+      "timeout_seconds": 60,
+      "max_tool_calls": 60,
+      "max_time_minutes": 4,
+      "max_turns": 40
+    }
+  },
+  "GPU_runs": 0,
+  "graders": 0,
+  "tests_rerun": 0,
+  "active_jobs_inspected": false
+}

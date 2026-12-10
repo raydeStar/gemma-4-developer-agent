@@ -1,0 +1,29 @@
+Recovery collection: runner integration and roster preflight
+2026-10-12
+
+Progress
+The collection hook now runs inside an isolated copy of the installed swegemma run_agent_sandbox function. Its code is unchanged; a private globals dictionary supplies the collection App/context factories and ModelRetryPlugin(max_retries=0). Existing runner modules, candidate bundles and benchmark configurations are untouched.
+
+Two new CPU lifecycle tests pass. They use the installed harness/ADK, a scripted model and fake sandbox/setup. An actual malformed tool call records one model call and zero executed tool calls; the 80-model/36-tool configuration correctly leaves 79 model calls and 36 tool calls. The agent clock stops and sandbox cleanup runs even when capture fails. No extra model request or fallback git mutation occurs after the collection stop. These tests do not verify a live provider, SDK retry configuration or a real container freeze.
+
+Budget correction to draft 1
+submissions/bf-tools36/eval_config.yaml contains 36 tool calls, 80 model turns and eight minutes. Draft 1 proposed 36 model requests and incorrectly described that as matching the existing diagnostic family. Keep this distinction explicit. The eventual collection plan must freeze separate model-call and tool-call caps and recompute its cost bound; no live collection has used the draft's mistaken description.
+
+Frozen metadata roster
+Pinned Scale-SWE converted revision 0d25455417c08a04d14ae42ff9889b11aebad888 yielded 20,181 metadata rows. Selection used identity fields only, current exclusions, fixed-validation repositories/tasks, selected-training IDs and known exposure records. Eligible repositories/tasks were ranked by a predeclared hash seed, without task text, outcome, patch or trajectory inspection.
+
+Selected two tasks each from frictionlessdata/frictionless-py, fetchai/cosmpy, dbader/schedule, more-itertools/more-itertools, livekit/python-sdks, pallets-eco/flask-debugtoolbar, h5io/h5io and dbt-labs/dbt-common. Exact task IDs, commits, source rows and workdirs are in prospective-roster/roster.json.
+
+Thirteen of sixteen published Docker image manifests resolve. fetchai_cosmpy_pr1, fetchai_cosmpy_pr2 and dbader_schedule_pr64 return HTTP 404. These remain selected unavailable environments; no replacement tasks were chosen. Investigate reconstruction from the same immutable repository states and require initial verifier controls before admission. This metadata preflight is not sixteen attempted agent runs.
+
+The thirteen resolved images have 7,592,846,041 distinct compressed layer bytes. Installed disk usage and runtime dependencies are still unknown. No layers were downloaded, no image pulled and no container started.
+
+Raw-token capture route
+Upstream vLLM v0.19.1, pinned commit b1388b1fbf5aaef47937fabe98931211684666a6, defines return_token_ids. Its chat response construction includes prompt_token_ids and per-choice generated output.token_ids, including tool-parsing paths. Source copies/hashes are under vllm-token-capture-source/. This is source evidence, not proof that our deployed build or SDK preserves the fields.
+
+Next: capture the final provider request/response bodies before client normalization, request token IDs in the separately versioned collection configuration, and check returned IDs against the pinned tokenizer and usage counts. Verify SDK retries separately; disabling the harness plugin does not establish that HTTP/provider clients never retry. Preserve the ADK objects and trace alongside wire data, with their representations labeled.
+
+Still required before launch
+Live sandbox quiescence and environment restoration; actual request/render binding; three missing environments and all initial controls; one-teacher-action execution and admission; provider/model availability and a hard all-in cost bound. The collection campaign remains not launchable. No inference, paid call or training occurred in this checkpoint.
+
+Authoritative receipt: eval/lora/recovery-review-20261012/collection-integration-check-20261012.json

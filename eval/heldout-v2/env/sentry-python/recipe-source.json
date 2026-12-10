@@ -1,0 +1,68 @@
+{
+  "profile": {
+    "repo": "getsentry/sentry-python",
+    "recipe_source_instance": "getsentry__sentry-python-4231",
+    "requirements": "APScheduler==3.11.0\nasttokens==3.0.0\nattrs==25.3.0\nblack==25.1.0\nBrotli==1.1.0\ncertifi==2025.1.31\ncffi==1.17.1\ncfgv==3.4.0\ncharset-normalizer==3.4.1\nclick==8.1.8\ncolorama==0.4.6\ncoverage==7.8.0\ncryptography==44.0.2\nDeprecated==1.2.18\ndistlib==0.3.9\ndnspython==2.7.0\ndocker==7.1.0\ndocopt==0.6.2\nexceptiongroup==1.2.2\nexecuting==2.2.0\nexpiringdict==1.2.2\nfcache==0.6.0\nfilelock==3.18.0\nflake8==5.0.4\nflake8-bugbear==23.3.12\ngraphql-core==3.2.6\ngrpcio==1.71.0\nh11==0.14.0\nh2==4.2.0\nhpack==4.1.0\nhttpcore==1.0.7\nhyperframe==6.1.0\nidentify==2.6.9\nidna==3.10\nijson==3.3.0\nimportlib_metadata==8.6.1\niniconfig==2.1.0\nip3country==0.3.0\njsonschema==4.23.0\njsonschema-specifications==2024.10.1\nlaunchdarkly-eventsource==1.2.2\nlaunchdarkly-server-sdk==9.10.0\nloguru==0.7.3\nmarkdown-it-py==3.0.0\nMarkupSafe==3.0.2\nmccabe==0.7.0\nmdurl==0.1.2\nmmh3==5.1.0\nmockupdb==1.8.1\nmypy==1.15.0\nmypy-extensions==1.0.0\nnodeenv==1.9.1\nopenfeature_sdk==0.8.0\nopentelemetry-api==1.31.1\nopentelemetry-distro==0.52b1\nopentelemetry-instrumentation==0.52b1\nopentelemetry-sdk==1.31.1\nopentelemetry-semantic-conventions==0.52b1\npackaging==24.2\npathspec==0.12.1\npep8-naming==0.14.1\nplatformdirs==3.11.0\npluggy==1.5.0\npre_commit==4.2.0\nprotobuf==6.30.2\npy==1.11.0\npycodestyle==2.9.1\npycparser==2.22\npyflakes==2.5.0\nPygments==2.19.1\npymongo==4.11.3\npyRFC3339==2.0.1\npyrsistent==0.20.0\nPySocks==1.7.1\npytest==8.3.5\npytest-asyncio==0.26.0\npytest-cov==6.1.0\npytest-forked==1.6.0\npytest-localserver==0.9.0.post0\npytest-watch==4.2.0\npython-dateutil==2.9.0.post0\nPyYAML==6.0.2\nreferencing==0.36.2\nrequests==2.32.3\nresponses==0.25.7\nrich==14.0.0\nrpds-py==0.24.0\nsemver==3.0.4\n-e git+https://github.com/getsentry/sentry-python.git@5715734eac1c5fb4b6ec61ef459080c74fa777b5#egg=sentry_sdk\nshellingham==1.5.4\nsix==1.17.0\nsocksio==1.0.0\nstatsig==0.57.2\nstrawberry-graphql==0.263.0\ntomli==2.2.1\ntyper==0.15.2\ntypes-certifi==2021.10.8.3\ntypes-cffi==1.17.0.20250326\ntypes-gevent==24.11.0.20250401\ntypes-greenlet==3.1.0.20250401\ntypes-protobuf==5.29.1.20250403\ntypes-psutil==7.0.0.20250401\ntypes-pyOpenSSL==24.1.0.20240722\ntypes-redis==4.6.0.20241004\ntypes-setuptools==78.1.0.20250329\ntypes-WebOb==1.8.0.20250319\ntyping_extensions==4.13.1\ntzlocal==5.3.1\nua-parser==1.0.1\nua-parser-builtins==0.18.0.post1\nUnleashClient==6.2.0\nurllib3==2.3.0\nvirtualenv==20.30.0\nwatchdog==6.0.0\nWerkzeug==3.1.3\nwrapt==1.17.2\nyggdrasil-engine==0.1.4\nzipp==3.21.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest",
+        "pytest-cov",
+        "pytest-forked",
+        "pytest-localserver",
+        "pytest-watch",
+        "tox",
+        "jsonschema",
+        "pyrsistent",
+        "executing",
+        "asttokens",
+        "responses",
+        "ipdb"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.9",
+      "reqs_path": [
+        "test-requirements.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "2.26",
+    "target_kept": 16
+  },
+  "omitted_non_pypi_or_editable_requirements": [
+    "-e git+https://github.com/getsentry/sentry-python.git@5715734eac1c5fb4b6ec61ef459080c74fa777b5#egg=sentry_sdk"
+  ],
+  "harness_core_inherited": [
+    "adk-eval-core",
+    "adk-submission",
+    "annotated-types",
+    "google-adk",
+    "litellm",
+    "protobuf",
+    "pydantic",
+    "pydantic-core",
+    "swegemma",
+    "typing-inspection"
+  ],
+  "common_build_and_test_pins": {
+    "pytest": "8.3.5",
+    "pytest-mock": "3.14.0",
+    "setuptools": "75.8.0",
+    "wheel": "0.45.1",
+    "build": "1.2.2.post1",
+    "hatchling": "1.27.0",
+    "hatch-vcs": "0.4.0",
+    "setuptools-scm": "8.2.0",
+    "poetry-core": "2.1.2",
+    "flit-core": "3.11.0",
+    "typing-extensions": "4.16.0"
+  }
+}

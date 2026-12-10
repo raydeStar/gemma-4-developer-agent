@@ -1,0 +1,41 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 0.75,
+  "model_handle": "google/gemma-4/other/gemma-4-e4b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "pydicom_1000",
+    "sqlfluff_2419",
+    "marshmallow_1702",
+    "pvlib_1154",
+    "marshmallow_1810",
+    "pvlib_1160",
+    "pydicom_1050",
+    "sqlfluff_2573",
+    "pvlib_1165",
+    "pvlib_1193",
+    "sqlfluff_2998",
+    "pydicom_800",
+    "pvlib_1224",
+    "pvlib_1349",
+    "pvlib_1589",
+    "pvlib_1606",
+    "sqlfluff_4151",
+    "pvlib_1707",
+    "sqlfluff_4753",
+    "pydicom_965",
+    "pvlib_1738",
+    "sqlfluff_4834",
+    "sqlfluff_5206"
+  ],
+  "bundles": [
+    "e4b-v2r-c28",
+    "e4b-v2r-c60"
+  ],
+  "max_bench_minutes": 490,
+  "note": "E4B small-model baseline (23 tasks: swing20 + canaries): e4b-v2r-c28 and e4b-v2r-c60, both v2-reads60 with the model changed to gemma-4-e4b-it-qat-w4a16-ct (and 60 calls in the second); no 31B arm. 2 arms concurrent per task, task_parallel=1. The Kaggle 4xL4 kernel overrides time_scale to 0.75 (calibrated for 31B). No promotion. | Kaggle 4xL4 override time_scale 0.75 (0.61 x measured L4 ratio)"
+}

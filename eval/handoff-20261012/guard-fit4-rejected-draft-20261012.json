@@ -1,0 +1,62 @@
+{
+  "at_utc": "2026-10-12T17:26:10.990275+00:00",
+  "state": "DRAFT_ONLY_BOTH_TIMING_ARITHMETIC_GATES_FAIL_AND_ERROR_RETAINED",
+  "candidate": "submissions/v4-guard-fit4",
+  "source_candidate": {
+    "directory": "submissions/v4-guard-fit5",
+    "members": {
+      "agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+      "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+      "eval_config.yaml": "9398a5fac059175fbb6e3de97074ed1902e61a5f3e1cdf2f60bf55e01d97b159",
+      "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "prompts/system.md": "328ff36ef43a5e0cb959250db7f512e087c6d35036f61fcee1d7c4399bc6c8d1",
+      "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+      "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    }
+  },
+  "members": {
+    "agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+    "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "eval_config.yaml": "957ade0621413cea7ee30167ed86488c3a475518dd1cab449cb41099076f8111",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "prompts/system.md": "8d0b5b8359a9238151c962e1f43a72bad6c5b7ebeb6b25976ce5d46b472dbcc9",
+    "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+    "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+  },
+  "changed_members": [
+    "eval_config.yaml",
+    "prompts/system.md"
+  ],
+  "transformation_source": {
+    "path": "eval/handoff-20261012/prepare_guard_fit4.py",
+    "sha256": "fa0e490bfc81013a6e6a3834b996e95dd4ffda3b986851d6dfcfe350ff1ea5ac",
+    "function": "transform"
+  },
+  "timing_review": {
+    "path": "eval/handoff-20261012/timeout-guard-fit-segmented-review.json",
+    "sha256": "f81e1bdb8a42fd42692b36dec1ae7f195f6946d2f2d14a2669a1cbe7ac6c9813"
+  },
+  "timing_revalidation": {
+    "path": "eval/handoff-20261012/timing-revalidation-before-rejected-fit4-draft-20261012.json",
+    "sha256": "48734fa6a11d22ed15cd7935e479bc7f76e792ee451664a3b52e31a1c316b348"
+  },
+  "counterfactual_projection": {
+    "mean_hosted_equivalent_minutes": 3.8675694444444444,
+    "median_hosted_equivalent_minutes": 4.0,
+    "max_hosted_equivalent_minutes": 4,
+    "projected_hours_unrounded": 12.74860763888889,
+    "maximum_projected_hours": 10.5,
+    "arithmetic_gate_passes": false,
+    "counterfactual": true
+  },
+  "retained_errors": [
+    "sqlfluff_4778"
+  ],
+  "interpretation": "Owner-predeclared mechanical four-minute candidate built as a draft only. Existing fit5 timing clipped at four minutes projects 12.7486h, above the unchanged 10.5h gate. The recorded JSON-decoding error also prevents a clean timing verdict. No fit4 solve outcome is observed or inferred.",
+  "archived": false,
+  "compiled": false,
+  "inference_calls": 0,
+  "upload_eligible": false,
+  "upload_authorized": false,
+  "next_action": "No inference or upload. Any new timing study or changed budget requires a separately declared owner decision."
+}

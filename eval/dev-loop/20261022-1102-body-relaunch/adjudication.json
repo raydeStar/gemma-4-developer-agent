@@ -1,0 +1,527 @@
+{
+  "at_utc": "2026-10-22T17:23:32.374106+00:00",
+  "decision": "PARK",
+  "screen": {
+    "rows": [
+      {
+        "task": "click_2397",
+        "arm": "control",
+        "state": "FAIL",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 98.07493591400001,
+        "agent_error": null,
+        "patch_sha256": "58bb202f14a10a74a4db2f69965a4369ef3c7d43e21fdcdc547f40d88f9d0b3d",
+        "patch_nonempty": true,
+        "verdict": {
+          "resolved": false,
+          "test_exit_code": 1,
+          "has_error": false,
+          "summary_counts": [
+            "3 failed",
+            "155 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "49b43c73d79995b166d7976e6e9011e51c9f76ed7e9d40fe65dfa3144a98f957"
+        },
+        "seconds": 99.991491376,
+        "physical_model_calls": 33,
+        "output_tokens": 6347,
+        "input_tokens": 294073,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 31,
+        "first_edit_call": 28,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      },
+      {
+        "task": "click_2397",
+        "arm": "candidate",
+        "state": "FAIL",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 117.07994096199997,
+        "agent_error": null,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "patch_nonempty": false,
+        "verdict": {
+          "resolved": false,
+          "test_exit_code": 1,
+          "has_error": false,
+          "summary_counts": [
+            "3 failed",
+            "155 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "e3fdc798c5b4c6a7ddd2119e58ffc18ba92e4e10c3bba070be07012d4b887ea9"
+        },
+        "seconds": 118.826457253,
+        "physical_model_calls": 34,
+        "output_tokens": 7100,
+        "input_tokens": 295739,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 31,
+        "first_edit_call": null,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      },
+      {
+        "task": "werkzeug_2692",
+        "arm": "candidate",
+        "state": "FAIL",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 98.05379680800002,
+        "agent_error": null,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "patch_nonempty": false,
+        "verdict": {
+          "resolved": false,
+          "test_exit_code": 1,
+          "has_error": false,
+          "summary_counts": [
+            "1 failed",
+            "71 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "b25ce7fccf86f19e98de96b6996b3d7ffc2b545fd55980420aab233226ca0a18"
+        },
+        "seconds": 100.08114221700004,
+        "physical_model_calls": 32,
+        "output_tokens": 6485,
+        "input_tokens": 284461,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 30,
+        "first_edit_call": null,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      },
+      {
+        "task": "werkzeug_2692",
+        "arm": "control",
+        "state": "FAIL",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 101.031705848,
+        "agent_error": null,
+        "patch_sha256": "7329c4ee56831ace6ebd20f217f17219a15b9637013ceef12346f51f92fd5663",
+        "patch_nonempty": true,
+        "verdict": {
+          "resolved": false,
+          "test_exit_code": 1,
+          "has_error": false,
+          "summary_counts": [
+            "1 failed",
+            "71 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "c5279256767117e914e6a46f319ae3a09e6bdb33555e24e679b03c6ea2ab8dab"
+        },
+        "seconds": 102.989738456,
+        "physical_model_calls": 32,
+        "output_tokens": 6680,
+        "input_tokens": 262341,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 30,
+        "first_edit_call": 23,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      },
+      {
+        "task": "cfn-lint_3947",
+        "arm": "control",
+        "state": "FAIL",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 226.28479893000002,
+        "agent_error": null,
+        "patch_sha256": "fa3724c22bea15a53415d32fe06ea892bc004e7848ea3af024aa387a1d71af94",
+        "patch_nonempty": true,
+        "verdict": {
+          "resolved": false,
+          "test_exit_code": 1,
+          "has_error": false,
+          "summary_counts": [
+            "9 failed",
+            "35 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "5a3c85fff4ee014e798cb27541fc97d6c3089f80332aa4829d434aa15c744177"
+        },
+        "seconds": 231.14539338100002,
+        "physical_model_calls": 34,
+        "output_tokens": 18156,
+        "input_tokens": 323811,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 30,
+        "first_edit_call": 4,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      },
+      {
+        "task": "cfn-lint_3947",
+        "arm": "candidate",
+        "state": "FAIL",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 241.00906837599996,
+        "agent_error": null,
+        "patch_sha256": "3cb19b38d53b56947595cf7d51575f57139359e7be860b1ff5e26d95ab57371c",
+        "patch_nonempty": true,
+        "verdict": {
+          "resolved": false,
+          "test_exit_code": 1,
+          "has_error": false,
+          "summary_counts": [
+            "2 failed",
+            "42 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "254309fb2dd0d5a2b7ee6c0bf32b8c5bb3e352a4f3e83e4e77be8aa263c71b24"
+        },
+        "seconds": 245.70412188399996,
+        "physical_model_calls": 34,
+        "output_tokens": 17250,
+        "input_tokens": 349060,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 29,
+        "first_edit_call": 28,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      },
+      {
+        "task": "cfn-lint_4023",
+        "arm": "candidate",
+        "state": "PASS",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 82.24546328999998,
+        "agent_error": null,
+        "patch_sha256": "845b6b99ac6c1be07360b1f54d847ba6b3707bfa95cd2b991d38e28952c636e3",
+        "patch_nonempty": true,
+        "verdict": {
+          "resolved": true,
+          "test_exit_code": 0,
+          "has_error": false,
+          "summary_counts": [
+            "14 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "9f1482bd25433dcd4dfd6ef2857835ece8e23ac647d35ef6105fed11397d3f7b"
+        },
+        "seconds": 86.95431111999994,
+        "physical_model_calls": 26,
+        "output_tokens": 4819,
+        "input_tokens": 244117,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 24,
+        "first_edit_call": 14,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      },
+      {
+        "task": "cfn-lint_4023",
+        "arm": "control",
+        "state": "PASS",
+        "attempt": 1,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "adk-eval-core": "0.1.0",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "agent_seconds": 123.49602982500005,
+        "agent_error": null,
+        "patch_sha256": "fb119f026f93ff7ca9c6001c22c3ffc7950cf7bffb02a227dcc0a172fb3583d3",
+        "patch_nonempty": true,
+        "verdict": {
+          "resolved": true,
+          "test_exit_code": 0,
+          "has_error": false,
+          "summary_counts": [
+            "14 passed"
+          ],
+          "collection_error": false,
+          "test_output_sha256": "0366ba94b32ebff6fe24c9f329a945490f2ca4c7cf1262b7951ba53545d67e91"
+        },
+        "seconds": 128.03933819000008,
+        "physical_model_calls": 39,
+        "output_tokens": 7070,
+        "input_tokens": 324847,
+        "cost_usd": 0.0,
+        "transport_errors": 0,
+        "protocol_errors": 0,
+        "tool_calls": 37,
+        "first_edit_call": 8,
+        "locator_call": null,
+        "locator_before_edit": false,
+        "transport_failure": null
+      }
+    ],
+    "gate": {
+      "pass": false,
+      "scheduled_attempts": 8,
+      "recorded_attempts": 8,
+      "distinct_tasks": 4,
+      "repositories": 3,
+      "complete": true,
+      "wins": [],
+      "losses": [],
+      "ties": [
+        "click_2397",
+        "werkzeug_2692",
+        "cfn-lint_3947",
+        "cfn-lint_4023"
+      ],
+      "incomplete_pairs": [],
+      "both_solved_controls_preserved": false,
+      "joint_solve_cost_ratios": {
+        "agent_seconds": 0.6659765775996673,
+        "physical_model_calls": 0.6666666666666666,
+        "output_tokens": 0.6816124469589816
+      },
+      "per_pair_cost_ratios": {
+        "cfn-lint_4023": {
+          "agent_seconds": 0.6659765775996673,
+          "physical_model_calls": 0.6666666666666666,
+          "output_tokens": 0.6816124469589816
+        }
+      },
+      "within_cost": true,
+      "candidate_protocol_clean": true,
+      "locator_before_winning_edit": false,
+      "decision": "PARK"
+    }
+  },
+  "repeat": null,
+  "totals": {
+    "control": {
+      "resolved": 1,
+      "attempted": 4,
+      "agent_seconds": 548.8874705170001,
+      "model_calls": 138,
+      "output_tokens": 38253
+    },
+    "candidate": {
+      "resolved": 1,
+      "attempted": 4,
+      "agent_seconds": 538.388269436,
+      "model_calls": 126,
+      "output_tokens": 35654
+    }
+  },
+  "mechanism": [
+    {
+      "stage": "screen",
+      "task": "click_2397",
+      "arm": "control",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 2,
+      "rejected_edit_calls": 1,
+      "command_error_categories": {
+        "other_nonzero_command": 1
+      },
+      "locator_instruction_transmitted": false,
+      "run_skill_script_declared": false,
+      "trace_sha256": "f7760bf0ee274b63c847630fbe10eaec7b6c42dd005e5f6c4bad31b043f38d54",
+      "transport_sha256": "5a4d01bc976e3b8a4943ed42456ebf2ae529af3e5d280c762f5b5953bef46f25"
+    },
+    {
+      "stage": "screen",
+      "task": "click_2397",
+      "arm": "candidate",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 2,
+      "rejected_edit_calls": 1,
+      "command_error_categories": {
+        "other_nonzero_command": 2
+      },
+      "locator_instruction_transmitted": true,
+      "run_skill_script_declared": true,
+      "trace_sha256": "25eb3f89690c444937d3b32bffd794ff9e14c367b1bf7f72fcb68205aa4580ae",
+      "transport_sha256": "dd3f2519a9950fac40f808a2a6190ec860fed7ab872950a4bfb628d13f5cf0e2"
+    },
+    {
+      "stage": "screen",
+      "task": "werkzeug_2692",
+      "arm": "candidate",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 0,
+      "rejected_edit_calls": 0,
+      "command_error_categories": {
+        "syntax_or_indentation": 1,
+        "other_nonzero_command": 1
+      },
+      "locator_instruction_transmitted": true,
+      "run_skill_script_declared": true,
+      "trace_sha256": "ace108071d6fe9b9f2faa978d6cbfc5ab21a6ae79af07841e22778e02d7d15f2",
+      "transport_sha256": "948cc6af4e43aef223c6f5ebaca03721dc526d1000830488e84aec080f488225"
+    },
+    {
+      "stage": "screen",
+      "task": "werkzeug_2692",
+      "arm": "control",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 1,
+      "rejected_edit_calls": 1,
+      "command_error_categories": {
+        "syntax_or_indentation": 1
+      },
+      "locator_instruction_transmitted": false,
+      "run_skill_script_declared": false,
+      "trace_sha256": "038180bd43d2bdfe899f948da38bb9bef617828953f658f7907afe963ad89c85",
+      "transport_sha256": "72442220039b16c96de05e4dfa72a8d21d28e8587ea7a6bfc7ee752d9b732bdb"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_3947",
+      "arm": "control",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 1,
+      "rejected_edit_calls": 1,
+      "command_error_categories": {
+        "entrypoint_unavailable_or_not_executable": 2,
+        "other_nonzero_command": 4,
+        "syntax_or_indentation": 1
+      },
+      "locator_instruction_transmitted": false,
+      "run_skill_script_declared": false,
+      "trace_sha256": "737b70809c535e7d55571ea4bca9bfb1bc43d5c697fbce840021fbb8e6e75906",
+      "transport_sha256": "998f95914c96cda3792f9c8a001fa48bb7fb0fe2500581c20c26fc5260b5f183"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_3947",
+      "arm": "candidate",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 0,
+      "rejected_edit_calls": 1,
+      "command_error_categories": {
+        "other_nonzero_command": 2,
+        "entrypoint_unavailable_or_not_executable": 2
+      },
+      "locator_instruction_transmitted": true,
+      "run_skill_script_declared": true,
+      "trace_sha256": "80dcbd214fc1b028860dacb4ece8fbe909550f52f8b8fc54dfd4e15f44179427",
+      "transport_sha256": "86b8954bd48cdef0ed03366a6e8e5081f7e770cc27c45a81dcedd91d3b012c70"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_4023",
+      "arm": "candidate",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 0,
+      "rejected_edit_calls": 0,
+      "command_error_categories": {
+        "entrypoint_unavailable_or_not_executable": 2,
+        "other_nonzero_command": 1
+      },
+      "locator_instruction_transmitted": true,
+      "run_skill_script_declared": true,
+      "trace_sha256": "dfe94ca57e93e06a194bef188c95dad448d6b8bd927212ec32cb48fdac14fe64",
+      "transport_sha256": "a8ea4b2dc87dcdf56aa8ae4e3b479e44aa7aaaa818052af693b9f0c86c22bfdd"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_4023",
+      "arm": "control",
+      "locator_installations": [],
+      "locator_lookups": [],
+      "budget_denials": 1,
+      "rejected_edit_calls": 7,
+      "command_error_categories": {
+        "entrypoint_unavailable_or_not_executable": 4,
+        "other_nonzero_command": 7
+      },
+      "locator_instruction_transmitted": false,
+      "run_skill_script_declared": false,
+      "trace_sha256": "e581d1130ff66635608d567637bf8cfe4e215667054139df424aa3f942548d69",
+      "transport_sha256": "ea07bff77a3fe5b341f0b51464daadc00936d53a166a90f6fded4fb8756ffab3"
+    }
+  ],
+  "local_gpu_seconds_this_relaunch": 1086.0392270088196,
+  "local_gpu_seconds_today": 1138.2103641033173,
+  "local_gpu_remaining_seconds_under_original_cap": 13261.789635896683,
+  "additional_api_usd": 0,
+  "vertex_usd": 0,
+  "colab_cu": 0,
+  "kaggle_gpu_hours": 0,
+  "owned_compute_released": true,
+  "further_relaunches_authorized": false,
+  "baseline_manifest_sha256": "d88e6e5835958aaed8b6be3fbe9944db0f77a789de99aa33287157703207cedc",
+  "candidate_manifest_sha256": "a0803531c552e40e6ce86cb756cbe1105a00a9b012b354287d5fb8f997020881",
+  "plan_sha256": "edd9c4cf4610bd32f291af29bb30d2f2893170535570a5c33fc942b2d2fd5d8e",
+  "promotion_or_submission_authorized": false,
+  "best_reported_competition_score": 0.15
+}

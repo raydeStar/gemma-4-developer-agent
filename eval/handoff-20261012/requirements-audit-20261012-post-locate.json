@@ -1,0 +1,811 @@
+{
+  "at_utc": "2026-10-12T20:08:00.675615+00:00",
+  "status": "POST_LOCATE_AUDIT_TIMEOUT_SAFE_UPLOAD_STILL_NOT_ACHIEVED",
+  "scope": "Original handoff, second-batch referenced requirements, and owner orchestration brief. No fresh tests or model calls in this audit.",
+  "items": [
+    {
+      "requirement": "Close valid pass2 baseline",
+      "state": "COMPLETE_WITH_PRESERVED_MISSING_RESULT",
+      "evidence": [
+        {
+          "path": "eval/dev-loop/20261012-0228-ts25-heldout-v4-r2/run.json",
+          "sha256": "7b19d26b8443e8da0089b10ba767b3aadc87e8e798e511e9f2d95b14d9c10027"
+        },
+        {
+          "path": "eval/handoff-20261012/editguard-readout.json",
+          "sha256": "b8bc981ba7c3f024fe5eebcceeb3136ad902d22b8894619c0f417fd3cb46ff3a"
+        }
+      ],
+      "findings": {
+        "scheduled": 54,
+        "returned": 53,
+        "resolved": 11,
+        "harness": "0213live",
+        "missing": [
+          "sqlfluff_4753"
+        ]
+      },
+      "limitations": [
+        "No retry; old-harness pass1 is not a comparison control."
+      ]
+    },
+    {
+      "requirement": "Review heldout Colab bench preparation",
+      "state": "COMPLETE_RECORDED_CHECKS",
+      "evidence": [
+        {
+          "path": "eval/heldout-colab-20261011/heldout-dryrun-verification.json",
+          "sha256": "f738f199f679c79a17ab4463b76cbbbaef465892233803890d450785261a4764"
+        },
+        {
+          "path": "eval/heldout-colab-20261011/competition-smoke-verification.json",
+          "sha256": "10d12652c6a6c8dbf1f3fd863204da2b8bede43e839f9eed53299c05945d8950"
+        },
+        {
+          "path": "eval/handoff-20261012/heldout-package-review.json",
+          "sha256": "7c151d54ce40f320b0ea7914ec8fdcd48a680e14e62973463bbe0f175eb99b27"
+        }
+      ],
+      "findings": {
+        "tasks": 12,
+        "repositories": 4,
+        "patch_only_rows": 24,
+        "competition_smoke_rows": 2,
+        "model_calls": 0,
+        "prior_package_review_members": 70
+      },
+      "limitations": [
+        "The3.47GB archive is not rehashed during active GPU inference; prior package review records exact archive/member verification.",
+        "Private publication was completed earlier; this audit does not make a new API request."
+      ]
+    },
+    {
+      "requirement": "Rebuild and admit0213live harness",
+      "state": "COMPLETE_RECORDED_CHECKS",
+      "evidence": [
+        {
+          "path": "eval/harness-0213live-20261011/control-comparison.json",
+          "sha256": "2f67147480206611eea310e3161a0dc1bb239056d983c1ac7fec3ecdd9c842ba"
+        },
+        {
+          "path": "eval/harness-0213live-20261011/import-wheel-verification.json",
+          "sha256": "839e1ae917877a8d3d5c4c8b7db0437e55cc6ce5cb527bdc5d93473d817d876a"
+        },
+        {
+          "path": "eval/harness-0213live-20261011/pip_freeze.txt",
+          "sha256": "606d97e3581311611d5d1927b9ad072655abeaa04fd1814c639a6536f13331d2"
+        },
+        {
+          "path": "eval/harness-0213live-20261011/unit-tests.log",
+          "sha256": "d11b9b40b7d64ef0ef97a034744a7e6d60e1f7cd6bb3f87a3d8105851861836e"
+        }
+      ],
+      "findings": {
+        "current_control_result_hashes_verified": 16,
+        "packages": {
+          "swegemma": "0.2.11",
+          "adk-submission": "0.2.13",
+          "google-adk": "1.36.1",
+          "litellm": "1.82.4"
+        },
+        "old_environment_unchanged_recorded": true
+      },
+      "limitations": [
+        "rich_4006 empty patch times out in pytest on both harnesses; this is separate from an assertion failure. Local sandbox remains Python 3.13 Docker, not hosted Python 3.12 subprocess.",
+        "New live runtime captures for the active locate run matched all21 routed interpreters before inference."
+      ]
+    },
+    {
+      "requirement": "Parser repro, retry-waste metric and unrun probe contexts",
+      "state": "COMPLETE_RECORDED_CHECKS",
+      "evidence": [
+        {
+          "path": "tools/parser_repro/extraction.json",
+          "sha256": "067d678c4d476201a7bd34ba1018744093858c33efffc645ad83dc8a2bfa3448"
+        },
+        {
+          "path": "tools/parser_repro/TRIGGERS.md",
+          "sha256": "3a6d62ac569f64421176f52bc060090e5967c124645bf61b464c1de4eab46afe"
+        },
+        {
+          "path": "tools/parser_repro/KEY_LOSS.md",
+          "sha256": "a840478aaa1e658f80721d0f16c614d29758cfca84e201c53181dee77cf1cda2"
+        },
+        {
+          "path": "tools/parser_repro/test_parser.py",
+          "sha256": "9a5b10df8e5c12474cda510751aaea24db96b8bd981ac78f5b68867eea6c460b"
+        },
+        {
+          "path": "tools/parser_repro/results.json",
+          "sha256": "32586331dcbe4c58a62056c265ae2dc16c673fd26afd276523ad1c7478f19e56"
+        },
+        {
+          "path": "dev/loop/retry_waste.py",
+          "sha256": "02aa88e27b17f19055d735db2f9b4dfc8419a445ffe6228ed1ba129010f4bb6c"
+        },
+        {
+          "path": "eval/parser-repro-20261011/retry-waste.json",
+          "sha256": "26f06bb803dafc3f0e116960418878a0450c513d86f1744a729578c44fc010cb"
+        },
+        {
+          "path": "eval/parser-repro-20261011/context-audit.json",
+          "sha256": "124d266865fc810ee3681f1f7b1dd4879069611af1d06de2aa21f03a2030c568"
+        },
+        {
+          "path": "eval/parser-repro-20261011/probe-contexts-receipt.json",
+          "sha256": "8f53d9d86f3766ef4368ebc057640ede06cf68a246c3c6e8b089750481f2779f"
+        }
+      ],
+      "findings": {
+        "parser_cases": 72,
+        "frozen_trace_files": 504,
+        "probe_contexts": 23,
+        "distinct_context_tasks": 16,
+        "model_calls": 0
+      },
+      "limitations": [
+        "The504-trace inventory is the original recorded audit, not a rolling inventory of later runs. Today v9 has its own64-trace readout.",
+        "The433MB source wheel is not rehashed during active GPU inference.",
+        "Original colon-only trigger claim was corrected by the offline reproduction."
+      ]
+    },
+    {
+      "requirement": "Run probe2 and select next engine study",
+      "state": "COMPLETE",
+      "evidence": [
+        {
+          "path": "eval/handoff-20261012/probe2-readout-rule.json",
+          "sha256": "9cd7c733f135ec72097ab71d11fc4c31016e816353f45cf05e0416ddc4e5dfa5"
+        },
+        {
+          "path": "eval/handoff-20261012/probe2-readout.json",
+          "sha256": "b354afe16463e38efb1fa1cf4e39975f20cc631d167bc040573468e8471b8f9d"
+        },
+        {
+          "path": "eval/handoff-20261012/probe2-runtime-closed.json",
+          "sha256": "04c35b0d922dd7a6898d7948f20f3c4d79c11c4c3067096119fa57934dfe7f24"
+        }
+      ],
+      "findings": {
+        "contexts": 40,
+        "distinct_tasks": 24,
+        "samples_each": 2,
+        "models": {
+          "base": {
+            "n": 80,
+            "errors": 0,
+            "edits": 40,
+            "grounded": 16,
+            "grounded_edit_rate": 0.4,
+            "long_2k": 12,
+            "loops": 6,
+            "capped": 1,
+            "mean_completion_tokens": 821.125
+          },
+          "v8b": {
+            "n": 80,
+            "errors": 0,
+            "edits": 47,
+            "grounded": 33,
+            "grounded_edit_rate": 0.7021276595744681,
+            "long_2k": 7,
+            "loops": 2,
+            "capped": 6,
+            "mean_completion_tokens": 744.8
+          },
+          "v9": {
+            "n": 80,
+            "errors": 0,
+            "edits": 45,
+            "grounded": 34,
+            "grounded_edit_rate": 0.7555555555555555,
+            "long_2k": 2,
+            "loops": 0,
+            "capped": 0,
+            "mean_completion_tokens": 288.3875
+          }
+        },
+        "selected": "v9 comparison;12B prepared but not selected"
+      },
+      "limitations": [
+        "Probe grounding and length are not repair-score evidence."
+      ]
+    },
+    {
+      "requirement": "Selected v9 exact-engine comparison and shutdown",
+      "state": "COMPLETE_NEGATIVE_RESULT",
+      "evidence": [
+        {
+          "path": "eval/handoff-20261012/v9-closeout-20261012.json",
+          "sha256": "348ebec547aefc926c3a1895621f6a5571e191b488df42aecd0eb07dbe4c68b2"
+        },
+        {
+          "path": "eval/handoff-20261012/v9-comparison-readout.json",
+          "sha256": "e5bd696ac764cdbbc6989a6821d1c3ee53f26f9c76db1d400a0a67644ffa87de"
+        },
+        {
+          "path": "eval/handoff-20261012/v9-tool-error-adjudication.json",
+          "sha256": "5bebd860f2179c3e202ff463771e22ef5fcfc82b8686b13f61de86ebea41f85f"
+        }
+      ],
+      "findings": {
+        "cohort": {
+          "distinct_tasks": 32,
+          "repositories": 2,
+          "fastapi_tasks": 24,
+          "rich_tasks": 8,
+          "physical_runs": 64,
+          "returned_results": 64,
+          "traces": 64,
+          "ineligible_pairs": 0,
+          "retry": false
+        },
+        "resolved": {
+          "base": 12,
+          "v9": 5
+        },
+        "paired": {
+          "wins": 0,
+          "losses": 7,
+          "both_pass": 5,
+          "both_fail": 20,
+          "ineligible": 0
+        },
+        "closure": {
+          "notebook": "https://colab.research.google.com/drive/1Mp_FzGC_t4-0LhJDOUIvqlEMx4vPwTpl",
+          "runtime_deleted_utc_approx": "2026-10-12T15:36:00Z",
+          "verification": "Browser Manage Sessions dialog: No active sessions; Terminate other sessions disabled. Confirmed through the browser UI after deletion and again during closeout.",
+          "benchmark_exit_code": 0,
+          "private_result_upload_exit_code": 0
+        },
+        "optional_followup": {
+          "decision": "DO_NOT_RUN_TODAY",
+          "reasons": [
+            "Material development-panel regression: zero wins, seven losses.",
+            "A full paired 54-task follow-up is 108 runs plus fresh setup; remaining approximate ten units do not cover a credible full study. Do not silently shrink the cohort."
+          ],
+          "no_new_training_or_candidate_edits": true
+        }
+      },
+      "limitations": [
+        "Previously exposed FastAPI/Rich development tasks; no disjoint or reserved validation.",
+        "vLLM0.19.1 and frozen live wheels on A100, six evaluation slots, time_scale1.3; not four-L4 hardware parity.",
+        "Verifier timeout240s differs from staff-confirmed300s.",
+        "Lengths are metric-bearing ATIF-record proxies; all64 record counts/final totals reconcile and no cross-event merges detected.",
+        "Broad inherited rejected counter includes ordinary command failures; missing-parameter errors are reported separately."
+      ]
+    },
+    {
+      "requirement": "Wider heldout-v2 release",
+      "state": "COMPLETE_CPU_RELEASE",
+      "evidence": [
+        {
+          "path": "eval/heldout-v2/release-readiness-20261012.json",
+          "sha256": "5c51a586d399444620a2636f06c974359e2ecd9409c5a3f4a61e76803260bf89"
+        },
+        {
+          "path": "eval/heldout-v2/release-audit-20261012T131933367592Z.json",
+          "sha256": "c24d2210ba3bf6f0d4b92717bc047d67939d3bbb7da98e4e0f41feff79a5e5ab"
+        }
+      ],
+      "findings": {
+        "tasks": 82,
+        "repositories": 13,
+        "recorded_independent_controls": 328,
+        "largest_repository_tasks": 16,
+        "recorded_environment_rebuilds": 13,
+        "recorded_runtime_routes": 82,
+        "current_manifest_and_task_file_hashes_match": true
+      },
+      "limitations": [
+        "No v2 inference or repair result. Control verdicts are preserved in the release audit; not rerun here."
+      ]
+    },
+    {
+      "requirement": "Edit guard comparison and owner-rule selection",
+      "state": "COMPLETE_MECHANISM_SIGNAL",
+      "evidence": [
+        {
+          "path": "eval/handoff-20261012/editguard-readout.json",
+          "sha256": "b8bc981ba7c3f024fe5eebcceeb3136ad902d22b8894619c0f417fd3cb46ff3a"
+        },
+        {
+          "path": "eval/handoff-20261012/timeout-fit-owner-corrected-selection.json",
+          "sha256": "13b0e187fe6e04f8b674ff6cc5108fdaa7798300ec49351c1502b58a0319d7e6"
+        },
+        {
+          "path": "eval/handoff-20261012/timeout-selection-correction.json",
+          "sha256": "b7ba331e89dd4ae670de4eddffcb79c943a4bb0ba10e903ab69096182d9c3f39"
+        }
+      ],
+      "findings": {
+        "raw": {
+          "returned": 54,
+          "resolved": 13,
+          "timeouts": 9,
+          "zero_patch": 3,
+          "rejected_edits": 82,
+          "spiral_calls": 25,
+          "first_successful_edit_median_call": 7.0,
+          "first_successful_edit_median_seconds": 45.873029828071594,
+          "missing_traces": [],
+          "error_counts": {
+            "Agent exceeded tool call budget (36 calls)": 1,
+            "Agent exceeded session timeout (3.2 min)": 9
+          }
+        },
+        "matched": {
+          "baseline": {
+            "returned": 53,
+            "resolved": 11,
+            "timeouts": 7,
+            "zero_patch": 6,
+            "rejected_edits": 121,
+            "spiral_calls": 85,
+            "first_successful_edit_median_call": 7,
+            "first_successful_edit_median_seconds": 37.72671866416931,
+            "missing_traces": [],
+            "error_counts": {
+              "Sandbox execution error: Unterminated string starting at: line 1 column 41 (char 40)": 1,
+              "Agent exceeded session timeout (3.2 min)": 7,
+              "Sandbox execution error: Unterminated string starting at: line 1 column 37 (char 36)": 1,
+              "Agent exceeded tool call budget (36 calls)": 1,
+              "Sandbox execution error: Unterminated string starting at: line 1 column 1284 (char 1283)": 1
+            }
+          },
+          "candidate": {
+            "returned": 53,
+            "resolved": 12,
+            "timeouts": 9,
+            "zero_patch": 3,
+            "rejected_edits": 82,
+            "spiral_calls": 25,
+            "first_successful_edit_median_call": 7,
+            "first_successful_edit_median_seconds": 46.84670829772949,
+            "missing_traces": [],
+            "error_counts": {
+              "Agent exceeded tool call budget (36 calls)": 1,
+              "Agent exceeded session timeout (3.2 min)": 9
+            }
+          }
+        },
+        "wins": 5,
+        "losses": 4
+      },
+      "limitations": [
+        "The original strict timeout-nonincrease rule fails; the earlier owner brief selects guard on reduced edit errors/spirals and nondecreasing matched resolved.",
+        "Earlier orchestration selection mistake and stopped five-row attempt remain recorded."
+      ]
+    },
+    {
+      "requirement": "Build locate, CPU recall and frozen agent comparison",
+      "state": "COMPLETE_PREDECLARED_FOLLOWUP_RULE_FAILS",
+      "evidence": [
+        {
+          "path": "eval/handoff-20261012/locate-plan.json",
+          "sha256": "cf6fd6d3c3745c65fb16a425c2bee274935c0181170ae1d23fa43d98dfaa9d84"
+        },
+        {
+          "path": "eval/handoff-20261012/candidate-compile.json",
+          "sha256": "6a8ef4df7b435a10813a6fcdf79fad35919332a6bdb3b8b4faeeb99fdb347074"
+        },
+        {
+          "path": "eval/handoff-20261012/locate-recall/summary.json",
+          "sha256": "8b9d98950d8851106203b9cb14cd73a967459b9497d57b3e675cf18291d3bf37"
+        },
+        {
+          "path": "eval/handoff-20261012/locate-launch-20261012.json",
+          "sha256": "6f2524e1abe29b8341f5c2ad82ada8cfd77262d00c76a539f257205289e32b94"
+        },
+        {
+          "path": "eval/handoff-20261012/locate-closeout-20261012.json",
+          "sha256": "b8d4bdd7621e7d4eed1eb4154eeaa93f8c3e2d7d7ee5291a89ae596c8f47d2b7"
+        }
+      ],
+      "findings": {
+        "cpu_recall": {
+          "scheduled": 171,
+          "completed": 171,
+          "errors": 0,
+          "hit1": 84,
+          "hit3": 118,
+          "hit5": 134,
+          "all_gold_top5": 87,
+          "gold_files": 410,
+          "gold_files_in_top5": 186,
+          "max_seconds": 0.9032
+        },
+        "active_run": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1",
+        "controller": 24000,
+        "scheduled_tasks": 54,
+        "complete_local_run": {
+          "resolved": 17,
+          "returned": 54,
+          "matched_resolved": 16,
+          "baseline_matched_resolved": 11,
+          "matched_tasks": 53,
+          "timeouts": 22,
+          "baseline_timeouts": 7,
+          "rule_passes": false
+        }
+      },
+      "limitations": [
+        "One sequential local llama.cpp proxy comparison, not exact-engine/private-set evidence.",
+        "Conditional exact-engine follow-up not earned under the unchanged predeclared rule.",
+        "No retry, candidate edit, promotion or upload."
+      ]
+    },
+    {
+      "requirement": "Recheck graph tools and consider graph-enabled variant",
+      "state": "COMPLETE_CONSIDERED_AND_DEFERRED",
+      "evidence": [
+        {
+          "path": "eval/handoff-20261012/graph-recheck/summary.json",
+          "sha256": "81fbebbb1bab091088bc803bf6883bce05781d4b8e8493dcc590af55498fe010"
+        },
+        {
+          "path": "eval/handoff-20261012/graph-recheck/ranking-adjudication-20261012.json",
+          "sha256": "62bbcfe1d2ab9219ad9b17b97df806717d1d24ea8c81a50f227193bc3a4a9b83"
+        }
+      ],
+      "findings": {
+        "get_code_neighbors": {
+          "queries": 12,
+          "nonempty": 8,
+          "errors": 0,
+          "negative_control_nonempty": 0
+        },
+        "get_code_subgraph": {
+          "queries": 12,
+          "nonempty": 8,
+          "errors": 0,
+          "negative_control_nonempty": 0
+        },
+        "search_similar_code": {
+          "queries": 12,
+          "nonempty": 12,
+          "errors": 0,
+          "negative_control_nonempty": 0
+        }
+      },
+      "limitations": [
+        "Nonempty output does not establish localization accuracy; qualified-symbol ranking misses recorded. No new variant launched."
+      ]
+    },
+    {
+      "requirement": "Guard-fit5 timing and declared4min fallback",
+      "state": "COMPLETE_NEGATIVE_TIMING_RESULT",
+      "evidence": [
+        {
+          "path": "eval/handoff-20261012/timing-closeout-20261012.json",
+          "sha256": "3031adc8416c5ed651b100c482b50542016d8e3edf5872bcbb2763f0888e52ad"
+        },
+        {
+          "path": "eval/handoff-20261012/timeout-guard-fit-segmented-review.json",
+          "sha256": "f81e1bdb8a42fd42692b36dec1ae7f195f6946d2f2d14a2669a1cbe7ac6c9813"
+        },
+        {
+          "path": "eval/handoff-20261012/guard-fit4-rejected-draft-20261012.json",
+          "sha256": "d0bf1e949038226d3640b9f8049fb5bfc7df54f22087d01464a99e6005bb471c"
+        },
+        {
+          "path": "eval/handoff-20261012/hosted-timing-calibration.json",
+          "sha256": "f609cbb30cd5c3109de964cac517807338f1e748553b14ff929f39f266e4a22d"
+        }
+      ],
+      "findings": {
+        "at_utc": "2026-10-12T17:27:26.179324+00:00",
+        "state": "TIMING_COMPLETE_ERROR_RETAINED_NEITHER_ARITHMETIC_GATE_PASSES",
+        "timing_review": {
+          "path": "eval/handoff-20261012/timeout-guard-fit-segmented-review.json",
+          "sha256": "f81e1bdb8a42fd42692b36dec1ae7f195f6946d2f2d14a2669a1cbe7ac6c9813"
+        },
+        "scheduled_distinct": 54,
+        "returned": 54,
+        "resolved_raw": 11,
+        "timeouts": 30,
+        "errors": [
+          "sqlfluff_4778"
+        ],
+        "baseline_raw": {
+          "resolved": 11,
+          "returned": 53,
+          "scheduled": 54,
+          "missing": [
+            "sqlfluff_4753"
+          ]
+        },
+        "projected_hours": {
+          "observed_fit5": 14.804097222222222,
+          "counterfactual_fit4": 12.74860763888889
+        },
+        "optimistic_error_zero_sensitivity": {
+          "description": "Keep all54 tasks in the denominator and all other durations unchanged, but give the one errored task zero local duration. This is only a sensitivity lower bound under the same uncalibrated projection formula, not a corrected timing estimate or error removal. Both caps still fail.",
+          "bounds": {
+            "fit5": {
+              "hours": 14.652966820987654,
+              "above_10_5": true
+            },
+            "clipped_fit4": {
+              "hours": 12.59747723765432,
+              "above_10_5": true
+            }
+          }
+        },
+        "fit4_draft_receipt": "eval/handoff-20261012/guard-fit4-rejected-draft-20261012.json",
+        "owner_interrupted_attempts_retained": 1,
+        "timing_controller_exec_session": 76952,
+        "observed_controller_exit_code": 1,
+        "timing_runner_exit_code": 0,
+        "upload_eligible": false,
+        "upload_authorized": false,
+        "automatic_retry": false
+      },
+      "limitations": [
+        "Four-minute candidate is built as a draft only; not archived, compiled or run. Projection clipping is counterfactual."
+      ]
+    },
+    {
+      "requirement": "Timeout-safe competition upload today",
+      "state": "NOT_ACHIEVED",
+      "evidence": [
+        {
+          "path": "eval/handoff-20261012/timing-closeout-20261012.json",
+          "sha256": "3031adc8416c5ed651b100c482b50542016d8e3edf5872bcbb2763f0888e52ad"
+        },
+        {
+          "path": "PROMOTION_POLICY.md",
+          "sha256": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf"
+        }
+      ],
+      "findings": {
+        "upload": false,
+        "explicit_upload_approval": false,
+        "both_declared_caps_fail": true
+      },
+      "limitations": [
+        "Do not request an upload exception for a candidate that fails the owner timing gate.",
+        "No additional cap, timing retry or fresh study is authorized by a failed result."
+      ]
+    }
+  ],
+  "still_required": [
+    "Timeout-safe upload objective remains unmet: both declared timing caps fail; no upload was authorized. Any replacement experiment requires a new explicit owner plan.",
+    "Owner-directed LoRA dataset refinement remains open: corrected external research pending; one short grounded-transition candidate still needs replay/state provenance and decision quality verification."
+  ],
+  "large_artifact_rehash_deferred_while_gpu_active": true,
+  "goal_complete": false,
+  "prior_audit": {
+    "path": "eval/handoff-20261012/requirements-audit-20261012-interim.json",
+    "sha256": "cb684f071e4b830120f8c26efacf660576a3854145913a4aa1e906d5c87a9dc2"
+  },
+  "prior_evidence_revalidated": [
+    {
+      "path": "eval/dev-loop/20261012-0228-ts25-heldout-v4-r2/run.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/editguard-readout.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/heldout-colab-20261011/heldout-dryrun-verification.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/heldout-colab-20261011/competition-smoke-verification.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/heldout-package-review.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/harness-0213live-20261011/control-comparison.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/harness-0213live-20261011/import-wheel-verification.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/harness-0213live-20261011/pip_freeze.txt",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/harness-0213live-20261011/unit-tests.log",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "tools/parser_repro/extraction.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "tools/parser_repro/TRIGGERS.md",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "tools/parser_repro/KEY_LOSS.md",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "tools/parser_repro/test_parser.py",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "tools/parser_repro/results.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "dev/loop/retry_waste.py",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/parser-repro-20261011/retry-waste.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/parser-repro-20261011/context-audit.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/parser-repro-20261011/probe-contexts-receipt.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/probe2-readout-rule.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/probe2-readout.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/probe2-runtime-closed.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/v9-closeout-20261012.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/v9-comparison-readout.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/v9-tool-error-adjudication.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/heldout-v2/release-readiness-20261012.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/heldout-v2/release-audit-20261012T131933367592Z.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/editguard-readout.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/timeout-fit-owner-corrected-selection.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/timeout-selection-correction.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/locate-plan.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/candidate-compile.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/locate-recall/summary.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/locate-launch-20261012.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/graph-recheck/summary.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/graph-recheck/ranking-adjudication-20261012.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/timing-closeout-20261012.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/timeout-guard-fit-segmented-review.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/guard-fit4-rejected-draft-20261012.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/hosted-timing-calibration.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "eval/handoff-20261012/timing-closeout-20261012.json",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "PROMOTION_POLICY.md",
+      "exists": true,
+      "matches": true
+    }
+  ],
+  "owner_added_lora_data_evidence": [
+    {
+      "path": "research/LORA_RESEARCH_CORRECTION_2026-10-12.txt",
+      "sha256": "c6c7b3620bb0d25e92058cb2518f5abba2bb3e275040d1f8b01801d6d830f476"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-render-boundary-closeout-20261012.json",
+      "sha256": "e4a8bf299e177448818dd51b4fbbdaf898cb5a8da7acfd134e8686763ade56c0"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/decision-prefix-review/closeout.json",
+      "sha256": "ce50ceeddda5dbd9a169b11743785bffe6a2c506cf23988a83b770c521deae59"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/decision-prefix-review/grounding-audit.json",
+      "sha256": "8f26d0017795c2d2db4f1be7f3f386cc46b102519c32861ae28d87b61d983d90"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/decision-prefix-review/replay-readiness.json",
+      "sha256": "58a5ffd3607d7b588f4230b0e9a2b4956621b28e0e6e9574f4a546b8a1ddd52f"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "rows": [
+    {
+      "task": "click_2397",
+      "arm": "windows",
+      "state": "INVALID_PROPOSAL",
+      "historically_resolved": false,
+      "error_type": "JSONDecodeError",
+      "seconds": 1.0950000000065074e-05
+    },
+    {
+      "task": "click_2397",
+      "arm": "bodies",
+      "state": "INVALID_PROPOSAL",
+      "historically_resolved": false,
+      "error_type": "JSONDecodeError",
+      "seconds": 1.1877000002158411e-05
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "bodies",
+      "state": "INVALID_PROPOSAL",
+      "historically_resolved": true,
+      "error_type": "JSONDecodeError",
+      "seconds": 1.4172000000201024e-05
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "windows",
+      "state": "FAIL",
+      "historically_resolved": true,
+      "json_valid": true,
+      "proposed_edits": 0,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "mutations": [],
+      "edits_applied": true,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "patch_nonempty": false,
+      "verdict": {
+        "resolved": false,
+        "test_exit_code": 1,
+        "has_error": false,
+        "test_output_sha256": "eee7ebd2844b118e59f7d4b526d0bad4b59ceea47b8cf78cb6c6261190a62704",
+        "summary_counts": [
+          "1 failed",
+          "71 passed"
+        ],
+        "collection_error": false
+      },
+      "seconds": 6.119845095000002
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "windows",
+      "state": "INVALID_PROPOSAL",
+      "historically_resolved": false,
+      "error_type": "JSONDecodeError",
+      "seconds": 1.332499999762149e-05
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "bodies",
+      "state": "FAIL",
+      "historically_resolved": false,
+      "json_valid": true,
+      "proposed_edits": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "mutations": [
+        {
+          "status": "ok",
+          "filepath": "src/cfnlint/rules/resources/properties/StringLength.py",
+          "occurrences": 1,
+          "strategy": "exact",
+          "is_truncated": false
+        }
+      ],
+      "edits_applied": true,
+      "patch_sha256": "b472eb6aedc1ddd66857661257030bbc39518e90b863836d05b7556e2c51f39f",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": false,
+        "test_exit_code": 1,
+        "has_error": false,
+        "test_output_sha256": "ad56d4a5214e4e349126c07e575dc7dee143e007c00b8d4413e2de77c05cbac1",
+        "summary_counts": [
+          "2 failed",
+          "42 passed"
+        ],
+        "collection_error": false
+      },
+      "seconds": 12.636495136
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "bodies",
+      "state": "PASS",
+      "historically_resolved": true,
+      "json_valid": true,
+      "proposed_edits": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "mutations": [
+        {
+          "status": "ok",
+          "filepath": "src/cfnlint/rules/resources/iam/Permissions.py",
+          "occurrences": 1,
+          "strategy": "exact",
+          "is_truncated": false
+        }
+      ],
+      "edits_applied": true,
+      "patch_sha256": "33180f6b3f437ffbf2f9555923585c2db4d3833ff4be1b90223fefcd3f830973",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "test_output_sha256": "e55efaff22a135eab8808fffcad97d80fa3022e8c3a2656f865448338dbce73c",
+        "summary_counts": [
+          "14 passed"
+        ],
+        "collection_error": false
+      },
+      "seconds": 11.097250115000001
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "windows",
+      "state": "PASS",
+      "historically_resolved": true,
+      "json_valid": true,
+      "proposed_edits": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "mutations": [
+        {
+          "status": "ok",
+          "filepath": "src/cfnlint/rules/resources/iam/Permissions.py",
+          "occurrences": 1,
+          "strategy": "exact",
+          "is_truncated": false
+        }
+      ],
+      "edits_applied": true,
+      "patch_sha256": "33180f6b3f437ffbf2f9555923585c2db4d3833ff4be1b90223fefcd3f830973",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "test_output_sha256": "f2bb860903fe43543bc1ed464038f8841c9cb7c7fa0cb667d0beae59ff3754ab",
+        "summary_counts": [
+          "14 passed"
+        ],
+        "collection_error": false
+      },
+      "seconds": 9.908280728000001
+    }
+  ],
+  "model_calls": 0,
+  "gpu": false
+}

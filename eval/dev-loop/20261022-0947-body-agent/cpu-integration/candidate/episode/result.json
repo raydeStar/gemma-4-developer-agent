@@ -1,0 +1,29 @@
+{
+  "task": "synthetic_widget_20261022",
+  "arm": "candidate",
+  "state": "AGENT_INFRASTRUCTURE_ERROR",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 2.0120825709999934,
+  "agent_error": "Sandbox execution error: litellm.BadGatewayError: BadGatewayError: OpenAIException - Remote end closed connection without response",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_nonempty": false,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "1 failed",
+      "1 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "1bfe0482eca33bd7a4ba369d25fc5ebe9e7ad43c3946ad1e0b86e51e0cf81686"
+  },
+  "seconds": 3.4579857189999927
+}

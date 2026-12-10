@@ -1,0 +1,73 @@
+{
+ "inputs": [
+  "eval/lora/own_clean_v3.jsonl",
+  "eval/lora/nebius_clean_v3.jsonl",
+  "eval/lora/oswe_clean.jsonl",
+  "eval/lora/scale_clean.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl",
+  "eval/lora/judgments_public.jsonl"
+ ],
+ "include_unjudged": false,
+ "public_unjudged_ok": false,
+ "public_per_repo": 1,
+ "public_max": 0,
+ "max_per_task": 3,
+ "train": {
+  "examples": 495,
+  "tasks": 459,
+  "repos": 435,
+  "by_source": {
+   "own": 62,
+   "oswe": 125,
+   "scale": 299,
+   "nebius": 9
+  },
+  "by_engine": {
+   "local": 44,
+   "kaggle": 18,
+   "public": 433
+  },
+  "est_tokens": 847069
+ },
+ "val": {
+  "examples": 18,
+  "tasks": 8,
+  "repos": 3,
+  "by_source": {
+   "own": 17,
+   "scale": 1
+  },
+  "by_engine": {
+   "local": 16,
+   "kaggle": 1,
+   "public": 1
+  },
+  "est_tokens": 284787
+ },
+ "excluded": {
+  "judge overall 1": 3,
+  "judge overall 2": 106,
+  "unjudged": 2373,
+  "public: too many steps without reasoning": 71,
+  "judge: missing context": 9,
+  "over per-task cap": 11,
+  "over public per-repo cap": 1
+ },
+ "val_tasks_own": [
+  "fastapi_14419",
+  "fastapi_14873",
+  "fastapi_5624",
+  "fastapi_9425",
+  "rich_3052",
+  "rich_3468",
+  "rich_3777"
+ ],
+ "val_repos_public": [
+  "ActiveState/appdirs"
+ ],
+ "unjudged_kept": []
+}

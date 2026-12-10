@@ -1,0 +1,187 @@
+[
+  {
+    "scenario": "S1-synth-pair",
+    "returncode": 0,
+    "wall_s": 121.6,
+    "state": "PASS",
+    "agent_error": null,
+    "error": null,
+    "patch_nonempty": true,
+    "patch_files": [
+      "textkit/slug.py"
+    ],
+    "verdict": {
+      "resolved": true,
+      "test_exit_code": 0,
+      "has_error": false,
+      "summary_counts": [
+        "6 passed"
+      ]
+    },
+    "agent_seconds": 95.00011321900001,
+    "requests_by_branch": {
+      "primary": 13,
+      "second": 7
+    },
+    "max_inflight": 2,
+    "overlap_s": 41.73,
+    "upstream_errors": 0,
+    "requests_after_agent_end": 0,
+    "late_branches": [],
+    "live_tasks_at_return": [
+      "<coroutine object LoggingWorker._worker_loop at 0x77c0bd2ae110>"
+    ],
+    "live_tasks_after_20s": [
+      "<coroutine object LoggingWorker._worker_loop at 0x77c0bd2ae110>"
+    ],
+    "trace_saved": true,
+    "steps_by_author": {
+      "primary": 14,
+      "second": 8
+    },
+    "tool_calls_by_author": {
+      "primary": 12,
+      "second": 6
+    },
+    "handover": "APPLIED"
+  },
+  {
+    "scenario": "S2-synth-noedit",
+    "returncode": 0,
+    "wall_s": 200.2,
+    "state": "PASS",
+    "agent_error": null,
+    "error": null,
+    "patch_nonempty": true,
+    "patch_files": [
+      "textkit/slug.py"
+    ],
+    "verdict": {
+      "resolved": true,
+      "test_exit_code": 0,
+      "has_error": false,
+      "summary_counts": [
+        "6 passed"
+      ]
+    },
+    "agent_seconds": 176.00268180299997,
+    "requests_by_branch": {
+      "primary": 24,
+      "second": 10
+    },
+    "max_inflight": 2,
+    "overlap_s": 73.47,
+    "upstream_errors": 0,
+    "requests_after_agent_end": 0,
+    "late_branches": [],
+    "live_tasks_at_return": [
+      "<coroutine object LoggingWorker._worker_loop at 0x78d98d596110>"
+    ],
+    "live_tasks_after_20s": [
+      "<coroutine object LoggingWorker._worker_loop at 0x78d98d596110>"
+    ],
+    "trace_saved": true,
+    "steps_by_author": {
+      "primary": 26,
+      "second": 12
+    },
+    "tool_calls_by_author": {
+      "primary": 22,
+      "second": 8
+    },
+    "handover": "APPLIED"
+  },
+  {
+    "scenario": "S3-click_2397",
+    "returncode": 0,
+    "wall_s": 122.8,
+    "state": "FAIL",
+    "agent_error": "Sandbox execution error: unhandled errors in a TaskGroup (1 sub-exception)",
+    "error": null,
+    "patch_nonempty": false,
+    "patch_files": [],
+    "verdict": {
+      "resolved": false,
+      "test_exit_code": 1,
+      "has_error": false,
+      "summary_counts": [
+        "3 failed",
+        "155 passed"
+      ]
+    },
+    "agent_seconds": 96.49014509699998,
+    "requests_by_branch": {
+      "second": 21,
+      "primary": 13,
+      "other": 1
+    },
+    "max_inflight": 2,
+    "overlap_s": 80.53,
+    "upstream_errors": 0,
+    "requests_after_agent_end": 0,
+    "late_branches": [],
+    "live_tasks_at_return": [
+      "<coroutine object LoggingWorker._worker_loop at 0x7247277a2110>"
+    ],
+    "live_tasks_after_20s": [
+      "<coroutine object LoggingWorker._worker_loop at 0x7247277a2110>"
+    ],
+    "trace_saved": true,
+    "steps_by_author": {
+      "second": 20,
+      "primary": 13
+    },
+    "tool_calls_by_author": {
+      "second": 20,
+      "primary": 13
+    },
+    "handover": null
+  },
+  {
+    "scenario": "S4-werkzeug_2692",
+    "returncode": 0,
+    "wall_s": 199.0,
+    "state": "PASS",
+    "agent_error": null,
+    "error": null,
+    "patch_nonempty": true,
+    "patch_files": [
+      "src/werkzeug/urls.py"
+    ],
+    "verdict": {
+      "resolved": true,
+      "test_exit_code": 0,
+      "has_error": false,
+      "summary_counts": [
+        "72 passed"
+      ]
+    },
+    "agent_seconds": 175.8401819679999,
+    "requests_by_branch": {
+      "primary": 24,
+      "second": 27,
+      "other": 1
+    },
+    "max_inflight": 2,
+    "overlap_s": 154.57,
+    "upstream_errors": 0,
+    "requests_after_agent_end": 0,
+    "late_branches": [],
+    "live_tasks_at_return": [
+      "<coroutine object LoggingWorker._worker_loop at 0x7e71e7ea1e40>"
+    ],
+    "live_tasks_after_20s": [
+      "<coroutine object LoggingWorker._worker_loop at 0x7e71e7ea1e40>"
+    ],
+    "trace_saved": true,
+    "steps_by_author": {
+      "primary": 25,
+      "second": 26
+    },
+    "tool_calls_by_author": {
+      "primary": 23,
+      "second": 26
+    },
+    "handover": null
+  }
+]

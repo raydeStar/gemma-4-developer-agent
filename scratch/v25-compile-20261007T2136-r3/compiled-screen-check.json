@@ -1,0 +1,36 @@
+{
+  "status": "CPU_CONTRACT_VALID",
+  "repair_execution": "NOT_READY_TO_TEST",
+  "resolved_episode_budgets": {
+    "B00": {
+      "timeout_seconds": 60,
+      "max_tool_calls": 60,
+      "max_time_minutes": 4,
+      "max_turns": 40
+    },
+    "reproducer-fidelity-v1": {
+      "timeout_seconds": 60,
+      "max_tool_calls": 60,
+      "max_time_minutes": 4,
+      "max_turns": 40
+    }
+  },
+  "changed_fields": [
+    "instruction"
+  ],
+  "scheduled_attempts": 4,
+  "distinct_tasks": 2,
+  "repositories": 2,
+  "blockers": [
+    "NORMAL_HOT_SCREEN_RUBRIC_NOT_MET",
+    "CURRENT_RUNTIME_RECEIPT_MISSING",
+    "CURRENT_EVALUATOR_RECEIPT_MISSING",
+    "CURRENT_TASK_BINDING_RECEIPT_MISSING",
+    "OPAQUE_EXCLUSION_ATTESTATION_MISSING",
+    "COMPLETE_METADATA_RECONCILIATION_MISSING",
+    "SCREEN_COMPUTE_AUTHORIZATION_MISSING"
+  ],
+  "model_requests": 0,
+  "graders": 0,
+  "uploads": 0
+}

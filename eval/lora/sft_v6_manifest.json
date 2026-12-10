@@ -1,0 +1,113 @@
+{
+ "inputs": [
+  "eval/lora/own_clean_v3.jsonl",
+  "eval/lora/nebius_clean_v3.jsonl",
+  "eval/lora/oswe_clean.jsonl",
+  "eval/lora/scale_clean.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl",
+  "eval/lora/judgments_public.jsonl"
+ ],
+ "include_unjudged": false,
+ "public_unjudged_ok": false,
+ "public_per_repo": 1,
+ "public_max": 300,
+ "max_per_task": 3,
+ "train": {
+  "examples": 324,
+  "tasks": 288,
+  "repos": 264,
+  "by_source": {
+   "own": 62,
+   "oswe": 87,
+   "scale": 172,
+   "nebius": 3
+  },
+  "by_engine": {
+   "local": 44,
+   "kaggle": 18,
+   "public": 262
+  },
+  "est_tokens": 847069
+ },
+ "val": {
+  "examples": 55,
+  "tasks": 45,
+  "repos": 40,
+  "by_source": {
+   "own": 17,
+   "oswe": 10,
+   "scale": 27,
+   "nebius": 1
+  },
+  "by_engine": {
+   "local": 16,
+   "kaggle": 1,
+   "public": 38
+  },
+  "est_tokens": 284787
+ },
+ "excluded": {
+  "judge overall 1": 3,
+  "judge overall 2": 106,
+  "unjudged": 2373,
+  "public: too many steps without reasoning": 71,
+  "judge: missing context": 9,
+  "over per-task cap": 11,
+  "over public per-repo cap": 1,
+  "over public cap": 134
+ },
+ "val_tasks_own": [
+  "fastapi_14419",
+  "fastapi_14873",
+  "fastapi_5624",
+  "fastapi_9425",
+  "rich_3052",
+  "rich_3468",
+  "rich_3777"
+ ],
+ "val_repos_public": [
+  "ActiveState/appdirs",
+  "aeon-toolkit/aeon",
+  "astropy/specutils",
+  "behave/behave",
+  "box/box-python-sdk",
+  "caronc/apprise",
+  "click-contrib/sphinx-click",
+  "corenting/immutabledict",
+  "dateutil/dateutil",
+  "deslum/pyrabbit2",
+  "durandtibo/feu",
+  "eerkunt/terraform-compliance",
+  "ezhov-evgeny/webdav-client-python-3",
+  "frictionlessdata/datapackage-py",
+  "gisle/isoweek",
+  "google/pyglove",
+  "groodt/retrying",
+  "home-assistant-libs/voluptuous-serialize",
+  "ikegami-yukino/jaconv",
+  "iterative/scmrepo",
+  "jazzband/tablib",
+  "jupyter-widgets/ipywidgets",
+  "ladybug-tools/honeybee-radiance",
+  "marcosschroh/dataclasses-avroschema",
+  "maxcountryman/flask-login",
+  "milvus-io/pymilvus",
+  "mvantellingen/python-zeep",
+  "novnc/websockify",
+  "openedx/openedx-events",
+  "peterdemin/pip-compile-multi",
+  "praw-dev/prawcore",
+  "pyca/bcrypt",
+  "pysal/spaghetti",
+  "python-parsy/parsy",
+  "riga/pymitter",
+  "scottwernervt/favicon",
+  "statsmodels/statsmodels",
+  "xmunoz/sodapy"
+ ],
+ "unjudged_kept": []
+}

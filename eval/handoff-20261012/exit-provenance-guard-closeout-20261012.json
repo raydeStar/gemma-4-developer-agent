@@ -1,0 +1,51 @@
+{
+  "at_utc": "2026-10-12T18:44:12.128617+00:00",
+  "previous_goal_turn": "progress: transition audit and synthetic converter counterexample",
+  "this_goal_turn": "progress: measured legacy fallback in admitted source data and guarded future conversion; verified live GPU wait",
+  "verification": {
+    "synthetic_tests": 7,
+    "result": "PASS",
+    "historical_source_audit_r2_reproduces_original_counts_and_source_hashes": true
+  },
+  "artifacts": [
+    {
+      "path": "dev/lora/convert_openhands.py",
+      "sha256": "b32d5432b04e016bc0d49b86b85ca63fe5aad5836ed291929f3bc70cf3569763"
+    },
+    {
+      "path": "dev/lora/test_command_exit_guard.py",
+      "sha256": "f3625078cdedc7156e1b2dc439a0279b952cd1a8ee2fd3f79852a0438902bbd5"
+    },
+    {
+      "path": "dev/lora/audit_source_exit_codes.py",
+      "sha256": "8e5f1691572b78d1160b52cbf2b954d9f75054a6dd0647dd3978f0b1a00d83f5"
+    },
+    {
+      "path": "dev/lora/test_audit_source_exit_codes.py",
+      "sha256": "fdc1f1c7d900f19dd1a2410903ea4440b72696b8e8599e45e3d51cd8f9389627"
+    },
+    {
+      "path": "eval/handoff-20261012/convert_openhands-before-exit-guard-20261012.py",
+      "sha256": "63a9b60c689e456715d6514049eeed334dae8fd7887baa9ee327a5367609be09"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-source-exit-code-audit-20261012-r2.json",
+      "sha256": "2b46db53d25589bc1aebeda912c826d92755e19d389b7cadeba7ff672a4b3924"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-exit-provenance-filter-impact-20261012.json",
+      "sha256": "f0bcd6b7855c4e853a81d7044111c8af2a6b6fcd68cadb852c708c108a57d415"
+    }
+  ],
+  "locate": {
+    "session_id": 24000,
+    "saved": 28,
+    "scheduled": 54,
+    "finished": null,
+    "aborted": null,
+    "last_task": "pydicom_800",
+    "last_error": null
+  },
+  "goal_complete": false,
+  "remaining": "Finish frozen locate and its readouts; timeout-safe upload objective is still unmet. Dataset source-observation provenance and recovery collection remain open."
+}

@@ -1,0 +1,162 @@
+{
+  "instance_id": "reframe_2876",
+  "source_instance_id": "reframe-hpc__reframe-2876",
+  "repo": "reframe-hpc/reframe",
+  "base_commit": "53ee447060d0660536cc25ee5eae7d033815fc39",
+  "created_at": "2023-05-02 09:50:50",
+  "version": "4.3",
+  "environment": "reframe",
+  "gold_files": [
+    "docs/manpage.rst",
+    "reframe/utility/typecheck.py"
+  ],
+  "changed_lines": 37,
+  "swe_rebench_filtered": false,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "reframe_2876",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.075105400988832,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "reframe-hpc/reframe",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.0878,
+      "targeted_test_files": [
+        "unittests/test_typecheck.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532489]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.6267,
+      "artifact": "validation/reframe_2876/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "reframe_2876",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.9727560759929474,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "reframe-hpc/reframe",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.9855,
+      "targeted_test_files": [
+        "unittests/test_typecheck.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532560]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.5316,
+      "artifact": "validation/reframe_2876/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "reframe_2876",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.297931195993442,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "reframe-hpc/reframe",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.3124,
+      "targeted_test_files": [
+        "unittests/test_typecheck.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532490]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.1288,
+      "artifact": "validation/reframe_2876/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "reframe_2876",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.9688253010099288,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "reframe-hpc/reframe",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.9816,
+      "targeted_test_files": [
+        "unittests/test_typecheck.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532514]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.6405,
+      "artifact": "validation/reframe_2876/empty-2"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 9972,
+  "snapshot_sha256": "489782edbbacfdc8ab54e19e84981f0b51497118fe9ee86473f180b18859dac1"
+}

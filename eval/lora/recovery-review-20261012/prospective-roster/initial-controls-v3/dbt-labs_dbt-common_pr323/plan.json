@@ -1,0 +1,81 @@
+{
+  "at_utc": "2026-10-12T22:38:53.808692+00:00",
+  "state": "FROZEN_CPU_INITIAL_CONTROL_PLAN",
+  "instance_id": "dbt-labs_dbt-common_pr323",
+  "repository": "dbt-labs/dbt-common",
+  "base_commit": "31a83f8e0a9bd77d886605bb412389ec2a8160f9",
+  "workdir": "/workspace/dbt-common",
+  "image": "aweaiteam/scaleswe@sha256:30dc734e297ecf456451f463d8152dff227fddc9a1bb481f8f585907b5ce0dfb",
+  "config_digest": "sha256:b33dbee87e806d6f25a5b5106a0f20d4e2b23b61a67cb8002811ffcbce7e2752",
+  "source_hashes": {
+    "dev/lora/collection_environment_control_v3.py": "52345f4b41982d28d83167e37262bcd9aa57c90f694bef9064944a33e1566ce8",
+    "dev/lora/recovery_verification_v2.py": "d61e7675edbb5fcb9993c573d5526deed77015e9d87121a774129c376d008a5d",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "dev/lora/collection_patch_paths.py": "596d312f82e1409fa3c6939bac4d773ce53658e088d00707437bbeaef0f772fe",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/proposal.json": "ebaacbd22e69468080b88e91294eda50f2dd0f7f4006fb36c59d7d79ac47c7c5",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr323.receipt.json": "889d6b75ec6f3865d6ccb8405dd7d4081114f7c7adb9831b1320affc5a99a9d6",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr323.manifest.json": "30dc734e297ecf456451f463d8152dff227fddc9a1bb481f8f585907b5ce0dfb",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/dbt-labs_dbt-common_pr323.json": "82351c78f0b5f4b802dc38fc54b80c7da93b14318ce374722f0116b68fab32d5"
+  },
+  "opaque_inputs": {
+    "evaluator-only.json": {
+      "sha256": "e917325ec29800548dfc3c029273b43ce5b6e384b81b4fc8b3352d253f8a9df4",
+      "bytes": 20154
+    },
+    "setup.json": {
+      "sha256": "329babe3f70a305ef7042189f8ef500fa7315b4a4956e814fc8e0014423ac334",
+      "bytes": 822
+    },
+    "source.json": {
+      "sha256": "ea10394a0418d7cb7fc4bc691204689d602367c317feb4e799b010b55b5211fa",
+      "bytes": 23010
+    },
+    "agent-input.json": {
+      "sha256": "e48fbea39b2a7666b214ff4ec41d4c00882a76c5e7a268f2c4086019c6b652d6",
+      "bytes": 2194
+    }
+  },
+  "opaque_directory": "/home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012/dbt-labs_dbt-common_pr323/initial-controls-v3",
+  "reference_filter": {
+    "reference_sections": 3,
+    "excluded_test_sections": 0,
+    "retained_reference_sections": 3,
+    "protected_paths_count": 19,
+    "path_parser": "git-numstat-forward-and-reverse-v1",
+    "patch_application_performed": false
+  },
+  "reference_source_only_sha256": "ce875898c1de245afc779b9ecdba7eee18fd6ceb91a41fabfb17bfa6a08987c4",
+  "f2p_count": 8,
+  "p2p_count": 74,
+  "schedule": [
+    "empty",
+    "reference"
+  ],
+  "reference_condition": "Run only if empty has all declared F2P failed and all P2P passed, without infrastructure errors.",
+  "cpu_cores": 1,
+  "memory_bytes": 4294967296,
+  "pids_limit": 512,
+  "network": "none",
+  "gpu_devices": 0,
+  "container_runtime": "runc",
+  "setup_timeout_seconds": 300,
+  "verification_timeout_seconds": 300,
+  "max_containers": 2,
+  "minimum_free_disk_before_pull": 32212254720,
+  "maximum_reported_image_bytes": 8589934592,
+  "automatic_retry": false,
+  "model_calls": 0,
+  "runner_version": 3,
+  "requires_explicit_owner_authorization": true,
+  "image_identity_policy": "Require frozen registry digest, manifest/config relation, platform, workdir and rootfs; Docker Id may be the bound manifest or configuration digest.",
+  "test_identity_policy": "Exact node IDs, one main phase each, explicit known subtest types and aggregate parent failures; no summary or marker fallback.",
+  "setup_policy": "Reviewed source setup only in a newly owned no-mount task container. Every failure stops the attempt.",
+  "output_policy": "Raw patch/test/output data stays outside workspace. User-facing receipts contain counts and hashes only."
+}

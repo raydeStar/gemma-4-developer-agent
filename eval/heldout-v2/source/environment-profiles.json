@@ -1,0 +1,317 @@
+{
+  "mashumaro": {
+    "repo": "Fatal1ty/mashumaro",
+    "recipe_source_instance": "Fatal1ty__mashumaro-220",
+    "requirements": "coverage==7.8.0\nexceptiongroup==1.2.2\nexecnet==2.1.1\niniconfig==2.1.0\n-e git+https://github.com/Fatal1ty/mashumaro.git@c076075516af07c0bb552b1a388019380f8d76ae#egg=mashumaro\npackaging==24.2\npluggy==1.5.0\npytest==8.3.5\npytest-asyncio==0.26.0\npytest-cov==6.0.0\npytest-mock==3.14.0\npytest-xdist==3.6.1\ntomli==2.2.1\ntyping_extensions==4.13.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest",
+        "pytest-cov",
+        "pytest-xdist",
+        "pytest-mock",
+        "pytest-asyncio"
+      ],
+      "pre_install": null,
+      "python": "3.9",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "3.12",
+    "target_kept": 16
+  },
+  "rdflib": {
+    "repo": "RDFLib/rdflib",
+    "recipe_source_instance": "RDFLib__rdflib-2474",
+    "requirements": "exceptiongroup==1.2.2\niniconfig==2.1.0\nisodate==0.6.1\npackaging==24.2\npluggy==1.5.0\npyparsing==3.2.3\npytest==8.3.5\n-e git+https://github.com/RDFLib/rdflib.git@0ea6ca579442219d67ffb1fc7313f05fd16d8d49#egg=rdflib\nsix==1.17.0\ntomli==2.2.1\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.9",
+      "reqs_path": [
+        "requirements/base.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "6.3",
+    "target_kept": 16
+  },
+  "textual": {
+    "repo": "Textualize/textual",
+    "recipe_source_instance": "Textualize__textual-5237",
+    "requirements": "coverage==7.8.0\nexceptiongroup==1.2.2\nexecnet==2.1.1\niniconfig==2.1.0\nlinkify-it-py==2.0.3\nmarkdown-it-py==3.0.0\nmdit-py-plugins==0.4.2\nmdurl==0.1.2\npackaging==24.2\nplatformdirs==4.3.7\npluggy==1.5.0\nPygments==2.19.1\npytest==8.3.5\npytest-asyncio==0.26.0\npytest-cov==6.0.0\npytest-mock==3.14.0\npytest-xdist==3.6.1\nrich==14.0.0\n-e git+https://github.com/Textualize/textual.git@0e9e3205e753388615badd989d7fab1aaba21ad5#egg=textual\ntomli==2.2.1\ntyping_extensions==4.13.0\nuc-micro-py==1.0.3\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest",
+        "pytest-cov",
+        "pytest-xdist",
+        "pytest-mock",
+        "pytest-asyncio"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.9",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "0.85",
+    "target_kept": 16
+  },
+  "anyio": {
+    "repo": "agronholm/anyio",
+    "recipe_source_instance": "agronholm__anyio-864",
+    "requirements": "-e git+https://github.com/agronholm/anyio.git@a5b4e55f984ceeff916a3fb386f9119ba5e70b97#egg=anyio\nattrs==25.3.0\ncffi==1.17.1\ncoverage==7.8.0\ncryptography==44.0.2\nexceptiongroup @ file:///croot/exceptiongroup_1706031385326/work\nhypothesis==6.130.8\nidna==3.10\niniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work\noutcome==1.3.0.post0\npackaging @ file:///croot/packaging_1734472117206/work\npluggy @ file:///croot/pluggy_1733169602837/work\npsutil==7.0.0\npycparser==2.22\npytest @ file:///croot/pytest_1738938843180/work\nsniffio==1.3.1\nsortedcontainers==2.4.0\ntomli @ file:///opt/conda/conda-bld/tomli_1657175507142/work\ntrio==0.29.0\ntrustme==1.2.1\ntyping_extensions==4.13.1\nuvloop==0.21.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[test]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "pytest",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": null,
+      "python": "3.9",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "4.8",
+    "target_kept": 16
+  },
+  "apispec": {
+    "repo": "marshmallow-code/apispec",
+    "recipe_source_instance": "marshmallow-code__apispec-961",
+    "requirements": "-e git+https://github.com/marshmallow-code/apispec.git@59751b7154270ea94838019fd103a1a8b4590e29#egg=apispec\nattrs==25.3.0\ncachetools==5.5.2\ncertifi==2025.1.31\ncfgv==3.4.0\nchardet==5.2.0\ncharset-normalizer==3.4.1\ncolorama==0.4.6\ndistlib==0.3.9\nexceptiongroup @ file:///croot/exceptiongroup_1706031385326/work\nfilelock==3.18.0\nidentify==2.6.9\nidna==3.10\niniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work\njsonschema==4.23.0\njsonschema-path==0.3.4\njsonschema-specifications==2024.10.1\nlazy-object-proxy==1.10.0\nmarshmallow==3.26.1\nnodeenv==1.9.1\nopenapi-schema-validator==0.6.3\nopenapi-spec-validator==0.7.1\npackaging @ file:///croot/packaging_1734472117206/work\npathable==0.4.4\nplatformdirs==4.3.7\npluggy @ file:///croot/pluggy_1733169602837/work\npre_commit==4.2.0\npyproject-api==1.9.0\npytest @ file:///croot/pytest_1738938843180/work\nPyYAML==6.0.2\nreferencing==0.36.2\nrequests==2.32.3\nrfc3339-validator==0.1.4\nrpds-py==0.24.0\nsix==1.17.0\ntomli==2.2.1\ntox==4.25.0\ntyping_extensions==4.13.1\nurllib3==2.3.0\nvirtualenv==20.30.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "pytest",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": null,
+      "python": "3.9",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "6.8",
+    "target_kept": 16
+  },
+  "mkdocs": {
+    "repo": "mkdocs/mkdocs",
+    "recipe_source_instance": "mkdocs__mkdocs-3564",
+    "requirements": "click==8.1.8\nexceptiongroup @ file:///croot/exceptiongroup_1706031385326/work\nghp-import==2.1.0\nimportlib_metadata==8.6.1\niniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work\nJinja2==3.1.6\nMarkdown==3.7\nMarkupSafe==3.0.2\nmergedeep==1.3.4\n-e git+https://github.com/mkdocs/mkdocs.git@d6fcc56a3e2b287a2dc0310a7472ba4cdb177854#egg=mkdocs\nmkdocs-get-deps==0.2.0\npackaging @ file:///croot/packaging_1734472117206/work\npathspec==0.12.1\nplatformdirs==4.3.7\npluggy @ file:///croot/pluggy_1733169602837/work\npytest @ file:///croot/pytest_1738938843180/work\npython-dateutil==2.9.0.post0\nPyYAML==6.0.2\npyyaml_env_tag==0.1\nsix==1.17.0\ntomli @ file:///opt/conda/conda-bld/tomli_1657175507142/work\nwatchdog==6.0.0\nzipp==3.21.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "pytest",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": null,
+      "python": "3.9",
+      "reqs_path": [
+        "requirements/requirements-docs.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "1.5",
+    "target_kept": 16
+  },
+  "xarray": {
+    "repo": "pydata/xarray",
+    "recipe_source_instance": "pydata__xarray-10035",
+    "requirements": "asciitree==0.3.3\nbokeh==3.7.2\nBottleneck==1.4.2\nCartopy==0.24.1\ncertifi==2025.1.31\ncftime==1.6.4.post1\ncharset-normalizer==3.4.1\nclick==8.1.8\ncloudpickle==3.1.1\ncontourpy==1.3.1\ncoverage==7.8.0\ncycler==0.12.1\ndask==2025.3.0\ndistributed==2025.3.0\nexceptiongroup==1.2.2\nexecnet==2.1.1\nfasteners==0.19\nflox==0.10.1\nfonttools==4.57.0\nfsspec==2025.3.2\nh5netcdf==1.6.1\nh5py==3.13.0\nidna==3.10\nimportlib_metadata==8.6.1\niniconfig==2.1.0\nJinja2==3.1.6\nkiwisolver==1.4.8\nllvmlite==0.44.0\nlocket==1.0.0\nlz4==4.4.4\nMarkupSafe==3.0.2\nmatplotlib==3.10.1\nmsgpack==1.1.0\nnarwhals==1.33.0\nnc-time-axis==1.4.1\nnetCDF4==1.7.2\nnumba==0.61.0\nnumbagg==0.9.0\nnumcodecs==0.13.1\nnumpy==2.1.3\nnumpy-groupies==0.11.2\nopt_einsum==3.4.0\npackaging==24.2\npandas==2.2.3\npartd==1.4.2\npillow==11.1.0\nplatformdirs==4.3.7\npluggy==1.5.0\npooch==1.8.2\npsutil==7.0.0\npyarrow==19.0.1\npyparsing==3.2.3\npyproj==3.7.1\npyshp==2.3.1\npytest==8.3.5\npytest-cov==6.1.0\npytest-env==1.1.5\npytest-timeout==2.3.1\npytest-xdist==3.6.1\npython-dateutil==2.9.0.post0\npytz==2025.2\nPyYAML==6.0.2\nrequests==2.32.3\nscipy==1.15.2\nseaborn==0.13.2\nshapely==2.1.0\nsix==1.17.0\nsortedcontainers==2.4.0\nsparse==0.16.0\ntblib==3.1.0\ntomli==2.2.1\ntoolz==1.0.0\ntornado==6.4.2\ntzdata==2025.2\nurllib3==2.3.0\n-e git+https://github.com/pydata/xarray.git@d57f05c1a405dc8541fff3c92a5d9577a6df1d5b#egg=xarray\nxyzservices==2025.1.0\nzarr==2.18.3\nzict==3.0.0\nzipp==3.21.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[complete]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest",
+        "pytest-cov",
+        "pytest-xdist",
+        "pytest-env",
+        "pytest-timeout"
+      ],
+      "pre_install": null,
+      "python": "3.10",
+      "reqs_path": [
+        "requirements/base.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "2025.01",
+    "target_kept": 16
+  },
+  "setuptools_scm": {
+    "repo": "pypa/setuptools_scm",
+    "recipe_source_instance": "pypa__setuptools_scm-1020",
+    "requirements": "exceptiongroup==1.2.2\niniconfig==2.1.0\npackaging==24.2\npluggy==1.5.0\npytest==8.3.5\n-e git+https://github.com/pypa/setuptools_scm.git@fee09f4cb57de4a50becc4eba0639bbb68d86725#egg=setuptools_scm\ntomli==2.2.1\ntyping_extensions==4.13.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.9",
+      "reqs_path": [
+        "requirements/base.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "8.0",
+    "target_kept": 16
+  },
+  "sphinx": {
+    "repo": "sphinx-doc/sphinx",
+    "recipe_source_instance": "sphinx-doc__sphinx-13391",
+    "requirements": "alabaster==1.0.0\nbabel==2.17.0\ncertifi==2025.1.31\ncharset-normalizer==3.4.1\nCython==3.0.12\ndefusedxml==0.7.1\ndocutils==0.21.2\nexecnet==2.1.1\nidna==3.10\nimagesize==1.4.1\niniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work\nJinja2==3.1.6\nMarkupSafe==3.0.2\npackaging @ file:///croot/packaging_1734472117206/work\npluggy @ file:///croot/pluggy_1733169602837/work\npsutil==7.0.0\nPygments==2.19.1\npytest @ file:///croot/pytest_1738938843180/work\npytest-xdist==3.6.1\nrequests==2.32.3\nroman-numerals-py==3.1.0\nsnowballstemmer==2.2.0\n-e git+https://github.com/sphinx-doc/sphinx.git@13d2899666c9e492809adb690b9a66f7f7064ce6#egg=Sphinx\nsphinxcontrib-applehelp==2.0.0\nsphinxcontrib-devhelp==2.0.0\nsphinxcontrib-htmlhelp==2.1.0\nsphinxcontrib-jsmath==1.0.1\nsphinxcontrib-qthelp==2.0.0\nsphinxcontrib-serializinghtml==2.0.0\nsphinxcontrib-websupport==2.0.0\ntyping_extensions==4.13.1\nurllib3==2.3.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[docs,test]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "pytest",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": null,
+      "python": "3.11",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "8.2",
+    "target_kept": 16
+  },
+  "sympy": {
+    "repo": "sympy/sympy",
+    "recipe_source_instance": "sympy__sympy-27809",
+    "requirements": "attrs==25.3.0\ncoverage==7.8.0\nexceptiongroup==1.2.2\nexecnet==2.1.1\nflake8==7.2.0\nflake8-comprehensions==3.16.0\nhypothesis==6.130.8\niniconfig==2.1.0\nmccabe==0.7.0\nmpmath==1.3.0\npackaging==24.2\npluggy==1.5.0\npycodestyle==2.13.0\npyflakes==3.3.2\npytest==8.3.5\npytest-asyncio==0.26.0\npytest-cov==6.1.0\npytest-doctestplus==1.4.0\npytest-mock==3.14.0\npytest-split==0.10.0\npytest-timeout==2.3.1\npytest-xdist==3.6.1\nsortedcontainers==2.4.0\n-e git+https://github.com/sympy/sympy.git@490c6d0f7df7b02a70e04c0ed4ead899cd430e70#egg=sympy\ntomli==2.2.1\ntyping_extensions==4.13.1\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest pytest-cov pytest-xdist pytest-mock pytest-asyncio",
+        "pytest"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y antlr4 clang"
+      ],
+      "python": "3.9",
+      "reqs_path": [
+        "requirements-dev.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "1.13",
+    "target_kept": 16
+  },
+  "towncrier": {
+    "repo": "twisted/towncrier",
+    "recipe_source_instance": "twisted__towncrier-687",
+    "requirements": "alabaster==0.7.16\nargcomplete==3.6.2\nattrs==25.3.0\nAutomat==24.8.1\nbabel==2.17.0\nbeautifulsoup4==4.13.3\ncertifi==2025.1.31\ncharset-normalizer==3.4.1\nclick==8.1.8\ncolorlog==6.9.0\nconstantly==23.10.4\ndependency-groups==1.3.0\ndistlib==0.3.9\ndocutils==0.21.2\nexceptiongroup @ file:///croot/exceptiongroup_1706031385326/work\nfilelock==3.18.0\nfuro==2024.8.6\nhyperlink==21.0.0\nidna==3.10\nimagesize==1.4.1\nimportlib_metadata==8.6.1\nimportlib_resources==6.5.2\nincremental==24.7.2\niniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work\nJinja2==3.1.6\nMarkupSafe==3.0.2\nnox==2025.2.9\npackaging @ file:///croot/packaging_1734472117206/work\nplatformdirs==4.3.7\npluggy @ file:///croot/pluggy_1733169602837/work\nPygments==2.19.1\npytest @ file:///croot/pytest_1738938843180/work\nrequests==2.32.3\nsnowballstemmer==2.2.0\nsoupsieve==2.6\nSphinx==7.4.7\nsphinx-basic-ng==1.0.0b2\nsphinxcontrib-applehelp==2.0.0\nsphinxcontrib-devhelp==2.0.0\nsphinxcontrib-htmlhelp==2.1.0\nsphinxcontrib-jsmath==1.0.1\nsphinxcontrib-qthelp==2.0.0\nsphinxcontrib-serializinghtml==2.0.0\ntomli @ file:///opt/conda/conda-bld/tomli_1657175507142/work\n-e git+https://github.com/twisted/towncrier.git@cd0d2df75d3fe8d6d8795a52e7fd115c43cf6f0c#egg=towncrier\nTwisted==24.11.0\ntyping_extensions==4.13.1\nurllib3==2.3.0\nvirtualenv==20.30.0\nzipp==3.21.0\nzope.interface==7.2\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "pytest",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": null,
+      "python": "3.9",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "24.8",
+    "target_kept": 16
+  },
+  "zarr-python": {
+    "repo": "zarr-developers/zarr-python",
+    "recipe_source_instance": "zarr-developers__zarr-python-3015",
+    "requirements": "aiobotocore==2.21.1\naiohappyeyeballs==2.6.1\naiohttp==3.11.16\naioitertools==0.12.0\naiosignal==1.3.2\nattrs==25.3.0\nblinker==1.9.0\nboto3==1.37.1\nbotocore==1.37.1\ncertifi==2025.1.31\ncffi==1.17.1\ncharset-normalizer==3.4.1\nclick==8.1.8\ncoverage==7.8.0\ncrc32c==2.7.1\ncryptography==44.0.2\nDeprecated==1.2.18\ndonfig==0.8.1.post1\nFlask==3.1.0\nflask-cors==5.0.1\nfrozenlist==1.5.0\nfsspec==2025.3.2\nhypothesis==6.130.8\nidna==3.10\niniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work\nitsdangerous==2.2.0\nJinja2==3.1.6\njmespath==1.0.1\nlmdb==1.6.2\nMarkupSafe==3.0.2\nmoto==5.1.2\nmsgpack==1.1.0\nmultidict==6.3.2\nmypy==1.15.0\nmypy-extensions==1.0.0\nnumcodecs==0.15.1\nnumpy==2.2.4\npackaging @ file:///croot/packaging_1734472117206/work\npluggy @ file:///croot/pluggy_1733169602837/work\npropcache==0.3.1\npy-partiql-parser==0.6.1\npycparser==2.22\npytest @ file:///croot/pytest_1738938843180/work\npytest-asyncio==0.26.0\npytest-cov==6.1.0\npython-dateutil==2.9.0.post0\nPyYAML==6.0.2\nrequests==2.32.3\nresponses==0.25.7\ns3fs==2025.3.2\ns3transfer==0.11.3\nsix==1.17.0\nsortedcontainers==2.4.0\ntyping_extensions==4.13.1\nuniversal_pathlib==0.2.6\nurllib3==2.3.0\nWerkzeug==3.1.3\nwrapt==1.17.2\nxmltodict==0.14.2\nyarl==1.18.3\n-e git+https://github.com/zarr-developers/zarr-python.git@96c967786c42e235f4d07dfcdd2a3a72bcd508e1#egg=zarr\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "pytest",
+      "pip_packages": [
+        "coverage",
+        "pytest",
+        "pytest-cov",
+        "msgpack",
+        "lmdb",
+        "s3fs",
+        "pytest-asyncio",
+        "moto[s3]",
+        "flask-cors",
+        "flask",
+        "requests",
+        "mypy",
+        "hypothesis",
+        "universal-pathlib"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.11",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "3.0",
+    "target_kept": 16
+  }
+}

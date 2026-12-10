@@ -1,0 +1,101 @@
+621:     def forward(self, *args, **kwargs):
+622:         """Return the first arg from args or the first value from kwargs."""
+623:         return args[0] if args else next(iter(kwargs.values()))
+624: 
+625: 
+626: def make_layers(
+627:     num_hidden_layers: int,
+628:     layer_fn: LayerFn,
+629:     prefix: str,
+630: ) -> tuple[int, int, torch.nn.ModuleList]:
+631:     """Make a list of layers with the given layer function, taking
+632:     pipeline parallelism into account.
+633: 
+634:     Args:
+635:         num_hidden_layers: Total number of hidden layers in the model.
+636:         layer_fn: Function to create a layer given its index.
+637:         prefix: Prefix for layer names.
+638: 
+639:     Returns:
+640:         Tuple of (start_layer, end_layer, modules).
+641:     """
+642:     from vllm.distributed.parallel_state import get_pp_group
+643:     from vllm.distributed.utils import get_pp_indices
+644:     from vllm.model_executor.offloader import get_offloader
+645: 
+646:     start_layer, end_layer = get_pp_indices(
+647:         num_hidden_layers, get_pp_group().rank_in_group, get_pp_group().world_size
+648:     )
+649: 
+650:     modules = torch.nn.ModuleList(
+651:         [PPMissingLayer() for _ in range(start_layer)]
+652:         + get_offloader().wrap_modules(
+653:             layer_fn(prefix=f"{prefix}.{idx}") for idx in range(start_layer, end_layer)
+654:         )
+655:         + [PPMissingLayer() for _ in range(end_layer, num_hidden_layers)]
+656:     )
+657: 
+658:     return start_layer, end_layer, modules
+659: 
+660: 
+661: # NOTE: don't use lru_cache here because it can prevent garbage collection
+662: _model_to_pp_missing_layer_names: dict[int, list[str]] = {}
+663: 
+664: 
+665: def get_pp_missing_layer_names(model: torch.nn.Module) -> list[str]:
+666:     """Get the names of the missing layers in a pipeline parallel model."""
+667:     model_id = id(model)
+668:     if model_id in _model_to_pp_missing_layer_names:
+669:         return _model_to_pp_missing_layer_names[model_id]
+670: 
+671:     missing_layer_names = []
+672:     for name, module in model.named_modules():
+673:         if isinstance(module, (StageMissingLayer, PPMissingLayer)):
+674:             # NOTE: the trailing dot is used to match the prefix of the layer.
+675:             # without the dot, we could match a layer that is not missing,
+676:             # e.g., 'encoder.layer.1' would match 'encoder.layer.11'
+677:             missing_layer_names.append(name + ".")
+678:     _model_to_pp_missing_layer_names[model_id] = missing_layer_names
+679: 
+680:     return missing_layer_names
+681: 
+682: 
+683: def is_pp_missing_parameter(name: str, model: torch.nn.Module) -> bool:
+684:     """Check if a parameter is missing in a pipeline parallel model."""
+685:     if isinstance(model, (StageMissingLayer, PPMissingLayer)):
+686:         return True
+687: 
+688:     return any(
+689:         name.startswith(missing_layer_name)
+690:         for missing_layer_name in get_pp_missing_layer_names(model)
+691:     )
+692: 
+693: 
+694: def make_empty_intermediate_tensors_factory(keys: list[str], hidden_size: int):
+695:     def make_empty_intermediate_tensors(
+696:         batch_size: int,
+697:         dtype: torch.dtype,
+698:         device: torch.device,
+699:     ) -> IntermediateTensors:
+700:         return IntermediateTensors(
+701:             {
+702:                 key: torch.zeros((batch_size, hidden_size), dtype=dtype, device=device)
+703:                 for key in keys
+704:             }
+705:         )
+706: 
+707:     return make_empty_intermediate_tensors
+708: 
+709: 
+710: def maybe_prefix(prefix: str, name: str) -> str:
+711:     """Add a prefix to a name if the prefix is non-empty.
+712: 
+713:     Args:
+714:         prefix: The prefix to add. If empty, no prefix will be added.
+715:         name: The name to potentially prefix.
+716: 
+717:     Returns:
+718:         The string "prefix.name" if prefix was non-empty, otherwise just "name".
+719:     """
+720:     return name if not prefix else f"{prefix}.{name}"
+721: 

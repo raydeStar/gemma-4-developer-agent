@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-10-03T14:57:17.566294+00:00",
+  "plan_sha256": "062a4dedadbcdc44b83ce5ef12258095469c166da1872f7bac18b5987f1939c4",
+  "prior_checks": [
+    {
+      "group": "inventory_source_checks",
+      "checked": 56,
+      "mismatches": 0
+    },
+    {
+      "group": "source_refs",
+      "checked": 18,
+      "mismatches": 0
+    },
+    {
+      "group": "protected_files",
+      "checked": 91,
+      "mismatches": 0
+    },
+    {
+      "group": "runtime_artifacts",
+      "checked": 69,
+      "mismatches": 0
+    },
+    {
+      "group": "downstream_study_artifacts",
+      "checked": 35,
+      "mismatches": 0
+    }
+  ],
+  "prior_freeze_sha256": "c9394f0d43e825ab8181267e139a89ebe74a2af71749ed5ed756db13e30174c9",
+  "prior_manifest_sha256": "137ca221bec3ee36c2ddf36a0b2272885c07232be37bf708a2f2ee65a2ad3b71",
+  "prior_manifest_path": "experiments/downstream-audit-2026-10-03/manifest.json",
+  "consumption_sources": [
+    {
+      "path": "experiments/ledger.jsonl",
+      "sha256": "c2fba2cc197430c5d0f81f1a62d10dce7f15f8ff8dc9420a5e19a248866cf734",
+      "row_count": 29
+    },
+    {
+      "path": "experiments/quick-v1/ledger.jsonl",
+      "sha256": "47bf0940700d3f32f78935c57021a473fd0a2d4970f8c23eff41cac8919eea13",
+      "row_count": 4
+    }
+  ],
+  "excluded_task_ids": [
+    "fastapi_11355",
+    "fastapi_14482",
+    "fastapi_14512",
+    "fastapi_14953",
+    "fastapi_15661",
+    "requests_6644",
+    "requests_6757",
+    "requests_7427",
+    "requests_7505",
+    "rich_3278",
+    "rich_3535",
+    "rich_3905",
+    "rich_4076"
+  ],
+  "selected_runs": [
+    {
+      "stratum": "comparison_first_pass",
+      "task_id": "fastapi_14786",
+      "run_id": "gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003",
+      "qualified_outcome": "PASS",
+      "trace_path": "trajectories/successful/gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003/trace.json",
+      "trace_sha256": "668145220a6cc936a79684385824b4ac40233487dd35211c9758012f13fcde8d",
+      "metadata_path": "trajectories/successful/gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003/metadata.json",
+      "metadata_sha256": "1dfc59500f11dc5d3e9ca3fd1bba10e81f6cdb353373a22dd9ca288b38cbd79b",
+      "receipt_path": "trajectories/successful/gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003/receipt.json",
+      "receipt_sha256": "f8ed7d18045e3c7e765503a72b5386631881393212f0d80c411cc2d920aec29e",
+      "run_manifest_path": "runs/gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003/manifest.json",
+      "run_manifest_sha256": "460744b27c3b7e502ecfd07b19d0c88f80dcef319121c4d9154fd4066ac40f16"
+    },
+    {
+      "stratum": "comparison_first_pass",
+      "task_id": "rich_4006",
+      "run_id": "gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011",
+      "qualified_outcome": "FAIL",
+      "trace_path": "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json",
+      "trace_sha256": "b4c60867b56513bb992145fce227437b0618e16aca0d9ef05ca7c9d685aa0ddc",
+      "metadata_path": "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/metadata.json",
+      "metadata_sha256": "a12ce27224b1584a7d75019eafb6c3e88f66186499b66475ad55ab018dbfd1d9",
+      "receipt_path": "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/receipt.json",
+      "receipt_sha256": "38f2d335eb21f2090e4292349af8fc9e20d7f1ea29d0343c000fe0334ef99294",
+      "run_manifest_path": "runs/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/manifest.json",
+      "run_manifest_sha256": "3dc0ac7898220c9109b39945abebe4a4e95a7ec3b2c84d172682b8f3ad307da4"
+    },
+    {
+      "stratum": "comparison_first_pass",
+      "task_id": "rich_4077",
+      "run_id": "gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016",
+      "qualified_outcome": "PASS",
+      "trace_path": "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json",
+      "trace_sha256": "0f626370495f7eb56ab32c887536ae0cf140d6b37e6dac4c2eb89265f4c1e332",
+      "metadata_path": "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/metadata.json",
+      "metadata_sha256": "d539e056c92dfcbb733b992dd3a1392d115334ec54a6a885a1da86b54338c8e3",
+      "receipt_path": "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/receipt.json",
+      "receipt_sha256": "98a47b44e5f0c981f6933b11b6061826a8fba13d91a236b3f02dc995ffe504d7",
+      "run_manifest_path": "runs/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/manifest.json",
+      "run_manifest_sha256": "bc0cc564f047d10c8bb34c755d5a55954a6eadbcdf5ff0e4050ef443d14e975b"
+    },
+    {
+      "stratum": "comparison_first_pass",
+      "task_id": "rich_3934",
+      "run_id": "gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019",
+      "qualified_outcome": "FAIL",
+      "trace_path": "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json",
+      "trace_sha256": "5c1d2e10cb32e32eb2a066ff93c0590306d7eaa2f24c27d5d589485d8dca4dd8",
+      "metadata_path": "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/metadata.json",
+      "metadata_sha256": "d7526c7927dcabf85f2250889e702cb3d7a71b2780e19a949f8f702fe8c4051e",
+      "receipt_path": "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/receipt.json",
+      "receipt_sha256": "7183897749fd76d6544e35b06bfd5b81ff732ebff2832087046fd25f2a0dfa7e",
+      "run_manifest_path": "runs/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/manifest.json",
+      "run_manifest_sha256": "ad3a11596d4df3e2ac6f36f47eab5ec795294b9dbf0fd610761abfc9d68123c1"
+    },
+    {
+      "stratum": "comparison_selective_repeat",
+      "task_id": "rich_4077",
+      "run_id": "gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001",
+      "qualified_outcome": "PASS",
+      "trace_path": "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json",
+      "trace_sha256": "d5b31b43bbc6e4188cd21b141fc6c98500e153a12eb2233f577b879fa0570325",
+      "metadata_path": "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/metadata.json",
+      "metadata_sha256": "b7f4559d34c0f7eb7b74b6de17d5027ab7da808274d278c98ac4c174573b640e",
+      "receipt_path": "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/receipt.json",
+      "receipt_sha256": "cb18f3008b91b537184f4c9c86a16498d059e2a5f506dda8489228cf042d1b7a",
+      "run_manifest_path": "runs/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/manifest.json",
+      "run_manifest_sha256": "e30998e1277d02602a6a05674b1a40bbbdc73ce3dc0b752cc10fe9836c6eda79"
+    },
+    {
+      "stratum": "comparison_selective_repeat",
+      "task_id": "rich_4006",
+      "run_id": "gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002",
+      "qualified_outcome": "FAIL",
+      "trace_path": "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json",
+      "trace_sha256": "4d318ae7c6dd3a859a6b064df599fef606e2d3d987df65bc48683ce0614db438",
+      "metadata_path": "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/metadata.json",
+      "metadata_sha256": "3988246367562d3a794634a72c0d383e8b7af3ff0099fd1627bcb01c5322b066",
+      "receipt_path": "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/receipt.json",
+      "receipt_sha256": "b1cbc8b7c33557197638703e250bc942426044752b481b3b6b05244666057000",
+      "run_manifest_path": "runs/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/manifest.json",
+      "run_manifest_sha256": "f57f05ebade58139847e67a501f015ffa88f4f3f38ac0fdc0115c49f0d02f148"
+    }
+  ],
+  "design_exposed_task_ids": [
+    "fastapi_12942",
+    "fastapi_14356",
+    "fastapi_14786",
+    "fastapi_14794",
+    "rich_3772",
+    "rich_3894",
+    "rich_3934",
+    "rich_3935",
+    "rich_4006",
+    "rich_4077"
+  ],
+  "new_design_task_ids": [],
+  "fresh_tasks_selected": 0,
+  "holdout_content_opened": false,
+  "eligibility_attestation": null,
+  "scope": "Already-consumed trajectories; no admission or launch permission"
+}

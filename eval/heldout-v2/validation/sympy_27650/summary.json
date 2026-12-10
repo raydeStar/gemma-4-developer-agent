@@ -1,0 +1,55 @@
+{
+  "instance_id": "sympy_27650",
+  "source_instance_id": "sympy__sympy-27650",
+  "repo": "sympy/sympy",
+  "base_commit": "54c3a59954bd98cab616800cc6502bf31c9153e8",
+  "created_at": "2025-02-23 08:15:50",
+  "version": "1.13",
+  "environment": "sympy",
+  "gold_files": [
+    "sympy/polys/polytools.py"
+  ],
+  "changed_lines": 11,
+  "swe_rebench_filtered": true,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sympy_27650",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 67.49723124501179,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sympy/sympy",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 67.5375,
+      "targeted_test_files": [
+        "sympy/polys/tests/test_polytools.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 70.1167,
+      "artifact": "validation/sympy_27650/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 59549,
+  "snapshot_sha256": "34ecbc0fc60ec7f4c4d1e80cd2d1a02a429d27536cf988584dafaccdacf62914"
+}

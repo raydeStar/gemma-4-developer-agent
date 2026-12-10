@@ -1,0 +1,290 @@
+{
+  "at_utc": "2026-10-12T14:59:42.192374+00:00",
+  "type": "owner_requested_local_gpu_release",
+  "owner_request": "Wind down the 4090 safely for about 20 minutes to do local work.",
+  "state": "STOPPED_FOR_OWNER_GPU_USE",
+  "run": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+  "scheduled": 54,
+  "returned": 8,
+  "returned_task_ids": [
+    "marshmallow_1524",
+    "marshmallow_1702",
+    "marshmallow_1810",
+    "pvlib_1140",
+    "pvlib_1154",
+    "pvlib_1160",
+    "pvlib_1165",
+    "pvlib_1193"
+  ],
+  "interrupted_task_ids_from_started_logs": [
+    "pvlib_1213"
+  ],
+  "not_started_task_ids": [
+    "pvlib_1218",
+    "pvlib_1224",
+    "pvlib_1349",
+    "pvlib_1589",
+    "pvlib_1606",
+    "pvlib_1653",
+    "pvlib_1707",
+    "pvlib_1737",
+    "pvlib_1738",
+    "pvlib_1782",
+    "pvlib_1832",
+    "pvlib_1852",
+    "pydicom_1000",
+    "pydicom_1033",
+    "pydicom_1050",
+    "pydicom_1139",
+    "pydicom_1413",
+    "pydicom_793",
+    "pydicom_800",
+    "pydicom_816",
+    "pydicom_900",
+    "pydicom_901",
+    "pydicom_933",
+    "pydicom_938",
+    "pydicom_958",
+    "pydicom_965",
+    "pydicom_996",
+    "sqlfluff_2419",
+    "sqlfluff_2509",
+    "sqlfluff_2573",
+    "sqlfluff_2625",
+    "sqlfluff_2641",
+    "sqlfluff_2998",
+    "sqlfluff_3354",
+    "sqlfluff_3411",
+    "sqlfluff_3435",
+    "sqlfluff_4041",
+    "sqlfluff_4051",
+    "sqlfluff_4151",
+    "sqlfluff_4753",
+    "sqlfluff_4778",
+    "sqlfluff_4834",
+    "sqlfluff_4997",
+    "sqlfluff_5074",
+    "sqlfluff_5206"
+  ],
+  "terminated_owned_processes": {
+    "windows_controller": 28228,
+    "windows_runner": 28820,
+    "windows_model": 38176,
+    "linux_harness": 178572
+  },
+  "verification": {
+    "controller_session_95175_exit_code": 1,
+    "remaining_owned_windows_processes": [],
+    "remaining_owned_linux_harness_processes": [],
+    "gpu_sample": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "memory_used_mib": 1732,
+      "memory_total_mib": 24564,
+      "utilization_percent": 20,
+      "power_watts": 21.88
+    },
+    "interpretation": "Our model and queue are gone; residual GPU activity belongs to desktop or other applications and was left untouched."
+  },
+  "evidence_policy": "Preserve all completed and partial evidence. Owner interruption is not a model failure or valid completed timing study. Do not use an incomplete cohort for the timing gate. Do not automatically retry the interrupted task.",
+  "resume_policy": "Keep local GPU queue stopped until owner says it is available. No timer-based restart. Any continuation must preserve this segment and explicitly account for the interrupted task and remaining schedule. Do not rerun the old controller or label.",
+  "colab": {
+    "state": "continues remotely",
+    "last_visible_output_utc": "2026-10-12T14:54:00Z",
+    "returned_rows": 30,
+    "scheduled_rows": 64,
+    "cleanup_target_utc": "2026-10-12T16:55:00Z"
+  },
+  "files_preserved": [
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/console.log",
+      "bytes": 1022,
+      "sha256": "d55a53eed5078d1d017f6e32bc5eb83046bc5935a17fdbee8b025e393dea691b"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/logs/marshmallow_1524.log",
+      "bytes": 7289,
+      "sha256": "66f719a687bf41d86271a23861268565187f19a63d3677e14d09d385fde91e9b"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/logs/marshmallow_1702.log",
+      "bytes": 7748,
+      "sha256": "ba6d420bb466961f75b8289a5515b5655288e3ed2624e2fd2947b7a4083a3565"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/logs/marshmallow_1810.log",
+      "bytes": 11734,
+      "sha256": "6afccdf299d1d8f72b872b45afe821a260db18eb4728079729cb4d7c9948831c"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/patches/marshmallow_1524.patch",
+      "bytes": 1295,
+      "sha256": "855d985ba0e3a732dbdd41bc61199f5075730b89dab3d3ef4db566dcb8d90fec"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/patches/marshmallow_1810.patch",
+      "bytes": 944,
+      "sha256": "f159867638100a40977a5183989be2e5fec4b291a5f665f22cdfd8f23264812c"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/summary.json",
+      "bytes": 219,
+      "sha256": "ebb3f8f927421feb928e4404adc62362adb71af5ddc2ec942117758f0e66b386"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/task_results.jsonl",
+      "bytes": 801,
+      "sha256": "0d59d096aa132c67a68ca9a6a254c5099dcba790f60217261d81130475673a8a"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/test_outputs/marshmallow_1524.log",
+      "bytes": 5353,
+      "sha256": "9c0378433b965c32e638e1125a662b64eb8145385c8a093c9088b5c8c3b716db"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/test_outputs/marshmallow_1810.log",
+      "bytes": 343,
+      "sha256": "0abc0a2c7a73b2285b5c8ad5041c8a161b6afe83cd2fefc31e80fe0409fdfea8"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/traces/trace_marshmallow_1524.json",
+      "bytes": 88142,
+      "sha256": "0a046c4c6f2ca4f314fc460b48b4f707daa240bb0969cc5d2d55c5b71e553630"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/traces/trace_marshmallow_1702.json",
+      "bytes": 97632,
+      "sha256": "afc4692592cd4276aa31e20f7f8afa606f7c30dbd86edb73b46881e777f23500"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/traces/trace_marshmallow_1810.json",
+      "bytes": 94119,
+      "sha256": "d9005ea1009da8f3ca31a12abedc659c62a245548e29ef0d2f3e986c16e9308a"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/console.log",
+      "bytes": 836,
+      "sha256": "d96467f6e5963f41ba67cab990464ff920b7e24c8f3078e590bd3cc4a1e619af"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/logs/pvlib_1140.log",
+      "bytes": 11577,
+      "sha256": "acd926635fec67c92c09a5e163eea0bc11870c8f908c3e7052841b64c9562420"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/logs/pvlib_1154.log",
+      "bytes": 4516,
+      "sha256": "3c9a325d5dcb8c5aaf44cb9079641202760cd675a427ba42a266b5cc66bc0c41"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/logs/pvlib_1160.log",
+      "bytes": 11263,
+      "sha256": "e019ee355b7506be31b9046827c8bd51f1998696ae493fd8ada1730ef1309539"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/logs/pvlib_1165.log",
+      "bytes": 12402,
+      "sha256": "8b0192d5f6920a865973d59727847d75dcbb41b82c687c8408fe666d05716132"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/logs/pvlib_1193.log",
+      "bytes": 11891,
+      "sha256": "27a87804226a1ab2dec3bb5ef7a3a20205b18f99559052ae149ffc737eff0b85"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/logs/pvlib_1213.log",
+      "bytes": 1715,
+      "sha256": "556c979449ab402e1f2da8dec4247cfc2c840e7448cea0256fe71bfc2dedffe2"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/patches/pvlib_1140.patch",
+      "bytes": 2035,
+      "sha256": "de92b869a59402d5d34ccfe162f303f501afc2c89171c036057fd26ab0cf6fb5"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/patches/pvlib_1154.patch",
+      "bytes": 668,
+      "sha256": "c2e42019cacd7c2832b074ce9309cddf0804ba26c6262edf0f718a6e4ca619ee"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/patches/pvlib_1160.patch",
+      "bytes": 2232,
+      "sha256": "dbc5e8ad952c85c6be770fc59a2855719518f3a14ae6852561638d54cbe98e15"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/patches/pvlib_1193.patch",
+      "bytes": 2552,
+      "sha256": "7c8b554c7ef220e9f14cefc108927ee46c5842f965985276d4255e9ce7be3fa6"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/summary.json",
+      "bytes": 191,
+      "sha256": "f85520fa9c3edbc1e45918c7467fbc1c458299a5c998c2cc5f5c004cde8624f2"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/task_results.jsonl",
+      "bytes": 1163,
+      "sha256": "9e03906870942b81bf5bf082f8741a25cdd1c08d1018e599580d484a06c28b92"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/test_outputs/pvlib_1140.log",
+      "bytes": 15437,
+      "sha256": "087e73c54a9a3bc703af53c502f9bc8eca5c5868e0203178dddc17d86f998946"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/test_outputs/pvlib_1154.log",
+      "bytes": 2254,
+      "sha256": "cae55739a16e72ae7c646a31e8d3c4d687a7dd30ba228f571cdd917c6b8726b3"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/test_outputs/pvlib_1160.log",
+      "bytes": 17543,
+      "sha256": "9ad4e7b14c373360f1165b4b46ff153b4939209692b8a668d1b61bbe96dd0891"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/test_outputs/pvlib_1165.log",
+      "bytes": 32723,
+      "sha256": "7317e7525e2a430a2b0b91d0ad1a4aa25a8895090de24a4374d6261a9be6a621"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/test_outputs/pvlib_1193.log",
+      "bytes": 18107,
+      "sha256": "96059869be9a9b3f34c9191aa5d611685b7cfe9842add8c612bc995833e49ba8"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/traces/trace_pvlib_1140.json",
+      "bytes": 110333,
+      "sha256": "6246c35b9ebd29952678559b88f7670cb5ca5aba0d7da069c8df133511ca33d4"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/traces/trace_pvlib_1154.json",
+      "bytes": 63086,
+      "sha256": "633c88826ca9dfc0f0c769c9732e38d97b8ea673fa60cc0d0abe48137d3f8708"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/traces/trace_pvlib_1160.json",
+      "bytes": 104630,
+      "sha256": "0066292b6b2a0dfebe5dd3c02b2183dd34003fff0218b759fe25846b4ce2549b"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/traces/trace_pvlib_1165.json",
+      "bytes": 102458,
+      "sha256": "b6243c22e34e8b15933c401caed8e4ffa35959a6ae76ad647e0a1b2795c7c22e"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/traces/trace_pvlib_1193.json",
+      "bytes": 113262,
+      "sha256": "3657a0d5a91577fc881cc009a4f3f94c2c0b60421e7997be79e01970ab228c1f"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/run.json",
+      "bytes": 249496,
+      "sha256": "8368fb6522006682d9ec46a9965fcccf09c9f3a261a33463c8ad4bd4063426b8"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/server.log",
+      "bytes": 234998,
+      "sha256": "5cfce26a1e3a6a3454ebdaa309fd01b14219d1ec56886e8f54c3f5a6436dd575"
+    }
+  ],
+  "upload_authorized": false
+}

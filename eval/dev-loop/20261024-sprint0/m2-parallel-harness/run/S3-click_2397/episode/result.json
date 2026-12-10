@@ -1,0 +1,42 @@
+{
+  "task": "click_2397",
+  "scenario": "S3-click_2397",
+  "state": "FAIL",
+  "budget": {
+    "timeout_seconds": 240,
+    "max_tool_calls": 48,
+    "max_time_minutes": 8,
+    "max_turns": 120
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_start_epoch": 1792853175.3447354,
+  "agent_end_epoch": 1792853268.8251011,
+  "agent_seconds": 96.49014509699998,
+  "agent_error": "Sandbox execution error: unhandled errors in a TaskGroup (1 sub-exception)",
+  "live_tasks_at_return": [
+    "<coroutine object LoggingWorker._worker_loop at 0x7247277a2110>"
+  ],
+  "live_tasks_after_20s": [
+    "<coroutine object LoggingWorker._worker_loop at 0x7247277a2110>"
+  ],
+  "trace_saved": true,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_nonempty": false,
+  "patch_files": [],
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "3 failed",
+      "155 passed"
+    ]
+  },
+  "seconds": 118.54903176599998
+}

@@ -1,0 +1,83 @@
+{
+ "customJob": {
+  "displayName": "gemma-bench-screen2-swing20-example",
+  "labels": {
+   "run": "screen2-swing20-example",
+   "cost-tag": "gemma-bench",
+   "launch-sha": "e40190283d81",
+   "scheduling": "spot",
+   "tasks": "20"
+  },
+  "jobSpec": {
+   "workerPoolSpecs": [
+    {
+     "machineSpec": {
+      "machineType": "a2-highgpu-1g",
+      "acceleratorType": "NVIDIA_TESLA_A100",
+      "acceleratorCount": 1
+     },
+     "replicaCount": "1",
+     "diskSpec": {
+      "bootDiskType": "pd-ssd",
+      "bootDiskSizeGb": 300
+     },
+     "containerSpec": {
+      "imageUri": "nvidia/cuda:12.8.1-devel-ubuntu24.04",
+      "command": [
+       "bash",
+       "-c",
+       "<bootstrap.sh>"
+      ],
+      "args": [
+       "vertex-bench",
+       "--launch-sha256",
+       "e40190283d8164687c3660b87f7169322e12b21691127b2cb8616f4a7119c8b6",
+       "--dataset",
+       "raydestar/gemma-day-20261014",
+       "--project",
+       "<gcp-project>",
+       "--secret",
+       "kaggle-api-token",
+       "--soft-deadline-minutes",
+       "220.0",
+       "--label",
+       "screen2-swing20-example"
+      ],
+      "env": [
+       {
+        "name": "VERTEX_RUNNER_B64",
+        "value": "<VERTEX_RUNNER_B64>"
+       },
+       {
+        "name": "VERTEX_RUNNER_SHA256",
+        "value": "<VERTEX_RUNNER_SHA256>"
+       },
+       {
+        "name": "PYTHONUNBUFFERED",
+        "value": "1"
+       }
+      ]
+     }
+    }
+   ],
+   "scheduling": {
+    "strategy": "SPOT",
+    "timeout": "14400s",
+    "restartJobOnWorkerRestart": false,
+    "disableRetries": true
+   },
+   "serviceAccount": "<service-account>"
+  }
+ },
+ "estimate": {
+  "scheduling": "SPOT",
+  "usd_per_hour_low": 2.7244,
+  "usd_per_hour_high": 3.0362,
+  "expected_hours": 2.5,
+  "expected_usd_low": 6.81,
+  "expected_usd_high": 7.59,
+  "timeout_hours": 4.0,
+  "worst_case_usd": 12.14,
+  "prices_as_of": "2026-10-18"
+ }
+}

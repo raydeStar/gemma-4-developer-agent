@@ -1,0 +1,152 @@
+{
+  "instance_id": "seaborn_3217",
+  "source_instance_id": "mwaskom__seaborn-3217",
+  "repo": "mwaskom/seaborn",
+  "base_commit": "623b0b723c671e99f04e8ababf19adc563f30168",
+  "created_at": "2023-01-10T12:37:28Z",
+  "version": "0.13",
+  "environment": "seaborn",
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "seaborn_3217",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 5.034076636999998,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "mwaskom/seaborn",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.0454,
+      "targeted_test_files": [
+        "tests/_marks/test_bar.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532228]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.7886,
+      "artifact": "validation/seaborn_3217/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "seaborn_3217",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.9829142370000454,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "mwaskom/seaborn",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.9948,
+      "targeted_test_files": [
+        "tests/_marks/test_bar.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532249]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.6578,
+      "artifact": "validation/seaborn_3217/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "seaborn_3217",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 4.457854515000008,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "mwaskom/seaborn",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.4688,
+      "targeted_test_files": [
+        "tests/_marks/test_bar.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532228]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.3445,
+      "artifact": "validation/seaborn_3217/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "seaborn_3217",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 4.475454276999983,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "mwaskom/seaborn",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.4866,
+      "targeted_test_files": [
+        "tests/_marks/test_bar.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532249]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.0911,
+      "artifact": "validation/seaborn_3217/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 3103,
+  "snapshot_sha256": "d951c5e6a0bd0190497f1b88af25bb88ddaa74fdce62b6b24abea0fd3f0d4ac5"
+}

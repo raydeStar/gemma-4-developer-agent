@@ -1,0 +1,58 @@
+{
+  "profile": {
+    "repo": "pydata/xarray",
+    "recipe_source_instance": "pydata__xarray-10035",
+    "requirements": "asciitree==0.3.3\nbokeh==3.7.2\nBottleneck==1.4.2\nCartopy==0.24.1\ncertifi==2025.1.31\ncftime==1.6.4.post1\ncharset-normalizer==3.4.1\nclick==8.1.8\ncloudpickle==3.1.1\ncontourpy==1.3.1\ncoverage==7.8.0\ncycler==0.12.1\ndask==2025.3.0\ndistributed==2025.3.0\nexceptiongroup==1.2.2\nexecnet==2.1.1\nfasteners==0.19\nflox==0.10.1\nfonttools==4.57.0\nfsspec==2025.3.2\nh5netcdf==1.6.1\nh5py==3.13.0\nidna==3.10\nimportlib_metadata==8.6.1\niniconfig==2.1.0\nJinja2==3.1.6\nkiwisolver==1.4.8\nllvmlite==0.44.0\nlocket==1.0.0\nlz4==4.4.4\nMarkupSafe==3.0.2\nmatplotlib==3.10.1\nmsgpack==1.1.0\nnarwhals==1.33.0\nnc-time-axis==1.4.1\nnetCDF4==1.7.2\nnumba==0.61.0\nnumbagg==0.9.0\nnumcodecs==0.13.1\nnumpy==2.1.3\nnumpy-groupies==0.11.2\nopt_einsum==3.4.0\npackaging==24.2\npandas==2.2.3\npartd==1.4.2\npillow==11.1.0\nplatformdirs==4.3.7\npluggy==1.5.0\npooch==1.8.2\npsutil==7.0.0\npyarrow==19.0.1\npyparsing==3.2.3\npyproj==3.7.1\npyshp==2.3.1\npytest==8.3.5\npytest-cov==6.1.0\npytest-env==1.1.5\npytest-timeout==2.3.1\npytest-xdist==3.6.1\npython-dateutil==2.9.0.post0\npytz==2025.2\nPyYAML==6.0.2\nrequests==2.32.3\nscipy==1.15.2\nseaborn==0.13.2\nshapely==2.1.0\nsix==1.17.0\nsortedcontainers==2.4.0\nsparse==0.16.0\ntblib==3.1.0\ntomli==2.2.1\ntoolz==1.0.0\ntornado==6.4.2\ntzdata==2025.2\nurllib3==2.3.0\n-e git+https://github.com/pydata/xarray.git@d57f05c1a405dc8541fff3c92a5d9577a6df1d5b#egg=xarray\nxyzservices==2025.1.0\nzarr==2.18.3\nzict==3.0.0\nzipp==3.21.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[complete]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest",
+        "pytest-cov",
+        "pytest-xdist",
+        "pytest-env",
+        "pytest-timeout"
+      ],
+      "pre_install": null,
+      "python": "3.10",
+      "reqs_path": [
+        "requirements/base.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "2025.01",
+    "target_kept": 16
+  },
+  "omitted_non_pypi_or_editable_requirements": [
+    "-e git+https://github.com/pydata/xarray.git@d57f05c1a405dc8541fff3c92a5d9577a6df1d5b#egg=xarray"
+  ],
+  "harness_core_inherited": [
+    "adk-eval-core",
+    "adk-submission",
+    "annotated-types",
+    "google-adk",
+    "litellm",
+    "protobuf",
+    "pydantic",
+    "pydantic-core",
+    "swegemma",
+    "typing-inspection"
+  ],
+  "common_build_and_test_pins": {
+    "pytest": "8.3.5",
+    "pytest-mock": "3.14.0",
+    "setuptools": "75.8.0",
+    "wheel": "0.45.1",
+    "build": "1.2.2.post1",
+    "hatchling": "1.27.0",
+    "hatch-vcs": "0.4.0",
+    "setuptools-scm": "8.2.0",
+    "poetry-core": "2.1.2",
+    "flit-core": "3.11.0",
+    "typing-extensions": "4.16.0"
+  }
+}

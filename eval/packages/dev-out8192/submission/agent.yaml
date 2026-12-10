@@ -1,0 +1,18 @@
+agent_class: LlmAgent
+name: baseline
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch.
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config:
+  temperature: 0.2
+  top_p: 0.95
+  top_k: 64
+  max_output_tokens: 8192
+  thinking_config:
+    include_thoughts: true

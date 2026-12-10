@@ -1,0 +1,609 @@
+{
+  "at_utc": "2026-10-13T22:33:54.248331+00:00",
+  "source": "raydestar/gemma-colab-bench/14",
+  "attempt_label": "editguard-12b-heldout-20261013",
+  "read_only_recovery": true,
+  "model_calls": 0,
+  "archive": {
+    "path": "eval\\evening-20261013\\initial-return-v14\\archive\\gemma-colab-bench.zip",
+    "sha256": "5544391554e43f872f5d6868cb8e101ad39ef580195bc7fd1958fa91084ee212",
+    "bytes": 1420066
+  },
+  "files": [
+    {
+      "name": "bench.log",
+      "size": 8462,
+      "sha256": "a7a06ff25708e314e8d0f2ce6d9b973dda856a769b4b2e7475d49dabbb9b00d4"
+    },
+    {
+      "name": "day-d-attempt.json",
+      "size": 73,
+      "sha256": "5164c12f75e92e1a4595265d475d3db380e80157835f28e1417896e8f52814f6"
+    },
+    {
+      "name": "groups/marshmallow/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/marshmallow/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/marshmallow/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/marshmallow/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/marshmallow/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/marshmallow/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/marshmallow/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/marshmallow/bench_config.json",
+      "size": 1269,
+      "sha256": "a2c585ce5961132a96ca1ff66964907f47b6839dad40d4fa4b6ad0098cddee56"
+    },
+    {
+      "name": "groups/marshmallow/console.log",
+      "size": 45963,
+      "sha256": "903a6486a877b933fddecc720cefc5764530c20ed4fde7363b140a23e69b917f"
+    },
+    {
+      "name": "groups/marshmallow/results/v4-editguard-12b-day20261013/logs/marshmallow_1524.log",
+      "size": 15094,
+      "sha256": "9139010617b85b98d7e0d806f44a59b0f1c9d1f32f32b3eaaf649896d61856c3"
+    },
+    {
+      "name": "groups/marshmallow/results/v4-editguard-12b-day20261013/logs/marshmallow_1702.log",
+      "size": 14751,
+      "sha256": "27106aa7ffd78429cc4620ce3084f4263c15a9719be0cb63a6dfa238138e2048"
+    },
+    {
+      "name": "groups/marshmallow/results/v4-editguard-12b-day20261013/logs/marshmallow_1810.log",
+      "size": 13797,
+      "sha256": "713924d36a0a71d97fb82fd7c06938f02aa0d8ae5b1ba36b339e0272dfa84cad"
+    },
+    {
+      "name": "groups/marshmallow/results/v4-editguard-12b-day20261013/traces/trace_marshmallow_1524.json",
+      "size": 191702,
+      "sha256": "32ed41726ee1dcb06b27d8f399c3310decacc05a02e9943f1d68845a0463d4e6"
+    },
+    {
+      "name": "groups/marshmallow/results/v4-editguard-12b-day20261013/traces/trace_marshmallow_1702.json",
+      "size": 183071,
+      "sha256": "8bdb9a7792517f337fcd9a2311b0d743bba92e64d517475a1f20d07bfb36084f"
+    },
+    {
+      "name": "groups/marshmallow/results/v4-editguard-12b-day20261013/traces/trace_marshmallow_1810.json",
+      "size": 186997,
+      "sha256": "d1ceae08716d73b5b2ee5f0d2cb444c3223107111dcab1ad0be20c472e402cd2"
+    },
+    {
+      "name": "groups/marshmallow/summary.json",
+      "size": 30405,
+      "sha256": "2b441e266bdacc82832d4356adc8d260fd8efacbfc2210684fdb8cec69398a13"
+    },
+    {
+      "name": "groups/pvlib/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/pvlib/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/pvlib/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/pvlib/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/pvlib/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/pvlib/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/pvlib/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/pvlib/bench_config.json",
+      "size": 1521,
+      "sha256": "e92c3e854fcbd1b6b5570f5251296a70fbcd25fd8386956a4c6f276a6dbcec22"
+    },
+    {
+      "name": "groups/pvlib/console.log",
+      "size": 225497,
+      "sha256": "897cb1483835df581ecf55121f79be5594abd1df3c3ee4675b57a32d730b8bf0"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1140.log",
+      "size": 14978,
+      "sha256": "6fbd4d96f45fa8a3ec0117f4ac6cba5917ecd90ca86235fa8526d0dd5676886d"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1154.log",
+      "size": 7228,
+      "sha256": "fcf043d95366ffebf3a49d680aae1d7ecf82d19e96c93a85e7960c34d639aa4c"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1160.log",
+      "size": 13714,
+      "sha256": "7a4f0ed8a7f5b61c620c6b3b83ddf69c6ace1268525c3b033c892df47debf154"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1165.log",
+      "size": 12971,
+      "sha256": "79e75888212b760db9e1253ce174e47f0210075e73a28f89d5ed6f2fcd351a4f"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1193.log",
+      "size": 14326,
+      "sha256": "ccb84d4f7f3346b09404bcee541b005f4919961ba82cff77992a2eef68ca3cdf"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1213.log",
+      "size": 4921,
+      "sha256": "2a7e5901bd34cee47002e5ae2eed9b21fbe0e73618d93872dc649c694a9ee39b"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1218.log",
+      "size": 12210,
+      "sha256": "74a69e17ec5842645cb0105d39ff0a941a57c0ceb31235b23baf3b29f8ba57a1"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1224.log",
+      "size": 2753,
+      "sha256": "25e2314707985bda09632da6838e3c4bf1363b54ede5f72eb3ca5f1e17100f4d"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1349.log",
+      "size": 11818,
+      "sha256": "c074fdbdfb849a086e1a864ad102f5ee2b5ee3928409b9f6696270001fc72a55"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1589.log",
+      "size": 13181,
+      "sha256": "e6283f31b6e84757fd6d29bf01e614239d689f1847fa30193089d12f1aea0d9d"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1606.log",
+      "size": 5367,
+      "sha256": "2e05dde5d24088f56b021cb1200727ab9770801159deecbcff635e0e38004469"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1653.log",
+      "size": 9462,
+      "sha256": "2ca3e0662be6c347b0d0d5e2ecaae011144df7703fb82f00c6958b0a37ae207b"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1707.log",
+      "size": 3870,
+      "sha256": "a4681122c6fc6fdc3275d540445d3cd3621db42555b99292d286aae102c8fa71"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1737.log",
+      "size": 5818,
+      "sha256": "6ce6851e5234c896cc51b5b44adb115dc0f18a1f3e2aae6db8dcacd46969c922"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1738.log",
+      "size": 5710,
+      "sha256": "110ff04e82acb79064c526b67f67ba915161179a48d05ff2006770fc2de11c9c"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1782.log",
+      "size": 11010,
+      "sha256": "493a5463b7b4fa57d6a52a1d1eb323e71ba3b963ef61a17e64f26da6c2ff7266"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1832.log",
+      "size": 14324,
+      "sha256": "130640dee79cb3c6ee5852dd41913e68f05e7c4f728656f4bdc1432f0b1f7276"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/logs/pvlib_1852.log",
+      "size": 7809,
+      "sha256": "0ecded4fed5ecca849fa2a1abed322440f7dc093673cc9abc8d6c57f9295a588"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1140.json",
+      "size": 214358,
+      "sha256": "5ebc1a6eb8f314d4bae3a35127f943a17886f08865ebd550dc535c2aa96c6b5d"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1154.json",
+      "size": 140307,
+      "sha256": "edff7c6d20023308b046be61662c2489d094f99833acd95f0273bb428b416057"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1160.json",
+      "size": 262242,
+      "sha256": "31cf3fafcce88fdb4c4188ae8705135c409e44c538e83d17082cc633a4c944c2"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1165.json",
+      "size": 169467,
+      "sha256": "d4353e89a492fbfd067d63677c848f4e63ad959693050b9e7d5923cff517ee37"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1193.json",
+      "size": 208482,
+      "sha256": "c1ee082be4091bbb20db14559aa1f5ef478af9540e4f97facd071e1ee1cc2faa"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1213.json",
+      "size": 109464,
+      "sha256": "30fb5dfee4397d7071a54eb7eedd9b3651458addc8e4e311d49b85f9d0a64465"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1218.json",
+      "size": 189993,
+      "sha256": "f5d592517e607704f677dc41469fc3ef401099b9b507fc7178abb2f0bbe5e086"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1224.json",
+      "size": 54040,
+      "sha256": "4945d476e65a9ddf9a295a92747d5bf736c94696c4b8b4dc966e6795c31d507c"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1349.json",
+      "size": 238681,
+      "sha256": "dc454558b3f1f7e888df725461c222a0c21fc0e1e6351c2ba42682fc73e41efc"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1589.json",
+      "size": 169246,
+      "sha256": "b8af5a16cef7e3479abf2d1eaaf7803ab4336de762b92ebf6cd8f685b8bd4e10"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1606.json",
+      "size": 168204,
+      "sha256": "385ad8a333973ce95aef50a19bee03c47604251aae2e98e765c42efc5077a7c3"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1653.json",
+      "size": 165309,
+      "sha256": "bf246711cab0685e8411f6022d9568f2ee849ecbfb328c5bdbd44eb5098af7de"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1707.json",
+      "size": 109339,
+      "sha256": "2cda8725413cca0b4800c7fbaab83732d52a1f9fb0bf435e7bb660f9a8d7a48d"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1737.json",
+      "size": 137278,
+      "sha256": "2c4f958fec85746d991f498e16864e2c2af5e46789e7e2c8075500f8037d5e57"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1738.json",
+      "size": 159641,
+      "sha256": "27a3fef319bb3b6b9b8afdfaa0cde43d6a00555f50acec46f0a8e2cbe7435224"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1782.json",
+      "size": 182483,
+      "sha256": "7c0a8a2d6d581cb9db8eeb0e1c4e4f4eb8643fdb7bea1b9187fbeaa6a91de74d"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1832.json",
+      "size": 281025,
+      "sha256": "b5e5cb1271367fa9b51b2a946af98f16a046eb5fc7a740eeabf8c761dffffcff"
+    },
+    {
+      "name": "groups/pvlib/results/v4-editguard-12b-day20261013/traces/trace_pvlib_1852.json",
+      "size": 178022,
+      "sha256": "5d246ec3fa28793706c7d585e48125c271da7b2e1f3dfb6a0fdf06c7524340ab"
+    },
+    {
+      "name": "groups/pvlib/summary.json",
+      "size": 72199,
+      "sha256": "a20143791a39bfbf87f34f207ad4599d3f36acba0de02e956279e67ce2d47d4f"
+    },
+    {
+      "name": "groups/pydicom/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/pydicom/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/pydicom/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/pydicom/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/pydicom/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/pydicom/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/pydicom/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/pydicom/bench_config.json",
+      "size": 1487,
+      "sha256": "31cccc746a1826f811913fac16d44e3cd545dc186562c22890921cb1c4b94c90"
+    },
+    {
+      "name": "groups/pydicom/console.log",
+      "size": 200123,
+      "sha256": "371ccb39d0cade5b6fccf2b2d5b7b302173106f70e140b5a717b27dbd36d13e1"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_1000.log",
+      "size": 14631,
+      "sha256": "f712ed3d066a8f50e81b233ed9e8898e7a69a9ae680c9e4230276022ae5e62df"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_1033.log",
+      "size": 13343,
+      "sha256": "3deaeb117d8e878eba2fd8273eccba7931779c115ae8e717d34766d241a79522"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_1050.log",
+      "size": 4209,
+      "sha256": "eda4191c31b87dba28b1ebe679ace2e185275374f57ace372ee4b01c9879b472"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_1139.log",
+      "size": 14853,
+      "sha256": "266693d34bf2460497239dea7ca7293960bf31b19965cd0a35ea06252b2fa829"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_1413.log",
+      "size": 6760,
+      "sha256": "498a90e07af1183540f739e94ffa5f3107e0dd9afe06084447496aae0f4a7d28"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_793.log",
+      "size": 15436,
+      "sha256": "05288de3b2d993112665d0ee9c749655f4f2d82f66dc6d6ef3ab568937cd963d"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_800.log",
+      "size": 8134,
+      "sha256": "4a575dbb0c0455c0d8725d10f6a12856ef2e94b00aa7b3516ad0b4882de1821b"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_816.log",
+      "size": 8859,
+      "sha256": "9fc054786bc1d752719d363ab2ee102b4ed3117be96a214980b411cd1a277586"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_900.log",
+      "size": 2234,
+      "sha256": "56061e02cb99d7c3b094b57d037a2602e8d7265db4193a38eae91f265fbcd518"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_901.log",
+      "size": 14891,
+      "sha256": "74e2bff98832cf067bab39ee525998d4dc56493a5f680f007f31d3cdae535e87"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_933.log",
+      "size": 13958,
+      "sha256": "4bfa131b6bf7bae70cf05a03615502bc3d6a7a6378254d38523d9fcbf2c5986a"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_938.log",
+      "size": 14702,
+      "sha256": "b8315eabe5d6876c2cce62e8cf357d8923a50c0d6f1a16025a1654994cf9d33c"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_958.log",
+      "size": 10805,
+      "sha256": "624cfc9dcdba7cfd15c1dd3e5bf1a25686198e5c180ec816ee29050d751f9758"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_965.log",
+      "size": 14672,
+      "sha256": "75df3a544127f432598a5281e2f8946d8ef958c333e1aeaff7a2a7cbb4838f91"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/logs/pydicom_996.log",
+      "size": 14763,
+      "sha256": "6b4fb6791a40751dd036c92464433c5da6513cd4cda9f3b43baeba11d3bb247e"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_1000.json",
+      "size": 171196,
+      "sha256": "0b184feba225cab67030f5ba18fd668e21cc9dadcd3f1ce8c7bd47a72b2e3e31"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_1033.json",
+      "size": 172495,
+      "sha256": "4c09dd902fc80762a8cffe453f8c8dec03f52e41462b49b157274a9ae1108c02"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_1050.json",
+      "size": 51099,
+      "sha256": "74b900139e9ecc7625428da2c41ec7a82bf6aa7a0fb959f05232387bfbf0bbcb"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_1139.json",
+      "size": 165529,
+      "sha256": "a383d5432c1287ed4849c80adefccbb4200db95d5f4bd26454998ce2b17e3bea"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_1413.json",
+      "size": 132386,
+      "sha256": "e1bd3e0d900450cb335917df01e57e51fbe82769f77e7d23c03c23c02572f845"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_793.json",
+      "size": 202643,
+      "sha256": "885ebe00452f3f27470359f3ab164d29adeda6ac454f1537057e38631bf32d9b"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_800.json",
+      "size": 168891,
+      "sha256": "7df401b05214dd9d0944d891b66dc5c4c36a7cc79d3db268703c14995a0c0fd2"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_816.json",
+      "size": 90199,
+      "sha256": "29bbb698514ac6979ba231e84cb0ab7f32dcb247f04f5699d955fa1a6f824799"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_900.json",
+      "size": 57057,
+      "sha256": "f71d3cd0bb67221d0ad6cd443d6f8a3f010daabea5d7319052a4f9bb46cdf180"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_901.json",
+      "size": 218307,
+      "sha256": "35e726be1a2a9aedc66a3eecbae98a7d7f55c801e1c62f908e78f58c7de5faeb"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_933.json",
+      "size": 207725,
+      "sha256": "24246e377dbc7abbb636abce3a9027fd9249a7a8c0c735afe87ca69d321ba1ae"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_938.json",
+      "size": 263373,
+      "sha256": "100a7c5b952eb960279e82650d101f0325b3a779dfc9b0204424050b0a4c8a1e"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_958.json",
+      "size": 179102,
+      "sha256": "900c542204a918834f2e7d42f588991ae9b5de06ab34d25b1db29c858997f052"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_965.json",
+      "size": 246182,
+      "sha256": "215ff5efdcb73744b607b8e40de949c3bfecfe758fc471f5cbd9c921b98d66d7"
+    },
+    {
+      "name": "groups/pydicom/results/v4-editguard-12b-day20261013/traces/trace_pydicom_996.json",
+      "size": 192759,
+      "sha256": "422062ad60305f8676f4337db6cf83509c5845003411183c7b44fa7049ece739"
+    },
+    {
+      "name": "groups/pydicom/summary.json",
+      "size": 44150,
+      "sha256": "0915f4d49a74ae8a21b54f60b74a5eda7572a92a952e3d123a8e3a4bf1b9d0df"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_2419/bench_config.json",
+      "size": 1218,
+      "sha256": "b7b6bfb90150f66c855897ed0db10cba576ee2dd1c902be9ef4850a4e95a53f1"
+    },
+    {
+      "name": "groups/sqlfluff_2419/console.log",
+      "size": 11836,
+      "sha256": "8883ea00cfe3a469ebd763e767035e280fc8baea4fe51a6338c244cb91800d3c"
+    },
+    {
+      "name": "groups/sqlfluff_2419/results/v4-editguard-12b-day20261013/logs/sqlfluff_2419.log",
+      "size": 12762,
+      "sha256": "867a9f4c3ce3c4be0f0b56a8ae0da9482a15ea2f49e405b237e1c9f17f705774"
+    },
+    {
+      "name": "groups/sqlfluff_2419/summary.json",
+      "size": 2386,
+      "sha256": "c0e6f55704b0663b0e769cf2bb13a5afe51061c5fe86d3c060b0efc521a2edd1"
+    },
+    {
+      "name": "pip_freeze.txt",
+      "size": 8322,
+      "sha256": "239f9343f82ae8de4069bce55ef749c1cf364f0566427c331ffa80922c76ed27"
+    },
+    {
+      "name": "runtime-identity.json",
+      "size": 588,
+      "sha256": "3436b00dc89a0957fb263a6e11ff3f54e0736a4ee52988004513c85cbe346153"
+    },
+    {
+      "name": "summary.json",
+      "size": 133551,
+      "sha256": "f3ebd1d9cf50eeaa57844ff034e046a5b7f1df12cac0d0b61cb9ef012118373f"
+    },
+    {
+      "name": "time-cap.json",
+      "size": 64,
+      "sha256": "986757eac6bc565aad6e984457b9a40cf4593c9f9ea0c5f3f43b89339e95244b"
+    }
+  ]
+}

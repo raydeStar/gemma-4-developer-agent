@@ -1,0 +1,60 @@
+{
+  "config": {
+    "mode": "bench",
+    "task_source": "heldout",
+    "bench_dataset": "raydestar/gemma-day-20261014",
+    "heldout_work": "/content/heldout-runtime",
+    "concurrency": 2,
+    "task_parallel": 1,
+    "time_scale": 1.0,
+    "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "tasks": [
+      "pydicom_1000",
+      "pydicom_1033",
+      "pydicom_1050"
+    ],
+    "bundles": [
+      "v5a-guardplus",
+      "v5b-g4edit"
+    ],
+    "max_bench_minutes": 140,
+    "note": "12 exposed development tasks, three per repository. More solves, fewer timeouts, lower measured wall; exact tie favors v5a. No promotion.",
+    "vllm_extra_args": [],
+    "_bench_deadline": 1792012724.934379,
+    "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+    "_heldout_worker": true,
+    "_external_server": {
+      "base_url": "http://127.0.0.1:8000/v1",
+      "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+    }
+  },
+  "started": 1792005267.8767543,
+  "env": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "executable": "/content/heldout-runtime/envs/pydicom/bin/python",
+    "gpus": "NVIDIA A100-SXM4-80GB, 81920 MiB",
+    "packages": "vllm 0.19.1\ntorch 2.10.0+cu128\nswegemma 0.2.11\nadk-submission 0.2.13\nadk-eval-core 0.1.0\ngoogle-adk 1.36.1\nlitellm 1.82.4\ntransformers 5.13.1",
+    "package_versions": {
+      "vllm": "0.19.1",
+      "torch": "2.10.0+cu128",
+      "swegemma": "0.2.11",
+      "adk-submission": "0.2.13",
+      "adk-eval-core": "0.1.0",
+      "google-adk": "1.36.1",
+      "litellm": "1.82.4",
+      "transformers": "5.13.1"
+    },
+    "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "model_config_sha256": "b100d85e571c25b688e82919d819253063a1defb0e6cee3b9b1c1fbad99bd0c2"
+  },
+  "server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "shared": true
+  },
+  "runs": [],
+  "wheels": {
+    "dir": "None",
+    "supplemental": []
+  }
+}

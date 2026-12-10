@@ -1,0 +1,105 @@
+{
+  "instance_id": "fromager_386",
+  "source_instance_id": "python-wheel-build__fromager-386",
+  "repo": "python-wheel-build/fromager",
+  "base_commit": "6956bba2c446a87f4b536e86c26b21df580b902e",
+  "created_at": "2024-09-04 15:48:44",
+  "version": "0.27",
+  "environment": "fromager",
+  "gold_files": [
+    "docs/customization.md",
+    "src/fromager/packagesettings.py",
+    "src/fromager/sources.py"
+  ],
+  "changed_lines": 50,
+  "swe_rebench_filtered": false,
+  "status": "dropped",
+  "reason": "empty_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "fromager_386",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.4464216539927293,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "python-wheel-build/fromager",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.4547,
+      "targeted_test_files": [
+        "e2e/build_settings/stevedore.yaml",
+        "tests/test_packagesettings.py",
+        "tests/test_sources.py",
+        "tests/testdata/config-0.27/expected/torch.yaml",
+        "tests/testdata/config-0.27/settings.yaml",
+        "tests/testdata/context/overrides/settings/test_pkg.yaml"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532561]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.082,
+      "artifact": "validation/fromager_386/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "fromager_386",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.2045461340167094,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "python-wheel-build/fromager",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.2133,
+      "targeted_test_files": [
+        "e2e/build_settings/stevedore.yaml",
+        "tests/test_packagesettings.py",
+        "tests/test_sources.py",
+        "tests/testdata/config-0.27/expected/torch.yaml",
+        "tests/testdata/config-0.27/settings.yaml",
+        "tests/testdata/context/overrides/settings/test_pkg.yaml"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532489]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.9432,
+      "artifact": "validation/fromager_386/empty-1"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 1236,
+  "snapshot_sha256": "198c9673846699ab8b1d0c3ee63ce5ff10ecc9975cb81eb67f1e9cc7d7226923"
+}

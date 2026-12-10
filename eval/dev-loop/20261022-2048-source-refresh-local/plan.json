@@ -1,0 +1,229 @@
+{
+  "created_utc": "2026-10-23T02:48:19.572906+00:00",
+  "scope": "One user-authorized local model pair; no repeats, uploads or full panel",
+  "candidate": "submissions/v2-source-refresh-20261022",
+  "candidate_members": {
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "agent.yaml": "676012eb2173171f684af1496ecd3bb148ef58d5cb6d4477998e95aa59680d5c",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "3dc8a0cca4ff1cd0f4b33b008c6c9bdc947c82b5093f22f77c7764d3625db73c",
+    "skills/g4-source-refresh/SKILL.md": "400846191ada3290c88f7938cd71be2aee21863344b673bb5638872b06b5f77a",
+    "skills/g4-source-refresh/scripts/install.py": "2693ab7fe50d804309d329e346aaaa77c72b14911f03ad5761a9aa57ad6d705b"
+  },
+  "bundle_members": {
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6"
+  },
+  "fixture_members": {
+    "files.json": "dce2fb794d6c5046a845c1a1c595f65b23e4acf5010064fb1607a5acc0af8d3b",
+    "task.json": "da3e387e91ac7e8e21abe124ba3bdbf23de5d70750abd40406e9f4729d895cd6",
+    "toy.tgz": "32d615864e6657758b72990b3d66b38bf3de3f6896f3c2e40e0b0110c4195faf"
+  },
+  "script": [
+    [
+      "run_command",
+      {
+        "command": "git ls-files"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py",
+        "start_line": 166,
+        "end_line": 170
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py",
+        "start_line": 173,
+        "end_line": 185
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "channels.py",
+        "start_line": 165,
+        "end_line": 174
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "advisory.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "tests/test_delivery.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_00.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_01.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_02.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_03.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_04.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_05.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_06.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_07.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_08.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_09.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_10.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_11.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_12.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_13.txt"
+      }
+    ]
+  ],
+  "schedule": [
+    "control",
+    "refresh"
+  ],
+  "compaction": {
+    "compaction_interval": 15,
+    "overlap_size": 2,
+    "token_threshold": 14336,
+    "event_retention_size": 5
+  },
+  "limits": {
+    "tool_calls": 28,
+    "minutes": 8,
+    "turns": 40,
+    "scripted_upstream_requests": 12,
+    "concurrency": 1,
+    "automatic_retries": 0,
+    "conservative_all_nonexempt_tools": 28
+  },
+  "limits_note": "Count load_skill even if host does not; charge run_skill_script installation and retrieval. No limit extension.",
+  "refresh_selectors": [
+    "packets.py::pack",
+    "packets.py::unpack",
+    "packets.py::byte_count",
+    "channels.py::forward",
+    "channels.py::receive"
+  ],
+  "scripted_summary": "Remove advisory_scope from packets.pack, packets.unpack, packets.byte_count, channels.forward, channels.receive. Preserve behavior and advisory.diagnostic_ping. No edit yet. Verify tests/test_delivery.py.",
+  "acceptance": [
+    "Unmodified released compiler exposes the declared skill",
+    "Actual compaction removes target source in both arms",
+    "Refresh arm loads and installs skill, invokes normal run_command, obtains fresh exact source <=4800 chars",
+    "No custom App/plugin/callback/summarizer injection; independently graded repair passes all six tests",
+    "Conservative tool count <=28, physical scripted backend requests <=12, no retries"
+  ],
+  "prototype_files": {
+    "bootstrap.py": "c98ccee7f852ead364386760ee2b8cebb84a322b2ad0fc2715b882893ea9f57a",
+    "common.py": "95614b9cdbb9776b3bd1f4149ab6e3d271343e8900ec511296bb991a734a6d54",
+    "cpu_guard.py": "8292cd75310d63dba47a54c7019716f13f325ad2b006d65f932b588c56e640b5",
+    "diagnostic.py": "09fcd75cd0d6fc5959bdc2edc3614141fad02d43b57393247818a18d78c69190",
+    "episode.py": "7ad836cfb34cd0411c0949836b0633d471522b3949deb3cc2568d4ad78f8323f",
+    "host_resource.py": "68eba8613f65321bc1fab04346c52b6cf1d5cb1f220276c9b06b72fc755fd4a9",
+    "launch.py": "28f542efb4ae8e05a94e9f19089464f2c28c08fc4863cbbc40839c6a719bf30b",
+    "long_proxy.py": "ac69e6e7da5be528c76c56eede2046bb2d537bcd7cf8644e9b5742e565557b04",
+    "owned_watchdog.py": "4b7db205cc7c3837b165ae75e35d04d7e41f101e1d28545a29289cfb20dd0567",
+    "preflight.py": "67e15a7c998ddb86987f28c649507c10d298bcd1c28e3a9ec16c91dd87c7893c",
+    "probe.py": "3f4ada16a49f5156f99d487b66a7f56941deab2db90c998c37f48af045c966eb",
+    "run_cpu.py": "76aa6bd1ce4005b7e706325ba9d33e32a7f8299521bbd36078064da440824541",
+    "run_pair.py": "f503d75006c641b5ea4686959f8015df0399df6290e5be976716914ded4b2214",
+    "strict_proxy.py": "6b17a20a09202d01b6a96dc8c90f59f976a8c279f5c2febe4fb41c58657a66cd"
+  },
+  "runtime_files": {
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/harness/agent_runner.py": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/apps/compaction.py": "a80fbd53ecc372c3811ed79533dff031ddbc3402447bfdfc212c73b8f36d8682"
+  },
+  "prior_gpu_minutes_today": 48.130048461755116,
+  "gpu_minutes_added": 0,
+  "vertex_usd": 0,
+  "api_usd": 0,
+  "model_calls": 0,
+  "full_panel": "PARK",
+  "cpu_readiness_target_utc": "2026-10-23T02:30:00+00:00",
+  "future_model_pair": "Requires separate authorization; not launched by these scripts",
+  "question": "Does the frozen refresh skill activate naturally after actual compaction and enable a correct source-only repair within budget?",
+  "summary_policy": "Gemma generates every actual summary and all post-prelude choices; only the first 20 read/search calls are scripted.",
+  "authorized_launches": 1,
+  "max_agent_episodes": 2,
+  "automatic_repeat": false,
+  "allocation_seconds": 1500,
+  "daily_gpu_limit_seconds": 14400,
+  "prior_gpu_seconds_today": 2887.802907705307,
+  "no_inference_after_utc": "2026-10-23T03:30:00+00:00",
+  "backend_source": "eval\\dev-loop\\20261022-1806-pair-host-guard-repair",
+  "decision_rule": "Mechanism-positive only if fresh source is absent after compaction, Gemma chooses load/install/refresh before a successful edit, source-only grade is PASS, and no transport/protocol failure occurs. Paired gain requires candidate PASS and control FAIL. A tie or unused skill is no demonstrated benefit. One exposed synthetic task is not broad validation.",
+  "dispatch_rule": "Run control then refresh once. Known physical-request or conservative-tool cap termination is recorded and does not cancel the other scheduled arm if host/transport/accounting are healthy; other infrastructure failures stop. No automatic retry."
+}

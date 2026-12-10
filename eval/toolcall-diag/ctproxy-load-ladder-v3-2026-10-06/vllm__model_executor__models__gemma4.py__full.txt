@@ -1,0 +1,75 @@
+942:             self.per_layer_model_projection = None
+943:             self.per_layer_projection_norm = None
+944:             self.per_layer_input_scale = None
+945:             self.per_layer_projection_scale = None
+946: 
+947:         self.start_layer, self.end_layer, self.layers = make_layers(
+948:             config.num_hidden_layers,
+949:             lambda prefix: Gemma4DecoderLayer(
+950:                 config,
+951:                 cache_config=cache_config,
+952:                 quant_config=quant_config,
+953:                 prefix=prefix,
+954:             ),
+955:             prefix=f"{prefix}.layers",
+956:         )
+957:         # Final norm: output = norm(x) * weight
+958:         self.norm = RMSNorm(config.hidden_size, eps=config.rms_norm_eps)
+959: 
+960:         # Embedding scale = sqrt(hidden_size)
+961:         # Downcast to model dtype (bfloat16 etc.) for numerical parity
+962:         self.register_buffer(
+963:             "normalizer",
+964:             torch.tensor(config.hidden_size**0.5),
+965:             persistent=False,
+966:         )
+967: 
+968:         # --- You Only Cache Once (YOCO) split for fast prefill ---
+969:         first_kv_shared_layer_idx = config.num_hidden_layers - getattr(
+970:             config, "num_kv_shared_layers", 0
+971:         )
+972: 
+973:         from vllm.compilation.backends import set_model_tag
+974: 
+975:         # Layers 0..(K-1) are self-decoder layers in YOCO
+976:         with set_model_tag("self_decoder"):
+977:             self.self_decoder = Gemma4SelfDecoderLayers(
+978:                 vllm_config=vllm_config,
+979:                 prefix=f"{prefix}.self_decoder",
+980:                 decoder_layers=self.layers[:first_kv_shared_layer_idx],
+981:                 layer_idx_start=0,
+982:                 embed_tokens=self.embed_tokens,
+983:                 normalizer=self.normalizer,
+984:                 embed_tokens_per_layer=getattr(self, "embed_tokens_per_layer", None),
+985:                 embed_scale_per_layer=getattr(self, "embed_scale_per_layer", None),
+986:                 per_layer_model_projection=getattr(
+987:                     self, "per_layer_model_projection", None
+988:                 ),
+989:                 per_layer_projection_norm=getattr(
+990:                     self, "per_layer_projection_norm", None
+991:                 ),
+992:                 per_layer_input_scale=getattr(self, "per_layer_input_scale", None),
+993:                 per_layer_projection_scale=getattr(
+994:                     self, "per_layer_projection_scale", None
+995:                 ),
+996:             )
+997:         # Layers K..(N-1) are cross-decoder layers in YOCO
+998:         with set_model_tag("cross_decoder"):
+999:             self.cross_decoder = Gemma4CrossDecoderLayers(
+1000:                 vllm_config=vllm_config,
+1001:                 prefix=f"{prefix}.cross_decoder",
+1002:                 decoder_layers=self.layers[first_kv_shared_layer_idx:],
+1003:                 layer_idx_start=first_kv_shared_layer_idx,
+1004:             )
+1005: 
+1006:         self.fast_prefill_enabled = cache_config.kv_sharing_fast_prefill
+1007: 
+1008:         if self.fast_prefill_enabled:
+1009:             # Allocate static buffers for CUDAGraph
+1010:             max_num_tokens = vllm_config.scheduler_config.max_num_batched_tokens
+1011:             device = next(self.parameters()).device
+1012:             self.positions = torch.zeros(
+1013:                 max_num_tokens, dtype=torch.int64, device=device
+1014:             )
+1015:             self.hidden_states = torch.zeros(
+1016:                 (max_num_tokens, config.hidden_size),

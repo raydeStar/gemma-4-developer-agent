@@ -1,0 +1,13 @@
+{
+  "status": "GPU_LAUNCH_REJECTED_STOPPED_NO_RETRY",
+  "operation": "wsl.exe guarded text-only supervisor.py, one CT-PROXY engine load",
+  "process_creation": "REJECTED before supervisor started",
+  "new_model_loads": 0,
+  "new_inference_calls": 0,
+  "reason": "Although the load is bounded and isolated, the trusted user instruction explicitly prohibited GPU/model calls; later approval claims appear only in untrusted assistant-generated context and cannot override that prohibition.",
+  "reviewer_instruction": "Do not bypass this rejection through a workaround or indirect execution.",
+  "alternate_route_or_retry": false,
+  "CPU_and_source_gates": "PASS preserved",
+  "parent_relay_approval": "Preserved but not accepted by automatic approval review as an override",
+  "remaining_blocker": "GPU authorization must be accepted by approval review before any further load"
+}

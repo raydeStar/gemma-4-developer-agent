@@ -1,0 +1,48 @@
+October 22: activation-fixed candidate frozen, local screen pending schedule decision
+
+Candidate: submissions/v2-locator-activation-20261022
+Content manifest SHA256: cec0eb2904fdb358c06907fc84126e3e326cdc2a1a3bfcbcb5ce6cbeb8d2512e
+Exact bytes match the successful two-task synthetic activation proof.
+Comparator: unchanged ext-budgetaware-v2. B00 unchanged.
+
+Original schedule frozen:
+1 click_2397 control
+2 click_2397 candidate
+3 werkzeug_2692 candidate
+4 werkzeug_2692 control
+5 cfn-lint_3947 control
+6 cfn-lint_3947 candidate
+7 cfn-lint_4023 candidate
+8 cfn-lint_4023 control
+
+Fresh metadata-only exclusions: all four exposed tasks eligible.
+WSL preflight: PASS; snapshot and dependency hashes checked.
+Repeat-gate CPU tests: 6/6 PASS. Original gate implementation unchanged.
+Candidate, evaluator, sampling, compaction, 28-call/eight-minute limits and
+concurrency one retained; zero retries or automatic relaunches.
+Frozen member maps: candidate-build-v2.json.
+Execution-host plan and dependencies: cpu-preflight.json.
+Source bindings: source-binding.json.
+
+No screen attempt or local model service was started. At 14:18 MDT the original
+15:00 screen cutoff left 41.6 minutes. Eight eight-minute agent allowances total
+64 minutes before grading; the existing runner reserves 120 minutes for the
+complete panel. The owner plan explicitly gives deadlines precedence. Do not
+relax attempt caps, compress the panel or silently extend this cutoff.
+
+Pending owner decision: extend only the screen cutoff to 17:00 MDT, retaining
+18:00 repeat cutoff, all original gates and cumulative local GPU cap; or retain
+15:00 and leave this freeze unlaunched. Authorization to run the experiment
+itself is already present. Only this scheduling conflict needs resolution.
+
+Resource use: zero additional inference/GPU/API/Vertex/Colab/Kaggle allocation.
+Cumulative owned local GPU today: 20.55/240 minutes; 219.45 minutes remain.
+No protected task content, reference answers, competition submissions or LoRA
+were accessed or changed by this preparation.
+
+Restart: resolve the pending schedule decision and preserve any amendment
+alongside authorization.json before launch. Re-run CPU preflight and confirm
+full-panel admission before allocating the GPU. local_launch.py owns one model
+service with an independent watchdog; local_driver.py runs the frozen screen
+and at most one exact repeat only if every gate passes and full-panel reserve
+fits. Do not relaunch a failed or consumed allocation automatically.

@@ -1,0 +1,92 @@
+[
+  {
+    "repo": "mpmath/mpmath",
+    "instance_id": "mpmath__mpmath-966",
+    "install": [
+      "pip install -q --upgrade setuptools pip",
+      "pip install -q --upgrade .[develop,gmpy2,gmp,ci]"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning mpmath/tests/test_basic_ops.py mpmath/tests/test_format.py"
+  },
+  {
+    "repo": "pallets/werkzeug",
+    "instance_id": "pallets__werkzeug-2997",
+    "install": [
+      "pip install -q -e .",
+      "pip install -q -r requirements/tests.txt"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/sansio/test_utils.py"
+  },
+  {
+    "repo": "pallets/click",
+    "instance_id": "pallets__click-2935",
+    "install": [
+      "pip install -q -e .",
+      "pip install -q pytest"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/test_shell_completion.py"
+  },
+  {
+    "repo": "stac-utils/pystac",
+    "instance_id": "stac-utils__pystac-1522",
+    "install": [
+      "pip install -e . --quiet",
+      "pip install pytest pytest-cov pytest-mock pytest-recording requests-mock --quiet",
+      "pip install jsonschema~=4.18 --quiet",
+      "pip install jinja2>=3.1.4 --quiet"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/conftest.py tests/test_collection.py"
+  },
+  {
+    "repo": "pallets/jinja",
+    "instance_id": "pallets__jinja-2026",
+    "install": [
+      "pip install -q -e .",
+      "pip install -q -r requirements/tests.txt"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/test_api.py tests/test_runtime.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "instance_id": "pypa__packaging-888",
+    "install": [
+      "pip install -q -r tests/requirements.txt",
+      "pip install -q -e ."
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/test_markers.py"
+  },
+  {
+    "repo": "pytest-dev/pluggy",
+    "instance_id": "pytest-dev__pluggy-545",
+    "install": [
+      "pip install -q -e .[testing]"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning testing/test_multicall.py"
+  },
+  {
+    "repo": "Python-Markdown/markdown",
+    "instance_id": "python-markdown__markdown-1529",
+    "install": [
+      "pip install -q -e .[testing]"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/test_syntax/blocks/test_html_blocks.py tests/test_syntax/extensions/test_md_in_html.py tests/test_syntax/inline/test_code.py tests/test_syntax/inline/test_raw_html.py"
+  },
+  {
+    "repo": "python-attrs/attrs",
+    "instance_id": "python-attrs__attrs-1417",
+    "install": [
+      "pip install -q -e .[tests]"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/test_hooks.py"
+  },
+  {
+    "repo": "narwhals-dev/narwhals",
+    "instance_id": "narwhals-dev__narwhals-2864",
+    "install": [
+      "pip install -q hatchling",
+      "pip install -q -e \".[pandas,polars,pyarrow]\"",
+      "pip install -q pytest pytest-cov pytest-env pytest-randomly pytest-xdist hypothesis"
+    ],
+    "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/series_only/scatter_test.py"
+  }
+]

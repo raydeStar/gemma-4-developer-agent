@@ -1,0 +1,51 @@
+{
+  "swegemma_version": "0.2.11",
+  "installed_source": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/tools/base.py",
+  "source_sha256": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281",
+  "warning_cases": [
+    {
+      "cap": 28,
+      "used": 17,
+      "warning": null
+    },
+    {
+      "cap": 28,
+      "used": 18,
+      "warning": "Only 10 tool call(s) remaining (18/28 used). Finalize your edits and call submit_patch soon."
+    },
+    {
+      "cap": 36,
+      "used": 25,
+      "warning": null
+    },
+    {
+      "cap": 36,
+      "used": 26,
+      "warning": "Only 10 tool call(s) remaining (26/36 used). Finalize your edits and call submit_patch soon."
+    },
+    {
+      "cap": 19,
+      "used": 15,
+      "warning": null
+    }
+  ],
+  "warning_finding": "Counted JSON tool responses warn when <=10 calls remain and cap>=20; not a fixed 80 percent threshold.",
+  "interpretation": "28 vs 36 changes warning onset from used=26 to used=18, alongside total call budget; elapsed time is not read by this function.",
+  "compaction": {
+    "token_threshold": 14336,
+    "verified_in": [
+      "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/dev/loop/swegemma_hosted.py",
+      "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/dev/kaggle-bench/dataset/bench_main_gemma.py"
+    ],
+    "scope": "Current local and Colab runner configuration; not staff confirmation or an observed compaction trace."
+  },
+  "12b": {
+    "state": "Keep conditional D study eligible; loading failure is not grounds for exclusion.",
+    "evidence": "Owner supplied staff correction; discussion body inaccessible through web tool. Exact wheelhouse and successful loading remain to be verified."
+  },
+  "owner_sources": [
+    "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287#3537606",
+    "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748584#3537870",
+    "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748618#3537728"
+  ]
+}

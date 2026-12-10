@@ -1,0 +1,100 @@
+Frozen synthetic pair repeat — October 22, 2026
+
+Decision: RETAINED ADVANTAGE REPEATED ON ONE SYNTHETIC TASK
+The authorized repeat completed both conditions, each once, in original order:
+compacted then retained. The compacted condition is a valid FAIL; the retained
+condition is PASS with all six tests passing. Neither new arm has protocol,
+transport, request-cap, collection or grading errors. No automatic repeat follows.
+
+                  Initial compacted   Initial retained   Repeat compacted   Repeat retained
+Harness state     INFRA_ERROR         PASS               FAIL               PASS
+Tests pass/fail   1 / 5               6 / 0              2 / 4              6 / 0
+First edit call   none                22                 28                 22
+Real compactions  2                   0                  1                  0
+Model requests    12                  7                  11                 9
+Output tokens     9433                1524               3691               2384
+Input tokens      99503               140606             92850              186481
+Agent seconds     255.97              111.22             49.92              41.01
+
+There is one distinct synthetic task, four model episodes, two paired trials,
+and one fully clean pair. The initial compacted run's finalization error is not
+converted into a valid failure or removed from the record. Retained recovery is
+2/2; compacted results are one valid failure and one infrastructure outcome with
+an independently failing empty patch. This is not four independent tasks.
+
+What happened in this repeat
+Both arms began from the frozen snapshot and executed the same 20 scripted real
+read/search tools, charged against the 28-call budget. In compacted, actual ADK
+compaction removed the early exact source from the first live request. The model
+searched at 21, reread the function bodies at 22, then spent calls 23–27 finding
+and rereading the helper, references and tests. It finally edited at 28 using a
+Python line scanner. That scanner skipped blank lines after a function header
+but did not skip its docstring. It therefore missed pack(), whose docstring
+precedes the advisory context. Four wrappers were removed, one remained, and
+four tests still failed. No verification call remained after the edit. The agent
+submitted the partial patch and finalized cleanly. There was no rejected edit.
+
+Retained still had the exact source at its first live request. It ran baseline
+tests at 21, performed exact edits at 22 and 23, and passed tests at 24. It then
+removed now-unused imports at 25 and 26, verified again at 27, and submitted.
+Independent grading passed all six tests. Tests and unrelated diagnostic source
+were unchanged. The final patch differs from the first retained patch by import
+cleanup; no candidate or fixture was edited between trials.
+
+Mechanism judgment
+The solve advantage and early-edit pattern repeated. The literal no-edit loop
+did not: the compacted repeat made a late, incomplete edit. The exact longer
+Werkzeug chain of fabricated old_string, rejected edit and failed recovery was
+not reproduced in either live pair. Keep these conclusions separate.
+These traces support compaction-related reorientation and budget loss as a
+contributor in this fixture. Exact source was available again by call 22 in the
+compacted repeat, yet it kept inspecting, so source absence alone does not explain
+the later choices. Disabling compaction also changes summaries, history length
+and attention; no single mechanism is isolated. Retention used about twice as
+many input tokens in the repeat. Permanent global compaction disable is not
+justified by this small synthetic result.
+
+Frozen execution and checks
+The fixture, bundle, episode, proxy, grader, sampling and per-arm limits were
+byte-identical to the originals. Compaction remained at 14336 tokens, retention 5,
+interval 5 and overlap 2; the retained condition disabled it as originally frozen.
+Each arm kept 12 physical requests including summaries, 28 charged tools, eight
+minutes and concurrency one. No inference retries occurred. The repaired loader
+used the same --tensor-split 1, logging, target/draft files, binaries, MTP, GPU
+placement, context and generation defaults as the successful retained control.
+Both ran in one healthy server session; cache warmth/order can affect timing.
+Earlier timing also included Unreal overlap, so wall times are descriptive only.
+Host monitoring recorded 53 clear samples; neither admission saw Unreal.
+
+Preserved infrastructure error and explicit relaunch
+The first server allocation in this request loaded successfully but my new
+pre-arm host check attempted to invoke tasklist.exe inside a WSL session without
+Windows-executable interoperability. It stopped before any model call or episode.
+Its zero-attempt receipt and 14.20 GPU seconds are preserved in
+eval/dev-loop/20261022-1802-synthetic-pair-repeat/.
+I moved Windows inventory to the Windows launcher and passed fresh state to WSL
+through JSON. Eight dispatcher checks, six host-state checks and a real CPU-only
+Windows-to-WSL bridge test passed. The owner then explicitly authorized one
+relaunch; the authorization and both allocations are recorded. The repaired
+episode code itself did not change. The new host guard, rather than a relaxed
+condition or a hidden retry, enabled the completed pair.
+
+Resources and release
+Successful pair: 114.98 owned GPU seconds.
+Including initial host-check failure: 129.18 seconds (2.15 minutes) this request.
+Today: 48.13/240 GPU minutes; 191.87 minutes remain.
+New model requests: 20; output tokens: 6075; input tokens: 279331.
+Additional API/Vertex/cloud spending: $0; no Kaggle/Colab use.
+Owned Windows server, watchdog and WSL episode processes exited. Port 8022 has
+no listener; host monitoring stopped and GPU memory returned to desktop levels.
+The full panel, promotion, submissions and LoRA remain parked.
+
+Next justified action / restart note
+Keep this as development evidence. The cheapest next work is a CPU-only bounded
+exact-source preservation prototype across actual compaction, then a separately
+authorized synthetic comparison. No full-panel launch or blanket compaction
+disable follows from this result. Both allocation markers are consumed; do not
+rerun these launchers or overwrite their evidence. All receipts are local and
+verified; no process needs to run overnight.
+
+The signal repeated; the denominator did not magically grow a moustache.

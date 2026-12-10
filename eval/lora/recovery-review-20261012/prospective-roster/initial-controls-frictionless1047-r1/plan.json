@@ -1,0 +1,71 @@
+{
+  "at_utc": "2026-10-12T21:59:05.067473+00:00",
+  "state": "FROZEN_CPU_INITIAL_CONTROL_PLAN",
+  "instance_id": "frictionlessdata_frictionless-py_pr1047",
+  "repository": "frictionlessdata/frictionless-py",
+  "base_commit": "930ae7e8d31ac3d1540e482badd03ab6e19aab56",
+  "workdir": "/workspace/frictionless-py",
+  "image": "aweaiteam/scaleswe@sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+  "config_digest": "sha256:a567c7a6d72891ab8e61fdae7047554ac7858d89894377b811a01cf8665e752a",
+  "source_hashes": {
+    "dev/lora/collection_environment_control.py": "a60156984bb02b4c0520f16f918ed35ba3966e248a95aaffd3313cad43d5453e",
+    "dev/lora/recovery_verification.py": "b24c3dc055e490795334989bca0be4fb67a11cf173dc789060d4335db876197b",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr1047.receipt.json": "1949f3158600968be0c92060dad370286584eaa6e56d4b925245fd0d57d784c0"
+  },
+  "opaque_inputs": {
+    "evaluator-only.json": {
+      "sha256": "411c9bdd9717f117f46bb6517b23294b6f4778cf4232e106f52c6363c4034d4b",
+      "bytes": 39129
+    },
+    "setup.json": {
+      "sha256": "d3da37b491a9f888baa30912684afd0560040d197ab5c380a3e044aa9fc61a76",
+      "bytes": 881
+    },
+    "source.json": {
+      "sha256": "39a34b9892192fb847b7a4e1c927e213df617a376a2a78c24532a0a5e82ff247",
+      "bytes": 41479
+    },
+    "agent-input.json": {
+      "sha256": "fd7130e8a01e1cb01f1577d06d49a4388888beff57275270e2661e2610f90e95",
+      "bytes": 1661
+    }
+  },
+  "opaque_directory": "/home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012/frictionlessdata_frictionless-py_pr1047/initial-controls-r1",
+  "reference_filter": {
+    "reference_sections": 4,
+    "excluded_test_sections": 1,
+    "retained_reference_sections": 3,
+    "protected_paths_count": 61
+  },
+  "reference_source_only_sha256": "984c69c7fa09dfa19e5910c315bb3933a93b77a84769cc97714ccebcd3ce5d6a",
+  "f2p_count": 1,
+  "p2p_count": 496,
+  "schedule": [
+    "empty",
+    "reference"
+  ],
+  "reference_condition": "Run only if empty has all declared F2P failed and all P2P passed, without infrastructure errors.",
+  "cpu_cores": 1,
+  "memory_bytes": 4294967296,
+  "pids_limit": 512,
+  "network": "none",
+  "gpu_devices": 0,
+  "container_runtime": "runc",
+  "setup_timeout_seconds": 300,
+  "verification_timeout_seconds": 300,
+  "max_containers": 2,
+  "minimum_free_disk_before_pull": 32212254720,
+  "maximum_reported_image_bytes": 8589934592,
+  "automatic_retry": false,
+  "model_calls": 0,
+  "test_identity_policy": "Exact node IDs and all phases; no summary or marker fallback.",
+  "setup_policy": "Reviewed source setup only in a newly owned no-mount task container. Every failure stops the attempt.",
+  "output_policy": "Raw patch/test/output data stays outside workspace. User-facing receipts contain counts and hashes only."
+}

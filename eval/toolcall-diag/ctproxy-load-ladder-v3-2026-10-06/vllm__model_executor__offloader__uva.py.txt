@@ -1,0 +1,110 @@
+24:     This offloader moves parameters to pinned CPU memory and creates CUDA views
+25:     using UVA. The GPU can then directly access the CPU memory without explicit
+26:     transfers, at the cost of PCIe bandwidth (slower than GPU memory).
+27: 
+28:     When UVA is disabled via env var, falls back to a functional_call-based
+29:     approach that moves parameters on-demand.
+30: 
+31:     Args:
+32:         cpu_offload_max_bytes: Maximum bytes to offload to CPU.
+33:         cpu_offload_params: Set of parameter name segments to selectively
+34:             offload. If empty, all parameters are eligible up to the byte limit.
+35:     """
+36: 
+37:     def __init__(
+38:         self,
+39:         cpu_offload_max_bytes: int,
+40:         cpu_offload_params: set[str] | None = None,
+41:     ):
+42:         self.cpu_offload_max_bytes = cpu_offload_max_bytes
+43:         self.cpu_offload_bytes = 0
+44:         self.cpu_offload_params = cpu_offload_params or set()
+45: 
+46:         self.pin_memory = (
+47:             is_pin_memory_available()
+48:             and not envs.VLLM_WEIGHT_OFFLOADING_DISABLE_PIN_MEMORY
+49:         )
+50:         self.uva_offloading = (
+51:             is_uva_available() and not envs.VLLM_WEIGHT_OFFLOADING_DISABLE_UVA
+52:         )
+53: 
+54:     def wrap_modules(
+55:         self,
+56:         modules_generator: Generator[nn.Module, None, None],
+57:     ) -> list[nn.Module]:
+58:         """Wrap modules with UVA offloading."""
+59:         modules = [self._maybe_offload_to_cpu(module) for module in modules_generator]
+60:         if self.cpu_offload_bytes > 0:
+61:             logger.info(
+62:                 "Total CPU offloaded parameters: %s",
+63:                 format_gib(self.cpu_offload_bytes),
+64:             )
+65:         return modules
+66: 
+67:     def _maybe_offload_to_cpu(self, module: nn.Module) -> nn.Module:
+68:         """Offload module parameters to CPU using UVA if budget allows."""
+69:         if (params := next(module.parameters(), None)) is None:
+70:             return module
+71: 
+72:         device = params.device
+73: 
+74:         if device == torch.device("cpu"):
+75:             return module
+76: 
+77:         if self.cpu_offload_bytes >= self.cpu_offload_max_bytes:
+78:             return module
+79: 
+80:         # offload parameters to CPU
+81:         # use pin_memory if possible, which helps cudagraph capture speed
+82:         offloaded_parameters = False
+83:         for name, p in module.named_parameters():
+84:             if self.cpu_offload_bytes >= self.cpu_offload_max_bytes:
+85:                 # we use per-parameter offloading
+86:                 # one module might have some parameters offloaded and some not
+87:                 break
+88: 
+89:             if self.cpu_offload_params:
+90:                 # Check if parameter belongs to the offloading set
+91:                 # Add dots here to ensure we match full segments only
+92:                 # e.g., "experts.w2_weight" matches "mlp.experts.w2_weight"
+93:                 # but not "mlp.experts.w2_weight_scale"
+94:                 should_offload = any(
+95:                     f".{param}." in f".{name}." for param in self.cpu_offload_params
+96:                 )
+97:                 if not should_offload:
+98:                     continue
+99: 
+100:             cpu_data = p.data.to(device="cpu")
+101:             if self.pin_memory:
+102:                 cpu_data = cpu_data.pin_memory()
+103: 
+104:             if not self.uva_offloading:
+105:                 p.data = cpu_data
+106:             else:
+107:                 p.data = get_accelerator_view_from_cpu_tensor(cpu_data)
+108:                 p._vllm_is_uva_offloaded = True
+109: 
+110:             self.cpu_offload_bytes += p.data.numel() * p.data.element_size()
+111:             offloaded_parameters = True
+112: 
+113:         if offloaded_parameters and not self.uva_offloading:
+114:             original_forward = module.forward
+115: 
+116:             def forward(*args, **kwargs):
+117:                 module.forward = original_forward
+118:                 device_state = {
+119:                     # here we blindly call `to(device)`
+120:                     # if the parameter is already on the device,
+121:                     # it will be a no-op
+122:                     k: v.to(device, non_blocking=True)
+123:                     for k, v in module.state_dict().items()
+124:                 }
+125: 
+126:                 # set `tie_weights=False` as tied weights in original model
+127:                 # become untied when calling .to(device) individually
+128:                 output = functional_call(
+129:                     module,
+130:                     device_state,
+131:                     args=args,
+132:                     kwargs=kwargs,
+133:                     tie_weights=False,

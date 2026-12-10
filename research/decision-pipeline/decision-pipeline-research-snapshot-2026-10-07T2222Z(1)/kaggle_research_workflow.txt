@@ -1,0 +1,83 @@
+Kaggle research workflow
+Research stream contract adopted 7 October 2026
+
+The editable candidate CSV holds previously reviewed active potentials and their historical context. BACKLOG.md holds new reconnaissance only. Keep each file's Library identity for updates. Scouting does not alter the active plan.
+
+Main leaderboard goal, updated 7 October at 21:06 UTC
+No improvement has been established. B00 remains incumbent and paired control; unsupported callback implementation stays parked. Prepare ONE evidence-grounded instruction DIFF and qualified repair manifest first. Baseline effective-config/environment measurement is secondary parallel work and is not a prerequisite to drafting those deliverables. Thinking changes need a measured reason; otherwise use an instruction/repair-policy change grounded in the actual original DIFF and traces. Report repair wins, losses, regressions and cost, then consider only a separately approved finite hosted score attempt. The current 8-episode pilot is exploratory. Older zero-loss/six-task/full-panel promotion gates are historical reference, not automatic prerequisites to a scored experiment. No new candidate or experiment is authorized by record maintenance. Keep the public-research streams separate from execution.
+
+Four research streams
+1. Current test and runtime: verify the saved notebook's actual environment and input bindings against requested pins after the reported installation stop. Obtain one baseline effective configuration. PROBE remains unrun and needs a concrete decision; do not keep extending infrastructure work.
+2. Repair quality: explain repair outcomes and propose variants grounded in that diagnosis. Priority question this week: why did grounded-repro-v1 (.05) underperform B00 (.12)? Compare their actual diffs, budgets and available traces. Keep candidate explanations distinct and propose a repair-quality variant for each plausible explanation. The later R3 run is not a substitute for those two original artifacts.
+3. Existing candidate readiness: assess the reviewed CSV entries without promoting another candidate. Current preparation order is actual original instruction DIFF/traces and one qualified exploratory repair manifest first; saved-notebook/environment-input bindings and effective configuration are secondary parallel work. Guarded transport and second localization remain later conditional leads. Automatic callback integration is parked. Historical mechanism priority is separate from this current preparation order.
+4. New reconnaissance: scout genuinely new methods and source gaps weekly. Append findings to BACKLOG.md only. Never add scout output directly to the active plan or reviewed candidate CSV.
+
+Required format for every run
+QUESTION: the specific question being investigated.
+DECISION: the choice this evidence informs.
+Then give findings, source/config pins, what changed and the next decision.
+DISCONFIRMING EVIDENCE: its own section, stating where contrary evidence was searched and what was found. If none was found, write, for example, "searched: X, Y; found nothing against." Name actual searches; an unavailable source is a gap, not a negative finding.
+
+Stopping and readiness
+Once a proposal has enough evidence to justify a Tier 1 test, report READY-TO-TEST and stop researching that proposal until test results exist. Record the test and result being awaited. Do not continue gathering supportive citations while it is waiting. Continue independent work on other questions when useful.
+
+The user did not further define Tier 1. Operationally, use the smallest bounded, falsifiable test that can change the named decision. State that interpretation and proposed scope rather than inventing universal prerequisites.
+
+Always qualify readiness: CPU fixture/replay test, runtime integration test, or GPU repair comparison. CPU-ready is not GPU-repair-ready or deployment-ready. A CPU test does not universally require finished CT work or all V25 hooks; require only what that specific test needs. Runtime integration and repair comparisons do require their actual serving/interface/budget prerequisites and separate execution authorization.
+
+The ledger's blocked statuses concern runtime integration/qualified repair gates. Earlier shared P1/P2 reference-model results remain 96 independently reviewed CPU assertions. Separately, the latest USER-REPORTED result is six new CPU checks PASS and 26 preserved checks not rerun; do not describe that as a new 32-check rerun or combine it with the earlier 96. Failed patch capture retaining prior content and successful empty capture overwriting it prove bookkeeping behavior only. Neither result establishes filesystem atomicity, native object generation, V25 integration, repair correctness or hosted gains. Keep F-only containment separate from N-based stopping; mechanical novelty is not relevance and last accepted patch is not an oracle-selected best patch.
+
+Evidence and candidate records
+A = controlled comparison; B = reproduced result or inspectable implementation; C = assertion or recorded observation without underlying artifact inspection. Read evidence_scope alongside the tier. Historical pipeline evidence does not make each extracted component causal. Transfer confidence is separate and qualitative; it is not a predicted score increase.
+
+Preserve stable IDs, source/date, contrary evidence, prerequisites, smallest test, acceptance/rejection criteria, costs, result artifacts and last-reviewed date. A tested status does not imply success. A ready status must name the test layer and remaining gates; READY-TO-TEST never means permission to run it. Keep C02 rejected and grounded-repro-v1's lower historical score visible. Never rename a failed idea to erase its history or recycle an ID. Reconsider only for new direct evidence or a documented material change linked to the original attempt.
+
+Schedule
+Streams 1-3 run twice daily at 6 AM and 4 PM America/Boise. The replacement schedule begins with the 7 October afternoon run; the first 6 AM run is 8 October. It replaces the previous 8 AM/4 PM cadence.
+Stream 4 runs weekly on Friday at 4 PM America/Boise, with a flexible start; the first is 9 October. Its output is appended only to BACKLOG.md.
+Each pass is bounded to 30 minutes, extendable to 90 minutes only for a named uncertainty. The READY-TO-TEST stopping rule takes precedence over using the remaining research time.
+
+Morning digest
+Merge all streams into one page, aiming to deliver before 8 AM testing:
+- What changed in decisions, or "no change"
+- READY-TO-TEST items, with CPU/runtime/GPU scope and awaited results
+- New contradictions between streams
+- Open questions blocking a decision
+Carry forward a weekly scouting finding only as backlog context. Distinguish changed evidence from a repeated claim and historical scores from the current run result. Report an unavailable artifact or timing blocker plainly.
+
+Execution boundary
+This contract authorizes research and record maintenance. It does not authorize new inference/GPU runs, quota use, code adoption, evaluation launches, submissions, external publication or paid services. A test proposal and READY-TO-TEST label do not supply that authority. Promotion still requires the agreed controlled repair comparison under matching tasks, serving stack and budget. B00 .12 remains incumbent; grounded-repro-v1 .05 and rejected C02 are historical observations. The current primary deliverable is one evidence-grounded instruction DIFF plus a qualified repair manifest. A bounded official attempt can be considered separately if qualified local evaluation is impractical; it still needs explicit approval and actual execution pins.
+
+Source limits
+Winner notebook code/private inputs were unread in historical reconnaissance. Current effective environment and input bindings remain specific checks. The vLLM v0.19.1 V1/V2 prompt-logprob distinction is upstream evidence, not proof of the installed runner. Main entry guard was historically addressed; text-only image/video/audio-zero checks are audits, not automatically new fixes. Latest local-lane, callback and installation facts below are USER-REPORTED and were not independently re-read for this maintenance update.
+
+Latest results as of 7 October at 18:28 UTC
+USER-REPORTED, not independently re-read: the CPU lane took 11 minutes and matched the four original B00/grounded-repro archive/agent hashes. Grounded changed ONLY instruction; tools, sampling, model and budgets matched. The exposed local two-task/two-repeat comparison favored grounded 4/4 versus B00 2/4 and was faster. This does not establish the cause of the historical .05 versus .12 hosted contrast or a leaderboard improvement. R3 remains a different experiment.
+The original-artifact missing-input blocker is RESOLVED by that user report. Do not continue searching for already matched originals or repeat the identity-audit proposal. The needed causal-analysis input is actual Handoff/exact-agent.diff text and available traces from scratch/local-lane-20261007T1801. No repair-quality explanation or variant is yet promoted.
+USER-REPORTED callback audit: actual V25 fields exist, but the competition runner has no callback registry and its resolver ignores names. Source locator: scratch/local-lane-20261007T1801/v25-source/adk_submission/resolvers/callbacks.py:84 under the Hope Gemma harness. Cooperative scripts are available; automatic parser-reject interception remains unverified. Park callback implementation as unsupported integration. No GPU-ready candidate follows from the CPU checks.
+USER-REPORTED installation outcome: the single approved Kaggle attempt stopped BEFORE model initialization because actual Python 3.13 and the wheelhouse build differed despite requested pins. ALL 12 tasks NEVER_RAN. Provider quota was 0.604 minutes, superseding zero usage; this is not model inference time. Separately, submission 56895341 is ERROR and unscored; its failure stage is unknown. No retry or submission was taken, and PROBE remains unrun.
+Preparation order superseded at 21:06 UTC: exact candidate instruction DIFF and qualified repair manifest are primary; saved-notebook actual environment/input-binding verification and effective-config measurement are secondary. The earlier requested first 8K/seed 17 describes a prospective retry only, and the previous one-attempt approval supplies no retry permission. Actual execution pins and separate owner approval still matter. Do not restart an open-ended infrastructure or original-identity search.
+
+Afternoon research pass, 7 October 2026, 22:01-22:08 UTC
+Streams 1-3 completed through public web and Library. This records this research pass; unchanged earlier artifact timestamps do not prove whether the scheduler executed. No new reconnaissance or BACKLOG update. No Hope/current-run inspection, third-party code execution, agent experiment, GPU, grader, submission or spend.
+
+Stream 1
+QUESTION: Does current public runtime evidence change the next decision?
+DECISION: No priority change. Complete instruction DIFF/manifest preparation; runtime qualification is secondary.
+Current official starter distinguishes Python 3.13 in Dockerfile.sandbox from the notebook inference environment, and task dependency wheels from the Gemma inference wheelhouse. This is a conceptual distinction only: the current input URL is not a pinned V2 source, and no actual install log was inspected. Staff resource-allocation/rescoring reports provide a platform-side alternative to an agent failure, without identifying submission 56895341's ERROR stage. Keep the reported install attempt INSTALL_STOPPED_BEFORE_MODEL_INIT with 12 NEVER_RAN and .604 quota minutes; B00 replicate ERROR_UNSCORED/stage unknown; CT capacity UNKNOWN.
+Sources checked 7 October, about 22:03 UTC: https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent/input ; https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743683 . Direct SPA bodies were empty; findings came from indexed primary-page text. Posting date, exact deployed build and local applicability remain uncertain.
+DISCONFIRMING EVIDENCE: searched official competition discussions for Python 3.12, runtime Ryan Holbrook, requested-more-CPU, and rescore queueing. Found environment distinctions and platform failures, not CT headroom, successful initialization or this submission's failure stage.
+
+Stream 2
+QUESTION: Which original instruction difference justifies one materially different repair challenger?
+DECISION: Original hash matching is resolved by owner report. Obtain actual original instruction DIFF plus an attributable trace, then select at most one narrow obligation or removal. Do not invent the delta, repeat identity search, substitute R3, or revive full grounded reproduction.
+The reported exposed grounded 4/4 versus B00 2/4 and faster conflicts with historical hosted .05 versus .12. It supports inspecting the instruction; it proves neither generalization nor historical cause. The grounded audit created at 14:42 remains a dated historical snapshot. Its missing-original-input proposal is superseded by the 18:28 owner report; the current missing input is exact DIFF/trace text.
+DISCONFIRMING EVIDENCE: read candidate ledger v3, workflow v2, source bank, dated grounded audit and NEXT_EXPERIMENTS_2026-10-05. Library content/title searches for exact-agent.diff, local-lane-20261007T1801 and Handoff yielded references but no original instruction bytes. Grounded/C02/tests-first negatives remain; R3's first-action proxy does not establish terminal repair. Generic grammar/required-argument discipline repeats rejected E03/E04. Missing actual DIFF is an input gap, not negative evidence.
+
+Stream 3
+QUESTION: What is ready within existing tools and hooks?
+DECISION: No existing mechanism is GPU-repair-ready. Keep callback implementation parked, transport and second localization conditional, and B00 as control. Prepare an exploratory paired manifest without restoring old strict promotion gates.
+READY-TO-TEST refers only to the already specified CPU diagnostic-control protocol: original/no-op/correct source, at most 60 seconds total and two seconds per authored case. Await a versioned receipt. Target must execute; original/no-op must fail for the intended bug; corrected source must pass; fixture adaptation must preserve supported input/predicate. Reject vacuous/skipped/zero-collection/wrong-reason results. Proposal readiness is not an implemented instrument or permission; do not gather further supportive citations while waiting.
+To make the current 8-episode exploratory manifest executable, bind actual eligible task/repository IDs and exposure status, exact control/candidate/diff hashes, launcher/verifier/reset/environment/input pins, repeat/seed assignment, equal serving/tools/absolute budgets, separately bounded overhead, per-episode terminal outcomes/errors and wall/calls/tokens, authorization and stopping decision. No task IDs or runnable commands were invented here. A separately approved bounded official attempt remains an option if qualified local evaluation is impractical.
+DISCONFIRMING EVIDENCE: ledger and NEXT_EXPERIMENTS preserve E03/E04, R3, C02 and grounded negatives; pinned mini-SWE-agent retries format errors through ordinary model calls and supplies no automatic reject circuit breaker. Late encoding cannot restore missing native-generated fields. CPU 96-reference assertions and six new capture checks/26 preserved checks do not establish integration or repair benefit. https://github.com/SWE-agent/mini-swe-agent/blob/a2b0efee5fd9c1d3bc9fdfc6fe88036a2235d74d/src/microsweagent/agents/default.py
+

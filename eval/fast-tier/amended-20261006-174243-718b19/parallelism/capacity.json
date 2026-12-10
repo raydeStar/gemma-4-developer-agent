@@ -1,0 +1,46 @@
+{
+  "label": "TIER1-PROXY",
+  "known_limitation": "Multi-slot MTP draft load: invalid vector subscript",
+  "prior_crash_report": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\fast-tier\\b00-20261006-171422-63495b\\batch-report.json",
+  "prior_seconds_preserved": 46.84300000000076,
+  "attempts": [
+    {
+      "label": "TIER1-PROXY",
+      "slots": 1,
+      "MTP": true,
+      "context_each": 32768,
+      "outcome": "READY",
+      "wall_seconds": 11.453000000001339,
+      "observed_peak_MiB": 21813
+    },
+    {
+      "label": "TIER1-PROXY",
+      "slots": 2,
+      "MTP": false,
+      "context_each": 32768,
+      "outcome": "READY",
+      "wall_seconds": 12.093999999997322,
+      "observed_peak_MiB": 23875
+    },
+    {
+      "label": "TIER1-PROXY",
+      "slots": 3,
+      "MTP": false,
+      "context_each": 32768,
+      "outcome": "READY",
+      "wall_seconds": 15.812000000005355,
+      "observed_peak_MiB": 23916
+    },
+    {
+      "label": "TIER1-PROXY",
+      "slots": 4,
+      "MTP": false,
+      "context_each": 32768,
+      "outcome": "READY",
+      "wall_seconds": 19.562999999994645,
+      "observed_peak_MiB": 23884
+    }
+  ],
+  "MTP_off_max_ready_slots": 4,
+  "memory_ceiling_established": false
+}

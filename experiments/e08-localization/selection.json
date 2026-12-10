@@ -1,0 +1,76 @@
+{
+ "schema_version": 1,
+ "name": "e08-localization-six-task-screen",
+ "status": "frozen-before-reference-patch-inspection",
+ "selected_at_utc": "2026-09-26T14:40:35.5639310Z",
+ "source": "official/competition/tasks.jsonl",
+ "source_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+ "split_source": "official/competition/experiment-split-v1.json",
+ "split_sha256": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559",
+ "selection_rule": "From screen split only, exclude every task identity referenced by existing runs, experiments, or probes; require snapshot, exact-commit graph, and exact-commit embedding files; group by repository; select the two lowest lowercase SHA-256(instance_id) keys per repository.",
+ "reference_patch_read_before_freeze": false,
+ "test_patch_read_before_freeze": false,
+ "holdout_used": false,
+ "tasks": [
+  {
+   "instance_id": "fastapi_11355",
+   "repo": "fastapi/fastapi",
+   "base_commit": "811fa898752e7f5697733a2958ff79ad8dfb5276",
+   "selection_key": "066a4af9e099d0baa81bbe2942bb2bb6bccc7705b6263624804341a23ce84f43",
+   "problem_statement": "[removed: competition task data]",
+   "graph_sha256": "71bd54efda92336e5cc202343f8d80d635b70367989e79cf416bb7fb7e858226",
+   "embedding_sha256": "2125a6e361f52811b4ef0cf0cbcc3c5ef09829cf9fb10f74369e63ebe02d3905",
+   "snapshot_sha256": "221c813ac48ec99474ff8c2805e0f4e8f86a978be78760b609f0c15e25c5ec18"
+  },
+  {
+   "instance_id": "fastapi_14512",
+   "repo": "fastapi/fastapi",
+   "base_commit": "1fcec88ad2df4541b6a81c4786c4d039dc745e1e",
+   "selection_key": "07db2f1aac0f47b8fdbc95e03a3ae627c248384903da097ff6652b26c8c54161",
+   "problem_statement": "[removed: competition task data]",
+   "graph_sha256": "32e25b1a60d7cb206f29ccac7475ca20079ce399bde835bcacc6f19c204ea65c",
+   "embedding_sha256": "94b108711e34974445f7130538f844374c1dcaa207537331e236cd399fbcc904",
+   "snapshot_sha256": "90bdf5e33538d219332fd9fce144e23bc48bf476ae08d7782de329dc14d2d41a"
+  },
+  {
+   "instance_id": "requests_7505",
+   "repo": "psf/requests",
+   "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6",
+   "selection_key": "016bcc6dc1818627f7d45fe160093e37bead25f521a56698b7d8a8d65bc088cb",
+   "problem_statement": "[removed: competition task data]",
+   "graph_sha256": "c2849ec1c31437a9b10717f7c5008a6d2a398951a1af07817f61fea46113f4c0",
+   "embedding_sha256": "5774c2fa2c53c2f7de551ae4f47c38645cc1caafe0fff2c84a873318847a3c50",
+   "snapshot_sha256": "c5f3493e63b57edf44e592729b271fbf5e8aa2ed7da3fc7828f5a9821d3bab99"
+  },
+  {
+   "instance_id": "requests_7427",
+   "repo": "psf/requests",
+   "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+   "selection_key": "2094fd70f6656553af5466794543b88fa9301d04d16ee771725b6316e9313635",
+   "problem_statement": "[removed: competition task data]",
+   "graph_sha256": "c17fa95aa7ff3e500614a0d366e037bd5657adab442d0c154d9734a3c499753b",
+   "embedding_sha256": "5925015482b21e786597d54caa47a9b7b6e214002b7649ef082435be3108eed5",
+   "snapshot_sha256": "d8f2092187969feb4f4b32b501682d76c09e27173371b4673c1daceef72f2e04"
+  },
+  {
+   "instance_id": "rich_3535",
+   "repo": "Textualize/rich",
+   "base_commit": "0f2f51b872d14588de3a65968f5cdde6fb5694a3",
+   "selection_key": "00d6aa3bb72fea0c53e9e23e082e7dbbcf2dd91f5eda1b47d6f833d477573f79",
+   "problem_statement": "[removed: competition task data]",
+   "graph_sha256": "1003ba295eeceb2a21b20e29770a8422a95ce7c8d59fae13b2cc4ca30d0ea6f3",
+   "embedding_sha256": "df71abb805bbfe8382a29b9536cb0d3aa54694489aa360035c7137c1797801d0",
+   "snapshot_sha256": "56a32aaa56ec7e81487f096ed90716dcc3ddb0ef5b6d0563e643b4ffccbc9dce"
+  },
+  {
+   "instance_id": "rich_3278",
+   "repo": "Textualize/rich",
+   "base_commit": "4c5d305bb902ce97011666ada19e48d0b27b49e1",
+   "selection_key": "0e94f541cc48e191d82488e12f02dd40e40234b253bc395f58713d0760713534",
+   "problem_statement": "[removed: competition task data]",
+   "graph_sha256": "6b970bf7e348f37accab82ff77e859a70ea78d342997a1e052396f269c73e415",
+   "embedding_sha256": "f3cb68ee5f956b5ff4b0a913328ac9a0973a4b430f99a585aeca0edd3f5b8e9c",
+   "snapshot_sha256": "bda96e09e9e02fa372b2cf6c5f3f2760f97d292fb531cc631564632940d6a453"
+  }
+ ]
+}

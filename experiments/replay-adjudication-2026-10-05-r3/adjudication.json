@@ -1,0 +1,98 @@
+{
+  "recorded_at_utc": "2026-10-05T14:40:14.648954+00:00",
+  "raw_decision": "INCONCLUSIVE_OUTPUT_CONTRACT",
+  "advance_decision": "STOP_AT_FROZEN_FIRST_PANEL_GATE",
+  "scientific_verdict": "Mixed first-action development evidence; no repeated survivor or controlled repository repair gain.",
+  "result": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/results.json",
+    "sha256": "9a36c605fbc19f074e5c57a23c27d7a0a7adcf9b013c37fcb7592e04ef28ccfc"
+  },
+  "review": {
+    "path": "experiments/replay-adjudication-2026-10-05-r3/run-review.json",
+    "sha256": "8f6454aec413d2c55d4960932f39eeccb6e98b16aa5f81ffc5247502b6120611"
+  },
+  "authorization": {
+    "path": "artifacts/replay-r3-run-2026-10-05/authorization.json",
+    "sha256": "c081cbb32e574f1c5917a429d0d8102efcd49a314c4204ddcc80bbab1812b348"
+  },
+  "cleanup": {
+    "path": "artifacts/replay-r3-run-2026-10-05/cleanup.json",
+    "sha256": "06ea74f55fb375788559f8aae791823aee2deff1953748e49bf4e75e53423842"
+  },
+  "transport": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/runs/transport-receipt.json",
+    "sha256": "3dc14df3ee407db8be9d2721c50f064f7b5229c2820083fcf66f9f3683cd554b"
+  },
+  "pair_counts": {
+    "WIN": 2,
+    "LOSS": 2,
+    "TIE": 1,
+    "INVALID_PAIR": 1
+  },
+  "first_panel_requests": 12,
+  "conditional_repeat_unrun": 12,
+  "physical_generation_requests": 12,
+  "physical_setup_transport_requests": 24,
+  "completion_tokens": 1459,
+  "accounting_complete": true,
+  "phases": {
+    "setup_seconds": 8.095382799976505,
+    "request_seconds": 28.41486859996803,
+    "cleanup_seconds": 1.6301370000001043
+  },
+  "owned_total_seconds": 38.143449099967256,
+  "fresh_external_preflight_seconds": 13.390371499990579,
+  "timing_limits": "Owned timing excludes the launcher preflight and the separate fresh external preflight. No process-speedup claim.",
+  "preservation": {
+    "protected_files": 91,
+    "prior_artifacts": 137,
+    "r2_sealed_inputs": 36,
+    "r3_sealed_inputs": 107,
+    "transport_audit_entries": 82,
+    "all_unchanged": true
+  },
+  "rubric_before": {
+    "scores": [
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "total": 14
+  },
+  "rubric_after": {
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3
+    ],
+    "total": 14,
+    "direct_evidence": "3: a controlled target-model first-action result now exists, with event-linked wins and counterexamples; no repair benefit or replication.",
+    "risk_adjusted_value": "2: two valid paired regressions counter the limited wins, with both arms also truncated on one fixture.",
+    "other_dimensions": "Retain 3: earlier independent rationale, declarative compilation with limited hosted parity, and a recognizable failure class; no new broad validation."
+  },
+  "repository_task_screen_admitted": false,
+  "qualification_eligible": false,
+  "promotion_eligible": false,
+  "automatic_retry": false,
+  "process_value": {
+    "measured_decision_request_seconds": 28.41486859996803,
+    "generation_requests": 12,
+    "completion_tokens": 1459,
+    "conditional_repeat_requests_avoided": 12,
+    "false_rejection_rate": null,
+    "full_agent_counterfactual": "Unavailable for this exact candidate/runtime; the shared synthetic 384-token cap differs from full agent execution."
+  },
+  "interpretation_limits": [
+    "Five valid synthetic pairs and one invalid pair are not independent repository tasks.",
+    "Two one-pass wins do not establish reproducibility, private-set lift or leaderboard gain.",
+    "Candidate lower token cost includes premature submissions and is not a quality-adjusted efficiency win.",
+    "No returned repository patch or real verifier outcome exists in a first-action probe."
+  ],
+  "next_research_question": "Can the official declarative/runtime contract support a bounded post-edit verification obligation that preserves a demonstrated valid diagnostic and inspects invalid setup before submission?",
+  "next_action": "Stop this candidate at the frozen gate. Static capability research may inform a separately admitted mechanism; no follow-on GPU experiment is authorized here.",
+  "quip": "A cheap counterexample earns its keep; two wins cannot buy out two losses."
+}

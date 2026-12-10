@@ -1,0 +1,171 @@
+{
+  "label": "CT-PROXY",
+  "authorization": "Direct human AUTHORIZATION CT-PROXY LOAD LADDER v2, superseding prior ladder. Single run-through; no review/denial bypass.",
+  "started_utc": "2026-10-06T22:30:00+00:00",
+  "evaluation_deadline_utc": "2026-10-07T00:55:00+00:00",
+  "inclusive_deadline_utc": "2026-10-07T01:00:00+00:00",
+  "initialization_limit_seconds": 900,
+  "total_seconds_cap": 9000,
+  "report_cleanup_reserve_seconds": 300,
+  "sysmem_crawl_rule": {
+    "free_MiB_ceiling": 256,
+    "continuous_pinned_seconds": 300,
+    "no_new_log_progress_seconds": 300,
+    "label": "USER_MEMORY_FAILURE_SYSMEM_FALLBACK_CRAWL; operational classification; not verified CUDA OOM or measured shared-RAM residency"
+  },
+  "common_flags": {
+    "limit_mm_per_prompt": {
+      "image": 0,
+      "video": 0
+    },
+    "enforce_eager": true,
+    "max_num_seqs": 1,
+    "enable_prefix_caching": false,
+    "enable_chunked_prefill": true,
+    "max_num_batched_tokens": 2048,
+    "gpu_memory_utilization": 0.9,
+    "speculative_config": null,
+    "kv_cache_dtype": "auto",
+    "enable_lora": true,
+    "max_loras": 8,
+    "max_lora_rank": 128,
+    "dtype": "bfloat16 W4A16 activations, no uncompressed BF16 fallback",
+    "tensor_parallel_size": 1
+  },
+  "coverage_hook": "REMOVED_ENTIRELY; unchanged default V25 worker/loader. Postprocessed inspection returns metadata only; no retained tensor refs.",
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "top_k": 64,
+    "seed": 0,
+    "max_tokens": 1,
+    "logprobs_mode": "raw_logprobs",
+    "source_limit": "temperature/top_p from retained relayed starter pin; top_k64 retained LOCAL-ONLY request metadata. Output1 diagnostic deviation; max1024 viability deviation; no4k thinking/episode execution."
+  },
+  "cohort_sha256": "57d27100da4656b38370875b5cdb7b857037d0a4f45a778857ed759cf1fab266",
+  "excluded_task_ids": [
+    "fastapi_14482",
+    "fastapi_14953",
+    "fastapi_15661",
+    "requests_6757",
+    "requests_6644",
+    "rich_4076",
+    "rich_3905",
+    "fastapi_11355",
+    "fastapi_14512",
+    "requests_7505",
+    "requests_7427",
+    "rich_3535",
+    "rich_3278"
+  ],
+  "policy_sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+  "groups": {
+    "failure_originals": 7,
+    "derived_C01_substitutions": 5,
+    "clean_controls": 5
+  },
+  "deviations": [
+    "local RTX4090/WSL/TP1 and reused local base; Kaggle base parity UNKNOWN",
+    "text-only zero image/video limits",
+    "eager execution",
+    "chunked prefill with2048-token batches: owner-designated negligible deviation; measured performance effect UNKNOWN, no numerical equivalence claim",
+    "prefix caching disabled",
+    "offline raw next-token observations rather than served parser/harness pathway",
+    "context17408 until32768 readiness;32768 readiness alone does not establish full context-capacity workload",
+    "CPU weight offload if invoked; source support does not establish actual compatibility/performance",
+    "Stage1 starts at2 GiB CPU offload without GPU-only rung per owner v2 authorization"
+  ],
+  "offload_source_citations": [
+    {
+      "member": "vllm/config/offload.py",
+      "lines": "23-38,80-95"
+    },
+    {
+      "member": "vllm/model_executor/models/gemma4.py",
+      "lines": "947-956"
+    },
+    {
+      "member": "vllm/model_executor/models/utils.py",
+      "lines": "626-658"
+    },
+    {
+      "member": "vllm/model_executor/offloader/base.py",
+      "lines": "114-148"
+    },
+    {
+      "member": "vllm/model_executor/offloader/uva.py",
+      "lines": "24-29,67-133"
+    },
+    {
+      "member": "vllm/model_executor/model_loader/utils.py",
+      "lines": "98-107,126-168"
+    },
+    {
+      "member": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16.py",
+      "lines": "220-228"
+    }
+  ],
+  "prior_records": {
+    "ctproxy-textonly-guarded-2026-10-06": [
+      "launch-denial-receipt.json",
+      "bounded-task-clock.json",
+      "cumulative-cost-ledger.json"
+    ],
+    "ctproxy-owner-resume-2026-10-06": [
+      "plan.json",
+      "report.json",
+      "A1-gpu-only/terminal-receipt.json",
+      "weight-coverage-adjudication.json"
+    ],
+    "ctproxy-execution-2026-10-06": [
+      "execution-report.md",
+      "bounded-task-clock.json",
+      "A1-bootstrap-warning-receipt.json"
+    ],
+    "ctproxy-load-ladder-2026-10-06": [
+      "plan.json",
+      "ladder-terminal.json",
+      "report.json",
+      "report.md",
+      "cleanup-confirmation.json",
+      "artifact-copy-manifest.json",
+      "execution-authorization-receipt.json"
+    ]
+  },
+  "preserve_overlay": "/tmp/ctproxy-owner-resume-2026-10-06",
+  "forbidden": [
+    "other model/quant fallback",
+    "GGUF/llama.cpp",
+    "MTP/speculation",
+    "FP8KV",
+    "task dispatch",
+    "graders",
+    "production edits",
+    "fingerprint execution",
+    "submissions"
+  ],
+  "ownership": "Before every rung saveNVML baseline and Windows GPU owners. No unrelated processes signaled. All receipts written only by ladder manager.",
+  "stop_exceptions": "Stop on admission, offload incompatibility, OTHER first occurrence, unexpected file/package/cohort controls, memory-only ceiling, or inclusive cap. No non-memory error repeats authorized.",
+  "version": 2,
+  "stage1_offload_GiB": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "stage1_context": 17408,
+  "stage2_context": 32768,
+  "stage2_offload": "Stage1 passing value, +2 GiB through20; first ready32768 gets replay and viability.",
+  "stage3_fallback": "Only on Stage2 memory-only ceiling: one exact passing17408 configuration reload for replay/viability; no reload after ADMISSION, OFFLOAD_UNSUPPORTED or OTHER.",
+  "admission_precheck": "Before each rung: free_GiB >= 0.90*total_GiB +0.25 GiB margin; otherwise save baseline and stop without launch.",
+  "failure_actions": {
+    "ADMISSION": "STOP; never change offload",
+    "LOAD_OOM": "CUDA OOM during weight loading/postprocessing -> next offload",
+    "KV_INSUFFICIENT": "Insufficient KV capacity or profiling CUDA OOM -> next offload",
+    "OFFLOAD_UNSUPPORTED": "STOP with traceback",
+    "CRAWL": "NVML free<=256 MiB continuous300s and no progress300s -> operational LOAD_OOM, actual CUDA OOM unproven",
+    "OTHER": "STOP first occurrence; bootstrap, ordinary timeout or unclassified errors never advance"
+  }
+}

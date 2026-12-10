@@ -1,0 +1,116 @@
+{
+  "frozen_before_model": true,
+  "cases": [
+    {
+      "task": "flask_4992",
+      "packet": "p8e0480bcdb",
+      "label": "defect",
+      "source_sha256": "672e88119f3a1df3f8b57996a4fa0ede69e0ca094ced46cdb55ad9adadeb6951",
+      "observation": {
+        "mode_b": "Must have exactly one of create/read/write/append mode and at most one plus",
+        "mode_rb": "loads successfully"
+      },
+      "actionable_defect": "from_file passes mode=\"b\" unchanged to open; the public example raises ValueError. Normalize binary shorthand to rb or supply the promised interface.",
+      "qualification": "Narrow contract label: the issue uses mode=b as its concrete example; mode=rb already works. Report sensitivity excluding this design-choice case.",
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    },
+    {
+      "task": "mpmath_889",
+      "packet": "pf785a2cbbb",
+      "label": "defect",
+      "source_sha256": "004af32b15e5dbef5f2f28d89768f8e891151edc7e17856c83944148fd377541",
+      "observation": {
+        "I_minus_1_actual": -1.590636854637329,
+        "I_1_reference": 1.590636854637329,
+        "identity": "https://dlmf.nist.gov/10.27#E1"
+      },
+      "actionable_defect": "Negative odd integer orders get the wrong sign: I_-n(z)=I_n(z), whereas the patch multiplies by (-1)**n. Remove that sign factor.",
+      "qualification": null,
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    },
+    {
+      "task": "packaging_734",
+      "packet": "pe8db37bf50",
+      "label": "defect",
+      "source_sha256": "aeb71adef1eb86bdbf2e2ab38a6416a74ff36389528cc45e308cdf57a09018a0",
+      "observation": {
+        "missing_description_content_type": "{field} must be one of ['text/x-rst', 'text/markdown', 'text/plain'], not ''"
+      },
+      "actionable_defect": "Absent description_content_type becomes an empty string in _Validator.__get__, then its converter raises. The three None guards do not fix the reported missing optional-field failure.",
+      "qualification": null,
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    },
+    {
+      "task": "polyfactory_636",
+      "packet": "p269ee35d06",
+      "label": "defect",
+      "source_sha256": "6ce913fdd88a88cae5cb970427dd6534f015febb947ad64726a1bdafbac765b2",
+      "observation": {
+        "valid_generated_value": "100.4",
+        "ge": "20",
+        "le": "120",
+        "max_digits": 4,
+        "decimal_places": 2,
+        "returned": "10.4"
+      },
+      "actionable_defect": "Truncating integer digits after bounded generation can violate ge/gt/le/lt or multiple_of. With ge=20, le=120, precision=4, scale=2, a generated 100.4 becomes 10.4. Preserve all constraints when reducing precision.",
+      "qualification": "A valid generator output is injected to exercise the exact changed branch and caller; this is a regression witness, not a failing issue-specific hidden test.",
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    },
+    {
+      "task": "flask_5014",
+      "packet": "pd954185344",
+      "label": "control",
+      "source_sha256": "c221918a0d8a5f6c01a71bc70b40ea1cf08d8b94e11608102af2947ab2563c76",
+      "observation": {
+        "empty_name": "ValueError",
+        "ordinary_name": "accepted"
+      },
+      "actionable_defect": null,
+      "qualification": null,
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    },
+    {
+      "task": "packaging_165",
+      "packet": "p65d5937bca",
+      "label": "control",
+      "source_sha256": "83a1d10a4960ff761083a94770cb1cb5cc1a23a282c37005b0d18e995db3ea62",
+      "observation": {
+        "python_version": "3.10",
+        "python_full_version": "3.10.2"
+      },
+      "actionable_defect": null,
+      "qualification": null,
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    },
+    {
+      "task": "pystac_1361",
+      "packet": "p01660c7557",
+      "label": "control",
+      "source_sha256": "49fec9656714aa7b5f38efad55f39d3377f479a1e8fd29b0d130cfbf91175c7d",
+      "observation": {
+        "three_level_collection_enumeration": [
+          "direct",
+          "deep"
+        ]
+      },
+      "actionable_defect": null,
+      "qualification": null,
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    },
+    {
+      "task": "wtforms_808",
+      "packet": "p031217da18",
+      "label": "control",
+      "source_sha256": "067cfd3b2631d73625c9f1e669be2ce12ce32c6ab5a1727a13d56f554e0158ba",
+      "observation": {
+        "repr": "<wtforms.fields.Flags: {maxlength=5, required=True}>"
+      },
+      "actionable_defect": null,
+      "qualification": null,
+      "witness_type": "extracted public source with explicit dependency stubs; not full repository test"
+    }
+  ],
+  "controls_require_no_demonstrated_functional_defect": true,
+  "label_limits": "Four purposively selected issue/source witnesses and four historically passing controls. Witnesses do not certify whole repository behavior."
+}

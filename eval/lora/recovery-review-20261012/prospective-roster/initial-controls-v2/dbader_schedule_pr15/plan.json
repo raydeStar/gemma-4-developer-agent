@@ -1,0 +1,76 @@
+{
+  "at_utc": "2026-10-12T22:11:08.684266+00:00",
+  "state": "FROZEN_CPU_INITIAL_CONTROL_PLAN",
+  "instance_id": "dbader_schedule_pr15",
+  "repository": "dbader/schedule",
+  "base_commit": "b25442a120044dbeb2eb43063fa010ca7e48191c",
+  "workdir": "/workspace/schedule",
+  "image": "aweaiteam/scaleswe@sha256:4dcca40789608f7e1cbcf42f19cf55c0876cede3295b4af903538939a02fef79",
+  "config_digest": "sha256:fa33eef72c4f64b64b443164d7698ce9fc17f32185a26ccec8eccf535d5d46ec",
+  "source_hashes": {
+    "dev/lora/collection_environment_control_v2.py": "b2bbfb36bc02f5580face8f9680e490c2bec3577664f0255bd3a6f4553951ce1",
+    "dev/lora/recovery_verification.py": "b24c3dc055e490795334989bca0be4fb67a11cf173dc789060d4335db876197b",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbader_schedule_pr15.receipt.json": "1919204fba7ab0184147b10cbde0c9c4509c611d43c73188b117344c9e59f25d",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbader_schedule_pr15.manifest.json": "4dcca40789608f7e1cbcf42f19cf55c0876cede3295b4af903538939a02fef79",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/dbader_schedule_pr15.json": "961e51a344469fd11d9e9091de0ced9553bec1b9a39aa917450721d30fc71b46"
+  },
+  "opaque_inputs": {
+    "evaluator-only.json": {
+      "sha256": "69373b2438f599c5a902739916c86e885a5fe5d5a8f6db4dcba1511801f1e848",
+      "bytes": 5180
+    },
+    "setup.json": {
+      "sha256": "e74255aea81354db1a07f448e9b549de747b2b40e99355a09a1e1db0de7b1cf5",
+      "bytes": 802
+    },
+    "source.json": {
+      "sha256": "0ead02ef7c107ec1e94d1af66b8dcd4cc0bf4696cccd1478fcbfa80fc5375cb0",
+      "bytes": 7096
+    },
+    "agent-input.json": {
+      "sha256": "b0f3882500aa3f25e91399c48047021a080af26b01d67f63454abe7d80a8d4b8",
+      "bytes": 1263
+    }
+  },
+  "opaque_directory": "/home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012/dbader_schedule_pr15/initial-controls-v2",
+  "reference_filter": {
+    "reference_sections": 2,
+    "excluded_test_sections": 1,
+    "retained_reference_sections": 1,
+    "protected_paths_count": 2
+  },
+  "reference_source_only_sha256": "dd346565514038cb11e6e4bd876e397004103589a9ac6fbc13b5a3bab112c5dd",
+  "f2p_count": 1,
+  "p2p_count": 10,
+  "schedule": [
+    "empty",
+    "reference"
+  ],
+  "reference_condition": "Run only if empty has all declared F2P failed and all P2P passed, without infrastructure errors.",
+  "cpu_cores": 1,
+  "memory_bytes": 4294967296,
+  "pids_limit": 512,
+  "network": "none",
+  "gpu_devices": 0,
+  "container_runtime": "runc",
+  "setup_timeout_seconds": 300,
+  "verification_timeout_seconds": 300,
+  "max_containers": 2,
+  "minimum_free_disk_before_pull": 32212254720,
+  "maximum_reported_image_bytes": 8589934592,
+  "automatic_retry": false,
+  "model_calls": 0,
+  "runner_version": 2,
+  "image_identity_policy": "Require frozen registry digest, manifest/config relation, platform, workdir and rootfs; Docker Id may be the bound manifest or configuration digest.",
+  "test_identity_policy": "Exact node IDs and all phases; no summary or marker fallback.",
+  "setup_policy": "Reviewed source setup only in a newly owned no-mount task container. Every failure stops the attempt.",
+  "output_policy": "Raw patch/test/output data stays outside workspace. User-facing receipts contain counts and hashes only."
+}

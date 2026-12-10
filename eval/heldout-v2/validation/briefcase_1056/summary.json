@@ -1,0 +1,166 @@
+{
+  "instance_id": "briefcase_1056",
+  "source_instance_id": "beeware__briefcase-1056",
+  "repo": "beeware/briefcase",
+  "base_commit": "c9409bd9354026ae7a2a138ac0617038b9e40516",
+  "created_at": "2023-01-22 19:59:22",
+  "version": "0.3",
+  "environment": "briefcase",
+  "gold_files": [
+    "changes/1055.bugfix.rst",
+    "src/briefcase/integrations/subprocess.py"
+  ],
+  "changed_lines": 19,
+  "swe_rebench_filtered": true,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "briefcase_1056",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 4.442044412018731,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.4551,
+      "targeted_test_files": [
+        "tests/integrations/subprocess/test_Subprocess__run__controlled_console.py",
+        "tests/integrations/subprocess/test_ensure_console_is_safe.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532443]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.2833,
+      "artifact": "validation/briefcase_1056/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "briefcase_1056",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 4.570539148000535,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.5827,
+      "targeted_test_files": [
+        "tests/integrations/subprocess/test_Subprocess__run__controlled_console.py",
+        "tests/integrations/subprocess/test_ensure_console_is_safe.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532463]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.3819,
+      "artifact": "validation/briefcase_1056/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "briefcase_1056",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 4.37539865198778,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.3899,
+      "targeted_test_files": [
+        "tests/integrations/subprocess/test_Subprocess__run__controlled_console.py",
+        "tests/integrations/subprocess/test_ensure_console_is_safe.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532442]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.0768,
+      "artifact": "validation/briefcase_1056/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "briefcase_1056",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 4.313448608008912,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.3267,
+      "targeted_test_files": [
+        "tests/integrations/subprocess/test_Subprocess__run__controlled_console.py",
+        "tests/integrations/subprocess/test_ensure_console_is_safe.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532464]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.9258,
+      "artifact": "validation/briefcase_1056/empty-2"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 2402,
+  "snapshot_sha256": "45c7b83d76de045b7fbe25245839929f7c03b454e02757f5b649d5a67d35bbeb"
+}

@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "repo": "RDFLib/rdflib",
+    "recipe_source_instance": "RDFLib__rdflib-2474",
+    "requirements": "exceptiongroup==1.2.2\niniconfig==2.1.0\nisodate==0.6.1\npackaging==24.2\npluggy==1.5.0\npyparsing==3.2.3\npytest==8.3.5\n-e git+https://github.com/RDFLib/rdflib.git@0ea6ca579442219d67ffb1fc7313f05fd16d8d49#egg=rdflib\nsix==1.17.0\ntomli==2.2.1\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.9",
+      "reqs_path": [
+        "requirements/base.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "6.3",
+    "target_kept": 16
+  },
+  "omitted_non_pypi_or_editable_requirements": [
+    "-e git+https://github.com/RDFLib/rdflib.git@0ea6ca579442219d67ffb1fc7313f05fd16d8d49#egg=rdflib"
+  ],
+  "harness_core_inherited": [
+    "adk-eval-core",
+    "adk-submission",
+    "annotated-types",
+    "google-adk",
+    "litellm",
+    "protobuf",
+    "pydantic",
+    "pydantic-core",
+    "swegemma",
+    "typing-inspection"
+  ],
+  "common_build_and_test_pins": {
+    "pytest": "8.3.5",
+    "pytest-mock": "3.14.0",
+    "setuptools": "75.8.0",
+    "wheel": "0.45.1",
+    "build": "1.2.2.post1",
+    "hatchling": "1.27.0",
+    "hatch-vcs": "0.4.0",
+    "setuptools-scm": "8.2.0",
+    "poetry-core": "2.1.2",
+    "flit-core": "3.11.0",
+    "typing-extensions": "4.16.0"
+  }
+}

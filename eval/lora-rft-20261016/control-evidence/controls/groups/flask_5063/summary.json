@@ -1,0 +1,93 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-20261016",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+   "flask_5063"
+  ],
+  "patch_validation": true,
+  "bundles": [
+   "gold",
+   "empty"
+  ],
+  "group_parallel": 2,
+  "max_bench_minutes": 360,
+  "sandbox_root": "/content/heldout-sandboxes",
+  "patch_network_isolation": true,
+  "note": "LoRA pool CPU control: gold must resolve and empty must not. No model.",
+  "_heldout_worker": true
+ },
+ "runs": [
+  {
+   "task_id": "flask_5063",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 4.081038965000062,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pallets/flask",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "flask_5063",
+   "bundle": "gold",
+   "wall_seconds": 4.107219818999965,
+   "observations": [
+    {
+     "tests": 57,
+     "failures": 0,
+     "errors": 0,
+     "command": "cd /workspace && PYTHONSAFEPATH=1 PYTHONNOUSERSITE=1 python3 -s -m pytest tests/test_cli.py --junitxml=/tmp/_swegemma_junit_31938903faf2.xml -p no:anyio -o timeout=0 -o python_classes=\"Test* *Test\" -q"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/flask_5063/bin/python"
+  },
+  {
+   "task_id": "flask_5063",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 3.975022412000044,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pallets/flask",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "flask_5063",
+   "bundle": "empty",
+   "wall_seconds": 4.000251295999988,
+   "observations": [
+    {
+     "tests": 57,
+     "failures": 2,
+     "errors": 0,
+     "command": "cd /workspace && PYTHONSAFEPATH=1 PYTHONNOUSERSITE=1 python3 -s -m pytest tests/test_cli.py --junitxml=/tmp/_swegemma_junit_6f01a0914c47.xml -p no:anyio -o timeout=0 -o python_classes=\"Test* *Test\" -q"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/flask_5063/bin/python"
+  }
+ ],
+ "cpu_only": true,
+ "python": "/content/heldout-runtime/envs/flask_5063/bin/python",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ }
+}

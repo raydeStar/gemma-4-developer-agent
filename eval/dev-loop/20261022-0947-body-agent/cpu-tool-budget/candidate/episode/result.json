@@ -1,0 +1,29 @@
+{
+  "task": "synthetic_widget_20261022",
+  "arm": "candidate",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 2.801133546000001,
+  "agent_error": "Agent exceeded tool call budget (28 calls)",
+  "patch_sha256": "51bba4f44a57d2ce42c1a5469b77fbccdbdceee74bfb635e39583b54f972f73d",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "1 failed",
+      "1 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "3e24ef155d52b6005bd2cd11346e0c0aa64c2d601b21ceb46d2f332110c9d0f9"
+  },
+  "seconds": 4.601212438999999
+}

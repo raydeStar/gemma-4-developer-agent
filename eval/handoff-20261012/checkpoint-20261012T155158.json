@@ -1,0 +1,92 @@
+{
+  "at_utc": "2026-10-12T15:51:58.597549+00:00",
+  "goal": "ACTIVE; owner cleared GPU; one timing continuation running",
+  "local_guard": {
+    "state": "complete",
+    "run": "eval/dev-loop/20261012-1156-ts25-heldout-editguard-r1",
+    "readout": "eval/handoff-20261012/editguard-readout.json",
+    "all_returned": 54,
+    "resolved": 13,
+    "matched_returned": 53,
+    "matched_resolved": 12,
+    "baseline_matched_resolved": 11,
+    "timeouts": 9,
+    "baseline_timeouts": 7,
+    "prepared_rule": false,
+    "selection_note": "Meets newer owner brief rule. Older no-timeout-increase criterion is reported but does not control the revised brief.",
+    "newer_owner_rule_passed": true
+  },
+  "local_controller": {
+    "session_id": 76952,
+    "script": "eval/handoff-20261012/continue_after_owner_break.py",
+    "journal": "eval/handoff-20261012/owner-resumed-sequence-events.jsonl",
+    "state": "RUNNING; continuation then frozen locate; no retries or uploads"
+  },
+  "local_timing": {
+    "run": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+    "bundle": "submissions\\v4-guard-fit5",
+    "started_utc": "2026-10-12T14:38:51.012104+00:00",
+    "scheduled_tasks": 54,
+    "returned_so_far": 8,
+    "settings_and_21_runtime_identities_verified": true,
+    "plan": "eval/handoff-20261012/timeout-fit-owner-corrected-plan.json",
+    "selection": "eval/handoff-20261012/timeout-fit-owner-corrected-selection.json",
+    "review_command": "python eval/handoff-20261012/review_timeout_fit.py --run eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+    "state": "Original segment preserved; authorized separate continuation running",
+    "interrupted_task_ids": [
+      "pvlib_1213"
+    ],
+    "not_started": 45,
+    "stop_receipt": "eval/handoff-20261012/owner-gpu-release-20261012.json",
+    "continuation": {
+      "at_utc": "2026-10-12T15:51:58.597549+00:00",
+      "state": "RUNNING",
+      "run": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1",
+      "controller_exec_session": 76952,
+      "manifest_sha256": "7d840d6e49776e36bbd64b019b2cacfb31530ed7143fb66acb276d20d6049790",
+      "run_settings_verified": true,
+      "server_command_matches_original": true,
+      "runtime_identities_match": 20,
+      "model_server_healthy_seconds": 16.6,
+      "original_returned_results_preserved": 8,
+      "continuation_scheduled": 46,
+      "queued_next": "Frozen bf-locate54-task comparison, once only, after complete timing and review; no automatic retry",
+      "upload_authorized": false
+    }
+  },
+  "colab": {
+    "state": "COMPLETE; 64 results; A100 DELETED; no active sessions confirmed",
+    "closeout": "eval/handoff-20261012/v9-closeout-20261012.json",
+    "base_resolved": 12,
+    "v9_resolved": 5,
+    "paired_wins": 0,
+    "paired_losses": 7,
+    "no_additional_v9_run_today": true,
+    "study_units_estimate": 16.1,
+    "today_units_estimate": 22.8
+  },
+  "heldout_v2": "READY82/13, no inference/upload",
+  "next": [
+    "Observe existing controller76952; do not start duplicate jobs.",
+    "Review continuation output and combined54-task timing evidence using review_segmented_timing.py; preserve55physical starts including owner interruption.",
+    "Controller queues frozen bf-locate after completed valid timing; investigate infrastructure problems without retry.",
+    "Prepare exact5min or mechanical4min archive based on unchanged timing gate; competition upload requires separate explicit owner approval."
+  ],
+  "upload_authorized": false,
+  "mistaken_timing_attempt": "20261012-1423-ts25-heldout-timefit5-r1 interrupted after5returned rows; preserve all files, never resume or use as completed timing evidence. timeout-selection-correction.json.",
+  "graph_variant": "Considered and deferred: similarity top5 misses exact qualified target in4/4 existing queries; subgraph confirms target exists. ranking-adjudication-20261012.json; no new inference.",
+  "package": {
+    "path": "eval/handoff-20261012/guard-fit5-package/submission.zip",
+    "sha256": "6ba0d25fb96610d6529ff08c76bf854909ae195d21c2b589b6e876491ca42cac",
+    "state": "PROVISIONAL; timing incomplete; no upload authorization"
+  },
+  "previous_goal_turn": "GPU hold persisted; independent CPU readout and continuation draft prepared.",
+  "this_goal_turn": "Closed64-result Colab v9 regression and deleted A100. Owner then cleared local GPU;20runtime identities matched and46-task continuation launched.",
+  "v9_readout": {
+    "state": "COMPLETE; integrity_verified true",
+    "readout": "eval/handoff-20261012/v9-comparison-readout.json",
+    "error_adjudication": "eval/handoff-20261012/v9-tool-error-adjudication.json",
+    "cpu_tests_passed": 6
+  },
+  "local_continuation_draft": "Superseded for execution by timeout-continuation-authorized-20261012.json; original draft retained."
+}

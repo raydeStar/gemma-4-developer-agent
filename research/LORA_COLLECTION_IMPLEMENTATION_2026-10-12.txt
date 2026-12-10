@@ -1,0 +1,31 @@
+Recovery collection implementation checkpoint
+2026-10-12
+
+What now works on CPU
+The new recovery_capsule.py captures supplied request/response/conversation bytes separately and snapshots the complete supported POSIX workspace, including .git, ignored files and untracked reproduction scripts. Restoring requires a separately retained manifest hash and a fresh destination. Content, relative symlinks, internal hardlinks, permissions and nanosecond modification times are verified. Capture drift, corruption, external links, special files and cap violations fail closed; failed attempts remain on disk.
+
+The new recovery_boundary.py is an ADK plugin tested against the installed Google ADK 1.36.1 and swegemma 0.2.11. It nominates the first supported edit error or the second consecutive identical, explicitly unsuccessful simple grep/rg search. It saves at the next before-model callback, after confirming that the matching failure observation is actually in the request. It then raises a deliberate collection-stop signal before another scripted model call. Low remaining budget, multiple tool calls, unpaired results and failed capture stop the attempt without a replacement event or retry.
+
+Validation: eight POSIX filesystem tests and nine installed-ADK tests pass. The ADK tests include the actual harness replacement-error formatter, its ModelRetryPlugin and ToolErrorPlugin, and a complete callback -> capsule -> restored workspace fixture. All model outputs are scripted; no real model/provider, task container, protected task, or teacher was invoked.
+
+Evidence: eval/lora/recovery-review-20261012/collection-component-check-20261012.json binds source hashes, installed runtime code and observed test results.
+
+Important integration findings
+1. The installed agent_runner.py constructs App with a fixed plugin list. These new components are not installed into that runner, the existing comparison bench, or any candidate bundle. A separately versioned collection entrypoint must explicitly supply the hook and preserve cleanup and budget accounting.
+2. An ADK LlmRequest is not the final provider request. An ADK LlmResponse is not raw generated Gemma tokens. The prototype labels these representations explicitly. Capture at the transport/server boundary is still needed; parsed tool arguments cannot reveal the model's original quoting.
+3. The current Colab bench explicitly enables event compaction. A concatenated ATIF history is therefore not established as the exact context Gemma saw. Before collection, freeze the compaction policy, capture the actual model-visible request and retained session/compaction events separately, and verify the target tokenizer/render. Do not silently replace missing original context with a reconstructed transcript or a curator summary.
+4. Stable workspace files do not establish stopped background tool processes, dependency state outside the workspace, owner/ACL/xattr restoration, or process memory. The live runner must supply independently checked quiescence and a reproducible environment identity. The capsule records these limits rather than declaring complete runtime restoration.
+5. The test budget function is synthetic. Production must bind it to the live model-call counter and active episode clock. Teacher latency and optional continuation must follow the already declared shared-budget rule. No automatic base-model continuation is implemented.
+
+Roster feasibility
+Metadata-only filtering of the local published competition source leaves 89 eligible tasks: FastAPI 51, Rich 33 and Requests 5. Thirty-seven current competition-reserved tasks and three fixed LoRA-validation tasks are excluded. Current heldout repository/alias filters are applied before payload decoding. No issue, reference patch or test patch was opened for this inventory. This is not a frozen training roster and does not exclude all already-trained tasks by itself.
+
+The proposed eight-repository pilot cannot be filled from that three-repository source alone. At least five additional eligible repository environments are needed if all three local repositories participate. External intake should use pinned file inventories and allowlisted metadata columns; do not use dataset viewers or decode trajectory/answer bodies to choose the roster.
+
+Next executable bindings
+- Isolated collection entrypoint, actual request/response capture, live counters and process quiescence.
+- Sixteen dedicated training tasks across eight eligible repositories, with immutable base/environment/verifier identities and initial controls.
+- Teacher/provider choice, current availability/rate and a hard all-in cost limit.
+- One teacher action, restored-state execution, complete target render/mask proof, and separately labeled local-action/final-repair outcomes.
+
+Current admission: component-ready only. No collection campaign, training run, promotion or upload is launched by this checkpoint.

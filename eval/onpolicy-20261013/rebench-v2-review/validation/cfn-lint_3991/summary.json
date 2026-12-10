@@ -1,0 +1,86 @@
+{
+  "instance_id": "cfn-lint_3991",
+  "source_instance_id": "aws-cloudformation__cfn-lint-3991",
+  "repo": "aws-cloudformation/cfn-lint",
+  "base_commit": "7fee6bdab9355e1c927dd4eab09c8b94c5a36402",
+  "created_at": "2025-03-05 19:19:53",
+  "version": "unspecified",
+  "environment": "cfn-lint",
+  "status": "dropped",
+  "reason": "empty_collection_rejected",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "cfn-lint_3991",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 5.975844327000004,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 6.0515,
+      "targeted_test_files": [
+        "test/unit/rules/resources/codebuild/test_project_s3_location.py",
+        "test/unit/rules/resources/lmbd/test_event_source_mapping_to_sqs_timeout.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532229]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.7018,
+      "artifact": "validation/cfn-lint_3991/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "cfn-lint_3991",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 5.621966767999993,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 2,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.6903,
+      "targeted_test_files": [
+        "test/unit/rules/resources/codebuild/test_project_s3_location.py",
+        "test/unit/rules/resources/lmbd/test_event_source_mapping_to_sqs_timeout.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532233]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.39,
+      "artifact": "validation/cfn-lint_3991/empty-1"
+    }
+  ],
+  "snapshot_commit_count": 3002,
+  "snapshot_sha256": "96a1174ebfc1ff8e640a026911bd9873c845f38404ba0c753604d2bb5a10070f"
+}

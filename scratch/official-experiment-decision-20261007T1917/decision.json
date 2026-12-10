@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "experiment_id": "reproducer-fidelity-v1-official-exploratory-once",
+  "status": "PREPARED_AWAITING_EXPLICIT_EXCEPTION_AND_UPLOAD_APPROVAL",
+  "destination": "gemma-4-developer-agent",
+  "candidate": "reproducer-fidelity-v1",
+  "archive": {
+    "path": "scratch/challenger-prep-20261007T1848/reproducer-fidelity-v1/submission.zip",
+    "sha256": "50a4eacfaf871c387dce317b13510cb41757d1d6e209be618ab384b97208c417"
+  },
+  "member_sha256": {
+    "agent.yaml": "f220c956a83ccb621734197f5a3892b3ad26eb6c43d8d95f6437fd9d984faeb5",
+    "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+  },
+  "maximum_submission_attempts": 1,
+  "automatic_retries": 0,
+  "baseline": {
+    "submission_ref": "56596078",
+    "saved_public_score": "0.12",
+    "archive_sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d",
+    "comparison_scope": "Historical control score; not a contemporaneous paired estimate"
+  },
+  "hypothesis": "Preserving the issue-relevant triggering input and asserting expected behavior reduces misleading successful reproductions and produces more correct completed repairs.",
+  "changed_fields": [
+    "agent.yaml:instruction"
+  ],
+  "instruction_added": "For any reproduction you choose to write, preserve the issue-relevant triggering input and assert the expected behavior when checking the repair; a zero exit code or success message alone is insufficient.",
+  "evaluation_limits_unchanged": {
+    "timeout_seconds": 60,
+    "max_tool_calls": 60,
+    "max_time_minutes": 4,
+    "max_turns": 40
+  },
+  "evidence": [
+    "Exposed local Rich4006 reproducer reachability/input drift and false success diagnostics, documented before this candidate was frozen",
+    "Same model,six tools,sampling and generation settings as scored B00; exact config-only archive identities verified"
+  ],
+  "disconfirming_evidence": [
+    "Grounded was faster in the original local screen but scored lower hosted",
+    "Some prior repairs passed with saturated budgets; more verification can regress late fixes",
+    "One prior formal suite pass accompanied a failed repair; assertions alone do not establish a sufficient acceptance contract"
+  ],
+  "missing_normal_gates": [
+    "No candidate repair screen or exact repeat",
+    "No disjoint validation/confirmation",
+    "No candidate-level target-model benefit or mechanism evidence",
+    "No full V25 compilation receipt: Windows CPU venv lacks ADK,GenAI,Swegemma,Pydantic; no installation/alternate runtime attempted",
+    "No verified execution/setup/task-count headroom"
+  ],
+  "cpu_validation_scope": "ZIP integrity/root members, exact hashes, one changed YAML field, six tools and unchanged evaluation; source instruction type/character bound. This is not full compilation or repair validation.",
+  "normal_upload_qualified": false,
+  "exploratory_exception_required": true,
+  "policy_reference": {
+    "path": "PROMOTION_POLICY.md",
+    "sha256": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf",
+    "section": "Exploratory exceptions"
+  },
+  "local_screen_reference": {
+    "path": "scratch/challenger-prep-20261007T1848/paired-screen-manifest.json",
+    "sha256": "654402f7318ce3fe47b25843e4345c012cf50adf8a50d9a9963ec54c741a845b",
+    "status": "FROZEN_NOT_RUN_NOT_READY_TO_TEST"
+  },
+  "smallest_learning_question": "Does this exact one-factor archive receive a complete public score above the saved B00 0.12 on the official runtime?",
+  "why_not_blocked_on_probe": "The selected instruction hypothesis does not require thinking/throughput measurements. A private notebook image is not supplied in this two-YAML competition archive. Organizer scoring owns its runtime; hosted runtime identity is not independently certified here.",
+  "resource_scope": {
+    "submission_slots": 1,
+    "hosted_scoring_budget_ceiling_minutes": 720,
+    "ceiling_provenance": "User-stated12-hour competition budget; no participant override requested",
+    "expected_execution_minutes": "UNKNOWN",
+    "setup_minutes": "UNKNOWN",
+    "hidden_task_count": "UNKNOWN",
+    "participant_notebook_quota_cost": "UNKNOWN; do not equate official scoring time with L4 notebook quota",
+    "new_private_notebook_sessions": 0,
+    "new_local_GPU_sessions": 0
+  },
+  "outcome_rule": {
+    "COMPLETE_above_0_12": "Evidence of a public score improvement only. Request further review; retain B00/final selection until explicitly authorized. No variance/mechanism/private-set claim.",
+    "COMPLETE_at_or_below_0_12": "Reject advancement for this exact candidate; no automatic edits or resubmission.",
+    "ERROR_or_unscored": "Infrastructure/unknown outcome, not a repair loss; preserve metadata and stop. No automatic resubmission.",
+    "PENDING_or_RUNNING": "Read-only follow-up of the exact returned submission ref until terminal; never upload again merely because polling times out."
+  },
+  "approval_scope": "Approve one exploratory exception covering all listed missing normal gates and one upload of the exact archive. PROBE retry, local GPU, graders, extra submissions and promotion are excluded.",
+  "user_approval_received": false,
+  "submissions_executed": 0
+}

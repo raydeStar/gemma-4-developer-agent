@@ -1,0 +1,111 @@
+{
+  "label": "CT-PROXY",
+  "version": 2,
+  "status": "STOP_OTHER_PRE_RUN_INTEGRITY",
+  "failure_class": "OTHER",
+  "stage": "PRE_RUN",
+  "exact_failure": "UNEXPECTED_FILE_CHANGE: ladder_manager.py",
+  "cause": "Assistant changed supervisor failure-priority ordering while preflight was running. Frozen hash is stale relative to that edit. No fingerprint history reset or GPU launch followed.",
+  "traceback_file": "pre-run-integrity-traceback.txt",
+  "rungs": [],
+  "GPU_rungs_launched": 0,
+  "framework_reported_weight_GiB": null,
+  "earlier_33_28_GiB_recurrence": "UNASSESSED_NO_LOAD",
+  "highest_ready_context": null,
+  "completed_stages": [
+    "Prior guard PASS",
+    "CPU import/spawn PASS",
+    "CPU synthetic failure/admission checks PASS",
+    "Fresh all8 checkpoint SHA256/size and all41 V25 precedence/source admission PASS",
+    "Final pre-run file guard STOP",
+    "Cleanup and append-only report"
+  ],
+  "groups": {
+    "failure_originals": {
+      "retained": 7,
+      "scored": 0
+    },
+    "derived_C01_substitutions": {
+      "retained": 5,
+      "scored": 0
+    },
+    "clean_controls": {
+      "retained": 5,
+      "scored": 0
+    }
+  },
+  "prefill_tokens_per_second": null,
+  "decode_tokens_per_second": null,
+  "supported_context": null,
+  "episode_run": false,
+  "episode_time_seconds": null,
+  "cleanup": {
+    "label": "CT-PROXY",
+    "at_utc": "2026-10-06T22:36:54.478637+00:00",
+    "status": "STOP_OTHER_PRE_RUN_INTEGRITY",
+    "fingerprints_checked": 193,
+    "mismatches": [
+      {
+        "path": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v2-2026-10-06/ladder_manager.py",
+        "expected_sha256": "ff3112b7cc4d231b18312b5ed6e3a2b47bb55b03212e1c5988c1d0f557a1512f",
+        "actual_sha256": "4a1eb9c0b0dd00a1a80aba88002712507e0361630efc873594e9d4b613c312d2",
+        "expected_bytes": 16357,
+        "actual_bytes": 16357
+      }
+    ],
+    "other_guarded_artifacts_unchanged": true,
+    "frozen_fingerprints_reset": false,
+    "GPU_raw_NVML": "24564, 1090, 23049, 7",
+    "Linux_compute_processes_raw": "",
+    "Windows_GPU_owners_table": "Tue Oct  6 16:36:54 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 596.21                 Driver Version: 596.21         CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090      WDDM  |   00000000:01:00.0  On |                  Off |\n|  0%   43C    P8             16W /  450W |    1090MiB /  24564MiB |      9%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A           12640    C+G   ...xyewy\\ShellExperienceHost.exe      N/A      |\n|    0   N/A  N/A           14556    C+G   C:\\Windows\\explorer.exe               N/A      |\n|    0   N/A  N/A           14696    C+G   ...indows\\System32\\ShellHost.exe      N/A      |\n|    0   N/A  N/A           15040    C+G   ...2txyewy\\CrossDeviceResume.exe      N/A      |\n|    0   N/A  N/A           15088    C+G   ...cw5n1h2txyewy\\WidgetBoard.exe      N/A      |\n|    0   N/A  N/A           16092    C+G   ..._cw5n1h2txyewy\\SearchHost.exe      N/A      |\n|    0   N/A  N/A           16232    C+G   ...y\\StartMenuExperienceHost.exe      N/A      |\n|    0   N/A  N/A           18780    C+G   ....0.4258.53\\msedgewebview2.exe      N/A      |\n|    0   N/A  N/A           20108    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           20344    C+G   ...r\\frontend\\Docker Desktop.exe      N/A      |\n|    0   N/A  N/A           21496    C+G   ...5n1h2txyewy\\TextInputHost.exe      N/A      |\n|    0   N/A  N/A           22352    C+G   ...__kzh8wxbdkxb8p\\DCv2\\DCv2.exe      N/A      |\n|    0   N/A  N/A           22612    C+G   ...cord\\app-1.0.9261\\Discord.exe      N/A      |\n|    0   N/A  N/A           22988    C+G   ...grams\\Greenshot\\Greenshot.exe      N/A      |\n|    0   N/A  N/A           26416    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           29200    C+G   ...s\\Mozilla Firefox\\firefox.exe      N/A      |\n|    0   N/A  N/A           31856    C+G   ...\\codex-computer-use-swift.exe      N/A      |\n|    0   N/A  N/A           32248    C+G   ...s\\Mozilla Firefox\\firefox.exe      N/A      |\n|    0   N/A  N/A           32560    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n",
+    "owned_diagnostic_processes": [],
+    "GPU_rungs_launched": 0,
+    "signals_sent": 0,
+    "overlay_retained": "/tmp/ctproxy-owner-resume-2026-10-06",
+    "overlay_logical_bytes": 3021622248
+  },
+  "accounting": {
+    "label": "CT-PROXY",
+    "version": 2,
+    "started_utc": "2026-10-06T22:30:00+00:00",
+    "reported_utc": "2026-10-06T22:36:54.952817+00:00",
+    "inclusive_deadline_utc": "2026-10-07T01:00:00+00:00",
+    "wall_seconds_to_report": 414.952817,
+    "GPU_rungs_launched": 0,
+    "GPU_constructor_supervision_seconds": 0,
+    "context_observations": 0,
+    "prior_ledger_verbatim": {
+      "label": "CT-PROXY",
+      "window_started_utc": "2026-10-06T22:05:00+00:00",
+      "reported_utc": "2026-10-06T22:23:31.034060+00:00",
+      "inclusive_deadline_utc": "2026-10-07T00:05:00+00:00",
+      "wall_seconds_through_report": 1111.03406,
+      "new_attempts": 7,
+      "new_GPU_constructor_supervision_seconds": 108.7847956609985,
+      "new_successful_weight_loads": 0,
+      "new_inference_requests": 0,
+      "cloud_launches": 0,
+      "prior_ledger_verbatim": {
+        "label": "CT-PROXY",
+        "started_utc_conservative": "2026-10-06T21:47:00+00:00",
+        "reported_utc": "2026-10-06T21:58:24.387326+00:00",
+        "inclusive_deadline_utc": "2026-10-06T22:32:00+00:00",
+        "current_wall_seconds_upper_bound": 684.387326,
+        "new_owned_GPU_supervisor_seconds": 303.465443,
+        "new_load_attempts": 1,
+        "new_context_observations": 0,
+        "prior_active_seconds_to_prior_report": 5501.398588,
+        "prior_GPU_seconds": 289.884,
+        "prior_clock_or_failure_records_reset": false,
+        "cloud_launches": 0,
+        "monetary_cost": "UNMEASURED"
+      },
+      "prior_records_reset": false,
+      "monetary_cost": "UNMEASURED"
+    },
+    "prior_records_reset": false,
+    "cloud_launches": 0,
+    "monetary_cost": "UNMEASURED"
+  },
+  "recommendation": "STOP under v2 first OTHER/unexpected-file-change rule. Before any fresh authorization, review the two hashes and the minimal supervisor ordering change; preserve this interrupted v2 evidence."
+}

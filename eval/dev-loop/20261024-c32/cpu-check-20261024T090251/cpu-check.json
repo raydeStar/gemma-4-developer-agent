@@ -1,0 +1,36 @@
+{
+  "identical": {
+    "agent.yaml": true,
+    "configs/sampling.yaml": true,
+    "prompts/system.md": true
+  },
+  "cfg_diff": [
+    "  max_tool_calls: 32"
+  ],
+  "parser": "parser-safe: no list-shaped tool-argument examples",
+  "result": {
+    "v2": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (28 calls)",
+      "calls_seen": 34,
+      "executed": 28,
+      "first_warning_call": 18,
+      "first_refused_call": 29
+    },
+    "v2-c32": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (32 calls)",
+      "calls_seen": 34,
+      "executed": 32,
+      "first_warning_call": 22,
+      "first_refused_call": 33
+    }
+  },
+  "checks": {
+    "only eval_config differs (other files byte-identical)": true,
+    "parser-safe": true,
+    "v2 executes 28 calls, refuses from 29": true,
+    "v2-c32 executes 32 calls, refuses from 33": true,
+    "budget_warning starts 4 calls later in v2-c32": true
+  }
+}

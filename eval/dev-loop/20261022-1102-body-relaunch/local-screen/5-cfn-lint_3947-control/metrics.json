@@ -1,0 +1,40 @@
+{
+  "task": "cfn-lint_3947",
+  "arm": "control",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 226.28479893000002,
+  "agent_error": null,
+  "patch_sha256": "fa3724c22bea15a53415d32fe06ea892bc004e7848ea3af024aa387a1d71af94",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "9 failed",
+      "35 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "5a3c85fff4ee014e798cb27541fc97d6c3089f80332aa4829d434aa15c744177"
+  },
+  "seconds": 231.14539338100002,
+  "physical_model_calls": 34,
+  "output_tokens": 18156,
+  "input_tokens": 323811,
+  "cost_usd": 0.0,
+  "transport_errors": 0,
+  "protocol_errors": 0,
+  "tool_calls": 30,
+  "first_edit_call": 4,
+  "locator_call": null,
+  "locator_before_edit": false,
+  "transport_failure": null
+}

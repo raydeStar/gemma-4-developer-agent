@@ -1,0 +1,64 @@
+{
+  "at_utc": "2026-10-12T15:13:19.034927+00:00",
+  "scope": "CPU readout preparation; no model, task execution, GPU, network, upload or candidate edits",
+  "synthetic_tests": {
+    "count": 6,
+    "result": "PASS",
+    "command": "python -m unittest discover -s eval/handoff-20261012 -p test_read_v9_comparison.py -v"
+  },
+  "prior_eligible_public_trace_check": {
+    "path": "eval\\colab-bench\\colab-debug\\results\\bf-verifyskill4\\traces\\trace_rich_3006.json",
+    "sha256": "3d3ded509a876b0740fe784a5f33d52d9467caa38846b2d9b1a469a23a746b75",
+    "summary_total_tokens": 0,
+    "trace_metrics": {
+      "calls": 11,
+      "observation_kinds": {
+        "tool_error": 2,
+        "ok": 9
+      },
+      "rejected_calls": 2,
+      "rejected_edits": 0,
+      "identical_consecutive_repeat_calls": 0,
+      "has_failing_spiral": false,
+      "failing_spiral_calls": 0,
+      "wasted_retry_calls": 0,
+      "first_successful_edit_call": 6,
+      "first_successful_edit_seconds": 40.179110050201416,
+      "generation_usage": {
+        "usage_records": 12,
+        "metric_records_ge_2000": 0,
+        "max_completion_tokens": 534,
+        "observed_completion_tokens": 2437,
+        "final_completion_tokens": 2437,
+        "summary_llm_calls": 12,
+        "ambiguous_metric_steps": [],
+        "agent_steps_without_usage": [
+          14
+        ],
+        "cross_event_merged_steps": [],
+        "final_total_reconciles": true,
+        "usage_record_count_consistent_with_calls": true
+      }
+    }
+  },
+  "initial_failed_check": "Initial count logic considered the final response step an extra unknown call. Library source inspection shows llm_call_count defaults to1 on agent steps; usage is attached once per model event, and the converter can merge usage. Revised to explicitly labelled metric-record proxy with count/sum/cross-event checks. Initial assertion failure was CPU-only, no current v9 outcomes involved.",
+  "runtime_trace_source": {
+    "adk_eval_core/tracing/atif.py": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/adk_eval_core/tracing/atif.py",
+      "sha256": "266324e80f6a4fc23aa3d809f677a6e950a7bc971f8e903ce3f55dc2c0cd8f35"
+    },
+    "adk_eval_core/tracing/atif_converter.py": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/adk_eval_core/tracing/atif_converter.py",
+      "sha256": "1d35490d305e1676d09c11a54301488cdecc6aceb03ee3469831d3f8a1cdd992"
+    },
+    "adk_eval_core/tracing/trace.py": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/adk_eval_core/tracing/trace.py",
+      "sha256": "b426e17c03b420f38ee4e08c038678ff4ba66d07ea893638f4e22a9fba8a4bc5"
+    }
+  },
+  "readout_sha256": "37350625da0d353d1eef5dd7c203f70b465453477f42886ddd61ca73bae7416f",
+  "test_sha256": "783558b5ec2fbfbab13c96915f36519735b8d439d34fd858f5757055bce349ef",
+  "frozen_v9_plan_sha256": "2182da78187129bad116f13b4b1635873273f5957b9d22a3fe539782ce0df6ff",
+  "current_v9_outcomes_used_to_design_metrics": false,
+  "status": "READY_FOR_ARCHIVE; not a v9 result"
+}

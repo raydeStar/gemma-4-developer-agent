@@ -1,0 +1,18 @@
+{
+  "at_utc": "2026-10-13T20:20:43.412599+00:00",
+  "event": "INCIDENTAL_DATASET_PAGE_PREVIEW",
+  "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench",
+  "source": "web open returned the default dev-split preview while looking for training split metadata",
+  "source_ids_visible": [
+    "sqlfluff__sqlfluff-4764",
+    "sqlfluff__sqlfluff-2862",
+    "sqlfluff__sqlfluff-2336",
+    "sqlfluff__sqlfluff-5074",
+    "sqlfluff__sqlfluff-3436",
+    "sqlfluff__sqlfluff-2849"
+  ],
+  "reference_or_test_snippets_returned": true,
+  "mitigation": "No further viewer reads. Entire225-row dev split remains excluded from training. Subsequent intake uses API file metadata and projected Parquet columns only. No bundle or experiment policy edited from preview.",
+  "prior_A_results": "Completed and frozen before exposure; not rerun",
+  "future_D": "Fixed model-only comparison; do not characterize the task set as untouched validation"
+}

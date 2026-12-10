@@ -1,0 +1,53 @@
+{
+  "state": "INITIAL_CONTROLS_FINISHED",
+  "at_utc": "2026-10-12T22:11:48.599330+00:00",
+  "instance_id": "dbader_schedule_pr15",
+  "rows": [
+    {
+      "arm": "empty",
+      "state": "FAIL",
+      "stage": "verification",
+      "passed": 10,
+      "failed": 1,
+      "expected": 11,
+      "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+      "f2p_failed": 1,
+      "p2p_passed": 10,
+      "process_exit_code": 1,
+      "opaque_verdict_sha256": "bc2d20e65b482e15553bc2fe944146f49526a1d069214c9bd8417f1579786715",
+      "container_id": "d81f0a84bc3b481a74d137c239db19eacb8babc3297e3ae61e3d5d81b99e9c23",
+      "container_removed": true
+    },
+    {
+      "arm": "reference",
+      "state": "PASS",
+      "stage": "verification",
+      "passed": 11,
+      "failed": 0,
+      "expected": 11,
+      "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+      "f2p_failed": 0,
+      "p2p_passed": 10,
+      "process_exit_code": 0,
+      "opaque_verdict_sha256": "1c5340d3fe374dcdfa9bedefdc379f0c30a0a0d642b828ad17013953d74c4dc0",
+      "combined_control": {
+        "state": "INITIAL_CONTROLS_PASS",
+        "f2p_count": 1,
+        "p2p_count": 10,
+        "repeat_stability_verified": false
+      },
+      "container_id": "23eb7fc1818a9dd49b34709d7fd5ceaf2aed9b26a2f19f870e003eccd5f3ba28",
+      "container_removed": true
+    }
+  ],
+  "scheduled_arms": 2,
+  "started_arms": 2,
+  "unstarted_arms": [],
+  "controls_passed": true,
+  "seconds": 38.370687355985865,
+  "model_calls": 0,
+  "gpu_devices": 0,
+  "paid_calls": 0,
+  "remaining_owned_containers": [],
+  "campaign_launchable": false
+}

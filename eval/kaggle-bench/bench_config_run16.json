@@ -1,0 +1,30 @@
+{
+  "mode": "bench",
+  "bundles": [
+    "bf-tools36",
+    "bf-verifyskill4"
+  ],
+  "tasks": [
+    "fastapi_9425",
+    "fastapi_5624",
+    "rich_4079",
+    "rich_3777",
+    "fastapi_14873",
+    "fastapi_14419",
+    "rich_3052",
+    "rich_3468",
+    "rich_2725",
+    "rich_3006",
+    "rich_3067",
+    "rich_3718",
+    "fastapi_14360",
+    "fastapi_14361",
+    "fastapi_14372",
+    "fastapi_9555"
+  ],
+  "max_bench_minutes": 120,
+  "supplemental_wheels": true,
+  "concurrency": 2,
+  "time_scale": 1.25,
+  "note": "Run 16 (2026-10-10, notebook B): bf-tools36 v2 vs bf-verifyskill4 (verify-fix skill v4) on the same 16 tasks as run 15, both arms concurrently, time_scale 1.25 (run 15 measured 10.3 s/request at concurrency 2 vs ~8.1 single-stream). Exact hosted engine check of the skill."
+}

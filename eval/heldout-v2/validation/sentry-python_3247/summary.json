@@ -1,0 +1,59 @@
+{
+  "instance_id": "sentry-python_3247",
+  "source_instance_id": "getsentry__sentry-python-3247",
+  "repo": "getsentry/sentry-python",
+  "base_commit": "defb44860283348576a957ba481b2359bcc40a54",
+  "created_at": "2024-07-04 09:53:29",
+  "version": "2.7",
+  "environment": "sentry-python",
+  "gold_files": [
+    "sentry_sdk/transport.py"
+  ],
+  "changed_lines": 40,
+  "swe_rebench_filtered": false,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sentry-python_3247",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 39.66811260799295,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "getsentry/sentry-python",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 39.6832,
+      "targeted_test_files": [
+        "tests/test_transport.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532489]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 42.436,
+      "artifact": "validation/sentry-python_3247/gold-1"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 2515,
+  "snapshot_sha256": "a18c45ca868d5b609550a6049bb1e7005970a480459495a99c19ed0b312a93f1"
+}

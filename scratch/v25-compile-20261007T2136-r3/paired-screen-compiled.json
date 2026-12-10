@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "id": "reproducer-fidelity-v1-development-screen-cpu-handoff-compiled",
+  "created_utc": "2026-10-07T21:36:57.104901+00:00",
+  "status": "PREPARED_NOT_RUN_NOT_READY_TO_TEST",
+  "supersedes_launch_detail_only": {
+    "path": "scratch/challenger-prep-20261007T1848/paired-screen-manifest.json",
+    "sha256": "654402f7318ce3fe47b25843e4345c012cf50adf8a50d9a9963ec54c741a845b"
+  },
+  "hypothesis": "Holding B00 settings fixed, faithful triggering inputs plus explicit expected-behavior assertions reduce misleading successful reproductions and improve completed repairs on the design failure without losing the baseline-solved control.",
+  "instruction_addition": "For any reproduction you choose to write, preserve the issue-relevant triggering input and assert the expected behavior when checking the repair; a zero exit code or success message alone is insufficient.",
+  "bundles": {
+    "B00": {
+      "archive": {
+        "path": "runs/kaggle-neutral-package-20260926T115010522469Z/submission.zip",
+        "sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d"
+      },
+      "member_sha256": {
+        "agent.yaml": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+        "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+      }
+    },
+    "reproducer-fidelity-v1": {
+      "archive": {
+        "path": "scratch/challenger-prep-20261007T1848/reproducer-fidelity-v1/submission.zip",
+        "sha256": "50a4eacfaf871c387dce317b13510cb41757d1d6e209be618ab384b97208c417"
+      },
+      "member_sha256": {
+        "agent.yaml": "f220c956a83ccb621734197f5a3892b3ad26eb6c43d8d95f6437fd9d984faeb5",
+        "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+      }
+    }
+  },
+  "exact_diff": {
+    "path": "scratch/challenger-prep-20261007T1848/candidate-exact.diff",
+    "sha256": "bbf5d1ebd9b6e67d3529301ad82d9e327a03b802ea025d7877b8a68dae30ced0"
+  },
+  "grounded_historical_diff": {
+    "path": "scratch/challenger-prep-20261007T1848/grounded-exact.diff",
+    "sha256": "7ffae0c707e78e0e3f6e23f6ab2e19971f1343b51996d881e699be4d9cad90bb"
+  },
+  "not_revival_of_grounded_variant": true,
+  "policy": {
+    "path": "experiments/process-v1/policy.json",
+    "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+  },
+  "tasks": [
+    {
+      "task_id": "rich_4006",
+      "repository": "Textualize/rich",
+      "role": "Design task with reproducer drift",
+      "prior_exposure": "CONSUMED_DESIGN_EXPOSED",
+      "fresh_validation": false,
+      "historical_independent_verifier_qualified": true,
+      "negative_control_kind": "known-infinite-loop-timeout",
+      "historical_verifier_receipt": {
+        "path": "runs/dev-verifier-rich_4006-20260925T195119977267Z/receipt.json",
+        "sha256": "884a0cdea74b735208ddec096c079bb2996f7a489d39adb4f196548365d8a52a"
+      },
+      "historical_verifier_manifest": {
+        "path": "runs/dev-verifier-rich_4006-20260925T195119977267Z/manifest.json",
+        "sha256": "8e2bcd8f75ca345b309d9630d7384d87d331978bbc3dcf605bd973f22a262073"
+      },
+      "historical_sandbox_profile": "standard-v1",
+      "historical_image_id": "sha256:b0d4e08e372757ee1d90749392d5baceea373dcb1282a90c3da9d05451a3ed8d",
+      "historical_wheel_source": "official/competition/wheels (unaltered)",
+      "historical_cache_directory": "/tmp/gemma4-standard-v1-20260925",
+      "current_snapshot_and_prompt_binding": null,
+      "development_admission": "UNVERIFIED_PENDING_OPAQUE_EXCLUSION_AND_LEDGER_RECONCILIATION",
+      "archived_consumed_prompt_sha256": "fbd648965fc6d42e4ee2bae84b072ce0f6e71c57517fe3a8ce1a727ff9d044c8"
+    },
+    {
+      "task_id": "fastapi_14786",
+      "repository": "fastapi/fastapi",
+      "role": "Exposed baseline-solved regression control",
+      "prior_exposure": "CONSUMED_DESIGN_EXPOSED",
+      "fresh_validation": false,
+      "historical_independent_verifier_qualified": true,
+      "negative_control_kind": "assertion-failure",
+      "historical_verifier_receipt": {
+        "path": "runs/dev-verifier-fastapi_14786-20260925T194641469981Z/receipt.json",
+        "sha256": "3a51a4a681796d48a64cc3f4e32458c392a6790ac1963f16b1dd01d735c8e2e9"
+      },
+      "historical_verifier_manifest": {
+        "path": "runs/dev-verifier-fastapi_14786-20260925T194641469981Z/manifest.json",
+        "sha256": "067c2366dd5da02f7a6815b40268fa4d92b91578e76f86290d13c8e055b43ce2"
+      },
+      "historical_sandbox_profile": "fastapi-curated-v1",
+      "historical_image_id": "sha256:b0d4e08e372757ee1d90749392d5baceea373dcb1282a90c3da9d05451a3ed8d",
+      "historical_wheel_source": "official/local-compat-bundle/wheels (local curated overlay)",
+      "historical_cache_directory": "/tmp/gemma4-compat-v1-20260925",
+      "current_snapshot_and_prompt_binding": null,
+      "development_admission": "UNVERIFIED_PENDING_OPAQUE_EXCLUSION_AND_LEDGER_RECONCILIATION",
+      "archived_consumed_prompt_sha256": null
+    }
+  ],
+  "schedule": [
+    {
+      "task_id": "rich_4006",
+      "arm": "B00",
+      "seed": 17,
+      "attempt_id": "A01",
+      "trial": 1
+    },
+    {
+      "task_id": "rich_4006",
+      "arm": "reproducer-fidelity-v1",
+      "seed": 17,
+      "attempt_id": "A02",
+      "trial": 1
+    },
+    {
+      "task_id": "fastapi_14786",
+      "arm": "reproducer-fidelity-v1",
+      "seed": 17,
+      "attempt_id": "A03",
+      "trial": 1
+    },
+    {
+      "task_id": "fastapi_14786",
+      "arm": "B00",
+      "seed": 17,
+      "attempt_id": "A04",
+      "trial": 1
+    }
+  ],
+  "serial": true,
+  "automatic_retries": 0,
+  "hard_cap_seconds": 2700,
+  "includes_startup_and_verification": true,
+  "bundle_budget_source": "Each archive/eval_config.yaml; no runner override fields",
+  "requested_runtime": {
+    "swegemma": "retained V25 0.2.7",
+    "adk_submission": "retained V25 0.2.11",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "all_non_instruction_agent_fields": "Exact B00 bytes",
+    "actual_model_server_environment_receipt": null,
+    "hosted_parity": "UNKNOWN",
+    "same_prompt_snapshot_tools_environment_per_pair": true
+  },
+  "normal_admission": {
+    "dimensions": {
+      "direct_evidence": 3,
+      "independent_corroboration": 3,
+      "shippability_and_parity": 3,
+      "risk_adjusted_value": 3,
+      "generalization": 3
+    },
+    "total": 15,
+    "decision": "RESEARCH_ONLY; NOT_NORMAL_HOT_RUN_ELIGIBLE",
+    "basis": {
+      "direct_evidence": "Repeated consumed Rich4006 diagnostic drift; no controlled instruction intervention.",
+      "independent_corroboration": "Separate first/repeat traces and formal-suite-PASS/task-FAIL counterexample.",
+      "shippability_and_parity": "Legal declarative instruction; archive/YAML validation, full V25 compilation absent.",
+      "risk_adjusted_value": "Bounded four-minute solve limits, regression control; extra verification cost unmeasured.",
+      "generalization": "Input fidelity and assertion checking form a recognizable failure class; transfer unmeasured."
+    },
+    "historical_recovery_rubric": "Unchanged; this is a separately identified instruction mechanism.",
+    "override_authority": "Current user authorizes CPU preparation only. Prior official upload exception does not authorize this screen."
+  },
+  "prerequisites": {
+    "current_runtime_receipt": null,
+    "current_evaluator_receipt": null,
+    "current_task_binding_receipt": null,
+    "opaque_exclusion_attestation": null,
+    "complete_metadata_reconciliation": null,
+    "candidate_compile_receipt": {
+      "path": "scratch/v25-compile-20261007T2136-r3/compile-receipt.json",
+      "sha256": "d58046bbbc71289bfbbb29f8d29c9e7ab2f225b946a9873a4d5f831e34f5a0ae"
+    },
+    "screen_compute_authorization": null
+  },
+  "outcomes": [
+    "resolved-task win/loss/tie",
+    "regression",
+    "setup/infrastructure error",
+    "malformed-call budget cost",
+    "termination reason",
+    "physical model requests",
+    "completion tokens",
+    "thinking/answer tokens UNKNOWN unless reliable accounting",
+    "solve wall seconds",
+    "startup and verification wall seconds"
+  ],
+  "first_pass_gate": "At least one resolved-task win, zero losses, complete gradeable pairs, no protocol/context errors; on jointly solved pairs wall/calls/tokens each <=1.25x baseline. Cleaner calls alone cannot pass.",
+  "rejection": "A paired loss rejects this candidate. No improvement stops expansion. Infrastructure errors leave the scheduled panel incomplete; preserve them, do not count them as repair failures or retry automatically.",
+  "next_stage": "If the entire first pass clears, request an exact full-panel repeat with unchanged tasks/seeds/bytes/order. No automatic repeat. Normal upload additionally requires disjoint six-task validation and confirmation under current policy.",
+  "no_repair_failure_for_infrastructure": true,
+  "token_accounting": "Thinking/answer tokens UNKNOWN unless reliably separated. Completion cap16384 is total output.",
+  "cost_plan": {
+    "solve_ceiling_seconds": 960,
+    "startup_allowance_seconds": 1200,
+    "verification_allowance_seconds": 540,
+    "status": "PLANNING_ALLOWANCES_NOT_MEASUREMENTS",
+    "provider_gpu_minutes_used_by_this_preparation": 0,
+    "prior_provider_notebook_quota_minutes": 0.6039333333333333,
+    "four_gpu_arithmetic_minutes_at_cap": 180,
+    "future_provider_quota_minutes": "UNKNOWN; arithmetic is not accounting"
+  },
+  "evidence_sources": [
+    {
+      "path": "experiments/correction-opportunity-2026-10-03/REPORT.md",
+      "sha256": "e4f2a792d7f93cfe60a4d01bff5d22be0ebe3578380ebdb62c2e55fa98418905"
+    },
+    {
+      "path": "experiments/correction-opportunity-2026-10-03/goal-review.json",
+      "sha256": "2977c5349ea28e58298bd78529fa9ab235519a9294fe85be0795b41a4506247e"
+    },
+    {
+      "path": "experiments/b00-localization-audit/inventory.json",
+      "sha256": "246cdec7a718644be96894e6cb0d563c5ae3ee2d968ea9668a35b7e904d130e6"
+    },
+    {
+      "path": "experiments/public-contract-2026-10-03/eligibility-reconciliation.json",
+      "sha256": "6ec586a1ae8a78010a6904c978be2d7818f8361faec45be872116fd50dff4aa5"
+    },
+    {
+      "path": "scratch/local-lane-20261007T1801/original-screen-summary-r2.json",
+      "sha256": "dfea745f73818a46e0d427a1d3df5d6aa1b41c4c210db2006bab27d1b085df86"
+    },
+    {
+      "path": "scratch/paired-screen-handoff-20261007T2045/audit.json",
+      "sha256": "18e0a08c84e8ef7889ba99a1d4437a81e7f33132af10bae61f40ba3cced91e14"
+    },
+    {
+      "path": "runs/repair-screen-audit-20261007T1604/tier0-final-verification.json",
+      "sha256": "b20c2ae58766cb4a0bf1dc82874e947f58337e30ccae05728e200ba0f698ca96"
+    },
+    {
+      "path": "tools/fast_tier_v6/bundle_config.py",
+      "sha256": "5980f67431c0feb0121f14cd44df1964cec58309b75290f3af66c058184e615c"
+    }
+  ],
+  "launch_blocker_exact": {
+    "old_v6_batch": "Broad qualification plus many episodes; not the four-attempt manifest.",
+    "old_v6_single_worker": "Exists, but pins ADK0.2.12/GGUF and a caller-supplied numeric thinking cap; its SWE225 task bindings do not establish these public task bindings.",
+    "historical_gguf_smoke": "Frozen campaign; its admission reader opens holdout/raw task rows. Do not invoke it.",
+    "V25_cli": "Can select individual task IDs, but does not read episode limits from bundle or expose seed. An execution adapter must resolve the four limits and seed before dispatch; none is certified for this panel.",
+    "Kaggle": "Not a prerequisite for CPU preparation or local admission."
+  },
+  "retained_v25_sources": [
+    {
+      "wheel": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-runtime-2026-10-06\\wheelhouse-v25\\adk_submission-0.2.11-py3-none-any.whl",
+      "wheel_sha256": "d14f7d31e724f507322c763bc7c1ed56ac603085b3709afed954e50006b494a8",
+      "member": "adk_submission/resolvers/generation.py",
+      "source_sha256": "e54d0995488e57011d6daeae327bd7ed0555c230703dfd29feb80da4bc7e5434",
+      "copied_source": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\scratch\\paired-screen-handoff-20261007T2045\\v25-source\\adk_submission\\resolvers\\generation.py"
+    },
+    {
+      "wheel": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-runtime-2026-10-06\\wheelhouse-v25\\adk_submission-0.2.11-py3-none-any.whl",
+      "wheel_sha256": "d14f7d31e724f507322c763bc7c1ed56ac603085b3709afed954e50006b494a8",
+      "member": "adk_submission/limits.py",
+      "source_sha256": "afde5056f2df1fd77b53e0495712d03f60b3e246d4393617dd800d970f7482e2",
+      "copied_source": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\scratch\\paired-screen-handoff-20261007T2045\\v25-source\\adk_submission\\limits.py"
+    },
+    {
+      "wheel": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-runtime-2026-10-06\\wheelhouse-v25\\swegemma-0.2.7-py3-none-any.whl",
+      "wheel_sha256": "2b74d402dc95a615f3b36c56fd3f9ba11ddbfb7db8a5a32ec259369a0f559d98",
+      "member": "swegemma/config.py",
+      "source_sha256": "f035916218f895796c4d39f1f9ec25284152a6df57cf6de1fea4931165d2349f",
+      "copied_source": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\scratch\\paired-screen-handoff-20261007T2045\\v25-source\\swegemma\\config.py"
+    }
+  ],
+  "execution_command": null,
+  "execution_command_status": "BLOCKED_BY_CURRENT_BINDINGS_ADMISSION_AND_COMPILE; do not fabricate a runnable repair command",
+  "compilation_evidence_update": "Real retainedV25 compiler; frozen schedule, hypothesis and bundle bytes unchanged."
+}

@@ -1,0 +1,132 @@
+October 22, 2026 -- bounded exact-source compaction prototype
+Completed 18:28 MDT. CPU only; full panel PARK; Vertex OFF.
+
+DECISION
+Keep the CPU prototype as a proven infrastructure mechanism. Whether Gemma
+benefits remains INCONCLUSIVE / UNTESTED. No competition or leaderboard gain.
+
+WHAT WAS BUILT
+bounded_source.py is an isolated harness extension using the installed ADK
+LlmEventSummarizer and normal before/after-tool and before-model callbacks.
+Compaction still triggers at the existing 14,336-token threshold and retains
+five raw events. The generative summary path remains active.
+
+A fresh session cache takes only successful, complete, untruncated Python
+read_file observations. It never reads the filesystem itself. A deterministic
+block carries exact observed text, paths, line ranges, observation numbers and
+SHA-256 hashes through compaction. Its 8,000-character bound includes framing,
+metadata, escaped source and omission notices. Entire older entries are evicted
+as needed; oversized source is explicitly omitted rather than cut mid-body.
+
+Before subsequent model requests, old copies of that block are removed and one
+current block is supplied as untrusted tool evidence. Any tool other than
+read_file/get_status/submit_patch clears the entire cache before execution.
+That includes failed edits and read-only shell commands: conservative freshness
+comes at a cost in coverage. Failed, partial or truncated reads supersede a
+previous cached copy of the same path. One instance cannot serve two sessions.
+
+Exact means equal to read_file.content, not original disk bytes. The existing
+read_file implementation normalizes line endings and omits terminal newlines;
+the prototype preserves the text it actually observed without reconstructing
+unseen bytes. Original fixture files and archives remain unchanged.
+
+CPU EVIDENCE
+11/11 contract tests passed. They cover decorated/nested code, Unicode and
+whitespace, size/eviction limits, oversized notices, failed/truncated/partial
+reads, workspace path boundaries, cache/session isolation, invalidation,
+marker-like source text, unchanged input objects, and no early carry injection.
+
+The repeated-compaction test invokes the installed ADK token-compaction engine
+twice, with a scripted CPU summarizer. Exact source survives both cycles with
+one carry block. A mutation then removes stale source, and a new observation
+replaces it. Original history objects are not rewritten.
+
+The full synthetic fixture then ran through the normal tools and independent
+official verifier, using the same deterministic CPU responder in both arms:
+
+                                 Control          Bounded source
+Actual compactions               1                1
+Original source tool IDs lost    yes              yes
+Exact carried source available   no               yes (all 4 Python files)
+Maximum carry characters         0                3,451 / 8,000
+Maximum carry blocks/request     0                1
+Independent tests passed         1 / 6            6 / 6
+Final grading                    FAIL             PASS
+Charged tools                    20               23
+Scripted backend requests        3                6
+Transport / protocol errors      0                0
+Model inference calls            0                0
+
+The responder constructs its exact replacement strings only from source visible
+in its request. If the source is absent it submits without a repair. Therefore
+these outcomes demonstrate the source-availability contract, NOT a model win,
+learning, improved reasoning, or predictive solve-rate evidence.
+
+The bounded arm's successful write is tool call 21. Its patch changes only
+packets.py and channels.py, removing all five scopes and preserving the pack
+docstring. Tests and the unrelated advisory helper are unchanged by the patch.
+All carried source hashes/text match the actual tool observations. Subsequent
+requests contain no stale carried entries after that write.
+
+The existing generic edit-detector heuristic reports null for this generated
+heredoc: its initial shlex parsing cannot parse this otherwise valid quoted
+Python body. That negative metric is preserved, not silently converted to a
+detector success. The captured successful write command, source-only patch and
+independent grade provide the edit evidence. The detector was not changed.
+
+CPU-tokenizer estimates for the first continuation are 6,831 control versus
+8,084 bounded (+1,253; about 18.3%). Both preludes reached 14,367 estimated
+tokens to trigger actual compaction. These are CPU estimates, not generated
+token usage or measured inference latency. Stub usage values are not cost data.
+
+FAILURE PRESERVED
+The first CPU version had 8/11 tests pass and 3 decoder errors. It escaped JSON
+array delimiters while protecting source markers. failed-cpu-v1 contains the
+original code, freeze and failed receipt. The repaired version escapes only
+marker prefixes within string data. No fixture/model run occurred before repair.
+
+SAFETY / RESOURCES
+CPU verification confirms the baseline bundle, fixture and installed runtime
+files still match their frozen hashes. The candidate is a process-local wrapper;
+no installed package or submission bundle was edited. The 12-request cap and
+disabled retry behavior pass a CPU check. External connection attempts are
+blocked by the fixture controller/child network guard. Owned CPU endpoints are
+closed; no model server, GPU, Docker or cloud runtime was launched.
+
+This task added: 0 GPU minutes, 0 model inference calls, $0 API, $0 Vertex,
+0 Kaggle GPU quota and 0 Colab CU. Today's carried-forward GPU accounting stays
+48.13005 / 240 minutes, leaving 191.86995 minutes. No paid balance was refreshed
+or spent during this CPU-only task. Vertex, LoRA, submissions and the full panel
+remain parked. Nothing here needs to run overnight.
+
+LIMITATIONS / NEXT JUSTIFIED ACTION
+This is harness-only and currently accepts complete Python files. It does not
+yet preserve arbitrary line ranges/function selections from large files, and
+its conservative invalidation can discard useful source after a read-only grep.
+It is not yet a portable competition submission; ADK plugin/summarizer access
+must be mapped to the supported competition extension surface first.
+
+The cheapest next step is a CPU-only portability and bounded-range design check.
+After a usable integration exists, a separately authorized small synthetic
+Gemma pair could ask whether exact source changes behavior. No full panel or
+cloud allocation is justified by a scripted pass alone.
+
+KEY HASHES (SHA-256)
+bounded_source.py
+992ac5683d468d399bc670cf6f10775ff4b08309dbccea30d379557644f8abdd
+episode.py
+8a6a89589a34d5f9fa8bac8b93e44993d248a354d98cbb3bf9419a80e3a3f242
+run_cpu.py
+efc1594ce38c198e46a9f0b9772163c9c49990a57d9e77b96da9c8ec7f04ec93
+Unchanged fixture archive
+f130a7e99917bce533cf7e29f11a280ce20f7e73657413b6fe88a9ca7244ebd9
+Bounded arm source patch
+a44904f29e6ea00694013a8f0510d9c34dd9d063140f2dc1e1097fe435d57a16
+
+Full frozen member/runtime maps: plan.json.
+Contract results: cpu-unit-results.json; cpu-repeated-compaction.json.
+Fixture results and traces: cpu-fixture-proof.json; cpu-fixture/.
+Closeout checks: final-verification.json; source-edit-evidence.json.
+All dated evidence hashes: evidence-hashes.json.
+
+The source survived the shredder. Whether the model reads it is the next question.

@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "repo": "yt-dlp/yt-dlp",
+    "recipe_source_instance": "yt-dlp__yt-dlp-10544",
+    "requirements": "autopep8==2.3.2\nBrotli==1.1.0\ncertifi==2025.1.31\ncfgv==3.4.0\ncharset-normalizer==3.4.1\ndistlib==0.3.9\nexceptiongroup==1.2.2\nfilelock==3.18.0\nidentify==2.6.9\nidna==3.10\niniconfig==2.1.0\nmutagen==1.47.0\nnodeenv==1.9.1\npackaging==24.2\nplatformdirs==4.3.7\npluggy==1.5.0\npre_commit==4.2.0\npycodestyle==2.13.0\npycryptodomex==3.22.0\npytest==8.3.5\nPyYAML==6.0.2\nrequests==2.32.3\nruff==0.5.7\ntomli==2.2.1\nurllib3==2.3.0\nvirtualenv==20.29.3\nwebsockets==15.0.1\n-e git+https://github.com/yt-dlp/yt-dlp.git@a3bab4752a2b3d56e5a59b4e0411bb8f695c010b#egg=yt_dlp\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[dev]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.9",
+      "reqs_path": [
+        "requirements/base.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "2024.07",
+    "target_kept": 16
+  },
+  "omitted_non_pypi_or_editable_requirements": [
+    "-e git+https://github.com/yt-dlp/yt-dlp.git@a3bab4752a2b3d56e5a59b4e0411bb8f695c010b#egg=yt_dlp"
+  ],
+  "harness_core_inherited": [
+    "adk-eval-core",
+    "adk-submission",
+    "annotated-types",
+    "google-adk",
+    "litellm",
+    "protobuf",
+    "pydantic",
+    "pydantic-core",
+    "swegemma",
+    "typing-inspection"
+  ],
+  "common_build_and_test_pins": {
+    "pytest": "8.3.5",
+    "pytest-mock": "3.14.0",
+    "setuptools": "75.8.0",
+    "wheel": "0.45.1",
+    "build": "1.2.2.post1",
+    "hatchling": "1.27.0",
+    "hatch-vcs": "0.4.0",
+    "setuptools-scm": "8.2.0",
+    "poetry-core": "2.1.2",
+    "flit-core": "3.11.0",
+    "typing-extensions": "4.16.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "retained_baseline": {
+    "name": "B00",
+    "submission_ref": "56596078",
+    "public_score": 0.12,
+    "agent_sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+    "archive_sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d"
+  },
+  "rejected_candidates": [
+    {
+      "name": "grounded-repro-v1",
+      "agent_sha256": "310b2bc8dfd34c74e6cb8754885814a5b2cf7656bdfe77330f1f5d36aa415eeb",
+      "archive_sha256": "aa52794b7cdf76ef7296b0f5b7a2b5c106953ea3e4add296e2aa219b14e321cb",
+      "submission_ref": "56627672",
+      "public_score": 0.05,
+      "status": "REJECTED_FOR_PROMOTION",
+      "remote_status": "SubmissionStatus.COMPLETE",
+      "remote_error": "",
+      "observation_utc": "2026-09-28T16:07:52.150797+00:00",
+      "observation_source": "Authenticated project-local Kaggle API result in this chat; also user-provided screenshot. This is a dated observation, not a live monitor.",
+      "reason": "Hosted public regression versus 0.12 B00; local evidence was two exposed tasks repeated twice, with no disjoint qualification. Causal explanation remains unknown."
+    }
+  ]
+}

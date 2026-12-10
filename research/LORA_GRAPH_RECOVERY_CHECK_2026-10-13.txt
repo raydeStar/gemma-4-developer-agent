@@ -1,0 +1,79 @@
+Actual-bundle graph recovery integration
+2026-10-13 00:20 UTC
+
+The new GraphPreparedRuntime supplies all nine tools declared by the unchanged
+bf-tools36 bundle. Their serialized schemas match the previous official
+compiler export. The old six-tool adapter and its incompatibility receipt
+remain historical evidence.
+
+Sixteen distinct CPU tests pass. One uses the actual installed compiler and
+unchanged bundle throughout the prepared runner, capture, corrective action,
+and continued runner. Docker is represented by the existing fake API over real
+temporary POSIX files/Git; the provider sends scripted responses through HTTPX.
+No actual task, model service, GPU or paid endpoint is used.
+
+Graph state
+Each episode has private copies of the pinned installed graph, embedding and
+retrieval algorithms. Their global caches start cold and remain separate from
+the original module caches. The three official graph tool factories retain
+their schemas, budget checks, truncation and error behavior.
+
+Every graph/embedding lookup candidate is bound to exact bytes or recorded
+absence, including higher-priority snapshot names and fallback names. Reads
+use those sealed inputs. Unexpected paths, symlinks, oversized assets and
+changed source inputs reject capture. The default cap is 64 MiB across assets.
+
+Capture records each executed graph call, its output digest, and a fingerprint
+of supported cache contents and LRU order. Restoration replays those reads
+against saved assets and requires identical outputs and cache fingerprints.
+The fixture restores successfully after the original host files are removed.
+The graph manifest digest is also bound into the container capsule.
+
+Full-bundle fixture
+Four initial scripted model requests execute three graph queries and one
+failing edit. The fifth request is captured without being sent. After both
+container and graph restoration, one corrective edit changes the fixture
+source. Four more model requests execute two graph queries, submit the patch,
+and finish. Total target requests: eight; teacher action is not counted as a
+target request. Counted tools: seven. The original clock remains and the
+240-second command default is restored. Independent final repair verification
+is still false.
+
+Failures retained and corrected
+The first integration attempt reused already-completed setup tracking at
+continuation. The wrapper now supplies fresh attestation tracking while
+retaining the same restored container and graph caches.
+
+The next attempt was stopped by the strict first-request guard. Canonical
+capsule JSON had sorted keys in saved ADK tool-response mappings, changing the
+model-visible JSON text on resumption. A diagnostic attempt localized that
+change. The restoration helper now recovers nested mapping order from the
+authoritative captured wire strings, checking that observation values and IDs
+agree. It does not relax the request comparator or rewrite old evidence.
+
+The original graph-only twelve-test run passed. Three failed single integration
+attempts, the corrected successful integration attempt, and the final combined
+sixteen-test pass are all recorded. No repository task was retried.
+164 earlier workspace bindings and sixteen installed identities were rechecked.
+
+Limits and next work
+This establishes the supported synthetic path, not live engine or Docker
+fidelity. Cache fingerprints cover supported values/order, not arbitrary
+Python process memory or object identity. Cold caches per episode are explicit
+collection behavior; scorer cache initialization has not been verified.
+Real prospective graph artifacts were not read or created.
+
+Next: integrate independent final patch verification in a fresh evaluator
+environment, with the fixed 300-second verification timeout. Live runtime
+fidelity, teacher/provider/engine and cost admission, plus decisions for five
+unresolved frozen environments, still precede collection. Readiness remains
+eleven of sixteen environments with passing initial controls across seven
+repositories. No new training examples are admitted.
+
+The owner's 4090 hold remains active. No GPU is needed for the next CPU work.
+
+Evidence:
+eval/lora/recovery-review-20261012/graph-state-check-20261013.json
+eval/lora/recovery-review-20261012/graph-combined-check-20261013.log
+dev/lora/recovery_graph_state.py
+dev/lora/recovery_graph_runtime.py

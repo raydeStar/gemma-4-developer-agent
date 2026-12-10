@@ -1,0 +1,284 @@
+{
+  "scope": "Archived main function with all process/filesystem-mutating collaborators mocked. No real worktree, task, subprocess, inference, or test suite executed.",
+  "source": "eval\\dev-loop\\full54-v5i-vs-v5d-20261015\\dataset\\v5i-verify__skills-SLASH-verify-fix-SLASH-scripts-SLASH-diffcheck.py",
+  "source_sha256": "c15ca3d09d0c24733b812e482957a30b56b01a844188467dc9faa94e0b8a7275",
+  "source_unchanged": true,
+  "records": [
+    {
+      "case": "printed_or_swallowed_failure",
+      "before_exit": 0,
+      "after_exit": 0,
+      "verdict": "WEAK",
+      "receipt": {
+        "verdict": "WEAK",
+        "advice": "The check also passes on the original code, so it does not test the bug. Sharpen it.",
+        "original_code": {
+          "exit": 0,
+          "output_tail": "Observed wrong result\n"
+        },
+        "edited_code": {
+          "exit": 0,
+          "output_tail": "Observed wrong result\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        }
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "assertion_still_fails",
+      "before_exit": 1,
+      "after_exit": 1,
+      "verdict": "FAIL",
+      "receipt": {
+        "verdict": "FAIL",
+        "advice": "The check still fails with your edit. Inspect repo_trace and try a materially different repair.",
+        "original_code": {
+          "exit": 1,
+          "output_tail": "AssertionError: expected X, observed Y\n"
+        },
+        "edited_code": {
+          "exit": 1,
+          "output_tail": "AssertionError: expected X, observed Y\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        },
+        "repo_trace": {
+          "called_functions": [
+            "pkg/core.py:2 compute"
+          ]
+        },
+        "same_error": "Both versions fail with the same error: AssertionError: expected X, observed Y. If it comes from the check itself (typo, import, wrong API use), fix check_issue.py; otherwise your edit did not change this behavior."
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "compatibility_check_new_failure",
+      "before_exit": 0,
+      "after_exit": 1,
+      "verdict": "WEAK",
+      "receipt": {
+        "verdict": "WEAK",
+        "advice": "The check also passes on the original code, so it does not test the bug. Sharpen it.",
+        "original_code": {
+          "exit": 0,
+          "output_tail": "OK\n"
+        },
+        "edited_code": {
+          "exit": 1,
+          "output_tail": "AssertionError: existing behavior broken\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        },
+        "repo_trace": {
+          "called_functions": [
+            "pkg/core.py:2 compute"
+          ]
+        }
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "missing_dependency_both",
+      "before_exit": 1,
+      "after_exit": 1,
+      "verdict": "FAIL",
+      "receipt": {
+        "verdict": "FAIL",
+        "advice": "The check still fails with your edit. Inspect repo_trace and try a materially different repair.",
+        "original_code": {
+          "exit": 1,
+          "output_tail": "ModuleNotFoundError: No module named 'missing'\n"
+        },
+        "edited_code": {
+          "exit": 1,
+          "output_tail": "ModuleNotFoundError: No module named 'missing'\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        },
+        "same_error": "Both versions fail with the same error: ModuleNotFoundError: No module named 'missing'. If it comes from the check itself (typo, import, wrong API use), fix check_issue.py; otherwise your edit did not change this behavior."
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "check_syntax_error",
+      "before_exit": 1,
+      "after_exit": 1,
+      "verdict": "BROKEN_CHECK",
+      "receipt": {
+        "verdict": "BROKEN_CHECK",
+        "advice": "Your check itself fails with SyntaxError before reaching the code under test. Fix check_issue.py, then rerun.",
+        "original_code": {
+          "exit": 1,
+          "output_tail": "  File \"C:\\Users\\Ayric\\AppData\\Local\\Temp\\verify_fix_check.py\", line 1\nSyntaxError: invalid syntax\n"
+        },
+        "edited_code": {
+          "exit": 1,
+          "output_tail": "  File \"C:\\Users\\Ayric\\AppData\\Local\\Temp\\verify_fix_check.py\", line 1\nSyntaxError: invalid syntax\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        }
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "passing_without_repo_calls_or_native_tests",
+      "before_exit": 1,
+      "after_exit": 0,
+      "verdict": "PASS",
+      "receipt": {
+        "verdict": "PASS",
+        "advice": "The check fails on the original code and passes with your edit, and nearby existing tests still pass. Submit.",
+        "original_code": {
+          "exit": 1,
+          "output_tail": "AssertionError\n"
+        },
+        "edited_code": {
+          "exit": 0,
+          "output_tail": "OK\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        },
+        "existing_tests": {
+          "tests_run": [],
+          "detail": "no existing tests mention the changed code"
+        }
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "before_timeout_after_success",
+      "before_exit": 124,
+      "after_exit": 0,
+      "verdict": "PASS",
+      "receipt": {
+        "verdict": "PASS",
+        "advice": "The check fails on the original code and passes with your edit, and nearby existing tests still pass. Submit.",
+        "original_code": {
+          "exit": 124,
+          "output_tail": "timed out after 90s"
+        },
+        "edited_code": {
+          "exit": 0,
+          "output_tail": "OK\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        }
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "real_new_native_failure",
+      "before_exit": 1,
+      "after_exit": 0,
+      "verdict": "REGRESSION",
+      "receipt": {
+        "verdict": "REGRESSION",
+        "advice": "Your check passes, but existing tests that passed on the original code now fail. Fix the regression unless the issue explicitly asks to change that behavior, then rerun.",
+        "original_code": {
+          "exit": 1,
+          "output_tail": "AssertionError\n"
+        },
+        "edited_code": {
+          "exit": 0,
+          "output_tail": "OK\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        },
+        "existing_tests": {
+          "newly_failing": [
+            "tests/test_core.py::test_preserve"
+          ]
+        }
+      },
+      "intercepted_subprocess_calls": 5
+    },
+    {
+      "case": "native_tests_not_comparable",
+      "before_exit": 1,
+      "after_exit": 0,
+      "verdict": "UNVERIFIED_TESTS",
+      "receipt": {
+        "verdict": "UNVERIFIED_TESTS",
+        "advice": "Your check passes, but existing tests could not be compared. Resolve the test execution error before claiming regression verification.",
+        "original_code": {
+          "exit": 1,
+          "output_tail": "AssertionError\n"
+        },
+        "edited_code": {
+          "exit": 0,
+          "output_tail": "OK\n"
+        },
+        "state_summary": {
+          "edited_files": [
+            "pkg/core.py"
+          ],
+          "changed_symbols": [
+            "compute"
+          ],
+          "verify_attempt": 1
+        },
+        "existing_tests": {
+          "verification_error": true
+        }
+      },
+      "intercepted_subprocess_calls": 5
+    }
+  ]
+}

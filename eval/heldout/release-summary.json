@@ -1,0 +1,37 @@
+{
+  "count": 54,
+  "per_repo": {
+    "marshmallow-code/marshmallow": {
+      "dropped": 6,
+      "kept": 3
+    },
+    "pvlib/pvlib-python": {
+      "dropped": 45,
+      "kept": 18
+    },
+    "pydicom/pydicom": {
+      "kept": 15,
+      "dropped": 41
+    },
+    "pylint-dev/astroid": {
+      "dropped": 31
+    },
+    "pyvista/pyvista": {
+      "dropped": 16
+    },
+    "sqlfluff/sqlfluff": {
+      "dropped": 32,
+      "kept": 18
+    }
+  },
+  "drop_reasons": {
+    "prior_solver_or_sft_exposure": 8,
+    "outside_preferred_patch_size": 100,
+    "not_run_after_sufficient_repository_coverage": 31,
+    "gold_validation_failed": 30,
+    "infrastructure_error": 1,
+    "empty_validation_failed": 1
+  },
+  "max_grading_process_seconds": 16.7511,
+  "grading_runs": 216
+}

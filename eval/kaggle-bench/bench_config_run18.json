@@ -1,0 +1,30 @@
+{
+  "bundles": [
+    "bf-verifyskill4",
+    "bf-verifyskill4-think2560"
+  ],
+  "tasks": [
+    "fastapi_13207",
+    "fastapi_14419",
+    "fastapi_14430",
+    "fastapi_14459",
+    "fastapi_15589",
+    "rich_3063",
+    "rich_3180",
+    "rich_3468",
+    "fastapi_9425",
+    "fastapi_5624",
+    "rich_4079",
+    "rich_3777",
+    "fastapi_14873",
+    "rich_3052",
+    "rich_2725",
+    "fastapi_14360"
+  ],
+  "max_bench_minutes": 130,
+  "supplemental_wheels": true,
+  "note": "Run 18 (2026-10-10 midday, notebook A): v4 vs v4 with thinking_budget 2560, exact engine; 8 tasks that timed out in runs 15-17 + coinflip/mixed. Mechanism: fewer capped-thinking steps and timeouts without losing passes.",
+  "mode": "bench",
+  "concurrency": 2,
+  "time_scale": 1.25
+}

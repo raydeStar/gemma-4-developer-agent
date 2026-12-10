@@ -1,0 +1,55 @@
+Recovery-data collection protocol, draft 1
+2026-10-12
+
+Purpose
+Measure whether our actual Gemma agent's failure states can yield short, causally complete, executable correction examples at an acceptable cost. This is a data-yield study, not an adapter improvement claim. No run, budget, roster or provider is admitted by this draft.
+
+Work order
+First finish the existing candidate's provenance/static checks and inspect eligible retained own-model traces. Existing trace review uses no fresh base-model attempt. Keep that retrospective source separate from the prospective pilot below. Do not substitute retrospective success-selected examples for a prospective yield measurement.
+
+Prospective cohort
+Sixteen dedicated training tasks from eight repositories, exactly two per repository. Freeze task IDs, repository/base commits, source revisions, tool schema, issue-input hashes and environment/verifier bindings before opening model outputs. Check the global policy, confirmation/sentinel split, all held-out source/repository/alias ledgers, existing validation manifests and exposure records. A task that fails setup remains a scheduled setup failure; no replacement or cohort refill. If eight eligible reproducible repositories cannot be established, report the roster incomplete rather than silently changing the design.
+
+Model and runtime bindings
+Freeze the exact base model, checkpoint/quantization, tokenizer/template, engine, sampling, context management, tool bundle and all harness wheels. Choose one collection engine. Kaggle AI proxy and local llama.cpp traces retain those engine labels and are not called scorer-equivalent. Freeze a separate teacher model/provider/version and terms; the teacher sees only information available at the captured boundary. Neither a publisher patch, test patch nor an unseen future observation enters either prompt.
+
+One episode per task
+1. Create an isolated task environment. Verify its repository/tree, tracked and untracked state, dependencies and predeclared initial test behavior. Archive state and verification receipts. Setup/replay errors stop that task and consume its scheduled slot.
+2. Begin one base attempt, with at most 36 target-model requests and 480 seconds of active episode time. These proposed bounds match the existing 36-call/8-minute diagnostic family; bind exact config bytes before execution. Request output limit is at most 8,192 tokens, further limited by the remaining context allowance. No automatic network/model retry; record uncertain requests separately.
+3. Nominate the first eligible event in time order while at least 12 target-model requests and 120 seconds remain. The event rule is frozen before the cohort starts; there is no later search for the event with the nicest outcome.
+4. Stop the base attempt at that boundary. Archive the complete conversation, raw model output/parsed arguments, tool result, working-tree diff, tracked/untracked hashes, cwd/environment metadata, elapsed time and remaining budget. The base model does not continue while the teacher is answering.
+5. Render the context first; reject an already-overlength prefix before spending a teacher call. Request exactly one next action from the teacher, with the same visible tool schema and complete original context. Maximum one call, 8,192 output tokens and 90 seconds; use a smaller output cap where the context leaves less room. Teacher and target tokenizers may differ, so the complete target render remains the final length check. Require exactly one allowed tool call. Do not solicit a full future trajectory, add evidence summaries, repair a malformed teacher response, or ask again.
+6. Render the full prefix plus the proposed action using the frozen target tokenizer/template. Reject if it exceeds 16,384 tokens, has no target tokens, omits any intended action token, or supervises earlier actions/observations/thoughts. Retain every prior message; the target's future observation is not part of the training input. There is no truncation or summary fallback.
+7. Restore the captured boundary in a clean isolated environment; verify state hashes before acting. Execute the teacher action once. Preserve its exact observation/exit/status. A tool accepting the call proves execution only; verify the intended state change separately. Unexpected state mismatch, unknown exit status or environmental error stops this example.
+8. Optionally continue Gemma ONCE after a locally valid teacher action, using the remaining original target-model call/time budget. This continuation is included in the frozen pilot at admission time, not chosen after seeing outcomes. It is additional inference in the cost ledger. No fresh 36-call allowance and no second teacher intervention.
+9. Independently verify any final candidate patch from the immutable initial state. Use the verifier bound before the episode and a fixed 300-second cap per pre/post verification invocation. An empty/baseline control and the repaired state must have recorded distinct expected outcomes. Infrastructure failures remain failures of verification, not solved tasks. Any repeated verification for flakiness requires a separately specified policy; this draft does not authorize retries.
+
+First-version event taxonomy
+- Missing required tool argument or invalid tool-call syntax: exact parser/tool error, not an inferred error from prose.
+- Exact edit target not found or not unique: explicit tool result on a known repository path, with recoverable current file state.
+- Repeated valid no-match search: two consecutive identical normalized search calls with a source-proven no-match outcome and no intervening state-changing action. This selects wasteful repetition, not every reasonable negative search. Shell wrappers/pipelines are ineligible until their semantics are supported explicitly.
+- Other shell/test/environment failures remain recorded but are outside the first event selector. Expansion is a separately versioned collection protocol.
+
+Ambiguity rules
+An assistant turn with several concurrent tool calls is ineligible in this version. Unattributed result IDs, incomplete raw output, unknown tool exit semantics, missing context, or inability to materialize the boundary state are explicit rejections. If the first nominated event fails prefix or provenance admission, retain that rejection and do not shop for a later event in the same task.
+
+Admission tiers
+Tier A: prefix and local action have independent state/execution evidence; final repair remains unverified or failed. May enter only a separately declared local-correction experiment.
+Tier B: all Tier A requirements plus independently verified final repair. Eligible for a separately frozen recovery-plus-success mixture.
+Neither tier is an automatic training release. Publisher success, historical judge approval and model-generated claims are separate fields. At most one supervised correction example per task/trajectory in this pilot; record repository exposure caps before training.
+
+Cost and stopping
+Before launch, bind an actual teacher quote, observed model-runtime rate/availability, hard currency or compute-unit ceiling and local CPU/disk caps. Missing rates, roster, credentials availability, artifact hashes or limits mean NOT READY. Existing balances and previous GPU clearance do not supply an unbounded budget.
+Upper-bound the plan using all 16 setup/base attempts, up to 16 teacher requests, optional continuations within the shared base budget, all declared verification invocations, startup/download time and runtime deletion. Do not omit time spent verifying while a paid GPU runtime remains allocated. No assumed 600 CU budget.
+If a bound is reached, stop safely and retain completed, interrupted and never-started slots separately. No automatic relaunch. Report scheduled/started/completed tasks, nominated states, prefix admissions, teacher calls, local-action verifications, final-repair verifications and every rejection reason.
+
+Decision after collection
+Report accepted corrections per attempted task and per scheduled task, separately by repository/source/tier, with interval limitations stated. Report actual spend per Tier A and Tier B example, distinct tasks, repository exposure and total/supervised tokens. Zero accepted examples is a meaningful result, not permission to refill. Expansion to 100 tasks or any adapter training is a separate decision based on measured yield and a frozen experiment.
+
+Remaining implementation bindings
+- Sixteen task/environment/verifier identities and initial-state controls.
+- Teacher and collection-engine choice, current rates and hard total budget.
+- Boundary-state capture/restore integration with the existing harness, including untracked files and late tool processes.
+- Raw-generation capture and source-specific parser/exit classification.
+- Independent token-mask/span proof and the immutable per-example admission manifest.
+The protocol is reviewable; it is not a launchable campaign yet.

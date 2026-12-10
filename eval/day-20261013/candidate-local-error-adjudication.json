@@ -1,0 +1,32 @@
+{
+  "at_utc": "2026-10-13T18:18:07.032777+00:00",
+  "scope": "Append-only error classification; original outcomes and bundle unchanged",
+  "reader_correction": "Clean turn-budget exhaustion is FAIL_TURN_BUDGET under PROMOTION_POLICY.md and the existing promotion_gate.py rule; protocol errors remain blocked.",
+  "tests_passed": 8,
+  "entries": [
+    {
+      "task": "sqlfluff_4778",
+      "classification": "FAIL_TURN_BUDGET",
+      "resolved": false,
+      "source_error": "Agent exceeded turns budget (80 turns)"
+    },
+    {
+      "task": "pydicom_1050",
+      "classification": "ERROR_MODEL_TOOL_ARGUMENTS",
+      "resolved": false,
+      "source_error": "Sandbox execution error: Unterminated string starting at: line 1 column 57 (char 56)",
+      "evidence": "console.log lines 9-60: non-retryable model error in google/adk/models/lite_llm.py _message_to_generate_content_response at json.loads(tool_call.function.arguments). No test output or reference patch inspected.",
+      "qualification_effect": "Protocol error retained separately; not converted to an ordinary solver failure or dropped."
+    }
+  ],
+  "source_sha256": {
+    "PROMOTION_POLICY.md": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf",
+    "official/probes/promotion_gate.py": "36c1cd4346e8d25138fade5a9f8a735ef08b8a29c468546903e36dc86cce9128",
+    "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-pydicom\\console.log": "a393d4a55d7afb009cab4b03815a0f6293c377a6dd4dd5e8a4cc1757659737d9",
+    "reader_before": "c169557d4f7cd5c407f5cd880257b05150eee3565e3a51b5123951f96fceabb4",
+    "reader_after": "a0798ff0e4d93ff647324ce3db8cf088b60cff2dd052fd6c92fa52452c35b215",
+    "tests_after": "6ce13c43bbce2cf5ba568328e5aa858777a8182d12f8ccfbb4d7e798dc153ac7"
+  },
+  "retries": 0,
+  "candidate_edits": 0
+}

@@ -1,0 +1,23 @@
+{
+  "directed": true,
+  "edges": [
+    {
+      "key": 0,
+      "source": "pkg.alpha",
+      "target": "pkg.beta",
+      "type": "calls"
+    }
+  ],
+  "graph": {},
+  "multigraph": true,
+  "nodes": [
+    {
+      "id": "pkg.alpha",
+      "text": "def alpha(): return beta()"
+    },
+    {
+      "id": "pkg.beta",
+      "text": "def beta(): return 2"
+    }
+  ]
+}

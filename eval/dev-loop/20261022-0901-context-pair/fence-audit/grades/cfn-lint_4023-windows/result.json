@@ -1,0 +1,38 @@
+{
+  "task": "cfn-lint_4023",
+  "arm": "windows",
+  "state": "PASS",
+  "historically_resolved": true,
+  "json_valid": true,
+  "proposed_edits": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "mutations": [
+    {
+      "status": "ok",
+      "filepath": "src/cfnlint/rules/resources/iam/Permissions.py",
+      "occurrences": 1,
+      "strategy": "exact",
+      "is_truncated": false
+    }
+  ],
+  "edits_applied": true,
+  "patch_sha256": "33180f6b3f437ffbf2f9555923585c2db4d3833ff4be1b90223fefcd3f830973",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "test_output_sha256": "f2bb860903fe43543bc1ed464038f8841c9cb7c7fa0cb667d0beae59ff3754ab",
+    "summary_counts": [
+      "14 passed"
+    ],
+    "collection_error": false
+  },
+  "seconds": 9.908280728000001
+}

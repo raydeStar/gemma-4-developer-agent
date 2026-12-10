@@ -1,0 +1,12 @@
+name: scout
+description: Read-only locator. Finds the code to change and writes a short edit plan. Never edits.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/scout.md
+output_key: plan
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools:
+  - run_command
+  - read_file
+generate_content_config: !include ../configs/scout_sampling.yaml

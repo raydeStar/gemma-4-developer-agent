@@ -1,0 +1,160 @@
+{
+  "instance_id": "sqlfluff_2998",
+  "source_instance_id": "sqlfluff__sqlfluff-2998",
+  "repo": "sqlfluff/sqlfluff",
+  "base_commit": "47c8bb29104761474e455ef2e6fdaa7a8cc20a56",
+  "version": "0.11",
+  "gold_files": [
+    "src/sqlfluff/rules/L027.py"
+  ],
+  "changed_lines": 17,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sqlfluff_2998",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 3.257799236002029,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sqlfluff/sqlfluff",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.2793,
+      "targeted_test_files": [
+        "test/fixtures/rules/std_rule_cases/L027.yml",
+        "test/rules/std_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532562]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.9276,
+      "artifact": "validation-env-v2/sqlfluff_2998/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "sqlfluff_2998",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.9023205500125187,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sqlfluff/sqlfluff",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.9274,
+      "targeted_test_files": [
+        "test/fixtures/rules/std_rule_cases/L027.yml",
+        "test/rules/std_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.3782,
+      "artifact": "validation-env-v2/sqlfluff_2998/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "sqlfluff_2998",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 3.1508935980091337,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sqlfluff/sqlfluff",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.1737,
+      "targeted_test_files": [
+        "test/fixtures/rules/std_rule_cases/L027.yml",
+        "test/rules/std_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532487]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.782,
+      "artifact": "validation-env-v2/sqlfluff_2998/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "sqlfluff_2998",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.9688966810062993,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sqlfluff/sqlfluff",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.9909,
+      "targeted_test_files": [
+        "test/fixtures/rules/std_rule_cases/L027.yml",
+        "test/rules/std_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532490]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.5323,
+      "artifact": "validation-env-v2/sqlfluff_2998/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 4261,
+  "snapshot_sha256": "b5b5d6e661461d6f463de581f5de8ff64901eacbb9b10c03cb8201d6154fa553"
+}

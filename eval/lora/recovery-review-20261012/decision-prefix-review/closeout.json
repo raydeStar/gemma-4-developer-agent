@@ -1,0 +1,49 @@
+{
+  "at_utc": "2026-10-12T19:42:15.813432+00:00",
+  "state": "PREFIX_REPRESENTATION_RECOVERS_REVIEW_CANDIDATES_NOT_TRAINING_RELEASE",
+  "totals": {
+    "parent_examples_reviewed": 9,
+    "parents_with_targets": 4,
+    "targets": 4,
+    "within_cap_targets": 2,
+    "within_cap_and_parent_both_judges": 1,
+    "within_cap_supervised_tokens": 319
+  },
+  "tests": {
+    "command": ".venv-kaggle/Scripts/python.exe -m unittest discover -s dev/lora -p test_recovery_prefixes.py -v",
+    "passed": 5
+  },
+  "training_admission": false,
+  "next_missing_evidence": [
+    "raw-to-clean causal/state consistency",
+    "corrective edit grounded in known pre-edit file state",
+    "independent executable repair verification",
+    "decision-level quality review separate from whole-trajectory judges"
+  ],
+  "evidence": [
+    {
+      "path": "eval/lora/recovery-review-20261012/decision-prefix-review/plan.json",
+      "sha256": "d96c663af917762a2d4dd6c13a525a3fc11d1c31d6837b43207210d198acf30b"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/decision-prefix-review/review.json",
+      "sha256": "8934d15112a68edba86304a03bf6cf7e4e7c1d796517de650ab3b4ebfdde3110"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/decision-prefix-review/prefixes.jsonl",
+      "sha256": "4a6e52115ca421b32309eda557de7cca1c9a46fe55b5b9bb150f158aedae4f6c"
+    },
+    {
+      "path": "dev/lora/recovery_prefixes.py",
+      "sha256": "3e0a3e229735391589efe0472265ebe9993d4e74f7de21d82890f28330bcbae0"
+    },
+    {
+      "path": "dev/lora/review_recovery_prefixes.py",
+      "sha256": "cf8cc83343d8333621bc50240ee18059da06af5f6e74946ce1bffb86a5601a14"
+    },
+    {
+      "path": "dev/lora/test_recovery_prefixes.py",
+      "sha256": "51e2b4b214f7f08714b45db5da4de53d87f4d316ee572d1d9846185518395152"
+    }
+  ]
+}

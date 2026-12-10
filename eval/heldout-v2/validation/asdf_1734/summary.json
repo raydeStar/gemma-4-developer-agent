@@ -1,0 +1,61 @@
+{
+  "instance_id": "asdf_1734",
+  "source_instance_id": "asdf-format__asdf-1734",
+  "repo": "asdf-format/asdf",
+  "base_commit": "698bd30c45b5f55467d7fb745faf1f0060156d01",
+  "created_at": "2024-01-17 17:29:13",
+  "version": "3.0",
+  "environment": "asdf",
+  "gold_files": [
+    "asdf/yamlutil.py"
+  ],
+  "changed_lines": 8,
+  "swe_rebench_filtered": false,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "asdf_1734",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 4.6531986049958505,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "asdf-format/asdf",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.6669,
+      "targeted_test_files": [
+        "asdf/_tests/test_yaml.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532421]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.386,
+      "artifact": "validation/asdf_1734/gold-1"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 3946,
+  "base_build_receipt": "snapshots/asdf_1734.base-build.json",
+  "base_build_receipt_sha256": "c9042f8944b96207ae09bd2d5b1adf1bba03c41515f00f313df5bb5eb12f7487",
+  "snapshot_sha256": "246d4546bdf0ccceeb52217e66f133f33c61d2cfb10e6cc8e83458aea52008e2"
+}

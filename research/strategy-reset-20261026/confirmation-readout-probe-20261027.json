@@ -1,0 +1,109 @@
+{
+  "source": "eval\\dev-loop\\20261030-friday\\readout_friday.py",
+  "sha256": "7ab9663eeb1e47f29ab1ec467c5f86d6b0f55f88e5aec650bdcf50421c066548",
+  "scope": "Only the existing AST confirmation verdict branch executed with wholly synthetic dictionaries; no imports, harness, tasks, inference, file mutation or runtime startup from that module.",
+  "branch_lines": [
+    75,
+    79
+  ],
+  "cases": [
+    {
+      "case": "only_one_run",
+      "input": [
+        {
+          "complete": true,
+          "all": {
+            "net": 3,
+            "duration_change_pct": -5
+          },
+          "flagged_tasks": []
+        }
+      ],
+      "actual_output": {
+        "pooled_runs": 1,
+        "excluded_incomplete": 0,
+        "pooled_net": 3,
+        "per_run_duration_change_pct": [
+          -5
+        ],
+        "verdict": "CONFIRMED"
+      }
+    },
+    {
+      "case": "second_run_incomplete",
+      "input": [
+        {
+          "complete": true,
+          "all": {
+            "net": 3,
+            "duration_change_pct": -5
+          },
+          "flagged_tasks": []
+        },
+        {
+          "complete": false,
+          "all": {
+            "net": 3,
+            "duration_change_pct": -5
+          },
+          "flagged_tasks": []
+        }
+      ],
+      "actual_output": {
+        "pooled_runs": 1,
+        "excluded_incomplete": 1,
+        "pooled_net": 3,
+        "per_run_duration_change_pct": [
+          -5
+        ],
+        "verdict": "CONFIRMED"
+      }
+    },
+    {
+      "case": "flagged_complete_run",
+      "input": [
+        {
+          "complete": true,
+          "all": {
+            "net": 3,
+            "duration_change_pct": -5
+          },
+          "flagged_tasks": [
+            "synthetic_evaluator_flag"
+          ]
+        }
+      ],
+      "actual_output": {
+        "pooled_runs": 1,
+        "excluded_incomplete": 0,
+        "pooled_net": 3,
+        "per_run_duration_change_pct": [
+          -5
+        ],
+        "verdict": "CONFIRMED"
+      }
+    },
+    {
+      "case": "equal_solves_but_slower",
+      "input": [
+        {
+          "complete": true,
+          "all": {
+            "net": 0,
+            "duration_change_pct": 10
+          },
+          "flagged_tasks": []
+        }
+      ],
+      "actual_output": {
+        "pooled_runs": 1,
+        "excluded_incomplete": 0,
+        "pooled_net": 0,
+        "per_run_duration_change_pct": [
+          10
+        ],
+        "verdict": "WALL-SAFE EQUIVALENT"
+      }
+    }
+  ]
+}

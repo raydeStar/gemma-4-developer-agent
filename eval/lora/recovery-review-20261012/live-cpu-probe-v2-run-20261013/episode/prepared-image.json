@@ -1,0 +1,38 @@
+{
+  "Architecture": "amd64",
+  "Config": {
+    "Cmd": [
+      "sleep",
+      "infinity"
+    ],
+    "Env": [
+      "CUDA_VISIBLE_DEVICES=",
+      "NVIDIA_VISIBLE_DEVICES=void",
+      "OMP_NUM_THREADS=1",
+      "PATH=/usr/local/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.local/bin/",
+      "LANG=C.UTF-8",
+      "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+      "PYTHON_VERSION=3.11.14",
+      "PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+      "TZ=Etc/UTC"
+    ],
+    "Labels": {
+      "desktop.docker.io/ports.scheme": "v2",
+      "desktop.docker.io/wsl-distro": "Ubuntu-22.04",
+      "gemma.recovery.owner": "synthetic-cpu-probe-builder",
+      "gemma.recovery.role": "initial-image-preparation",
+      "gemma.recovery.task": "synthetic_lifecycle_probe"
+    },
+    "WorkingDir": "/workspace/gemma-recovery-probe"
+  },
+  "Id": "sha256:bdb8ced2c86adc744c7664e4c1ca313fb2aada73f72e9b522a69a25afd50e017",
+  "Os": "linux",
+  "RootFS": {
+    "Layers": [
+      "sha256:0e9c0d844f6d4a687f708198121d012754eb997e0726b7a8cfb8e2ba888bf98f",
+      "sha256:9a62d73626f076258d99768c292ae3e2b9b751d9273a64c6893d0df9822a21ef"
+    ],
+    "Type": "layers"
+  },
+  "Variant": null
+}

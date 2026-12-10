@@ -1,0 +1,31 @@
+{
+  "at_utc": "2026-10-12T22:20:21.030899+00:00",
+  "state": "GIT_ACCEPTS_PATH_FORMS_OUR_FROZEN_PARSER_REJECTS",
+  "rows": [
+    {
+      "fixture": "unquoted_spaces",
+      "sha256": "5def05c9389a3f62467ed037bfc80e70143ab54c494bd0043f80caa31ab54aa1",
+      "git_exit_code": 0,
+      "git_numstat_nul_output": "1\t1\tsource with spaces.py\u0000",
+      "current_frozen_parser": "REJECTED"
+    },
+    {
+      "fixture": "rename_spaces",
+      "sha256": "dffafb34cd1c5d1cda675f72b9ccd9fcd61eac6f24741ff42f11c3a0ab6e9b5f",
+      "git_exit_code": 0,
+      "git_numstat_nul_output": "0\t0\tsource with spaces.py\u0000",
+      "current_frozen_parser": "REJECTED"
+    },
+    {
+      "fixture": "quoted_tab",
+      "sha256": "1a2af5dbecd8b05e72b8eb7cac9618c0645e4248503e4b1bdc7204d5951a8e8c",
+      "git_exit_code": 0,
+      "git_numstat_nul_output": "1\t1\tsource\tfile.py\u0000",
+      "current_frozen_parser": "REJECTED"
+    }
+  ],
+  "selected_task_inputs_used": 0,
+  "task_retries": 0,
+  "parser_changed": false,
+  "inference_calls": 0
+}

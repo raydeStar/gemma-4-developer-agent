@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "path": "benchmarks/candidates-v2.json",
+      "sha256": "6f015a70d68669c200e3f85ea5d53e170b8681b747f002aee23f27b6412c059f",
+      "metadata_rows": 4,
+      "scope": "Historical task identity/repository fields only; not a qualified fresh-validation export"
+    },
+    {
+      "path": "benchmarks/dev-v1.json",
+      "sha256": "e0fb26e2c674eba2d0f71d6d2e82855b2db2e1e5cfd4b07baf381636d05e1792",
+      "metadata_rows": 10,
+      "scope": "Historical task identity/repository fields only; not a qualified fresh-validation export"
+    },
+    {
+      "path": "benchmarks/dev-v2.json",
+      "sha256": "887a10c04eddadaa59bb8b0945013ebef82c59c06a6e03c7cfde97a9de2f0cca",
+      "metadata_rows": 10,
+      "scope": "Historical task identity/repository fields only; not a qualified fresh-validation export"
+    }
+  ],
+  "search_scope": [
+    "experiments",
+    "benchmarks",
+    "official/probes"
+  ],
+  "eligibility_shaped_filenames": [],
+  "distinct_metadata_task_ids": 14,
+  "repository_count": 4,
+  "consumed_or_excluded_tasks": 10,
+  "eligible_validation_tasks": 0,
+  "tasks": [
+    {
+      "task_id": "fastapi_12942",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "fastapi/fastapi",
+      "source_paths": [
+        "benchmarks/dev-v1.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "fastapi_14356",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "fastapi/fastapi",
+      "source_paths": [
+        "benchmarks/dev-v1.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "fastapi_14482",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "excluded task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "fastapi/fastapi",
+      "source_paths": [
+        "benchmarks/candidates-v2.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "fastapi_14786",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "fastapi/fastapi",
+      "source_paths": [
+        "benchmarks/dev-v1.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "fastapi_14794",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "fastapi/fastapi",
+      "source_paths": [
+        "benchmarks/candidates-v2.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "httpx_3672",
+      "eligible": false,
+      "blockers": [
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "encode/httpx",
+      "source_paths": [
+        "benchmarks/dev-v1.json"
+      ]
+    },
+    {
+      "task_id": "requests_6589",
+      "eligible": false,
+      "blockers": [
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "psf/requests",
+      "source_paths": [
+        "benchmarks/dev-v1.json"
+      ]
+    },
+    {
+      "task_id": "requests_7309",
+      "eligible": false,
+      "blockers": [
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "psf/requests",
+      "source_paths": [
+        "benchmarks/dev-v1.json"
+      ]
+    },
+    {
+      "task_id": "requests_7328",
+      "eligible": false,
+      "blockers": [
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "psf/requests",
+      "source_paths": [
+        "benchmarks/dev-v1.json"
+      ]
+    },
+    {
+      "task_id": "rich_3772",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "Textualize/rich",
+      "source_paths": [
+        "benchmarks/dev-v1.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "rich_3934",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "Textualize/rich",
+      "source_paths": [
+        "benchmarks/candidates-v2.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "rich_3935",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "Textualize/rich",
+      "source_paths": [
+        "benchmarks/dev-v1.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "rich_4006",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "Textualize/rich",
+      "source_paths": [
+        "benchmarks/dev-v1.json",
+        "benchmarks/dev-v2.json"
+      ]
+    },
+    {
+      "task_id": "rich_4077",
+      "eligible": false,
+      "blockers": [
+        "consumed task",
+        "design-exposed task",
+        "freshness unqualified",
+        "per-task holdout exclusion unattested",
+        "complete source reconciliation unattested",
+        "opaque holdout attestation absent"
+      ],
+      "repository": "Textualize/rich",
+      "source_paths": [
+        "benchmarks/candidates-v2.json",
+        "benchmarks/dev-v2.json"
+      ]
+    }
+  ],
+  "status": "BLOCKED_NO_ATTESTED_FRESH_COHORT",
+  "opaque_holdout_attestation": null,
+  "all_possible_sources_reconciled": false,
+  "known_workspace_ledgers_reconciled": true,
+  "raw_task_dataset_opened": false,
+  "holdout_file_opened": false,
+  "fresh_task_content_opened": false,
+  "task_ids_reserved": [],
+  "scope_limit": "No claim that eligible exports do not exist outside the searched directories"
+}

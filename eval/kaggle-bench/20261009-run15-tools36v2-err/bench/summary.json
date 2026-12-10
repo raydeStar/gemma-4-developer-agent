@@ -1,0 +1,40 @@
+{
+  "config": {
+    "mode": "bench",
+    "bundles": [
+      "bf-tools36",
+      "ext-budgetfit-v5"
+    ],
+    "tasks": [
+      "fastapi_9425",
+      "fastapi_5624",
+      "rich_4079",
+      "rich_3777",
+      "fastapi_14873",
+      "fastapi_14419",
+      "rich_3052",
+      "rich_3468",
+      "rich_2725",
+      "rich_3006",
+      "rich_3067",
+      "rich_3718",
+      "fastapi_14360",
+      "fastapi_14361",
+      "fastapi_14372",
+      "fastapi_9555"
+    ],
+    "max_bench_minutes": 120,
+    "supplemental_wheels": true,
+    "concurrency": 2,
+    "time_scale": 1.2,
+    "note": "Run 15 (2026-10-09 evening, notebook B): bf-tools36 v2 vs ext-budgetfit-v5, both arms concurrently (time_scale 1.2 provisional; calibrate from s/request), coinflip8 + 8 local-map passes. First run with wheels pip-installed into the notebook env."
+  },
+  "started": 1791604424.45385,
+  "env": {
+    "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+    "gpus": "NVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB",
+    "packages": "adk-submission                           0.2.13\ngoogle-adk                               1.36.1\nlitellm                                  1.82.4\nswegemma                                 0.2.11\ntorch                                    2.10.0+cu128\nvllm                                     0.19.1"
+  },
+  "server": {},
+  "runs": []
+}

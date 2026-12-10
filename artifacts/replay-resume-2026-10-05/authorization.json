@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-10-05T13:45:45.547134+00:00",
+  "user_instruction": "OK please proceed with my blessing",
+  "authorized_scope": "Proceed with the next prepared frozen R2 synthetic adherence probe; no repository-task campaign, upload, promotion or publication.",
+  "gpu_availability": "Observed 24564 MiB total, 1362 MiB used, 23202 MiB free; launcher repeats its own >=21500 MiB free guard. Existing processes preserved.",
+  "plan": {
+    "path": "experiments/replay-adherence-2026-10-03-r2/plan.json",
+    "sha256": "52e36bb301729a742fe90d14f310bc80982d6d4ab5e2186ec6bfb2d9948ac6e9"
+  },
+  "seal": {
+    "path": "experiments/replay-adherence-2026-10-03-r2/seal.json",
+    "sha256": "f221218f9db959f63c4b895260dfc10b5c500b0e44d9df19f0d5abe1378a373b"
+  },
+  "preflight": {
+    "path": "artifacts/replay-resume-2026-10-05/preflight.json",
+    "sha256": "668286ade3ddf109bb4cf018953302a5e3ea0188a34f39cd81fc79efad56a1dd"
+  },
+  "command": [
+    ".venv-kaggle/Scripts/python.exe",
+    "experiments/replay-adherence-2026-10-03-r2/launch.py",
+    "--execute",
+    "--gpu-ready-authorized"
+  ],
+  "limits": {
+    "requests_first_panel": 12,
+    "requests_conditional_repeat": 12,
+    "aggregate_request_seconds": 480,
+    "setup_seconds": 120,
+    "cleanup_seconds": 30,
+    "max_completion_tokens": 384,
+    "maximum_completion_tokens": 9216,
+    "provider_retries": 0
+  },
+  "no_automatic_retries": true
+}

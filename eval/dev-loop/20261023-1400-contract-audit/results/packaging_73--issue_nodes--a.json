@@ -1,0 +1,868 @@
+{
+  "run_id": "packaging_73--issue_nodes--a",
+  "pytest_exit": 0,
+  "pytest_seconds": 0.2926830220000056,
+  "reports": [
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0005433789999642613,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0005439409999326017,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001920750000863336,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration": 0.00011616399990543869,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012850100006289722,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration": 9.955999996691389e-05,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011079800003699347,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[os.name == 'posix'-None-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0002730090000113705,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[os.name == 'posix'-None-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0017172129998925811,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[os.name == 'posix'-None-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00014130500005649083,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[sys.platform == 'win32'-environment1-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00026446700007909385,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[sys.platform == 'win32'-environment1-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0003374310000481273,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[sys.platform == 'win32'-environment1-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00013770399993973115,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.version in 'Ubuntu'-environment2-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0002315010000302209,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.version in 'Ubuntu'-environment2-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00034787700008109823,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.version in 'Ubuntu'-environment2-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012706999996225932,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.machine=='x86_64'-environment3-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00023055299993757217,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.machine=='x86_64'-environment3-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00046849399996062857,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.machine=='x86_64'-environment3-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012724999999136344,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.python_implementation=='Jython'-environment4-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00023944700001266028,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.python_implementation=='Jython'-environment4-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0003262540000150693,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.python_implementation=='Jython'-environment4-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00014334800005144643,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[python_version == '2.5' and platform.python_implementation!= 'Jython'-environment5-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00023117099999581114,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[python_version == '2.5' and platform.python_implementation!= 'Jython'-environment5-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0005696370000123352,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[python_version == '2.5' and platform.python_implementation!= 'Jython'-environment5-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00013439899998957117,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'posix'-None-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0002663120000079289,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'posix'-None-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00032677199999398,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'posix'-None-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00013373000001593027,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment1-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0002344200000834462,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment1-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0004311430000143446,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment1-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012086100002761668,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment2-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00023042700001951744,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment2-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00030717300001015246,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment2-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012896700002329453,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates['2.7' in python_version-environment3-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00022905799994532572,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates['2.7' in python_version-environment3-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0003226219999987734,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates['2.7' in python_version-environment3-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00015375999998923362,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates['2.7' not in python_version-environment4-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00023988999998891813,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates['2.7' not in python_version-environment4-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00032569899997270113,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates['2.7' not in python_version-environment4-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00016750399993270548,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo' and python_version ~= '2.7.0'-environment5-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00023501499993017205,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo' and python_version ~= '2.7.0'-environment5-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0006704039999476663,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo' and python_version ~= '2.7.0'-environment5-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012876899995717395,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment6-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00022430900003200804,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment6-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0009073810000472804,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment6-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00015009900005225063,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment7-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0002599220000547575,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment7-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00115612600006898,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment7-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00015209899993351428,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment8-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00024194899992835417,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment8-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.000940461000027426,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment8-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00013900299995839305,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment9-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00022779699997954594,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment9-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0006147579999833397,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment9-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001391140000350788,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment10-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00025505400003567047,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment10-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00035365500002626504,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment10-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00015381200000774697,
+      "failure": null
+    },
+    {
+      "node": "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00010786500001813693,
+      "failure": null
+    },
+    {
+      "node": "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0019033419999914258,
+      "failure": null
+    },
+    {
+      "node": "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011825000001408625,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00010004099999605387,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0006277369999452276,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011170100003710104,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[this_isnt_a_real_variable >= '1.0']",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0001630709999744795,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[this_isnt_a_real_variable >= '1.0']",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00021405300003607408,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[this_isnt_a_real_variable >= '1.0']",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012640200009172986,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[python_version]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00015545700000529905,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[python_version]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00022376300000814808,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[python_version]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001046180000230379,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[(python_version)]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00014465200001723133,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[(python_version)]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0002708840000877899,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[(python_version)]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012682099998073681,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[python_version >= 1.0 and (python_version)]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00015063800003645156,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[python_version >= 1.0 and (python_version)]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.000248270000042794,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestMarker::test_parses_invalid[python_version >= 1.0 and (python_version)]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011007299997345399,
+      "failure": null
+    }
+  ],
+  "collection_errors": [],
+  "observed_changed_functions": {
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation": [
+      "packaging/markers.py:229:default_environment"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[os.name == 'posix'-None-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[sys.platform == 'win32'-environment1-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.version in 'Ubuntu'-environment2-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:150:<lambda>",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.machine=='x86_64'-environment3-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[platform.python_implementation=='Jython'-environment4-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers[python_version == '2.5' and platform.python_implementation!= 'Jython'-environment5-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'posix'-None-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment1-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo'-environment2-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates['2.7' in python_version-environment3-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:150:<lambda>",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates['2.7' not in python_version-environment4-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:151:<lambda>",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[os_name == 'foo' and python_version ~= '2.7.0'-environment5-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment6-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment7-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[python_version ~= '2.7.0' and (os_name == 'foo' or os_name == 'bar')-environment8-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment9-False]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_evaluates[extra == 'security'-environment10-True]": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:161:_eval_op",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:218:<genexpr>",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:126:_format_marker",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:262:__str__",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:49:__str__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment": [
+      "packaging/markers.py:100:<lambda>",
+      "packaging/markers.py:107:<lambda>",
+      "packaging/markers.py:119:_coerce_parse_result",
+      "packaging/markers.py:181:_get_env",
+      "packaging/markers.py:194:_evaluate_markers",
+      "packaging/markers.py:221:format_full_version",
+      "packaging/markers.py:229:default_environment",
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:268:evaluate",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_parses_invalid[this_isnt_a_real_variable >= '1.0']": [
+      "packaging/markers.py:254:__init__"
+    ],
+    "tests/test_markers.py::TestMarker::test_parses_invalid[python_version]": [
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_parses_invalid[(python_version)]": [
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ],
+    "tests/test_markers.py::TestMarker::test_parses_invalid[python_version >= 1.0 and (python_version)]": [
+      "packaging/markers.py:254:__init__",
+      "packaging/markers.py:46:__init__",
+      "packaging/markers.py:84:<lambda>"
+    ]
+  },
+  "loaded_project_modules": {
+    "packaging.__about__": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/__about__.py",
+    "packaging": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/__init__.py",
+    "packaging._compat": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/_compat.py",
+    "packaging._structures": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/_structures.py",
+    "packaging.version": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/version.py",
+    "packaging.specifiers": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/specifiers.py",
+    "packaging.markers": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/markers.py",
+    "packaging.requirements": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a/packaging/requirements.py"
+  },
+  "wrong_source_modules": {},
+  "blocked_operations": [],
+  "targets": [
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+    "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+    "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers",
+    "tests/test_markers.py::TestMarker::test_evaluates",
+    "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+    "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+    "tests/test_markers.py::TestMarker::test_parses_invalid"
+  ],
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a"
+}

@@ -1,0 +1,216 @@
+{
+ "max_tokens": 8192,
+ "messages": "[removed: competition task data]",
+ "model": "qwen/qwen3-coder",
+ "provider": {
+  "allow_fallbacks": false,
+  "enforce_distillable_text": true,
+  "max_price": {
+   "completion": 1.0,
+   "prompt": 0.3
+  },
+  "only": [
+   "deepinfra/turbo"
+  ],
+  "order": [
+   "deepinfra/turbo"
+  ],
+  "quantizations": [
+   "fp4"
+  ],
+  "require_parameters": true
+ },
+ "stream": false,
+ "temperature": 0,
+ "tool_choice": "required",
+ "tools": [
+  {
+   "function": {
+    "description": "Execute a shell command inside the repository sandbox.\n\n        You can run any shell command (Python scripts, tests, git commands, etc.).\n        The command runs in the repository workspace. No network access.\n\n        Args:\n            command: Shell command to execute (e.g., \"pytest tests/\", \"python3 script.py\").\n        ",
+    "name": "run_command",
+    "parameters": {
+     "properties": {
+      "command": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "command"
+     ],
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Read the contents of a file from the repository workspace.\n\n        Supports reading specific line ranges using start_line and end_line (1-indexed).\n        To avoid overwhelming the context window, large files are automatically truncated\n        to a maximum number of lines (default: 150 lines).\n\n        Args:\n            filepath: Relative path within the workspace directory (e.g., \"fastapi/main.py\", \"pyproject.toml\").\n            start_line: Optional starting line number (1-indexed, inclusive).\n            end_line: Optional ending line number (1-indexed, inclusive).\n\n        Returns:\n            Dictionary containing file content, line range, and truncation status.\n        ",
+    "name": "read_file",
+    "parameters": {
+     "properties": {
+      "end_line": {
+       "nullable": true,
+       "type": "integer"
+      },
+      "filepath": {
+       "type": "string"
+      },
+      "start_line": {
+       "nullable": true,
+       "type": "integer"
+      }
+     },
+     "required": [
+      "filepath"
+     ],
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Replace a contiguous block of text in an existing file.\n\n        More token-efficient than write_file for targeted changes. Provide 2-4 lines of unique\n        surrounding context in old_string to ensure an unambiguous match.\n\n        Args:\n            filepath: Relative path to the target file.\n            old_string: Text block to replace.\n            new_string: Replacement text block.\n            allow_multiple: Replace all occurrences of old_string if True.\n\n        Returns:\n            Dictionary containing file status, occurrences count, match strategy, and unified diff.\n        ",
+    "name": "edit_file",
+    "parameters": {
+     "properties": {
+      "allow_multiple": {
+       "default": false,
+       "type": "boolean"
+      },
+      "filepath": {
+       "type": "string"
+      },
+      "new_string": {
+       "type": "string"
+      },
+      "old_string": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "filepath",
+      "old_string",
+      "new_string"
+     ],
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Create or overwrite a file in the workspace.\n\n        Args:\n            filepath: Relative path to the file to create or overwrite.\n            content: Full content of the file.\n        ",
+    "name": "write_file",
+    "parameters": {
+     "properties": {
+      "content": {
+       "type": "string"
+      },
+      "filepath": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "filepath",
+      "content"
+     ],
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Check active budget details (time, tool calls) and active patch details.",
+    "name": "get_status",
+    "parameters": {
+     "properties": {},
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Capture the current working tree modifications as the agent's submission.\n\n        This generates a unified git diff against the baseline commit. The agent\n        can submit multiple times; only the final submission is evaluated.\n        ",
+    "name": "submit_patch",
+    "parameters": {
+     "properties": {},
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Discover structural code graph neighbors (callers and callees) for a given code node.\n\n        Args:\n            node: Dotted symbol path or suffix of the function, method, or class node (e.g. 'pkg.module.Class.method', 'Class.method', or 'parse_request').\n            edge_type: Optional edge relation filter (e.g. 'calls', case-insensitive).\n            max_neighbors: Maximum number of neighbor nodes to return (default: 50).\n\n        Returns:\n            Dictionary with list of neighbor node names and count.\n        ",
+    "name": "get_code_neighbors",
+    "parameters": {
+     "properties": {
+      "edge_type": {
+       "nullable": true,
+       "type": "string"
+      },
+      "max_neighbors": {
+       "default": 50,
+       "type": "integer"
+      },
+      "node": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "node"
+     ],
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Find semantically similar code functions and classes using precomputed graph embeddings.\n\n        Args:\n            query: Dotted symbol path or suffix of a function/method/class in the repository (e.g. 'pkg.module.Class.method', 'Class.method', or 'func_name') to find similar code for. Falls back to lexical keyword matching if no symbol matches.\n            k: Number of most similar code nodes to return (default: 10).\n\n        Returns:\n            Dictionary containing matching node names, code snippets, and similarity scores.\n        ",
+    "name": "search_similar_code",
+    "parameters": {
+     "properties": {
+      "k": {
+       "default": 10,
+       "type": "integer"
+      },
+      "query": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "query"
+     ],
+     "type": "object"
+    }
+   },
+   "type": "function"
+  },
+  {
+   "function": {
+    "description": "Extract the relationship graph (nodes and connecting edges) for a focal set of code elements.\n\n        Args:\n            nodes: List of dotted symbol paths or suffix names (e.g. ['pkg.mod.Class.method', 'helper_fn']) to include in the induced subgraph.\n\n        Returns:\n            Dictionary detailing the subgraph nodes and connecting directed edges.\n        ",
+    "name": "get_code_subgraph",
+    "parameters": {
+     "properties": {
+      "nodes": {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      }
+     },
+     "required": [
+      "nodes"
+     ],
+     "type": "object"
+    }
+   },
+   "type": "function"
+  }
+ ],
+ "top_p": 1
+}

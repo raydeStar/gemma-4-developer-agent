@@ -1,0 +1,20 @@
+Recovery collection: combined capture and environment metadata checkpoint
+2026-10-12
+
+The isolated installed runner now accepts a separately constructed collection provider. It binds a fresh matching LiteLlm root agent, preserves sampling, injects the one explicit OpenAI client, enables provider token-ID reporting, and disables harness/SDK retries. The default path still uses the original ADK boundary stop. The collection-only path nominates an error in ADK, binds it to the raw provider response, then stops after serializing the next request and before sending it.
+
+The actual runner/client stack is exercised with fake task setup/sandbox and scripted HTTPX responses. A real local POSIX workspace is captured and restored. The capsule retains the prior serialized provider request, prior provider response, unsent next request, ADK context, .git and untracked scratch work. Transport file hashes are checked before capture. A changed transport file, failed snapshot or mismatched compiled model prevents collection; cleanup still runs. The verified fixture has one harness model call, one upstream mock request, two serialized requests and zero executed malformed tools. SDK serialization preserves temperature 0.2 and the 8192 output cap under max_completion_tokens.
+
+Initial integration check: two of three tests passed; the remaining test incorrectly expected the max_tokens field. Inspection found the correct SDK field, max_completion_tokens=8192. After correcting that assertion, the 33-test suite passed. Additional hash binding and a tamper rejection test bring the final suite to 34 passing tests. These are CPU software fixtures, not model-performance evidence or a live-container freeze proof.
+
+Environment progress
+All thirteen resolved image configurations hash-match their manifest references, specify linux/amd64, and use the declared repository workdir. No image layer was downloaded. All three missing images have accessible Git trees at the frozen base commits; nine narrowly allowlisted build/dependency files were downloaded and checked against Git blob IDs. No task issue, patch, test source or solution was read for these checks, and none of the build scripts was executed.
+
+The missing cosmpy environments specify Python 3.9. The later one pins protobuf 3.15.5 and grpcio/grpcio-tools 1.38.1, and its Makefile references a separate cosmos-sdk schema tag. Several other dependencies are unpinned. The old schedule task lists Python 2.7/3.4 in tox and older pytest tooling; its CI uses 2.7/3.3. Rebuilding those today requires explicit interpreter/dependency choices and cannot be described as restoration of the unavailable historical image. No task was replaced or dropped from the frozen roster; all three image failures remain open.
+
+Remaining work
+Bind actual engine/tokenizer/runtime and verify token reporting; prove live sandbox quiescence and outside-workspace environment restoration; complete initial environment/verifier controls; execute and independently verify one teacher action with shared continuation budgets; freeze provider and all-in cost before a collection launch. The pilot remains not launchable, and no dataset has been admitted for training.
+
+The owner is using the 4090 for a few hours. No local competition GPU job may start until affirmative availability returns. CPU preparation may continue; notify the owner only when a concrete run needs the GPU.
+
+Receipt: eval/lora/recovery-review-20261012/collection-combined-check-20261012.json

@@ -1,0 +1,78 @@
+Independent final patch verification
+2026-10-13 00:32 UTC
+
+Twenty distinct CPU tests pass for the new independent final verifier. It uses
+the already tested subtest-aware event classifier in a fresh evaluator
+environment. An executed corrective action, submitted patch, and verified
+repair are now separate outcomes in the integrated synthetic path.
+
+The verifier accepts exact candidate bytes, a bound initial prepared image,
+the terminal artifact, and an evaluator-only payload containing test IDs and
+test patch/script fields. There is no reference-solution field, image pull,
+model client, launch CLI, or automatic retry.
+
+It starts one fresh owned container and checks the image/configuration, base
+commit, clean Git state, empty writable layer, CPU/memory limits and absence
+of mounts/GPU/network access. Protected test or runner-config changes reject
+the candidate before execution. Candidate and test patches require successful
+git apply --check and git apply, with no hunk repair or partial-success
+fallback.
+
+The evaluator performs one pytest invocation with a fixed 300-second timeout
+and the existing five-second termination grace. Exact collected test IDs,
+nonce, exit status, main and subtest reports, skipped/xfail outcomes, and
+runtime/report-class provenance determine the verdict. Baseline provenance is
+measured before the candidate is applied. Raw test identities, patches, reports
+and command output stay in a separate opaque directory outside the workspace.
+
+Actual-bundle synthetic integration
+The unchanged nine-tool bundle's fixture uses eight scripted target requests
+through recovery and continuation. Its emitted patch is bound by digest to
+the terminal artifact, then checked in a separate evaluator container.
+One synthetic fail-to-pass and one pass-to-pass test pass. The independent
+verdict marks that synthetic patch verified; training admission remains false.
+
+Negative cases
+Wrong code and failing subtests produce FAIL. Skipped tests remain INCOMPLETE.
+Timeout is recorded separately. Missing reports, wrong nonce, changed
+provenance and unknown execution status do not become success. Failed patch
+application runs no tests. Empty patches remain unverified without a container.
+Unknown cleanup or evidence-write failure prevents a repair-success result.
+Confirmed removal during failed startup is not reloaded or retried.
+
+Retained history
+The first sixteen-test run had four passes, two failures and ten errors: the
+fake container used harness Python, which has no pytest. A single diagnostic
+test confirmed that cause. Pointing the fixture at the existing pytest 8.4.2
+CPU environment produced sixteen passes. The expanded final twenty-test suite
+passes, including cleanup, opaque-output, empty-patch and subtest cases.
+No real task was retried and no dependency was installed.
+176 prior workspace bindings, sixteen installed sources and the graph
+dependency identities were reverified.
+
+Limits and next action
+Docker remains a fake API over real temporary Git/filesystem/pytest work.
+Provider responses are scripted. The integrated fixture prepares its verifier
+image from the unchanged original temporary base after the agent fixture; it
+does not prove a live campaign's preparation chronology. Production must reuse
+the episode's already admitted initial prepared image with pre-agent provenance.
+The timeout case injects exit 124 rather than measuring five minutes of live
+wall-clock behavior.
+
+This is a fresh execution using the same verifier logic as the initial controls,
+not a second independent test oracle. Neither image identity nor this toy
+fixture proves upstream image cleanliness or broad repair performance.
+
+Next: assemble the complete collection admission/driver plan, bind the actual
+target engine, teacher and all-in cost, and resolve the five unavailable or
+malformed frozen environments. Live lifecycle and token fidelity still require
+evidence during admitted work. The existing eleven passing environments across
+seven repositories remain unchanged; no new training example is admitted.
+
+The owner's 4090 hold remains active. No local GPU, real task test, live
+container, model inference or paid call was made during this work.
+
+Evidence:
+eval/lora/recovery-review-20261012/final-verifier-check-20261013.json
+eval/lora/recovery-review-20261012/final-verifier-combined-check-20261013.log
+dev/lora/recovery_final_verification.py

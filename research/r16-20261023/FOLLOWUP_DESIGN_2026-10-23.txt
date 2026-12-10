@@ -1,0 +1,126 @@
+PROPOSED NEXT CHEAP TEST: DISTINGUISH GOOD AND BAD PATCHES OF THE SAME TASK
+2026-10-23. Design and metadata feasibility only; not a launch manifest.
+
+Recommendation
+Use eight additional eligible, already-exposed training tasks. For each task,
+review one archived own passing patch and one archived own defective patch
+in separate fresh contexts. Both ordinary and independent review evaluate
+both versions. Keep reviewer prompts, model, sampling and output limits from
+the first pilot unchanged. Only first-stage issue visibility differs by arm.
+
+Eight distinct tasks x two patch versions x two reviewers x two calls =
+64 generation requests. This is 16 patch packets, NOT 16 independent tasks.
+It directly asks whether independent review recognizes a real defect while
+leaving a working version of the SAME task alone.
+
+Why this study
+The first pilot delivered one additional real catch on one repository and
+avoided one false alarm. It failed its predeclared +2 catches / 2 repositories
+gate. That result remains failed; this owner-requested follow-up is a separate
+study on additional cases, not an exact repeat or a retroactive threshold
+change. No old-pilot outputs will be pooled into the new pass/fail decision.
+
+Controls from the same tasks reduce the risk that an apparent gain merely
+reflects different difficulty between the defective cases and easy controls.
+Rejecting a flawed patch is insufficient: a useful reviewer must also accept
+the working version. Both versions are real archived model outputs; no bugs
+will be planted to make the reviewer look useful.
+
+Feasibility checked on CPU
+All ten current eligibility-ledger source hashes still match. Among 202
+eligible exposed tasks, excluding the eight pilot tasks and thirteen rejected
+intake cases, 17 tasks across TEN repositories have opposite historical grades
+and two nonempty archived patches. The records are in
+followup-pair-inventory-20261023.json, with source hashes and a deterministic
+repository-balanced intake order. No additional issue/patch bodies were
+opened for this planning pass. Zero pairs have yet been semantically certified.
+
+Counts by repository: RDT 2, attrs 1, cfn-lint 3, docformatter 1, Flask 1,
+Jinja 1, Markdown 1, packaging 2, PySTAC 1, Werkzeug 4.
+
+Admission before using the GPU
+1. Follow the recorded intake order, seeking eight certifiable task pairs from
+   at least six repositories, including at least three repositories absent
+   from the first pilot. Prefer distinct repositories; cap two tasks per repo.
+   Record exclusions and reasons before model outputs. If eight adequate pairs
+   cannot be certified, stop preparation; do not silently shrink the study.
+2. Establish the defect from public issue/source evidence. The SAME focused
+   CPU reproducer must fail on the bad own patch and pass on the good own patch.
+   Prefer executing the actual patched function/module; record any dependency
+   stubs and exclude cases whose correctness depends on an untested stub.
+   A failed historical grade alone is insufficient. Exclude debatable API
+   design preferences and cases only explainable by hidden/reference tests.
+3. Reconstruct each patch against its exact base snapshot and hash all inputs.
+   Include changed production source plus the definitions of directly affected
+   imported functions, base classes and interfaces needed to interpret it.
+   Use a common context-selection rule and the union of relevant source
+   locations, rendered from each version's own reconstructed tree. Never
+   insert code from the good version into the bad version's context.
+   This addresses the first pilot's missing Collection-inheritance context.
+   Apply identical packet content to both reviewer arms; never add a prose
+   hint, witness, historical verdict or private label to a model packet.
+4. Verify context fit and label sufficiency on CPU; freeze exact packet hashes,
+   prompts, seed, balanced arm/patch order, resource cap and judgment rules.
+   New opaque packet IDs must not encode good/bad or repository outcome.
+   Each version gets isolated calls; never show the model the counterpart,
+   pair identity, historical grade, cohort label ratio or solver rationale.
+
+Execution proposal
+- Reuse the local Gemma 4 31B Q4_0 + MTP runtime from the first pilot, with
+  the same two-stage prompts and parser. This remains a screening stand-in,
+  not competition W4A16-CT parity or a repair-score claim.
+- Same temperature 0.2, top_p 0.95, seed 17, 1536 completion-token cap,
+  512 reasoning-token budget, 32768 context, concurrency one.
+- Exactly 64 planned generation attempts; no automatic retries or repeats.
+  Preserve invalids, abstentions and infrastructure outcomes. Stop on transport
+  failure, host-resource conflict or allocation deadline; incomplete means
+  incomplete, not a smaller successful denominator.
+- About 12 minutes of local allocation is a linear estimate from the measured
+  5.97-minute 32-call pilot, not a guarantee. Propose a 20-minute hard cap,
+  with readiness, teardown and an independent owned-process watchdog included.
+  Revisit the estimate BEFORE freezing if admitted contexts are much larger.
+- Incremental API/Vertex spend would be $0 on the local route. Preparation and
+  adjudication time are additional; the 12-minute estimate is GPU time only.
+  Recheck local GPU and free API availability before execution. Unreal was
+  active during this planning pass; no model was started or editor stopped.
+
+Scoring, frozen before outputs
+Primary: real actionable defect catches out of eight bad patches, paired by
+task against ordinary review. A correct DEFECT verdict with a false reason
+is a miss, plus an unsupported criticism. Count distinct tasks and repos.
+
+Safety/precision: false alarms out of eight good patches, all unsupported
+defect claims (including claims on bad patches), abstentions and invalids.
+
+Task-level discrimination: number of the eight tasks where an arm BOTH finds
+the real defect in the bad version AND returns NO_DEFECT_FOUND on the good
+version. An abstention does not count as accepting the good version.
+Report paired wins, losses and ties; a reduction in false alarms is useful,
+but does not substitute for the required additional real catches.
+
+Shuffle final outputs to opaque IDs and save adjudications before unblinding
+arm/version identities. Same-curator judging remains a limitation; do not
+describe it as independent human rating. Check disputed factual claims on CPU
+without changing original packets, labels or outputs. Keep every claim and
+adjudication, including wrong but convincing criticism.
+
+Proposed next-stage gate
+ALL must hold on this new cohort alone:
+- At least two additional valid catches on two distinct repositories, each
+  with its good counterpart correctly accepted by independent review.
+- No real catch lost relative to ordinary review.
+- Zero false alarms on the eight good versions, and no more unsupported
+  defect claims across all reviews than ordinary review.
+- No missing, invalid, leaked or inadequately adjudicable packets.
+
+Passing would justify proposing an unchanged whole-panel repeat. It would
+not authorize one automatically, prove a low false-alarm rate, demonstrate
+repair benefit, or justify training/integration. Eight controls remain a
+small denominator. A second small or mixed result parks expansion of this
+reviewer design; do not keep drawing new cohorts until one passes.
+
+Current state
+Metadata feasibility established; semantic pair certification and packet
+construction not performed. No new inference, GPU allocation, training,
+uploads, candidate edits, solver changes or modifications to B00. The first
+pilot and its failed gate remain unchanged.

@@ -1,0 +1,29 @@
+{
+ "task": "narwhals_2106",
+ "arm": "a",
+ "original_resolved": false,
+ "state": "DENIED_EDIT_WOULD_FAIL",
+ "model_calls": 0,
+ "steps": "[removed: competition task data]",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "adk-eval-core": "0.1.0",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ },
+ "runtime_sources": {
+  "swegemma.tools.base": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281",
+  "swegemma.tools.workspace": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6",
+  "swegemma.tools.execution": "ff4df981ae1070334665ce8ab726c231e139ac5cf34bb5ebc4660eada28a7b2d",
+  "swegemma.harness.container_setup": "3192acdce35f2d0bd0b191186851b46c251390af16b7f139a1640e16fb1d862c"
+ },
+ "recorded_patch_equal": true,
+ "mutation": {
+  "status": "error",
+  "error_type": "FileEditError",
+  "error_message": "Failed to replace: old_string not found. Ensure you're not escaping content incorrectly and check whitespace, indentation, and context."
+ },
+ "mutation_seconds": 0.002463782999996056,
+ "seconds": 4.101720193999995
+}

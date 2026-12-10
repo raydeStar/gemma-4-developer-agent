@@ -1,0 +1,260 @@
+"""Differential check: run a check script, and nearby existing tests, against the original code and the edited repository.
+
+The original code comes from a temporary `git worktree` of the harness baseline (or HEAD), so the agent's working-tree
+edits are never touched. The check script is written by the agent at the repository root (write_file only accepts
+workspace paths); it is moved out of the repository before running so it never ends up in the patch, and the saved
+copy is reused on reruns until the agent writes a new one.
+
+Besides the agent's check, up to MAX_TEST_FILES existing test files that mention the changed functions are run on both
+versions; tests that pass on the original and fail with the edit are reported as regressions (a reproduction alone
+can approve an over-fix; nearby existing tests catch it).
+
+Prints one JSON object with a verdict: PASS (fails before, passes after, no regression), REGRESSION (check passes but
+existing tests break), WEAK (passes before), FAIL (fails after), BROKEN_CHECK (the check itself has a syntax/name error).
+`--regression-only` skips the check and reports only the regression part (offline replay of stored patches).
+"""
+
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+# The sandbox user may not own the repository; without this git refuses ("dubious ownership").
+GIT = ["git", "-c", "safe.directory=*"]
+SAVED = os.path.join(tempfile.gettempdir(), "verify_fix_check.py")
+MAX_TEST_FILES = 3
+# File stems too generic to identify related tests by name.
+GENERIC = {"__init__", "utils", "util", "models", "main", "core", "base", "common", "types", "helpers", "compat", "_compat"}
+CHECK_ERRORS = ("SyntaxError", "IndentationError", "NameError")
+# Root-level scratch scripts (reproductions, checks) are not source changes.
+SCRATCH = re.compile(r"^(repro|reproduce|debug|scratch|tmp|check|verify)[^/]*\.py$")
+
+
+def find_repo():
+    if os.path.isdir("/workspace/.git"):
+        return "/workspace"
+    # Subprocess sandboxes put the (translated) workspace on PYTHONPATH.
+    # (The skill wrapper chdirs to a temp dir; PWD still names the sandbox working directory.)
+    for p in os.environ.get("PYTHONPATH", "").split(os.pathsep) + [os.environ.get("PWD", "")]:
+        if p and os.path.isdir(os.path.join(p, ".git")):
+            return p
+    return "/workspace"
+
+
+def run(cmd, cwd, env=None, timeout=90):
+    try:
+        r = subprocess.run(cmd, cwd=cwd, env=env, capture_output=True, text=True, timeout=timeout)
+        return r.returncode, (r.stdout + r.stderr)
+    except subprocess.TimeoutExpired:
+        return 124, f"timed out after {timeout}s"
+
+
+def env_for(root):
+    return {**os.environ, "PYTHONDONTWRITEBYTECODE": "1", "PYTHONPATH": os.pathsep.join([root, os.environ.get("PYTHONPATH", "")])}
+
+
+def take_check(repo, name):
+    """Return (path of the check to run, note). A check in the repository is saved outside it and removed."""
+    candidates = [name] if os.path.isabs(name) else [os.path.join(repo, name)]
+    if os.path.isabs(name) and not os.path.exists(name):
+        candidates.append(os.path.join(repo, os.path.basename(name)))
+    for path in candidates:
+        if os.path.isfile(path):
+            shutil.copyfile(path, SAVED)
+            note = ""
+            if os.path.realpath(path).startswith(os.path.realpath(repo) + os.sep):
+                rel = os.path.relpath(path, repo)
+                tracked = run(GIT + ["-C", repo, "ls-files", "--error-unmatch", rel], repo, timeout=30)[0] == 0
+                if not tracked:
+                    os.remove(path)
+                    note = f"{rel} was moved out of the repository so it is not part of your patch; write it again to change the check."
+            return SAVED, note
+    if os.path.isfile(SAVED):
+        return SAVED, "Reused your previous check (no new check_issue.py found)."
+    return None, ""
+
+
+def is_test_path(path):
+    parts = path.split("/")
+    return any(p in ("tests", "test", "testing") for p in parts[:-1]) or parts[-1].startswith("test_") or parts[-1].endswith("_test.py")
+
+
+def changed_symbols(repo, base):
+    """(changed source files, function/class names touched by the edit)."""
+    files = [f for f in run(GIT + ["-C", repo, "diff", "--name-only", base, "--", "*.py"], repo, timeout=30)[1].split()
+             if f and not is_test_path(f) and not SCRATCH.match(f)]
+    names = set()
+    for f in files:
+        diff = run(GIT + ["-C", repo, "diff", "-U0", base, "--", f], repo, timeout=30)[1]
+        for line in diff.splitlines():
+            if line.startswith("@@"):
+                m = re.search(r"@@.*@@\s*(?:async\s+)?(?:def|class)\s+(\w+)", line)
+            elif line[:1] in "+-" and not line.startswith(("+++", "---")):
+                m = re.match(r"[+-]\s*(?:async\s+)?(?:def|class)\s+(\w+)", line)
+            else:
+                m = None
+            if m and not m.group(1).startswith("__"):
+                names.add(m.group(1))
+    return files, sorted(names)
+
+
+def related_test_files(repo, files, names):
+    """Up to MAX_TEST_FILES existing test files, ranked by how many changed names (or module stems) they mention."""
+    terms = list(names) + [os.path.splitext(os.path.basename(f))[0] for f in files
+                           if os.path.splitext(os.path.basename(f))[0] not in GENERIC]
+    if not terms:
+        return []
+    score = {}
+    for term in terms:
+        out = run(GIT + ["-C", repo, "grep", "-l", "-w", "-F", term, "--", "*.py"], repo, timeout=30)[1]
+        for path in out.split():
+            if is_test_path(path) and os.path.basename(path).startswith("test"):
+                score[path] = score.get(path, 0) + 1
+    ranked = sorted(score, key=lambda p: (-score[p], len(p)))[:MAX_TEST_FILES]
+    if len(ranked) < MAX_TEST_FILES:
+        # Internal functions are often tested only through the public API: fall back to test files named after the
+        # changed path (fastapi/dependencies/utils.py -> tests/test_dependency_*.py), shortest names first.
+        comps = {c for f in files for c in os.path.splitext(f)[0].split("/")[1:]} - GENERIC
+        prefixes = [c.lower()[:max(4, len(c) - 3)] for c in comps if len(c) >= 4]
+        all_tests = run(GIT + ["-C", repo, "ls-files", "--", "*.py"], repo, timeout=30)[1].split()
+        by_name = sorted((p for p in all_tests if is_test_path(p) and os.path.basename(p).startswith("test")
+                          and p not in ranked and any(x in os.path.basename(p).lower() for x in prefixes)), key=len)
+        ranked += by_name[:MAX_TEST_FILES - len(ranked)]
+    return ranked
+
+
+def failing_tests(output):
+    """Node ids that pytest reported as FAILED or ERROR in its short summary."""
+    return {m.group(2).split(" - ")[0].strip() for m in re.finditer(r"^(FAILED|ERROR) (\S+)", output, re.M)}
+
+
+def pytest_summary(output):
+    m = re.findall(r"=+ (.*(?:passed|failed|error|no tests ran).*) =+", output)
+    return m[-1] if m else output.strip().splitlines()[-1][:200] if output.strip() else ""
+
+
+def regression_check(repo, orig, base, timeout):
+    files, names = changed_symbols(repo, base)
+    for f in files:
+        rc, out = run([sys.executable, "-c", "import ast, sys; ast.parse(open(sys.argv[1], encoding='utf-8').read(), sys.argv[1])",
+                       os.path.join(repo, f)], repo, timeout=30)
+        if rc != 0:
+            msg = (out.strip().splitlines() or ["syntax error"])[-1]
+            return {"changed": names[:12], "syntax_error": f"{f}: {msg[:200]}"}, [f"{f} (does not parse)"]
+    tests = related_test_files(repo, files, names)
+    result = {"changed": names[:12], "tests_run": tests}
+    if not tests:
+        result["detail"] = "no existing tests mention the changed code"
+        return result, []
+    # Same invocation as the grader (swegemma verification): PYTHONSAFEPATH keeps the working directory off sys.path
+    # (e.g. Rich's examples/attrs.py otherwise shadows the attrs package and pytest aborts with an INTERNALERROR).
+    cmd = [sys.executable, "-s", "-m", "pytest", *tests, "-p", "no:anyio", "-o", "timeout=0",
+           "-o", "python_classes=Test* *Test", "-q", "-rfE", "-p", "no:cacheprovider"]
+    safe = {"PYTHONSAFEPATH": "1", "PYTHONNOUSERSITE": "1"}
+    before_rc, before = run(cmd, orig, {**env_for(orig), **safe}, timeout)
+    after_rc, after = run(cmd, repo, {**env_for(repo), **safe}, timeout)
+    if 3 in (before_rc, after_rc) or "INTERNALERROR" in before + after:
+        # A broken third-party plugin aborts pytest before any test runs (seen: inline_snapshot importing a repo
+        # example named attrs.py). Retry both versions with plugin autoloading off: same conditions on both sides.
+        safe["PYTEST_DISABLE_PLUGIN_AUTOLOAD"] = "1"
+        before_rc, before = run(cmd, orig, {**env_for(orig), **safe}, timeout)
+        after_rc, after = run(cmd, repo, {**env_for(repo), **safe}, timeout)
+        result["plugins"] = "autoload disabled after a pytest internal error"
+    ran = [bool(re.search(r"\d+ (passed|failed)", o)) for o in (before, after)]
+    if before_rc not in (0, 1) or after_rc not in (0, 1) or not all(ran):
+        # 2-5 = interrupted / usage / collection problems; 124 = timeout; no summary = pytest missing or masked.
+        result["detail"] = f"could not compare (pytest exit {before_rc} on original, {after_rc} with edit)"
+        result["edited_summary"] = pytest_summary(after)
+        return result, []
+    new = sorted(failing_tests(after) - failing_tests(before))
+    result["original_summary"] = pytest_summary(before)
+    result["edited_summary"] = pytest_summary(after)
+    if new:
+        result["newly_failing"] = new[:10]
+        first = new[0].split("::")[-1]
+        idx = after.find(first)
+        result["first_failure_tail"] = after[idx: idx + 900] if idx >= 0 else after[-900:]
+    return result, new
+
+
+def check_error(output):
+    """Exception type if the check script itself is broken (syntax/name error raised in the check file)."""
+    lines = output.strip().splitlines()
+    if not lines:
+        return None
+    exc = lines[-1].split(":")[0].strip()
+    frames = re.findall(r'File "([^"]+)", line \d+', output)
+    if exc in CHECK_ERRORS and (not frames or frames[-1] == SAVED or frames[-1].endswith("verify_fix_check.py")):
+        return exc
+    return None
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", default="check_issue.py")
+    ap.add_argument("--timeout", type=int, default=90)
+    ap.add_argument("--regression-only", action="store_true")
+    a = ap.parse_args()
+    repo = find_repo()
+    check, note = (None, "") if a.regression_only else take_check(repo, a.check)
+    if not check and not a.regression_only:
+        print(json.dumps({"verdict": "ERROR", "detail": "check_issue.py not found: write it at the repository root first"}))
+        return
+    base = "_swegemma_baseline" if run(GIT + ["-C", repo, "rev-parse", "--verify", "-q", "_swegemma_baseline"], repo, timeout=30)[0] == 0 else "HEAD"
+    orig = os.path.join(tempfile.gettempdir(), f"orig_{os.getpid()}")
+    rc, out = run(GIT + ["-C", repo, "worktree", "add", "--detach", "--force", orig, base], repo, timeout=60)
+    if rc != 0:
+        print(json.dumps({"verdict": "ERROR", "detail": "could not check out the original code", "git": out[-400:]}))
+        return
+    try:
+        if a.regression_only:
+            reg, new = regression_check(repo, orig, base, a.timeout)
+            print(json.dumps({"verdict": "REGRESSION" if new else "NO_REGRESSION", "regression": reg}))
+            return
+        before_rc, before_out = run([sys.executable, check], orig, env_for(orig), a.timeout)
+        after_rc, after_out = run([sys.executable, check], repo, env_for(repo), a.timeout)
+        # Always run (seconds): offline replay of 575 stored patches flagged 53 failing vs 10 passing ones.
+        reg, new = regression_check(repo, orig, base, a.timeout)
+    finally:
+        run(GIT + ["-C", repo, "worktree", "remove", "--force", orig], repo, timeout=60)
+        run(GIT + ["-C", repo, "worktree", "prune"], repo, timeout=60)
+        shutil.rmtree(orig, ignore_errors=True)
+    broken = check_error(before_out) if before_rc != 0 else None
+    if broken:
+        verdict, advice = "BROKEN_CHECK", f"Your check itself fails with {broken} before reaching the code under test. Fix check_issue.py, then rerun."
+    elif reg.get("syntax_error"):
+        verdict, advice = "SYNTAX_ERROR", f"Your edit leaves a source file unparseable ({reg['syntax_error']}). Fix it, then rerun."
+    elif before_rc != 0 and after_rc == 0 and new:
+        verdict, advice = "REGRESSION", ("Your check passes, but existing tests that passed on the original code now fail. Fix the "
+                                         "regression unless the issue explicitly asks to change that behavior, then rerun.")
+    elif before_rc != 0 and after_rc == 0:
+        verdict, advice = "PASS", "The check fails on the original code and passes with your edit, and nearby existing tests still pass. Submit."
+    elif before_rc == 0:
+        verdict, advice = "WEAK", "The check also passes on the original code, so it does not test the bug. Sharpen it."
+    else:
+        verdict, advice = "FAIL", "The check still fails with your edit. Try a materially different repair."
+    result = {"verdict": verdict, "advice": advice,
+              "original_code": {"exit": before_rc, "output_tail": before_out[-600:]},
+              "edited_code": {"exit": after_rc, "output_tail": after_out[-600:]}}
+    if reg:
+        result["existing_tests"] = reg
+    if new and verdict in ("WEAK", "FAIL"):
+        result["also"] = "Your edit also breaks existing tests that passed on the original code (existing_tests.newly_failing)."
+    if verdict == "FAIL":
+        # Error lines name files by path; the original copy lives elsewhere, so map it onto the repository path.
+        last = [(o.strip().splitlines() or [""])[-1] for o in (before_out.replace(orig, repo), after_out)]
+        if last[0] == last[1]:
+            result["same_error"] = (f"Both versions fail with the same error: {last[0][:200]}. If it comes from the check "
+                                    "itself (typo, import, wrong API use), fix check_issue.py; otherwise your edit did "
+                                    "not change this behavior.")
+    if note:
+        result["note"] = note
+    print(json.dumps(result))
+
+
+if __name__ == "__main__":
+    main()

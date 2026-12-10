@@ -1,0 +1,163 @@
+{
+  "instance_id": "wemake-python-styleguide_3176",
+  "source_instance_id": "wemake-services__wemake-python-styleguide-3176",
+  "repo": "wemake-services/wemake-python-styleguide",
+  "base_commit": "4ff821f466258a4b55cb53e57b3ccf5020ce0944",
+  "created_at": "2024-12-18 10:24:09",
+  "version": "0.19",
+  "environment": "wemake-python-styleguide",
+  "gold_files": [
+    "CHANGELOG.md",
+    "scripts/action-config.cfg",
+    "wemake_python_styleguide/visitors/ast/imports.py"
+  ],
+  "changed_lines": 18,
+  "swe_rebench_filtered": false,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "wemake-python-styleguide_3176",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 1.8263679740193766,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "wemake-services/wemake-python-styleguide",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.8398,
+      "targeted_test_files": [
+        "tests/test_visitors/test_ast/test_imports/test_import_object_collision.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532418]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8791,
+      "artifact": "validation/wemake-python-styleguide_3176/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "wemake-python-styleguide_3176",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.8876841379969846,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "wemake-services/wemake-python-styleguide",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.8986,
+      "targeted_test_files": [
+        "tests/test_visitors/test_ast/test_imports/test_import_object_collision.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532416]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.4291,
+      "artifact": "validation/wemake-python-styleguide_3176/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "wemake-python-styleguide_3176",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 1.8304679350112565,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "wemake-services/wemake-python-styleguide",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.8452,
+      "targeted_test_files": [
+        "tests/test_visitors/test_ast/test_imports/test_import_object_collision.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532419]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.4759,
+      "artifact": "validation/wemake-python-styleguide_3176/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "wemake-python-styleguide_3176",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.7630867379775736,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "wemake-services/wemake-python-styleguide",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.7742,
+      "targeted_test_files": [
+        "tests/test_visitors/test_ast/test_imports/test_import_object_collision.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.2763,
+      "artifact": "validation/wemake-python-styleguide_3176/empty-2"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 2654,
+  "snapshot_sha256": "2ac0dde40fb2f396572abb9636835ce1059bda0975f239f95cc43862d1ef0b0c"
+}

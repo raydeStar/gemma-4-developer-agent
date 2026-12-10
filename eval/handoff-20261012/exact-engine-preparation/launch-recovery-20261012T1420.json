@@ -1,0 +1,39 @@
+{
+  "observed_utc": "2026-10-12T14:20:28Z",
+  "notebook": "https://colab.research.google.com/drive/1Mp_FzGC_t4-0LhJDOUIvqlEMx4vPwTpl",
+  "runtime_started_utc_approx": "2026-10-12T13:14:00Z",
+  "setup_admission_completed_utc_approx": "2026-10-12T14:08:00Z",
+  "prelaunch_failures": [
+    {
+      "cell_id": "2ePm3-nTPTFs",
+      "outcome": "SyntaxError before execution of the benchmark suffix",
+      "cause": "Splitting at the comment marker left the remainder of that comment uncommented.",
+      "model_started": false,
+      "benchmark_started": false
+    },
+    {
+      "cell_id": "uQPOa4JwdD9a",
+      "outcome": "Strict hash preflight assertion on bench_config.json",
+      "cause": "Frozen setup serializes CONFIG_OVERRIDE as LF JSON without a trailing newline. The original frozen file used CRLF plus a trailing newline.",
+      "model_started": false,
+      "benchmark_started": false
+    }
+  ],
+  "recovery": {
+    "cell_id": "kOnBKOHFezjL",
+    "source": "eval/handoff-20261012/exact-engine-preparation/resume-v9-after-launch-boundary-v2.py",
+    "frozen_config_sha256": "ac8cbe0a8509b0276ea51a54c5acdd5c9c885d7263f38ccea82cfb663e3911ac",
+    "setup_serialized_config_sha256": "68a5bd451202fad4062edc3f0138b82065f8e4085d7ea27cc1cfdc2b62cb8c7d",
+    "checks": "Exact setup bytes checked, then original CRLF bytes reconstructed and original frozen hash checked. Remaining code members unchanged. Restored comment prefix; parsed transformed code before launch. Both failed cell outputs retained.",
+    "first_benchmark_attempt_started_utc_approx": "2026-10-12T14:19:00Z",
+    "benchmark_pid": 18132,
+    "vllm_pid": 18211,
+    "candidate_or_task_changes": false,
+    "inference_retry": false,
+    "remote_receipt": "/content/working/launch-boundary-recovery.json",
+    "remote_receipt_in_private_result_upload": true
+  },
+  "current_state": "First benchmark process and LoRA-enabled vLLM server process observed. Model startup in progress; no task result claimed.",
+  "cleanup_deadline_utc": "2026-10-12T16:55:00Z",
+  "competition_upload_authorized": false
+}

@@ -1,0 +1,158 @@
+{
+  "instance_id": "apispec_961",
+  "source_instance_id": "marshmallow-code__apispec-961",
+  "repo": "marshmallow-code/apispec",
+  "base_commit": "59751b7154270ea94838019fd103a1a8b4590e29",
+  "created_at": "2024-12-06 23:46:16",
+  "version": "6.8",
+  "environment": "apispec",
+  "gold_files": [
+    "CHANGELOG.rst",
+    "src/apispec/ext/marshmallow/field_converter.py"
+  ],
+  "changed_lines": 9,
+  "swe_rebench_filtered": true,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "apispec_961",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.0905086009879597,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/apispec",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.0973,
+      "targeted_test_files": [
+        "tests/test_ext_marshmallow_field.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532488]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.4277,
+      "artifact": "validation/apispec_961/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "apispec_961",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.5813529739971273,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/apispec",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.5883,
+      "targeted_test_files": [
+        "tests/test_ext_marshmallow_field.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532416]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 3.9233,
+      "artifact": "validation/apispec_961/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "apispec_961",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 1.7068708969745785,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/apispec",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.7146,
+      "targeted_test_files": [
+        "tests/test_ext_marshmallow_field.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532487]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 3.9789,
+      "artifact": "validation/apispec_961/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "apispec_961",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.5998674689908512,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/apispec",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.6061,
+      "targeted_test_files": [
+        "tests/test_ext_marshmallow_field.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 3.9896,
+      "artifact": "validation/apispec_961/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 1748,
+  "snapshot_sha256": "c6523328cf86a3d53db6b58c4de4bab95055cae76f3d9fd34a8d3de9bab0d066"
+}

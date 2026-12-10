@@ -1,0 +1,79 @@
+{
+  "v2 (as 27 Oct: runs_extract only)": {
+    "episodes": 415,
+    "edited": 348,
+    "share_with_failed_edit": 0.173,
+    "solve_rate_edited_no_fail": 0.312,
+    "solve_rate_failed_edit": 0.361,
+    "solve_rate_3plus_consecutive": 0.462,
+    "mean_seconds_on_failed_edits_all_episodes": 8.3,
+    "within_task": {
+      "tasks_with_both": 35,
+      "weighted_diff_failed_minus_clean": -0.022,
+      "bootstrap_95pct_over_tasks": [
+        -0.146,
+        0.107
+      ]
+    }
+  },
+  "v2 (all runs incl. 26-27 Oct Kaggle)": {
+    "episodes": 455,
+    "edited": 381,
+    "share_with_failed_edit": 0.185,
+    "solve_rate_edited_no_fail": 0.347,
+    "solve_rate_failed_edit": 0.393,
+    "solve_rate_3plus_consecutive": 0.484,
+    "mean_seconds_on_failed_edits_all_episodes": 8.6,
+    "within_task": {
+      "tasks_with_both": 36,
+      "weighted_diff_failed_minus_clean": -0.025,
+      "bootstrap_95pct_over_tasks": [
+        -0.141,
+        0.108
+      ]
+    }
+  },
+  "v2-c32 (32 calls / 8 min)": {
+    "episodes": 70,
+    "edited": 57,
+    "share_with_failed_edit": 0.243,
+    "solve_rate_edited_no_fail": 0.35,
+    "solve_rate_failed_edit": 0.412,
+    "solve_rate_3plus_consecutive": 0.5,
+    "mean_seconds_on_failed_edits_all_episodes": 16.8,
+    "within_task": {
+      "tasks_with_both": 4,
+      "weighted_diff_failed_minus_clean": -0.5
+    }
+  },
+  "v2-c32-7m (32 calls / 7 min)": {
+    "episodes": 20,
+    "edited": 16,
+    "share_with_failed_edit": 0.1,
+    "solve_rate_edited_no_fail": 0.786,
+    "solve_rate_failed_edit": 0.5,
+    "solve_rate_3plus_consecutive": null,
+    "mean_seconds_on_failed_edits_all_episodes": 2.7,
+    "within_task": {
+      "tasks_with_both": 0,
+      "weighted_diff_failed_minus_clean": null
+    }
+  },
+  "all v2-lineage arms": {
+    "episodes": 1138,
+    "edited": 908,
+    "share_with_failed_edit": 0.174,
+    "solve_rate_edited_no_fail": 0.348,
+    "solve_rate_failed_edit": 0.328,
+    "solve_rate_3plus_consecutive": 0.424,
+    "mean_seconds_on_failed_edits_all_episodes": 8.5,
+    "within_task": {
+      "tasks_with_both": 47,
+      "weighted_diff_failed_minus_clean": -0.057,
+      "bootstrap_95pct_over_tasks": [
+        -0.172,
+        0.094
+      ]
+    }
+  }
+}

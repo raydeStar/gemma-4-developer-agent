@@ -1,0 +1,82 @@
+{
+  "phases": [
+    "full54"
+  ],
+  "configs": {
+    "full54": {
+      "mode": "bench",
+      "task_source": "heldout",
+      "bench_dataset": "raydestar/gemma-day-20261014",
+      "heldout_work": "/content/heldout-runtime",
+      "concurrency": 2,
+      "task_parallel": 1,
+      "time_scale": 0.61,
+      "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+      "tasks": [
+        "pydicom_1000",
+        "sqlfluff_2419",
+        "marshmallow_1702",
+        "pvlib_1154",
+        "marshmallow_1810",
+        "pvlib_1160",
+        "pydicom_1050",
+        "sqlfluff_2573",
+        "pvlib_1165",
+        "pvlib_1193",
+        "sqlfluff_2998",
+        "pydicom_800",
+        "pvlib_1224",
+        "pvlib_1349",
+        "pvlib_1589",
+        "pvlib_1606",
+        "sqlfluff_4151",
+        "pvlib_1707",
+        "sqlfluff_4753",
+        "pydicom_965",
+        "pvlib_1738",
+        "sqlfluff_4834",
+        "sqlfluff_5206"
+      ],
+      "bundles": [
+        "v2r-t512-c44",
+        "v2r-t2048-c44"
+      ],
+      "max_bench_minutes": 490,
+      "note": "Operating-point grid run 2 (23 tasks: swing20 + canaries): v2r-t512-c44 (thinking 512, 44 calls) and v2r-t2048-c44 (thinking 2048, 44 calls), both v2-reads60 with only those settings changed; no anchor arm (the anchor record on this panel is the reference). 2 arms concurrent per task, task_parallel=1. The Kaggle 4xL4 kernel overrides time_scale to 0.75. No promotion.",
+      "time_scale_by_gpu": {
+        "40GB": 0.61,
+        "80GB": 0.549
+      }
+    }
+  },
+  "full54_tasks": [
+    "pydicom_1000",
+    "sqlfluff_2419",
+    "marshmallow_1702",
+    "pvlib_1154",
+    "marshmallow_1810",
+    "pvlib_1160",
+    "pydicom_1050",
+    "sqlfluff_2573",
+    "pvlib_1165",
+    "pvlib_1193",
+    "sqlfluff_2998",
+    "pydicom_800",
+    "pvlib_1224",
+    "pvlib_1349",
+    "pvlib_1589",
+    "pvlib_1606",
+    "sqlfluff_4151",
+    "pvlib_1707",
+    "sqlfluff_4753",
+    "pydicom_965",
+    "pvlib_1738",
+    "sqlfluff_4834",
+    "sqlfluff_5206"
+  ],
+  "execution_cap_minutes": 185,
+  "hard_cap_minutes": 190,
+  "max_rate_cu_h": 6.8,
+  "purpose": "Operating-point grid run 2 (23 tasks: swing20 + canaries): v2r-t512-c44 (thinking 512, 44 calls) and v2r-t2048-c44 (thinking 2048, 44 calls), both v2-reads60 with only those settings changed; no anchor arm (the anchor record on this panel is the reference). 2 arms concurrent per task, task_parallel=1. The Kaggle 4xL4 kernel overrides time_scale to 0.75. No promotion.",
+  "cap_note": "Staged 2026-11-11 for free Kaggle quota (owner, 9 Nov: \"Approved.\" to the plan to 2 Dec): cap 185 min of session (about 2.0 quota-h per 4xL4 session-hour), 20 min above the earlier 23-task screens because cells with more calls can run more tasks to the time cap."
+}

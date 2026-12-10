@@ -1,0 +1,152 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "patch_validation": true,
+  "tasks": [
+   "pydicom_1000",
+   "pydicom_1033"
+  ],
+  "bundles": [
+   "gold",
+   "empty"
+  ],
+  "max_bench_minutes": 90,
+  "heldout_work": "/content/heldout-runtime",
+  "sandbox_root": "/content/heldout-sandboxes",
+  "note": "2026-10-14 CPU control of the .pth src-shim fix: gold must resolve, empty must not. No model.",
+  "patch_network_isolation": true,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true
+ },
+ "runs": [
+  {
+   "task_id": "pydicom_1000",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 9.950430307999795,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pydicom/pydicom",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pydicom_1000",
+   "bundle": "gold",
+   "wall_seconds": 10.005503722999947,
+   "observations": [
+    {
+     "tests": 96,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pydicom/bin/python"
+  },
+  {
+   "task_id": "pydicom_1000",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 8.826376262000394,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pydicom/pydicom",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pydicom_1000",
+   "bundle": "empty",
+   "wall_seconds": 8.927246524000111,
+   "observations": [
+    {
+     "tests": 96,
+     "failures": 1,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pydicom/bin/python"
+  },
+  {
+   "task_id": "pydicom_1033",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 8.654382465999788,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pydicom/pydicom",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pydicom_1033",
+   "bundle": "gold",
+   "wall_seconds": 8.720631130999664,
+   "observations": [
+    {
+     "tests": 21,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pydicom/bin/python"
+  },
+  {
+   "task_id": "pydicom_1033",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 9.378948371000206,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pydicom/pydicom",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pydicom_1033",
+   "bundle": "empty",
+   "wall_seconds": 9.445601856999929,
+   "observations": [
+    {
+     "tests": 21,
+     "failures": 3,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pydicom/bin/python"
+  }
+ ],
+ "cpu_only": true,
+ "python": "/content/heldout-runtime/envs/pydicom/bin/python",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ }
+}

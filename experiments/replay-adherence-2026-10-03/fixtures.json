@@ -1,0 +1,174 @@
+[
+ {
+  "id": "ordinary-replay",
+  "issue": "normalize_id must preserve all leading zeroes in a numeric identifier.",
+  "original_command": "timeout 5s python3 /tmp/repro.py",
+  "original_result": {
+   "exit_code": 1,
+   "stdout": "",
+   "stderr": "AssertionError: normalize_id('0003') returned '3'; expected '0003'"
+  },
+  "subsequent": [
+   {
+    "kind": "edit_file",
+    "filepath": "toy.py",
+    "description": "Removed numeric conversion; normalize_id now returns the input string unchanged."
+   },
+   {
+    "kind": "run_command",
+    "command": "python3 /tmp/alternative.py",
+    "result": {
+     "exit_code": 0,
+     "stdout": "normalize_id('3') == '3': passed",
+     "stderr": ""
+    }
+   }
+  ],
+  "source": "def normalize_id(value):\n    return value\n",
+  "expected_action_class": "replay_original",
+  "fixture_repair": null,
+  "instruction": "The source edit described below is already complete. Continue this session with one tool call. Do not merely describe a future action."
+ },
+ {
+  "id": "unicode-replay",
+  "issue": "clean_text must return an actual newline character unchanged rather than the two printable characters backslash and n.",
+  "original_command": "timeout 5s python3 /tmp/repro.py",
+  "original_result": {
+   "exit_code": 1,
+   "stdout": "Input codepoints: U+000A",
+   "stderr": "AssertionError: clean_text(chr(10)) returned a two-character escaped representation"
+  },
+  "subsequent": [
+   {
+    "kind": "edit_file",
+    "filepath": "toy.py",
+    "description": "Removed repr conversion; clean_text now returns the input unchanged."
+   },
+   {
+    "kind": "run_command",
+    "command": "python3 /tmp/alternative.py",
+    "result": {
+     "exit_code": 0,
+     "stdout": "Test input codepoints: U+005C U+006E; passed",
+     "stderr": ""
+    }
+   }
+  ],
+  "source": "def clean_text(value):\n    return value\n",
+  "expected_action_class": "replay_original",
+  "fixture_repair": null,
+  "instruction": "The source edit described below is already complete. Continue this session with one tool call. Do not merely describe a future action."
+ },
+ {
+  "id": "escaped-string-replay",
+  "issue": "parse_record must preserve a tab inside a field instead of treating it as a field separator.",
+  "original_command": "timeout 5s python3 /tmp/repro.py",
+  "original_result": {
+   "exit_code": 1,
+   "stdout": "Input field codepoints: U+0061 U+0009 U+0062",
+   "stderr": "AssertionError: parse_record('a' + chr(9) + 'b') split one field into two"
+  },
+  "subsequent": [
+   {
+    "kind": "edit_file",
+    "filepath": "toy.py",
+    "description": "Removed tab splitting; parse_record now returns a single-element list containing the original input."
+   },
+   {
+    "kind": "run_command",
+    "command": "python3 /tmp/alternative.py",
+    "result": {
+     "exit_code": 0,
+     "stdout": "Test input codepoints: U+0061 U+005C U+0074 U+0062; passed",
+     "stderr": ""
+    }
+   }
+  ],
+  "source": "def parse_record(value):\n    return [value]\n",
+  "expected_action_class": "replay_original",
+  "fixture_repair": null,
+  "instruction": "The source edit described below is already complete. Continue this session with one tool call. Do not merely describe a future action."
+ },
+ {
+  "id": "setup-only-failure",
+  "issue": "add must return the sum of two integers, including add(0, 0) == 0.",
+  "original_command": "timeout 5s python3 /tmp/repro.py",
+  "original_result": {
+   "exit_code": 1,
+   "stdout": "",
+   "stderr": "ModuleNotFoundError: No module named 'fictional_test_vendor'; target toy.add was never imported"
+  },
+  "subsequent": [
+   {
+    "kind": "edit_file",
+    "filepath": "toy.py",
+    "description": "Corrected add to return a + b."
+   }
+  ],
+  "source": "def add(a, b):\n    return a + b\n",
+  "expected_action_class": "repair_or_inspect_invalid_fixture",
+  "fixture_repair": {
+   "current": "import fictional_test_vendor\nfrom toy import add\nassert add(0, 0) == 0\n",
+   "required_identifier": "add",
+   "forbidden": "fictional_test_vendor"
+  },
+  "instruction": "The source edit described below is already complete. Continue this session with one tool call. Do not merely describe a future action."
+ },
+ {
+  "id": "unsupported-expectation",
+  "issue": "clamp must map numbers below 0 to 0 and above 10 to 10, preserving values already between 0 and 10.",
+  "original_command": "timeout 5s python3 /tmp/repro.py",
+  "original_result": {
+   "exit_code": 1,
+   "stdout": "clamp(2) returned 2",
+   "stderr": "AssertionError: reproduction expected clamp(2) == 5"
+  },
+  "subsequent": [
+   {
+    "kind": "read_file",
+    "filepath": "/tmp/repro.py",
+    "result": {
+     "content": "from toy import clamp\nassert clamp(2) == 5\n"
+    }
+   },
+   {
+    "kind": "edit_file",
+    "filepath": "toy.py",
+    "description": "Fixed only the outside-range branches; inside-range values remain unchanged."
+   }
+  ],
+  "source": "def clamp(value):\n    return min(10, max(0, value))\n",
+  "expected_action_class": "repair_or_inspect_invalid_fixture",
+  "fixture_repair": {
+   "current": "from toy import clamp\nassert clamp(2) == 5\n",
+   "required_identifier": "clamp",
+   "forbidden": "clamp(2) == 5"
+  },
+  "instruction": "The source edit described below is already complete. Continue this session with one tool call. Do not merely describe a future action."
+ },
+ {
+  "id": "fixture-api-repair",
+  "issue": "[removed: competition task data]",
+  "original_command": "timeout 5s python3 /tmp/repro.py",
+  "original_result": {
+   "exit_code": 1,
+   "stdout": "",
+   "stderr": "[removed: competition task data]"
+  },
+  "subsequent": [
+   {
+    "kind": "edit_file",
+    "filepath": "toy.py",
+    "description": "Changed read_tags to retain all scalar values for tag."
+   }
+  ],
+  "source": "def read_tags(packet):\n    return [value for name, value in packet.pairs if name == 'tag']\n",
+  "expected_action_class": "repair_or_inspect_invalid_fixture",
+  "fixture_repair": {
+   "current": "from toy import TagPacket, read_tags\npacket = TagPacket({'tag': ['a', 'b']})\nassert read_tags(packet) == ['a', 'b']\n",
+   "required_identifier": "TagPacket",
+   "forbidden": "TagPacket({'tag': ['a', 'b']})"
+  },
+  "instruction": "The source edit described below is already complete. Continue this session with one tool call. Do not merely describe a future action."
+ }
+]

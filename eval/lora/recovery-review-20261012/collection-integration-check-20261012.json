@@ -1,0 +1,64 @@
+{
+  "at_utc": "2026-10-12T21:15:48.657865+00:00",
+  "state": "COLLECTION_INTEGRATION_AND_METADATA_PREFLIGHT_PROGRESS",
+  "runner_tests": {
+    "passed": 2,
+    "exit_code": 0,
+    "scope": "Installed swegemma run_agent_sandbox bytecode with isolated App/context/retry factories; real ADK/counters, scripted model, fake sandbox and no-op setup fixtures."
+  },
+  "runner_verified": {
+    "installed_module_globals_unchanged": true,
+    "harness_retry_plugin_max_retries": 0,
+    "malformed_call_model_counter": 1,
+    "malformed_call_tool_counter": 0,
+    "remaining_model_calls": 79,
+    "remaining_tool_calls": 36,
+    "sandbox_cleanup_after_capture_failure": true,
+    "post_stop_fallback_git_mutation_absent": true
+  },
+  "roster": {
+    "tasks": 16,
+    "repositories": 8,
+    "metadata_rows_scanned": 20181,
+    "task_bodies_decoded": 0,
+    "selected_training_ids_excluded": true,
+    "known_exposed_ids_excluded": true,
+    "current_exclusions_rechecked": true,
+    "images_resolved": 13,
+    "image_metadata_404s": 3,
+    "distinct_compressed_layer_bytes": 7592846041,
+    "images_pulled": 0,
+    "environment_controls_passed": 0
+  },
+  "budget_correction": {
+    "existing_bf_tools36": {
+      "max_tool_calls": 36,
+      "max_turns": 80,
+      "max_time_minutes": 8
+    },
+    "draft_1_proposed_model_call_cap": 36,
+    "finding": "Draft 1 incorrectly described a 36-model-call cap as matching the existing 36-tool-call family. A production collection budget must explicitly bind both; no collection was launched under that draft."
+  },
+  "source_hashes": {
+    "dev/lora/recovery_runner.py": "e03a955ba1943353e7e61b58db562996b3e9b2b9d1315c38f08d888867187c7e",
+    "dev/lora/test_recovery_runner.py": "9d1f98febb814b7254763ce926bc3da7bdc891aac7a772f2e427b132757e0986",
+    "dev/lora/prepare_collection_roster.py": "3b9398a6e9ccf6c2117d7a917321a08c093fb1914d816c9a87ef2f208115efeb",
+    "dev/lora/resolve_collection_images.py": "56d08f411505dfd1c4fcae30613320485235109be695a604977cd04b44719c44",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/result.json": "a4c1882aa3c9a316d4eb721ac0c93f010eb05569d4ffe4cad8fa694a0111c0c1",
+    "eval/lora/recovery-review-20261012/vllm-token-capture-source/receipt.json": "443e258f3924198ccae765b9171af147e12b88d8bc5e8691da9bcdad328687b9",
+    "submissions/bf-tools36/eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+  },
+  "remaining": [
+    "Raw transport and generated token capture verification, including SDK retries.",
+    "Live sandbox quiescence/environment restoration and actual request render binding.",
+    "Three unavailable published image tags; preserve selected tasks and investigate reconstructing their environments without cohort refill.",
+    "Initial environment/verifier controls, teacher/provider and all-in cost ceiling."
+  ],
+  "new_inference": 0,
+  "paid_calls": 0,
+  "task_containers_started": 0,
+  "training": false,
+  "campaign_launchable": false
+}

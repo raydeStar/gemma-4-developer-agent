@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-10-12T13:00:59.507648+00:00",
+  "models": {
+    "base": {
+      "n": 80,
+      "errors": 0,
+      "edits": 40,
+      "grounded": 16,
+      "grounded_edit_rate": 0.4,
+      "long_2k": 12,
+      "loops": 6,
+      "capped": 1,
+      "mean_completion_tokens": 821.125
+    },
+    "v8b": {
+      "n": 80,
+      "errors": 0,
+      "edits": 47,
+      "grounded": 33,
+      "grounded_edit_rate": 0.7021276595744681,
+      "long_2k": 7,
+      "loops": 2,
+      "capped": 6,
+      "mean_completion_tokens": 744.8
+    },
+    "v9": {
+      "n": 80,
+      "errors": 0,
+      "edits": 45,
+      "grounded": 34,
+      "grounded_edit_rate": 0.7555555555555555,
+      "long_2k": 2,
+      "loops": 0,
+      "capped": 0,
+      "mean_completion_tokens": 288.3875
+    }
+  },
+  "contexts": 40,
+  "distinct_tasks": 24,
+  "samples_per_context_per_model": 2,
+  "passed_prepared_screen": true,
+  "runtime_packages": {
+    "vllm": "0.19.1",
+    "torch": "2.10.0+cu128",
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4",
+    "transformers": "5.13.1"
+  },
+  "input_hash_matches": {
+    "dev/colab/probe_lora.sh": true,
+    "dev/colab/probe_lora.py": true,
+    "eval/lora/probe_contexts.jsonl": true
+  },
+  "result_sha256": "97ea50c0ce392e7c5ccf1e96fe0ebf4b38c1c26fc9573f7d9f0015e9440fe5ba",
+  "source": "Downloaded current ready private Kaggle dataset; files are flattened at its root in this version.",
+  "scope": "Next-step probe on previously exposed public tasks, not solve-rate or promotion evidence."
+}

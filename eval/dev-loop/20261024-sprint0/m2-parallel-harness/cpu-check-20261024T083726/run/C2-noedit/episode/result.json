@@ -1,0 +1,43 @@
+{
+  "task": "m2synth_slug_20261024",
+  "scenario": "C2-noedit",
+  "state": "PASS",
+  "budget": {
+    "timeout_seconds": 240,
+    "max_tool_calls": 48,
+    "max_time_minutes": 1,
+    "max_turns": 120
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_start_epoch": 1792852685.0018742,
+  "agent_end_epoch": 1792852745.0811765,
+  "agent_seconds": 61.861972149000025,
+  "agent_error": "Agent exceeded session timeout (1 min)",
+  "live_tasks_at_return": [
+    "<coroutine object LoggingWorker._worker_loop at 0x702860492200>"
+  ],
+  "live_tasks_after_20s": [
+    "<coroutine object LoggingWorker._worker_loop at 0x702860492200>"
+  ],
+  "trace_saved": true,
+  "patch_sha256": "a80fa0a5c069656f5609b3762d41f56b70afa960fcf9eb5f623976fd1c056c22",
+  "patch_nonempty": true,
+  "patch_files": [
+    "textkit/slug.py"
+  ],
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "6 passed"
+    ]
+  },
+  "seconds": 83.50500215100001
+}

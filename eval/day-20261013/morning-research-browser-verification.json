@@ -1,0 +1,37 @@
+{
+  "date_mdt": "2026-10-13",
+  "method": "Read the three owner-supplied public discussion URLs in authenticated Chrome; no comments posted.",
+  "sources": [
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287#3537606",
+      "author": "Ryan Holbrook",
+      "visible_role": "KAGGLE STAFF",
+      "posted_mdt": "2026-10-12T13:56:46-06:00",
+      "quote": "Fixed in the most recent wheelhouse. Thanks for the heads up.",
+      "context": "Reply to a report of the 12B vision_embedder.patch_dense.weight KeyError with the documented architecture override.",
+      "interpretation": "The older loading report does not justify excluding 12B. This reply does not identify the wheelhouse version or demonstrate an end-to-end scored run.",
+      "action": "Keep day D eligible; record exact wheel and model-loader identities before the authorized model comparison. Do not modify checkpoint weights."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748584#3537870",
+      "author": "Ayush Thakur",
+      "visible_role": "Participant; no staff badge shown",
+      "posted_mdt": "2026-10-13T01:42:44-06:00",
+      "claim": "Compaction token_threshold is 14336.",
+      "evidence_limit": "Single brief reply, without a trace or staff confirmation. The topic asks about conflicting README and starter notebook settings.",
+      "local_fact": "Our local hosted wrapper and Colab bench both explicitly use 14336, as recorded in morning-research-check.json. That proves our configuration only."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748618#3537728",
+      "author": "Murugesan Narayanaswamy",
+      "visible_role": "Participant; no staff badge shown",
+      "posted_mdt": "2026-10-12T19:18:40-06:00",
+      "claim": "The warning near 80 percent depends on max_tool_calls rather than max_time.",
+      "local_fact": "Pinned 0213live swegemma.tools.base warns on counted JSON tool responses when cap >=20 and remaining <=10. Boundary checks passed at 18/28 and 26/36; it is not a fixed 80-percent threshold.",
+      "receipt": "eval/day-20261013/morning-research-check.json",
+      "interpretation": "The Colab candidate/control comparison also changes when the model sees the warning. It cannot isolate the locate mechanism from call-budget and warning-timing effects.",
+      "unadopted_claim": "The same participant also hypothesizes a 10-hour solving plus 2-hour validation split. This is not treated as an official runtime-accounting fact."
+    }
+  ],
+  "changes_to_active_study": "None. Frozen bundles, tasks, settings, and gates remain unchanged."
+}

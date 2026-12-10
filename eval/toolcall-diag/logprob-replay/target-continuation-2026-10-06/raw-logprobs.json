@@ -1,0 +1,659 @@
+{
+ "created_utc": "2026-10-06T19:02:16.940099+00:00",
+ "plan": {
+  "started_utc": "2026-10-06T18:57:16+00:00",
+  "inclusive_deadline_utc": "2026-10-06T19:07:16+00:00",
+  "evaluation_stop_utc": "2026-10-06T19:05:16+00:00",
+  "model_load_cap": 1,
+  "distinct_prefix_evaluation_cap": 3,
+  "context": 32768,
+  "batch": 1024,
+  "microbatch": 256,
+  "threads": 8,
+  "threads_batch": 8,
+  "flash_attention": "on",
+  "K_cache": "f16",
+  "V_cache": "f16",
+  "probability_type": "full-vocabulary raw target log-softmax, no sampler, no grammar mask, no temperature/top-p filtering",
+  "MTP_path": "not loaded or exercised; a/b labels share target-only score, cannot establish MTP causality",
+  "model": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf",
+  "runtime": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime",
+  "scratch_cap_bytes": 1073741824,
+  "GPU_model_load_attempts_so_far": 0,
+  "resource_information": {
+   "taken_utc": "2026-10-06T18:53:39.6421910Z",
+   "query": "nvidia-smi timestamp,index,memory.total,memory.used,memory.free,utilization.gpu",
+   "csv": "2026/10/06 12:53:39.628, 0, 24564, 1259, 22880, 16",
+   "owned_child_already_exited": true
+  },
+  "not_permitted": [
+   "agent tool dispatch",
+   "graders",
+   "containers",
+   "network",
+   "downloads",
+   "repair generation",
+   "model or candidate fixes"
+  ],
+  "higher_quant": "NOT_RUN_UNAVAILABLE",
+  "cohort_manifest_sha256": "263043902f1962a98327b828c5677084b6e1f8dfd1241684fde3e457a167e806",
+  "token_supplement_sha256": "c463b9edb96bc3e33f66d2e730602014b4711055f3b4fa652a608068e05e04d7",
+  "prior_report_sha256": "2efc30c2b7f6afc8d19807e2bc6b80d11dd62564025b031bdbe12bbcdd6101d2",
+  "scope": "Exactly original Pydicom0024, C01 substitution0024, original0030; no retries or additional forwards",
+  "selection": "Purposeful shortest frozen Pydicom cases spanning both previously unmeasured character patterns; not a random sample",
+  "prior_run_completed": 12,
+  "cumulative_model_load_cap": 2,
+  "cumulative_distinct_completed_cap": 15,
+  "prior_run_report_sha256": "d7433e54f5a610b5d4411c2ca4595bcbfd1bcea29014500b1744ec961846f6ad",
+  "prior_run_raw_sha256": "a06d1d672694a4b52f7f6717bbcba3d395801048bb4f491853dafd9a0678be66",
+  "prior_completed_compute_seconds": 2624.8333966732025,
+  "approval": "Parent relay accepts exact ten additional inclusive minutes, one additional load and three forwards; normal permission review required"
+ },
+ "completion": {
+  "finished_utc": "2026-10-06T19:01:07.231938+00:00",
+  "exit_code": 0,
+  "completed_prefix_evaluations": 3,
+  "model_loaded": true,
+  "native_cleanup_complete": true,
+  "owned_child_exited": true,
+  "watchdog_deadline_stop": false,
+  "load_attempt_cap": 1,
+  "agent_tool_dispatches": 0,
+  "graders": 0,
+  "network": 0,
+  "containers": 0,
+  "installations": 0,
+  "repair_generation": 0
+ },
+ "statistics": {
+  "continuation_completed": 3,
+  "continuation_cap": 3,
+  "cumulative_distinct_evaluations": 15,
+  "original_run_completed_unchanged": 12,
+  "continuation_model_loads": 1,
+  "cumulative_model_loads": 2,
+  "continuation_compute_seconds": 126.51062321662903,
+  "cumulative_completed_compute_seconds": 2751.3440198898315,
+  "continuation_prefix_tokens": 9645,
+  "weighted_prefix_tokens_per_second": 76.2386569188304,
+  "cumulative_failure_originals_measured": 7,
+  "cumulative_failure_originals_delimiter_top1": 0,
+  "cumulative_failure_originals_delimiter_not_top1": 7,
+  "causal_classification_counts": {
+   "UNCLASSIFIED": 32
+  }
+ },
+ "selection_bias": "Purposeful shortest frozen Pydicom cases spanning both previously unmeasured character patterns; not a random sample",
+ "records": [
+  {
+   "MTP_exercised": false,
+   "case_id": "slot-03-C02-pydicom__pydicom-1694-0024",
+   "config": "original",
+   "delimiter": {
+    "id": 52,
+    "logit": 19.362131118774414,
+    "logit_ties": 1,
+    "logprob": -3.978984218664312,
+    "piece": "<|\"|>",
+    "probability": 0.01870462950471317,
+    "rank_min": 2
+   },
+   "elapsed_seconds": 30.005585193634033,
+   "epoch": 1791313163.8205068,
+   "evaluation": 1,
+   "event": "RESULT",
+   "grammar_applied": false,
+   "historical_emitted": {
+    "id": 8347,
+    "logit": 23.322200775146484,
+    "logit_ties": 1,
+    "logprob": -0.018914562292241754,
+    "piece": "`,",
+    "probability": 0.981263195539627,
+    "rank_min": 1
+   },
+   "prefix_tokens": 2477,
+   "probability_type": "raw_target_full_vocabulary_log_softmax",
+   "temperature_applied": false,
+   "top10": [
+    {
+     "id": 8347,
+     "logit": 23.322200775146484,
+     "logit_ties": 1,
+     "logprob": -0.018914562292241754,
+     "piece": "`,",
+     "probability": 0.981263195539627,
+     "rank_min": 1
+    },
+    {
+     "id": 52,
+     "logit": 19.362131118774414,
+     "logit_ties": 1,
+     "logprob": -3.978984218664312,
+     "piece": "<|\"|>",
+     "probability": 0.01870462950471317,
+     "rank_min": 2
+    },
+    {
+     "id": 11611,
+     "logit": 12.801239013671875,
+     "logit_ties": 1,
+     "logprob": -10.539876323766851,
+     "piece": "»,",
+     "probability": 2.6460001998010905e-05,
+     "rank_min": 3
+    },
+    {
+     "id": 24538,
+     "logit": 9.822303771972656,
+     "logit_ties": 1,
+     "logprob": -13.51881156546607,
+     "piece": "“,",
+     "probability": 1.3454102599099602e-06,
+     "rank_min": 4
+    },
+    {
+     "id": 13837,
+     "logit": 8.873941421508789,
+     "logit_ties": 1,
+     "logprob": -14.467173915929937,
+     "piece": "\\\",",
+     "probability": 5.211781495471616e-07,
+     "rank_min": 5
+    },
+    {
+     "id": 141759,
+     "logit": 8.727568626403809,
+     "logit_ties": 1,
+     "logprob": -14.613546711034918,
+     "piece": "Planck",
+     "probability": 4.502122444534837e-07,
+     "rank_min": 6
+    },
+    {
+     "id": 236785,
+     "logit": 8.616701126098633,
+     "logit_ties": 1,
+     "logprob": -14.724414211340093,
+     "piece": "\\",
+     "probability": 4.0296577210844936e-07,
+     "rank_min": 7
+    },
+    {
+     "id": 827,
+     "logit": 8.590306282043457,
+     "logit_ties": 1,
+     "logprob": -14.750809055395269,
+     "piece": "\",",
+     "probability": 3.924686971473131e-07,
+     "rank_min": 8
+    },
+    {
+     "id": 27377,
+     "logit": 8.169795989990234,
+     "logit_ties": 1,
+     "logprob": -15.171319347448492,
+     "piece": " »,",
+     "probability": 2.5773875373672724e-07,
+     "rank_min": 9
+    },
+    {
+     "id": 30237,
+     "logit": 8.114916801452637,
+     "logit_ties": 1,
+     "logprob": -15.22619853598609,
+     "piece": "*,",
+     "probability": 2.439753757053934e-07,
+     "rank_min": 10
+    }
+   ],
+   "top1_id": 8347,
+   "top_p_applied": false,
+   "vocabulary_size": 262144
+  },
+  {
+   "MTP_exercised": false,
+   "case_id": "slot-03-C02-pydicom__pydicom-1694-0024",
+   "config": "C01_system",
+   "delimiter": {
+    "id": 52,
+    "logit": 19.66892433166504,
+    "logit_ties": 1,
+    "logprob": -3.617763971354133,
+    "piece": "<|\"|>",
+    "probability": 0.02684263032875631,
+    "rank_min": 2
+   },
+   "elapsed_seconds": 29.31490135192871,
+   "epoch": 1791313195.2585835,
+   "evaluation": 2,
+   "event": "RESULT",
+   "grammar_applied": false,
+   "historical_emitted": {
+    "id": 8347,
+    "logit": 23.259445190429688,
+    "logit_ties": 1,
+    "logprob": -0.027243112589484753,
+    "piece": "`,",
+    "probability": 0.9731246339147154,
+    "rank_min": 1
+   },
+   "prefix_tokens": 2464,
+   "probability_type": "raw_target_full_vocabulary_log_softmax",
+   "temperature_applied": false,
+   "top10": [
+    {
+     "id": 8347,
+     "logit": 23.259445190429688,
+     "logit_ties": 1,
+     "logprob": -0.027243112589484753,
+     "piece": "`,",
+     "probability": 0.9731246339147154,
+     "rank_min": 1
+    },
+    {
+     "id": 52,
+     "logit": 19.66892433166504,
+     "logit_ties": 1,
+     "logprob": -3.617763971354133,
+     "piece": "<|\"|>",
+     "probability": 0.02684263032875631,
+     "rank_min": 2
+    },
+    {
+     "id": 11611,
+     "logit": 12.75645923614502,
+     "logit_ties": 1,
+     "logprob": -10.530229066874153,
+     "piece": "»,",
+     "probability": 2.6716503714269924e-05,
+     "rank_min": 3
+    },
+    {
+     "id": 24538,
+     "logit": 9.770437240600586,
+     "logit_ties": 1,
+     "logprob": -13.516251062418586,
+     "piece": "“,",
+     "probability": 1.3488596011203755e-06,
+     "rank_min": 4
+    },
+    {
+     "id": 141759,
+     "logit": 8.877899169921875,
+     "logit_ties": 1,
+     "logprob": -14.408789133097297,
+     "piece": "Planck",
+     "probability": 5.525128570772008e-07,
+     "rank_min": 5
+    },
+    {
+     "id": 13837,
+     "logit": 8.714587211608887,
+     "logit_ties": 1,
+     "logprob": -14.572101091410286,
+     "piece": "\\\",",
+     "probability": 4.692636413283926e-07,
+     "rank_min": 6
+    },
+    {
+     "id": 236785,
+     "logit": 8.54296875,
+     "logit_ties": 1,
+     "logprob": -14.743719553019172,
+     "piece": "\\",
+     "probability": 3.9526099120065417e-07,
+     "rank_min": 7
+    },
+    {
+     "id": 827,
+     "logit": 8.404561996459961,
+     "logit_ties": 1,
+     "logprob": -14.882126306559211,
+     "piece": "\",",
+     "probability": 3.441713109587607e-07,
+     "rank_min": 8
+    },
+    {
+     "id": 30237,
+     "logit": 8.202762603759766,
+     "logit_ties": 1,
+     "logprob": -15.083925699259407,
+     "piece": "*,",
+     "probability": 2.812770530983744e-07,
+     "rank_min": 9
+    },
+    {
+     "id": 27377,
+     "logit": 8.12470531463623,
+     "logit_ties": 1,
+     "logprob": -15.161982988382942,
+     "piece": " »,",
+     "probability": 2.601563635620135e-07,
+     "rank_min": 10
+    }
+   ],
+   "top1_id": 8347,
+   "top_p_applied": false,
+   "vocabulary_size": 262144
+  },
+  {
+   "MTP_exercised": false,
+   "case_id": "slot-03-C02-pydicom__pydicom-1694-0030",
+   "config": "original",
+   "delimiter": {
+    "id": 52,
+    "logit": 22.76676368713379,
+    "logit_ties": 1,
+    "logprob": -4.476400309392897,
+    "piece": "<|\"|>",
+    "probability": 0.011374283451626378,
+    "rank_min": 2
+   },
+   "elapsed_seconds": 67.19013667106628,
+   "epoch": 1791313264.571134,
+   "evaluation": 3,
+   "event": "RESULT",
+   "grammar_applied": false,
+   "historical_emitted": {
+    "id": 8347,
+    "logit": 27.23019027709961,
+    "logit_ties": 1,
+    "logprob": -0.012973719427076702,
+    "piece": "`,",
+    "probability": 0.9871100764977564,
+    "rank_min": 1
+   },
+   "prefix_tokens": 4704,
+   "probability_type": "raw_target_full_vocabulary_log_softmax",
+   "temperature_applied": false,
+   "top10": [
+    {
+     "id": 8347,
+     "logit": 27.23019027709961,
+     "logit_ties": 1,
+     "logprob": -0.012973719427076702,
+     "piece": "`,",
+     "probability": 0.9871100764977564,
+     "rank_min": 1
+    },
+    {
+     "id": 52,
+     "logit": 22.76676368713379,
+     "logit_ties": 1,
+     "logprob": -4.476400309392897,
+     "piece": "<|\"|>",
+     "probability": 0.011374283451626378,
+     "rank_min": 2
+    },
+    {
+     "id": 11611,
+     "logit": 20.449865341186523,
+     "logit_ties": 1,
+     "logprob": -6.793298655340163,
+     "piece": "»,",
+     "probability": 0.0011212640036602495,
+     "rank_min": 3
+    },
+    {
+     "id": 236785,
+     "logit": 18.818748474121094,
+     "logit_ties": 1,
+     "logprob": -8.424415522405592,
+     "piece": "\\",
+     "probability": 0.00021944355252740877,
+     "rank_min": 4
+    },
+    {
+     "id": 13837,
+     "logit": 17.720552444458008,
+     "logit_ties": 1,
+     "logprob": -9.522611552068678,
+     "piece": "\\\",",
+     "probability": 7.31783056321814e-05,
+     "rank_min": 5
+    },
+    {
+     "id": 107,
+     "logit": 17.70585823059082,
+     "logit_ties": 1,
+     "logprob": -9.537305765935866,
+     "piece": "\n",
+     "probability": 7.211086973114721e-05,
+     "rank_min": 6
+    },
+    {
+     "id": 27377,
+     "logit": 15.63720703125,
+     "logit_ties": 1,
+     "logprob": -11.605956965276686,
+     "piece": " »,",
+     "probability": 9.11164797873709e-06,
+     "rank_min": 7
+    },
+    {
+     "id": 24538,
+     "logit": 14.917328834533691,
+     "logit_ties": 1,
+     "logprob": -12.325835161992995,
+     "piece": "“,",
+     "probability": 4.435655453660529e-06,
+     "rank_min": 8
+    },
+    {
+     "id": 138272,
+     "logit": 14.269940376281738,
+     "logit_ties": 1,
+     "logprob": -12.973223620244948,
+     "piece": "\"\"\",",
+     "probability": 2.32167042580945e-06,
+     "rank_min": 9
+    },
+    {
+     "id": 5917,
+     "logit": 13.980560302734375,
+     "logit_ties": 1,
+     "logprob": -13.262603693792311,
+     "piece": "”,",
+     "probability": 1.7382986789387501e-06,
+     "rank_min": 10
+    }
+   ],
+   "top1_id": 8347,
+   "top_p_applied": false,
+   "vocabulary_size": 262144
+  }
+ ],
+ "selected_frozen_cases": [
+  {
+   "id": "slot-03-C02-pydicom__pydicom-1694-0024",
+   "ten_raw_characters_before_point": "on as exc:",
+   "point_status": "DEFINED_NATIVE_DELIMITER_SUBSTITUTION",
+   "feedback": {
+    "trace_path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\eval\\phase18-C01-C02-authorized-replacement-r1\\C01-C02-four-slot-diagnostic\\slot-03-C02-pydicom__pydicom-1694\\solver\\public-solver-trace.json",
+    "trace_step": 25,
+    "trace_observation_verbatim": "{\"error\": \"Invoking `edit_file()` failed as the following mandatory input parameters are not present:\\nold_string\\nYou could retry calling this tool, but it is IMPORTANT for you to provide all the mandatory parameters.\"}",
+    "next_ordinary_sequence": 25,
+    "next_incoming_path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\eval\\phase18-C01-C02-authorized-replacement-r1\\C01-C02-four-slot-diagnostic\\slot-03-C02-pydicom__pydicom-1694\\capture\\0025-incoming.body",
+    "next_exact_tool_feedback_found": true,
+    "next_feedback_messages": [
+     {
+      "message_index": 5,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "DQg5w9FMq6wGEujAaGOeFVC5UfZ1v69r"
+     },
+     {
+      "message_index": 7,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "LG6N09LhbgyuTHnRENpKY6JiDxiK4qSb"
+     },
+     {
+      "message_index": 9,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "7EPUcYNIc5KAShdVqTOXjOpVzTfmJlB8"
+     }
+    ],
+    "compaction_sequences_between": [],
+    "next_call_summary": [
+     {
+      "tool": "edit_file",
+      "keys": [
+       "filepath",
+       "new_string"
+      ],
+      "missing": [
+       "old_string"
+      ],
+      "old_string_text_inside_new_string": true
+     }
+    ],
+    "next_call_repeated_same_failure": true,
+    "next_feedback_text_in_render": false,
+    "next_native_backtick_failure": true
+   }
+  },
+  {
+   "id": "slot-03-C02-pydicom__pydicom-1694-0030",
+   "ten_raw_characters_before_point": " self[key]",
+   "point_status": "DEFINED_NATIVE_DELIMITER_SUBSTITUTION",
+   "feedback": {
+    "trace_path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\eval\\phase18-C01-C02-authorized-replacement-r1\\C01-C02-four-slot-diagnostic\\slot-03-C02-pydicom__pydicom-1694\\solver\\public-solver-trace.json",
+    "trace_step": 31,
+    "trace_observation_verbatim": "{\"error\": \"Invoking `edit_file()` failed as the following mandatory input parameters are not present:\\nold_string\\nYou could retry calling this tool, but it is IMPORTANT for you to provide all the mandatory parameters.\"}",
+    "next_ordinary_sequence": 31,
+    "next_incoming_path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\eval\\phase18-C01-C02-authorized-replacement-r1\\C01-C02-four-slot-diagnostic\\slot-03-C02-pydicom__pydicom-1694\\capture\\0031-incoming.body",
+    "next_exact_tool_feedback_found": true,
+    "next_feedback_messages": [
+     {
+      "message_index": 5,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "DQg5w9FMq6wGEujAaGOeFVC5UfZ1v69r"
+     },
+     {
+      "message_index": 7,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "LG6N09LhbgyuTHnRENpKY6JiDxiK4qSb"
+     },
+     {
+      "message_index": 9,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "7EPUcYNIc5KAShdVqTOXjOpVzTfmJlB8"
+     },
+     {
+      "message_index": 11,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "bXy4iarpmxPw4KD2OTd8frvY6O1POVf2"
+     },
+     {
+      "message_index": 13,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "AoLUGEF3FBQayoiBIIWWNPzUqfWmr52w"
+     },
+     {
+      "message_index": 15,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "fu1OBrHo9RsSE7Z2GbKzlR0Z0cg1jz7B"
+     },
+     {
+      "message_index": 17,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "wh7Y9SVVgQ7tBOQjvTdoulJZCBJ4dal4"
+     },
+     {
+      "message_index": 19,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "ChGQkx69JrCotu5gf8fJDv77pe2eBAZF"
+     },
+     {
+      "message_index": 21,
+      "role": "tool",
+      "content": "[removed: competition task data]",
+      "tool_call_id": "L8OzQ4i62it6pePhlMmFJUU5sxKZAwDQ"
+     }
+    ],
+    "compaction_sequences_between": [],
+    "next_call_summary": [
+     {
+      "tool": "edit_file",
+      "keys": [
+       "filepath",
+       "new_string"
+      ],
+      "missing": [
+       "old_string"
+      ],
+      "old_string_text_inside_new_string": true
+     }
+    ],
+    "next_call_repeated_same_failure": true,
+    "next_feedback_text_in_render": false,
+    "next_native_backtick_failure": true
+   }
+  }
+ ],
+ "prior_report_sha256": "d7433e54f5a610b5d4411c2ca4595bcbfd1bcea29014500b1744ec961846f6ad",
+ "prior_raw_sha256": "a06d1d672694a4b52f7f6717bbcba3d395801048bb4f491853dafd9a0678be66",
+ "jobs_sha256": "30824b66d3f20afe872e2267fc237cf1fdee8bdb8eef63c7b23d02cf09613312",
+ "source_sha256": "c015f606bad47b3ba37091641152a6b7cbc62af0b3b1b1e67388a770a0ceb20d",
+ "executable_sha256": "be22e4d70b21fcd7947725b41e864a981145204b19bd757531b7ff45d3683d3a",
+ "runtime_llama_DLL_sha256": "8bc4713fde3b48a35c06c6d503c9fd128d349275e6fad6b48d235796c9d9739f",
+ "runtime_ggml_cuda_DLL_sha256": "a5a5e1e6c4a7cf9575ad7929dd1b5aca08dfbcbea2002e02b554a4895e03c679",
+ "errors": [],
+ "exact_selected_inputs_and_runtime_match_prior_bindings": true,
+ "prior_delivery_ledger": {
+  "completed_utc": "2026-10-06 18:55:22 UTC",
+  "inclusive_deadline_utc": "2026-10-06T19:00:44+00:00",
+  "library_create_confirmed": true,
+  "library_files": [
+   {
+    "id": "libfile_4696eb10102481919118b99cc4045419",
+    "name": "report(3).md",
+    "version": null
+   },
+   {
+    "id": "libfile_77c315b2936c81918d0693aff9a8d2c7",
+    "name": "raw-logprobs.json",
+    "version": null
+   }
+  ],
+  "local_metadata_applied": false,
+  "local_metadata_limitation": "Current Library helper raises AttributeError because Windows Python lacks os.setxattr; no alternate metadata method or upload retry attempted.",
+  "model_loads": 1,
+  "completed_distinct_prefixes": 12,
+  "owned_child_exited": true,
+  "early_stop_utc": "2026-10-06T18:53:13.623673+00:00",
+  "frozen_and_prior_artifacts_unchanged": true,
+  "report_sha256": "d7433e54f5a610b5d4411c2ca4595bcbfd1bcea29014500b1744ec961846f6ad",
+  "raw_sha256": "a06d1d672694a4b52f7f6717bbcba3d395801048bb4f491853dafd9a0678be66",
+  "additional_model_load_launched": false,
+  "continuation_recommendation_minutes": 10,
+  "status": "STOP"
+ },
+ "prior_final_throughput_receipt": {
+  "completed": 12,
+  "original": 8,
+  "counterfactual": 4,
+  "completed_prefix_tokens": 121500,
+  "completed_compute_seconds": 2624.8333966732025,
+  "weighted_tokens_per_second": 46.28865213083351,
+  "scratch_bytes": 6819699
+ },
+ "inclusive_clock_accounting": "Original 60-minute cap preserved separately; last prior CPU reporting tool checkpoint 18:55:42 UTC. Continuation fresh ten-minute cap begins 18:57:16 UTC; unused original allowance is not pooled or reset. Cumulative approved caps 70 minutes.",
+ "post_stop_gpu_snapshot": {
+  "taken_utc": "2026-10-06T19:01:40.4352146Z",
+  "query": "nvidia-smi timestamp,index,memory.total,memory.used,memory.free,utilization.gpu",
+  "csv": "2026/10/06 13:01:40.423, 0, 24564, 1155, 22984, 11",
+  "owned_child_already_exited": true
+ }
+}

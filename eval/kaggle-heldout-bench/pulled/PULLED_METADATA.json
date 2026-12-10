@@ -1,0 +1,48 @@
+{
+  "pulled_utc": "2026-10-15",
+  "kernels_status": {
+    "notebook-a": "KernelWorkerStatus.COMPLETE (last run 2026-10-11 05:12 UTC)",
+    "notebook-b": "KernelWorkerStatus.COMPLETE (last run 2026-10-11 05:13 UTC)"
+  },
+  "notebook-a": {
+    "id": "raydestar/getting-started-gemma-4-developer-agent",
+    "kernel_type": "notebook",
+    "enable_gpu": true,
+    "enable_internet": false,
+    "machine_shape": "NvidiaL4",
+    "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+    "dataset_sources": [
+      "metric/gemma-4-developer-agent-wheelhouse",
+      "raydestar/gemma-dev-bench-files",
+      "raydestar/gemma-lora-adapters"
+    ],
+    "competition_sources": [
+      "gemma-4-developer-agent"
+    ],
+    "model_sources": [
+      "google/gemma-4/Other/gemma-4-31b-it-qat-w4a16-ct/2"
+    ],
+    "kernel_sources": []
+  },
+  "notebook-b": {
+    "id": "raydestar/fork-of-getting-started-gemma-4-developer-agent",
+    "kernel_type": "notebook",
+    "enable_gpu": true,
+    "enable_internet": false,
+    "machine_shape": "NvidiaL4",
+    "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+    "dataset_sources": [
+      "metric/gemma-4-developer-agent-wheelhouse",
+      "raydestar/gemma-dev-bench-files-b",
+      "raydestar/gemma-lora-adapters"
+    ],
+    "competition_sources": [
+      "gemma-4-developer-agent"
+    ],
+    "model_sources": [
+      "google/gemma-4/Other/gemma-4-31b-it-qat-w4a16-ct/2"
+    ],
+    "kernel_sources": []
+  },
+  "note": "Both notebooks: identical 3 code cells (starter wheelhouse install, sample_submission copy, exec bench_entry_gemma.py); kernelspec language_info python 3.12.13; same as eval/kaggle-bench/push-notebook-a. Pin = docker_image digest in kernel-metadata (honored on push: gemma-env-freeze, a NEW script kernel pushed 2026-10-11 with this digest, ran Python 3.12.13)."
+}

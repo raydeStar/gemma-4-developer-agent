@@ -1,0 +1,57 @@
+{
+  "task": "synthetic_edit_recovery_20261022",
+  "arm": "retained",
+  "state": "PASS",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 24.972576535,
+  "agent_error": null,
+  "patch_sha256": "04cdb40e55b59b3272d1a07945a8efc73ab5d5f19320edefd27066ffa6cfc611",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "4 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "d9159904f9ae90414bd3410bf9f383dc1016e6f767c1fbd0697e94f09b62da8b"
+  },
+  "seconds": 26.479011141,
+  "first_edit_call": 5,
+  "edit_events": [
+    {
+      "call": 2,
+      "kind": "edit_file",
+      "executed_without_reported_error": false,
+      "error_type": "FileEditError",
+      "exit_code": null
+    },
+    {
+      "call": 5,
+      "kind": "edit_file",
+      "executed_without_reported_error": true,
+      "error_type": null,
+      "exit_code": null
+    }
+  ],
+  "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+  "physical_model_calls": 7,
+  "output_tokens": 1788,
+  "input_tokens": 33419,
+  "transport_errors": 0,
+  "seed_valid": true,
+  "source_only": true,
+  "successful_agent_checks": [
+    6
+  ],
+  "protocol_errors": 0,
+  "recovery_pass": true
+}

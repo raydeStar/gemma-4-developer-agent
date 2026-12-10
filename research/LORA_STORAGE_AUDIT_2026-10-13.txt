@@ -1,0 +1,68 @@
+Recovery collection storage audit
+2026-10-13 UTC
+
+The frozen worst-case retention plan is not supported by current host free space.
+That is not proof that the actual pilot would consume the worst case.
+
+Current measurements
+
+- C: has 93.704 GiB free at the saved Windows observation; the later WSL view of
+  the workspace gives 93.702 GiB. These are the same host storage pool.
+- Ubuntu reports 772.980 GiB free within its virtual filesystem. Its VHDX is on
+  C:, so that figure must not be treated as independent physical growth capacity.
+- Docker's data VHDX is also on C:. GetCompressedFileSizeW reports 311.832 GiB
+  physically allocated. Ubuntu's VHDX is 184.191 GiB in file length and
+  183.915 GiB physically allocated. Docker's small system VHDX is 0.094 GiB.
+  None was stopped, compacted, moved or modified by this audit.
+- All eleven ready task source images are present and match their frozen
+  manifest/configuration/rootfs metadata. They are eleven distinct image IDs.
+- Their combined Docker-reported Size is only 5.574 GiB; the largest is
+  0.962 GiB. All have one source layer and report zero shared bytes in system-df.
+  Those sizes closely match the compressed registry layers. They are NOT a
+  measured bound on prepared images or complete saved-image archives.
+
+What the current plan permits
+
+Sixteen possible captures at an 8 GiB cap plus the existing 32 GiB reserve
+requires a 160 GiB allowance before extra Docker layers, temporary image-load
+space, writable layers, command/wire/graph evidence and filesystem overhead.
+That allowance exceeds current free C: space by 66.296 GiB.
+
+This is a shortfall against the proposed maximum allowance, not a recommendation
+to free exactly 66.296 GiB or buy storage. Actual captures might be much smaller.
+The next live fidelity check needs to measure the prepared image, export and
+restore footprint before deciding whether a revised lossless retention plan
+fits. Source-image Size alone cannot justify lowering the bound.
+
+The existing per-capture free-space check is not a campaign-wide reservation.
+If artifacts live under /home, a check of that directory alone sees the virtual
+filesystem's larger capacity. A campaign must check the shared physical host
+volume as well and account for Docker growth and owner activity.
+
+Next actions
+
+1. Bind a shared host-storage gate and an explicit retention/working-space
+   allowance into the ordered campaign preflight.
+2. Include actual prepared-image/export/restore storage measurements in the
+   bounded live fidelity proposal, before paid collection.
+3. Keep all sixteen frozen slots and the five unresolved environments explicit.
+   Do not silently reduce the roster, delete evidence or substitute tasks.
+4. If lossless compression or deduplication is needed, verify restoration first
+   and preserve every negative/infrastructure outcome. No cleanup, compaction,
+   disk move or purchase has been requested or performed.
+
+This was read-only metadata work: no image pull/export, Docker task, real task
+test, model/paid/GPU call or task/evaluator-body inspection. Docker reported zero
+running containers. Global Docker reclaimability is not a deletion allowlist;
+other projects and their data were left alone. The GPU hold remains active.
+
+The first host measurement and Docker audit completed successfully. The audit
+also reverified 219 prior workspace bindings and 16 installed source identities
+plus graph dependencies. No new training examples were admitted.
+
+Evidence:
+eval/lora/recovery-review-20261012/storage-audit-20261013/host.json
+eval/lora/recovery-review-20261012/storage-audit-20261013/result.json
+eval/lora/recovery-review-20261012/storage-audit-20261013/first-check.log
+
+The virtual cupboard is spacious. The physical cupboard still has walls.

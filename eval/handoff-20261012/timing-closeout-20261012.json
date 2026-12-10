@@ -1,0 +1,48 @@
+{
+  "at_utc": "2026-10-12T17:27:26.179324+00:00",
+  "state": "TIMING_COMPLETE_ERROR_RETAINED_NEITHER_ARITHMETIC_GATE_PASSES",
+  "timing_review": {
+    "path": "eval/handoff-20261012/timeout-guard-fit-segmented-review.json",
+    "sha256": "f81e1bdb8a42fd42692b36dec1ae7f195f6946d2f2d14a2669a1cbe7ac6c9813"
+  },
+  "scheduled_distinct": 54,
+  "returned": 54,
+  "resolved_raw": 11,
+  "timeouts": 30,
+  "errors": [
+    "sqlfluff_4778"
+  ],
+  "baseline_raw": {
+    "resolved": 11,
+    "returned": 53,
+    "scheduled": 54,
+    "missing": [
+      "sqlfluff_4753"
+    ]
+  },
+  "projected_hours": {
+    "observed_fit5": 14.804097222222222,
+    "counterfactual_fit4": 12.74860763888889
+  },
+  "optimistic_error_zero_sensitivity": {
+    "description": "Keep all54 tasks in the denominator and all other durations unchanged, but give the one errored task zero local duration. This is only a sensitivity lower bound under the same uncalibrated projection formula, not a corrected timing estimate or error removal. Both caps still fail.",
+    "bounds": {
+      "fit5": {
+        "hours": 14.652966820987654,
+        "above_10_5": true
+      },
+      "clipped_fit4": {
+        "hours": 12.59747723765432,
+        "above_10_5": true
+      }
+    }
+  },
+  "fit4_draft_receipt": "eval/handoff-20261012/guard-fit4-rejected-draft-20261012.json",
+  "owner_interrupted_attempts_retained": 1,
+  "timing_controller_exec_session": 76952,
+  "observed_controller_exit_code": 1,
+  "timing_runner_exit_code": 0,
+  "upload_eligible": false,
+  "upload_authorized": false,
+  "automatic_retry": false
+}

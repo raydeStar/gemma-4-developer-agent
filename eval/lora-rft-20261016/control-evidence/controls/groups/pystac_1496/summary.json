@@ -1,0 +1,93 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-20261016",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+   "pystac_1496"
+  ],
+  "patch_validation": true,
+  "bundles": [
+   "gold",
+   "empty"
+  ],
+  "group_parallel": 2,
+  "max_bench_minutes": 360,
+  "sandbox_root": "/content/heldout-sandboxes",
+  "patch_network_isolation": true,
+  "note": "LoRA pool CPU control: gold must resolve and empty must not. No model.",
+  "_heldout_worker": true
+ },
+ "runs": [
+  {
+   "task_id": "pystac_1496",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 4.726166661000207,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "stac-utils/pystac",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pystac_1496",
+   "bundle": "gold",
+   "wall_seconds": 4.776704348000294,
+   "observations": [
+    {
+     "tests": 37,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pystac_1496/bin/python"
+  },
+  {
+   "task_id": "pystac_1496",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 4.567412228000194,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "stac-utils/pystac",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pystac_1496",
+   "bundle": "empty",
+   "wall_seconds": 4.617120305999833,
+   "observations": [
+    {
+     "tests": 37,
+     "failures": 3,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pystac_1496/bin/python"
+  }
+ ],
+ "cpu_only": true,
+ "python": "/content/heldout-runtime/envs/pystac_1496/bin/python",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ }
+}

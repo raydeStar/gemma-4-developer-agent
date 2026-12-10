@@ -1,0 +1,6 @@
+name: pair_root
+agent_class: ParallelAgent
+description: Primary and second engineer work on the same issue concurrently.
+sub_agents:
+  - config_path: sub_agents/primary.yaml
+  - config_path: sub_agents/second.yaml

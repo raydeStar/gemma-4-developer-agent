@@ -1,0 +1,37 @@
+{
+  "verified_utc": "2026-10-12T13:24:48.989731+00:00",
+  "archives": [
+    {
+      "path": "runs\\kaggle-neutral-package-20260926T115010522469Z\\submission.zip",
+      "sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d",
+      "members": [
+        "agent.yaml",
+        "eval_config.yaml"
+      ],
+      "agent_sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+      "eval_sha256": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    },
+    {
+      "path": "runs\\kaggle-grounded-repro-package-20260928T032745967177Z\\submission.zip",
+      "sha256": "aa52794b7cdf76ef7296b0f5b7a2b5c106953ea3e4add296e2aa219b14e321cb",
+      "members": [
+        "agent.yaml",
+        "eval_config.yaml"
+      ],
+      "agent_sha256": "310b2bc8dfd34c74e6cb8754885814a5b2cf7656bdfe77330f1f5d36aa415eeb",
+      "eval_sha256": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    }
+  ],
+  "eval_bytes_equal": true,
+  "non_instruction_structure_equal": true,
+  "instructions_differ": true,
+  "evaluation": {
+    "evaluation": {
+      "timeout_seconds": 60,
+      "max_tool_calls": 60,
+      "max_time_minutes": 4,
+      "max_turns": 40
+    }
+  },
+  "conclusion": "Fixed verification timeout is not a configuration difference between these archives. Hosted behavioral cause remains unknown."
+}

@@ -1,0 +1,14 @@
+Recovery pilot: input staging checkpoint
+2026-10-12
+
+The frozen16-task/eight-repository roster was rechecked against all originally bound exclusion/training/validation inputs and current reserved-task/repository checks. Rather than decoding whole Parquet row groups containing unrelated tasks, the intake streamed the publisher original metadata-first JSONL at pinned revision d8db20390a936bbda9c96d88b97cc4778dff1481. All983654383bytes match LFS SHA25644246e123df9ebfc6799c81326b638429e6200a793dc81615c7a0d101ef786c1. The20181row identities match the expected source format. Exactly16selected bodies were decoded after identity and eligibility checks; no unselected body was decoded and no task/patch body was displayed in chat.
+
+The retained inputs occupy5474160bytes across64files under /home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012, outside the ordinary workspace search path. All64files were independently hash-checked after the stream. Each task has separately bound agent-input, evaluator-only, setup and source files. Agent input contains identity/base/workdir/problem_statement. Reference patches, synthetic tests, added tests and exact test identities are confined to evaluator-only inputs. These must never be copied into a prompt or candidate. No training release or model collection is implied by staging.
+
+All16tasks have supplied bug and regression test IDs:54F2P and2154P2P in total, with no within-task overlap. These are source metadata counts, not executed or passing tests. The four intake tests prove reserved identities are rejected before body decoding, unselected malformed bodies are skipped, selected identity mismatches fail, and valid selected rows bind correctly.
+
+All16pre_commands normalize to one common template after substituting the bound base commit. It cleans untracked files while retaining egg-info/.tox/.venv, checks out and resets the base, creates a scaleswe branch, and removes other refs/reflogs/unreachable Git objects. It has been reviewed as setup data only and has not been executed. It may run only in a fresh owned task environment, never in a shared or host checkout. Every setup command must succeed, and the resulting tree/history/inventory must be checked independently. The publisher warning-and-continue behavior is not sufficient.
+
+Still open: initial CPU environment/control runs, three missing images, complete environment/process snapshot restoration, exact engine/tokenizer and teacher/provider/cost bindings. The local GPU is reserved for the owner. No model, paid call, task container, environment test or training was launched during this intake.
+
+Receipt: eval/lora/recovery-review-20261012/collection-inputs-closeout-20261012.json

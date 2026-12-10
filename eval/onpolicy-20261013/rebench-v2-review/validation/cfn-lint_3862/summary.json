@@ -1,0 +1,53 @@
+{
+  "instance_id": "cfn-lint_3862",
+  "source_instance_id": "aws-cloudformation__cfn-lint-3862",
+  "repo": "aws-cloudformation/cfn-lint",
+  "base_commit": "30ecbc1fe4ffe2dd3690071f891352e15419b874",
+  "created_at": "2024-12-09 20:03:09",
+  "version": "unspecified",
+  "environment": "cfn-lint",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "cfn-lint_3862",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 7.7231376400000045,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 7.7879,
+      "targeted_test_files": [
+        "test/unit/module/config/test_config_mixin.py",
+        "test/unit/module/maintenance/test_update_documentation.py",
+        "test/unit/module/runner/test_runner.py",
+        "test/unit/module/template/transforms/test_language_extensions.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532296]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 10.246,
+      "artifact": "validation/cfn-lint_3862/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2916,
+  "snapshot_sha256": "dd2ab06667e470e6a2f1b08adba3e8bbd7293d247881263f48709eda615435e3"
+}

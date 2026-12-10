@@ -1,0 +1,28 @@
+{
+  "ext-budgetaware-v2": {
+    "writes": 54,
+    "by_shape_and_outcome": {
+      "edit_file: error BudgetExceeded": 13,
+      "edit_file: error FileEditError": 2,
+      "edit_file: ok": 33,
+      "python -c: error BudgetExceeded": 1,
+      "python -c: ok": 2,
+      "sed -i: error BudgetExceeded": 2,
+      "write_file: ok": 1
+    },
+    "run_command_writes_asserting_a_count": 0,
+    "tasks_with_a_write": 21
+  },
+  "v2-shell": {
+    "writes": 31,
+    "by_shape_and_outcome": {
+      "cat heredoc / redirect: ok": 3,
+      "python -c: error BudgetExceeded": 3,
+      "python -c: error CommandError": 8,
+      "python -c: ok": 16,
+      "sed -i: error BudgetExceeded": 1
+    },
+    "run_command_writes_asserting_a_count": 1,
+    "tasks_with_a_write": 18
+  }
+}

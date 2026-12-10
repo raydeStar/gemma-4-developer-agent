@@ -1,0 +1,62 @@
+October 22, 2026: locator activation diagnostic
+
+Decision: SYNTHETIC_ACTIVATION_READY. Synthetic activation proof only; no repository
+screen, competition checkpoint confirmation, promotion or submission performed.
+
+Diagnosis
+The prior candidate's actual first requests contained a two-call install/lookup
+instruction, while the skill framework separately required load_skill before
+proceeding. The installation path was absent from all four initial requests.
+All four prior repository attempts made zero load_skill and run_skill_script
+calls. They began with ordinary searches or reproduction commands. The hard
+workspace-only rule also conflicted with executing the installed /tmp helper.
+These are concrete integration defects; traces alone do not prove which one
+caused the model's choices.
+
+Change
+New version: submissions/v2-locator-activation-20261022.
+Placed an explicit load -> install -> lookup sequence at the top of the system
+prompt, aligned the call plan and skill instructions, and allowed execution of
+the installed helper while keeping source inspection inside the repository.
+This costs three startup tool calls, not the old instruction's advertised two.
+Locator implementation/ranking, tool declarations, sampling, limits, old candidate,
+ext-budgetaware-v2 and B00 were preserved. No forced tool_choice or response repair.
+
+Predeclared test
+Two artificial fixtures: one names widget.py; the other names only a function
+in a small package with a distractor file. These are narrow activation checks,
+not two independent competition tasks. Alternating order old/new then new/old;
+eight model requests per episode, 28-tool ceiling, eight-minute ceiling,
+concurrency one, zero retries. Full task snapshots restored for each attempt.
+CPU scripted episodes both passed the real load/install/lookup/edit/verifier path.
+Live new-arm acceptance required both graded passes plus the first three calls
+being load/install/lookup, successful body retrieval before an edit, and zero
+protocol/transport failures. No gates were relaxed after outcomes.
+
+Live outcomes
+direct old grade=PASS startup=False lookup_before_edit=False requests=8 output_tokens=922 agent_seconds=18.24 first_edit=6 agent_termination='Agent exceeded turns budget (8 turns)'
+direct new grade=PASS startup=True lookup_before_edit=True requests=8 output_tokens=701 agent_seconds=16.65 first_edit=4 agent_termination='Agent exceeded turns budget (8 turns)'
+symbol new grade=PASS startup=True lookup_before_edit=True requests=8 output_tokens=805 agent_seconds=16.81 first_edit=5 agent_termination='Agent exceeded turns budget (8 turns)'
+symbol old grade=PASS startup=False lookup_before_edit=False requests=8 output_tokens=935 agent_seconds=19.12 first_edit=4 agent_termination=None
+
+All termination messages above are retained. A patch can grade PASS at the
+eight-request cap; that is not evidence of graceful completion or useful
+repository-scale performance. This study tests the activation change as a whole,
+not each wording change separately. The local Q4_0 llama.cpp/MTP stand-in and
+32K context differ from competition QAT/vLLM; model, draft, binary and template
+hashes and actual serving defaults are in local-runtime.json and
+local-serving-observation.json.
+
+Resources and restart
+This allocation: 1.58 minutes. Cumulative owned local GPU today:
+20.55 / 240 minutes; remaining 219.45 minutes.
+Additional API $0; Vertex $0; Colab 0 CU; Kaggle GPU 0 hours.
+Owned model service stopped and its port verified closed. No automatic relaunch.
+No new repository attempts were made by this diagnostic. Original four-task
+screen and repeat gates/deadlines remain unchanged; no small synthetic success
+is a leaderboard gain. Best reported competition score remains 0.15.
+
+Next justified action: Re-freeze the original four-task repository panel with the new activation candidate only after this synthetic proof passes, refresh metadata-only exclusions, and apply unchanged daily deadlines and repeat gates.
+Evidence: diagnosis.json, plan.json, code-freeze.json, cpu-proof.json,
+synthetic-readout.json, per-episode transport/trace/patch/result files,
+local-runtime.json, local-closeout.json and evidence-hashes.json.

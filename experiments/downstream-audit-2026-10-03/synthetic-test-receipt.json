@@ -1,0 +1,80 @@
+{
+ "schema_version": 1,
+ "checked_at_utc": "2026-10-03T14:42:06.418565+00:00",
+ "tests_run": 26,
+ "failures": 0,
+ "errors": 0,
+ "successful": true,
+ "output": "[removed: competition task data]",
+ "promotion_gate_schema": 1,
+ "gate_controls": [
+  {
+   "case": "test_complete_synthetic_positive_control",
+   "synthetic_only": true,
+   "decision": "READY_FOR_HOSTED_EXPERIMENT",
+   "blockers": []
+  },
+  {
+   "case": "test_first_panel_cannot_replace_repeat_and_validation",
+   "synthetic_only": true,
+   "decision": "BLOCKED",
+   "blockers": [
+    "Incomplete or unscheduled cohort; do not drop failed attempts"
+   ]
+  },
+  {
+   "case": "test_incomplete_physical_usage_blocks_even_with_passing_label",
+   "synthetic_only": true,
+   "decision": "BLOCKED",
+   "blockers": [
+    "Incomplete/estimated resource evidence"
+   ]
+  },
+  {
+   "case": "test_zero_run_evidence_blocks_real_promotion",
+   "synthetic_only": true,
+   "decision": "BLOCKED",
+   "blockers": [
+    "Incomplete or unscheduled cohort; do not drop failed attempts"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "path": "experiments/downstream-audit-2026-10-03/verify.py",
+   "sha256": "c563c859b2a390aac2963599217f01f046d05e07aee19cb6b022da8e94f397ac"
+  },
+  {
+   "path": "experiments/downstream-audit-2026-10-03/audit.py",
+   "sha256": "8e18f733332588542050e824559b3c390972a8c83f80ded4f72dbe9a5456e3ed"
+  },
+  {
+   "path": "experiments/downstream-audit-2026-10-03/test_audit.py",
+   "sha256": "25a0ce7d361654d80c8bd7253a891e9a94a4a6e97297a1aadb68d07b2e47ab51"
+  },
+  {
+   "path": "experiments/downstream-audit-2026-10-03/test_readiness.py",
+   "sha256": "a93d9e1d0e64abe38bf303806fec8dbfb12af51e65000863da01b340558d7c67"
+  },
+  {
+   "path": "experiments/downstream-audit-2026-10-03/no_go_preflight.py",
+   "sha256": "115d1b546da2d3f61301324c718588bdb4f8bcf3a5feed53044442317e6ed82c"
+  },
+  {
+   "path": "official/probes/promotion_gate.py",
+   "sha256": "36c1cd4346e8d25138fade5a9f8a735ef08b8a29c468546903e36dc86cce9128"
+  },
+  {
+   "path": "official/probes/test_promotion_gate.py",
+   "sha256": "9c9e1c22aa0462dd78f58b7490fb86549ff6cf9e00a3cff23adfe64ec16b14d5"
+  },
+  {
+   "path": "experiments/process-v1/policy.json",
+   "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+  }
+ ],
+ "inference_calls": 0,
+ "docker_tasks": 0,
+ "real_tasks_consumed": 0,
+ "uploads": 0
+}

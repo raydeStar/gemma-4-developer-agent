@@ -1,0 +1,154 @@
+October 22, 2026 -- competition compatibility and bounded source ranges
+CPU only. Vertex OFF. Full competition panel PARK.
+
+DECISION
+The bounded-range prototype passes its CPU contracts, but automatic source
+injection remains UNSUPPORTED by the documented submission interface and the
+pinned released compiler. Keep it as harness research; do not spend GPU time
+testing this version as if it could be shipped in a competition submission.
+Gemma benefit, score improvement, hosted execution and promotion are untested.
+
+COMPETITION COMPATIBILITY
+Fetched exactly HARNESS_README.md from the authenticated official Kaggle data
+endpoint on October 22, 18:37 MDT. No task files were fetched or opened.
+The fresh document is saved as official-HARNESS_README.md, SHA-256:
+445000219b803942c469391ec8b69791a31e9cec2f934738c767e34b5ca0aa1f
+
+Relevant official document sections/lines:
+- 28 and 69: declarative compiler; no competitor Python entrypoints or arbitrary
+  imports; tools, models, skills and callbacks resolve through host registries.
+- 98: eval_config.yaml exposes four evaluation budget/timeout fields.
+- 114 and 144: declared skill directories and Python skill scripts are supported.
+- 568-578: context management belongs to the host ADK App.
+
+Eight executable CPU compiler checks passed on adk-submission 0.2.13,
+swegemma 0.2.11 and google-adk 1.36.1:
+1. Agent-level plugins field rejected as an extra field.
+2. Agent-level events_compaction_config rejected as an extra field.
+3. Python before_model_callback configuration rejected as an extra field.
+4. Ordinary declarative agent compiles without importing a bundled agent.py.
+5. A before_model_callbacks registry name compiles with no callback set when
+   no host callback registry is supplied. A successful compile is not activation.
+6. That name fails with CallbackNotFoundError against an empty host registry.
+7. An arbitrary Python tool name fails with ToolNotFoundError.
+8. The released run_agent_sandbox compiler call supplies no callback registry.
+
+Thus the process-local App wrapper, plugin and summarizer used by this prototype
+cannot be delivered simply by placing their Python files in submission.zip.
+This conclusion combines current official documentation with executable checks
+of the pinned released runtime. It is not an observation of the hosted scorer
+and does not claim an organizer has rejected an actual submission.
+
+The web-rendered overview returned no readable body, so the official downloaded
+document and released code were used for detailed conclusions. Reference:
+https://www.kaggle.com/competitions/gemma-4-developer-agent/data
+
+DOCUMENTED CONFIGURATION CHANGE
+The fresh README documents compaction_interval=15; the prior local prototype
+used 5. The token threshold remains 14,336, overlap 2, and retained-event count 5.
+Both new CPU arms use the documented interval of 15. The previous frozen runs
+remain untouched. These new fixture results are not exact repeats of those runs.
+The model alias remains unchanged; no model service or package upgrade occurred.
+Local retries remain disabled per the owner's diagnostic limits, even though
+the official document describes transient retries in hosted execution.
+
+RANGE SUPPORT
+bounded_source.py now stores successful, untruncated Python read_file ranges,
+including full-file observations, with path/start/end/total-line metadata,
+observation sequence, exact text and SHA-256. The full rendered source block
+still has an 8,000-character maximum, including metadata and JSON escaping.
+
+- Disjoint ranges from one file are stored separately. Gaps remain unknown.
+- A newer overlapping range replaces the entire older overlapping observation.
+  No fragments are spliced into an invented continuous source excerpt.
+- Conflicting overlap text or a changed total-line count discards all old ranges
+  for that file before accepting the new observation.
+- Failed, malformed or truncated reads clear that file's observations.
+- Oversized ranges get an explicit path/range omission notice; source is never
+  cut mid-range to meet the cap. Oldest entire entries are evicted as needed.
+- Potentially mutating tools clear all cached source before execution, including
+  failed edits and read-only shell commands. This remains intentionally cautious.
+- The cache never reads the filesystem. Exactness means equality with text
+  returned by read_file, whose newline normalization remains part of the tool.
+- Source remains untrusted tool evidence. One instance cannot serve two sessions.
+
+CPU TESTS
+21/21 contract tests passed, including decorated/nested functions, Unicode,
+blank lines, range metadata, disjoint ranges, overlap/deduplication, conflicts,
+size/eviction limits, workspace paths, read failures, mutation invalidation,
+session isolation and actual repeated ADK token-triggered compaction.
+
+The original synthetic fixture was copied into a new variant. packets.py now
+has 345 lines and channels.py 334 lines, both exceeding 10,000 characters and
+the 150-line read limit. Only artificial comment padding was added; the task,
+five target functions and six grading tests preserve the original semantics.
+An initial CPU pytest check confirmed the expected 5 failures / 1 pass.
+
+The frozen 20-tool prelude uses three bounded target-source observations:
+- packets.py:166-170 (pack, including its docstring)
+- packets.py:173-185 (unpack and byte_count; the intervening gap is not carried)
+- channels.py:165-174 (forward and receive)
+It also reads the synthetic helper/tests and 14 existing compatibility notes.
+All normal calls are charged; no historical competition locations are provided.
+
+Both arms use the same scripted CPU responder and the official agent tools and
+independent verifier. The responder only constructs replacements from exact
+source available in its request. If absent, it submits without a repair.
+
+                                  Control        Bounded ranges
+Actual compaction requests        1              1
+Original target read IDs lost     yes            yes
+Carried observations              0              5 from 4 files
+Maximum carry characters          0              3,662 / 8,000
+Carry blocks per request          0              at most 1
+Independent tests passed          1 / 6          6 / 6
+Final grade                       FAIL           PASS
+Charged tool calls                20             23
+First detected successful edit    none           call 21
+Scripted backend requests         3              6
+Transport errors                  0              0
+Model inference calls             0              0
+
+All carried text equals actual read_file observations. Both packets.py ranges
+remain separate. No omitted prefix/suffix padding appears in the carry block.
+After the write, stale carried entries disappear from subsequent requests.
+The patch changes only packets.py and channels.py; helper and tests are intact.
+Both conditions completed cleanly on their first CPU fixture attempt.
+
+CPU-tokenizer first-continuation estimates are 6,029 control and 7,404 bounded
+(+1,375, about 22.8%). Scripted prelude estimates reached 14,510 tokens, triggering
+the actual compaction engine. These are CPU estimates, not generated token use,
+model inference timing, or a measured dollar cost. The scripted PASS/FAIL proves
+the source-availability contract; it is not a model win or solve-rate estimate.
+
+PRESERVATION / RESOURCES
+Frozen prototype, fixture, baseline bundle and installed runtime hashes verify.
+All 55 files in the previous prototype's evidence manifest also verify unchanged.
+The source detector was not edited. No installed package or submission bundle
+was edited. Compiler probes used temporary CPU-only configurations, not uploads.
+The 12-request cap, disabled-retry stop and external-network block pass checks.
+Owned CPU endpoint sockets are closed; no GPU/server/Docker/cloud job was started.
+
+Added: 0 GPU minutes, 0 model calls, $0 API/Vertex, 0 Kaggle GPU hours, 0 Colab CU.
+Today's carried-forward owned-GPU accounting remains 48.13005 / 240 minutes,
+leaving 191.86995 minutes. No cloud billing balance was refreshed in this task.
+Vertex, LoRA, protected tasks, submissions and the full panel remain untouched.
+Nothing in this prototype depends on overnight execution.
+
+NEXT JUSTIFIED ACTION
+Park automatic injection for competition purposes. A declared skill or normal
+run_command can explicitly re-fetch bounded source ranges inside the sandbox,
+at the normal tool cost. That supported route would test retrieval after
+compaction, not automatic retention, and deserves its own CPU activation and
+budget proof before any model run. No additional experiment was launched here.
+
+RECEIPTS
+documentation-receipt.json: fresh official documentation acquisition/hash.
+compatibility.json: eight compiler probes and pinned runtime identities.
+plan.json: complete source/runtime/fixture hashes and frozen schedule.
+cpu-unit-results.json; cpu-repeated-compaction.json: range contracts.
+cpu-fixture-proof.json; cpu-fixture/: full traces, tool outcomes, patch and grade.
+final-verification.json: resource/budget/preservation/cleanup checks.
+evidence-hashes.json: complete dated artifact hashes.
+
+The ranges fit in the case. The competition still controls the luggage door.

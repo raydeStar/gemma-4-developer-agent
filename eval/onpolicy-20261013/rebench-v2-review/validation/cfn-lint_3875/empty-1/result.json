@@ -1,0 +1,107 @@
+{
+ "task_id": "cfn-lint_3875",
+ "resolved": false,
+ "status": "SUCCESS",
+ "duration_seconds": 7.013680994999959,
+ "cost_usd": 0.0,
+ "total_tokens": 0,
+ "total_llm_calls": 0,
+ "error_message": null,
+ "trace_path": null,
+ "metadata": {},
+ "repo": "aws-cloudformation/cfn-lint",
+ "test_output": "[removed: competition task data]",
+ "test_exit_code": 1,
+ "trace": null,
+ "tool_calls": 0,
+ "task_index": null,
+ "arm": "empty",
+ "wall_seconds": 7.0831,
+ "targeted_test_files": [
+  "test/unit/module/template/transforms/test_language_extensions.py"
+ ],
+ "runtime": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4",
+  "pytest": "8.3.5"
+ },
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "network_namespace": "net:[4026532231]",
+ "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+ "commands": [
+  {
+   "command": "ls /wheels/*.whl 2>/dev/null | wc -l",
+   "exit_code": 0,
+   "duration_seconds": 0.0029
+  },
+  {
+   "command": "(tar --no-same-owner -I pigz -xf /tmp/cfn-lint_3875.tgz -C /workspace 2>/dev/null || tar --no-same-owner -xzf /tmp/cfn-lint_3875.tgz -C /workspace) && rm -f /tmp/cfn-lint_3875.tgz",
+   "exit_code": 0,
+   "duration_seconds": 1.6073
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0548
+  },
+  {
+   "command": "mkdir -p /workspace/.git/info && printf \"__pycache__/\\n*.pyc\\n.pytest_cache/\\n*.egg-info/\\nbuild/\\ndist/\\n.coverage\\n.adk_exec_*.py\\n\" >> /workspace/.git/info/exclude",
+   "exit_code": 0,
+   "duration_seconds": 0.0064
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0153
+  },
+  {
+   "command": "cd /workspace && git add -A && git commit -m \"eval_baseline\" --allow-empty -q && git tag -f _swegemma_baseline",
+   "exit_code": 0,
+   "duration_seconds": 0.1005
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0081
+  },
+  {
+   "command": "cd /workspace && git clean -f -- test/unit/module/template/transforms/test_language_extensions.py conftest.py pytest.ini sitecustomize.py usercustomize.py _swegemma_stubs.py 2>/dev/null || true",
+   "exit_code": 0,
+   "duration_seconds": 0.0041
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0209
+  },
+  {
+   "command": "rm -f /tmp/tmpj9ouh7d7.patch*",
+   "exit_code": 0,
+   "duration_seconds": 0.0031
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0128
+  },
+  {
+   "command": "rm -f /tmp/_swegemma_junit_55389acc919c.xml",
+   "exit_code": 0,
+   "duration_seconds": 0.0052
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 1,
+   "duration_seconds": 0.6309,
+   "stdout": "[removed: competition task data]",
+   "stderr": "",
+   "workspace": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/sandboxes/swegemma_sandbox_640f38bb-7f2/workspace",
+   "tests": 29,
+   "failures": 2,
+   "errors": 0,
+   "skipped": 0
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "decision": "NO_GO_ADMISSION_AND_ELIGIBILITY_UNMET",
+  "prior_admission_sha256": "ff8eec82c675cc4ac583d0b52529ef9620856aa562c4562cd453fa7cb539cc87",
+  "prior_research_sha256": "d27bf41527eb6f6262badf4d5243f4d9424e084d9492a520203d18104727dae2",
+  "mechanism": "diagnostic_evidence_checkpoint",
+  "mechanism_implementation_changed": false,
+  "dimension_order": [
+    "direct_evidence",
+    "independent_corroboration",
+    "shippability_and_parity",
+    "risk_adjusted_value",
+    "generalization"
+  ],
+  "previous_scores": [
+    2,
+    2,
+    3,
+    2,
+    2
+  ],
+  "current_scores": [
+    3,
+    3,
+    3,
+    2,
+    2
+  ],
+  "previous_total": 11,
+  "current_total": 13,
+  "score_reasons": [
+    "Observed probe/contract mismatch occurs across both distinct Rich failure tasks; descriptive correlation, not causal isolation.",
+    "Original public issue reports independently establish the user-facing failure targets and expose limitations of the preserved probes.",
+    "Generic instructions and six registered tools remain legal but exact model behavior and current local/hosted fidelity are unqualified.",
+    "More reproduction and verification can consume a budget already exhausted on failures and risk correct late baseline wins; benefit is unmeasured.",
+    "Both failed tasks remain Rich, all reviewed model trajectories are design-exposed, and no disjoint intervention benefit is demonstrated."
+  ],
+  "hard_disqualifiers": [],
+  "admitted": false,
+  "current_highest_total": 13,
+  "admission_minimum": {
+    "total": 18,
+    "dimension": 3
+  },
+  "public_contract_scope": "Behavioral targets clarified; exact mode and full semantic acceptance oracle remain incomplete",
+  "independent_candidate_benefit": null,
+  "fresh_validation_attestation": null,
+  "eligible_validation_tasks_from_reconciled_metadata": 0,
+  "additional_noneliminated_metadata_ids": 4,
+  "candidate_created": false,
+  "task_ids_reserved": [],
+  "inference_calls": 0,
+  "uploads": 0,
+  "boundary": "No further repetition of these static reviews can by itself establish beneficial target-model intervention or trustworthy fresh-task eligibility"
+}

@@ -1,0 +1,61 @@
+{
+  "instance_id": "yt-dlp_10544",
+  "source_instance_id": "yt-dlp__yt-dlp-10544",
+  "repo": "yt-dlp/yt-dlp",
+  "base_commit": "a3bab4752a2b3d56e5a59b4e0411bb8f695c010b",
+  "created_at": "2024-07-23 21:06:56",
+  "version": "2024.07",
+  "environment": "yt-dlp",
+  "gold_files": [
+    "yt_dlp/extractor/tiktok.py",
+    "yt_dlp/extractor/vimeo.py",
+    "yt_dlp/extractor/youtube.py"
+  ],
+  "changed_lines": 79,
+  "swe_rebench_filtered": true,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "yt-dlp_10544",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 6.190543419012101,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "yt-dlp/yt-dlp",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 6.2101,
+      "targeted_test_files": [
+        "test/test_youtube_signature.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.7437,
+      "artifact": "validation/yt-dlp_10544/gold-1"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 22644,
+  "snapshot_sha256": "43106d223d89e8f869e38a9d922708511b1fdd568d60278cab458923db8e5e7b"
+}

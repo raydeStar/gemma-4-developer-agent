@@ -1,0 +1,50 @@
+{
+  "instance_id": "pystac_782",
+  "source_instance_id": "stac-utils__pystac-782",
+  "repo": "stac-utils/pystac",
+  "base_commit": "07816f5e85b67750ad8dc2d84c446c5ed3233602",
+  "created_at": "2022-03-31 21:45:13",
+  "version": "unspecified",
+  "environment": "pystac",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pystac_782",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.9165758829999504,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "stac-utils/pystac",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.9305,
+      "targeted_test_files": [
+        "tests/extensions/test_datacube.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532353]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.7641,
+      "artifact": "validation/pystac_782/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1513,
+  "snapshot_sha256": "1bda3f68015373f0727d1be9061b1836583c0ff63bda8cad6a1f292248622d12"
+}

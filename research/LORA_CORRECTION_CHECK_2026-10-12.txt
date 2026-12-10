@@ -1,0 +1,65 @@
+Restored correction and request handoff: CPU fixture evidence
+2026-10-12 23:34 UTC
+
+Eighteen distinct CPU tests pass. One combined case runs the installed
+swegemma/ADK/LiteLLM/OpenAI stack against a mocked provider, captures the next
+request without sending it, snapshots and restores a fixture filesystem, then
+executes one scripted corrective edit through the installed tool wrapper.
+Independent file transfer confirms the exact edited bytes in the restored tree;
+the original tree remains unchanged. The next request preserves every earlier
+message and setting and appends that action plus its actual tool result.
+That request is prepared only, not sent.
+
+The saved capsule now binds the request, original execution settings and
+remaining budget. A capture helper takes the original time limit from the
+active context. Restoration rejects changed settings, inconsistent model-call
+counts, increased budgets and modified evidence. Old capsules missing these
+fields are not silently upgraded. The clock starts at correction execution;
+offline snapshot/teacher preparation time does not grant a new episode.
+
+Teacher admission requires one complete function call, a unique call ID,
+arguments matching both the captured tool schema and the actual callable,
+and the exact raw response. Missing/extra parameters, wrong types, undeclared
+tools, reused IDs, duplicate JSON keys and multiple calls reject.
+
+The local official tokenizer/template renders the full saved prefix followed
+by the corrective action. Context tokens have no loss; only the corrective
+tool action is supervised. Future observations are absent. Overlength context
+rejects without truncation. This is local fixture evidence, not proof of the
+serving engine's token IDs or parser behavior.
+
+All six supported tools are covered: read, write, edit, command, status and
+submit. Writes and literal edits are checked against exact file bytes. Command
+success establishes execution only. Patch capture does not establish a repair.
+Negative outcomes are retained and unknown execution state stops the restored
+runtime. New command stdout/stderr are persisted exactly; verification commands
+are marked separately from agent commands. No sample is admitted for training.
+
+Test history
+The initial check passed ten correction tests plus fifteen accidentally imported
+capsule tests. That imported class is now referenced through its module and is
+not counted as new correction coverage. The next seventeen-test check failed
+at fixture setup because settings serialization treated installed dataclasses
+as Pydantic models. That log remains preserved. With the dataclass fix, all
+seventeen passed. The final eighteen include the combined provider-to-restored
+correction test and durable command-journal checks. An earlier tool output was
+truncated; its outcome is not asserted.
+
+Scope and remaining work
+Docker APIs are fake; files, Git, archive round trips and the installed tool
+wrapper are real. No live Docker operation, real task, model call, teacher call
+or GPU use occurred in this step. Full target-model continuation and physical
+request metering remain to be implemented; a prepared payload is not a resumed
+agent run. Actual initial images must exclude evaluator-only material. Serving
+engine/tokenizer fidelity, teacher/provider/cost bounds and five unresolved
+roster environments still block collection.
+
+The five previously approved environment checks all passed. Readiness remains
+11 of 16 tasks across seven repositories. New training examples admitted: zero.
+The owner GPU hold remains active. Nothing here needs the 4090 back.
+
+Evidence:
+  eval/lora/recovery-review-20261012/correction-check-20261012.json
+  eval/lora/recovery-review-20261012/correction-integrated-check-20261012.log
+  dev/lora/recovery_correction.py
+  dev/lora/test_recovery_correction.py

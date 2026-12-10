@@ -1,0 +1,154 @@
+{
+  "id": "reproducer-fidelity-v1-first-paired-development-screen",
+  "status": "FROZEN_NOT_RUN_NOT_READY_TO_TEST",
+  "candidate": {
+    "candidate": "reproducer-fidelity-v1",
+    "changed_fields": [
+      "instruction"
+    ],
+    "instruction_added": "For any reproduction you choose to write, preserve the issue-relevant triggering input and assert the expected behavior when checking the repair; a zero exit code or success message alone is insufficient.",
+    "archive_sha256": "50a4eacfaf871c387dce317b13510cb41757d1d6e209be618ab384b97208c417",
+    "member_sha256": {
+      "agent.yaml": "f220c956a83ccb621734197f5a3892b3ad26eb6c43d8d95f6437fd9d984faeb5",
+      "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    },
+    "baseline_archive_sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d",
+    "baseline_member_sha256": {
+      "agent.yaml": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+      "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    },
+    "historical_grounded_member_sha256": {
+      "agent.yaml": "310b2bc8dfd34c74e6cb8754885814a5b2cf7656bdfe77330f1f5d36aa415eeb",
+      "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    },
+    "evaluation": {
+      "timeout_seconds": 60,
+      "max_tool_calls": 60,
+      "max_time_minutes": 4,
+      "max_turns": 40
+    },
+    "repair_benefit": "UNMEASURED",
+    "promotion": "NOT_AUTHORIZED",
+    "new_cpu_verification": "Original archive hashes, exact member identities, one changed YAML field and identical evaluation bytes verified. No existing test rerun."
+  },
+  "tasks": [
+    {
+      "task_id": "rich_4006",
+      "repository": "Textualize/rich",
+      "independent_verifier_qualified": true,
+      "negative_control_kind": "known-infinite-loop-timeout",
+      "verifier_control_receipt": "runs/dev-verifier-rich_4006-20260925T195119977267Z/receipt.json",
+      "sandbox_profile": "standard-v1",
+      "exposure": "PREVIOUSLY_CONSUMED; DEVELOPMENT ONLY",
+      "design_role": "Design task with reproducer drift",
+      "fresh_validation": false
+    },
+    {
+      "task_id": "fastapi_14786",
+      "repository": "fastapi/fastapi",
+      "independent_verifier_qualified": true,
+      "negative_control_kind": "assertion-failure",
+      "verifier_control_receipt": "runs/dev-verifier-fastapi_14786-20260925T194641469981Z/receipt.json",
+      "sandbox_profile": "fastapi-curated-v1",
+      "exposure": "PREVIOUSLY_CONSUMED; DEVELOPMENT ONLY",
+      "design_role": "Exposed baseline-solved regression control",
+      "fresh_validation": false
+    }
+  ],
+  "task_count": 2,
+  "repository_count": 2,
+  "hypothesis": "Holding B00 settings fixed, faithful triggering inputs plus explicit expected-behavior assertions reduce misleading successful reproductions and improve completed repairs on the design failure without losing the baseline-solved control.",
+  "not_a_hosted_loss_explanation": true,
+  "first_pass_schedule": [
+    {
+      "task_id": "rich_4006",
+      "arm": "B00",
+      "seed": 17
+    },
+    {
+      "task_id": "rich_4006",
+      "arm": "reproducer-fidelity-v1",
+      "seed": 17
+    },
+    {
+      "task_id": "fastapi_14786",
+      "arm": "reproducer-fidelity-v1",
+      "seed": 17
+    },
+    {
+      "task_id": "fastapi_14786",
+      "arm": "B00",
+      "seed": 17
+    }
+  ],
+  "both_arms": {
+    "evaluation": {
+      "timeout_seconds": 60,
+      "max_tool_calls": 60,
+      "max_time_minutes": 4,
+      "max_turns": 40
+    },
+    "tool_schema": "Exact B00 six tools",
+    "model_and_sampling": "Exact B00 agent member except instruction",
+    "environment": "Same pinned runtime and evaluator for both arms; receipt required before launch",
+    "prompts": "Same archived public task prompt/snapshot per pair; preserve prompt hashes without copying content"
+  },
+  "outcomes": [
+    "resolved-task win/loss/tie",
+    "regression",
+    "setup/infrastructure error",
+    "malformed-call budget cost",
+    "termination reason",
+    "physical model requests",
+    "completion tokens",
+    "thinking/answer tokens UNKNOWN unless reliable accounting",
+    "solve wall seconds",
+    "startup and verification wall seconds"
+  ],
+  "first_pass_gate": "At least one resolved-task win, zero losses, complete gradeable pairs, no protocol/context errors; on jointly solved pairs wall/calls/tokens each <=1.25x baseline. Cleaner calls alone cannot pass.",
+  "next_stage": "If the entire first pass clears, request an exact full-panel repeat with unchanged tasks/seeds/bytes/order. No automatic repeat. Normal upload additionally requires disjoint six-task validation and confirmation under current policy.",
+  "rejection": "A paired loss rejects this candidate. No improvement stops expansion. Infrastructure errors leave the scheduled panel incomplete; preserve them, do not count them as repair failures or retry automatically.",
+  "hard_first_pass_cap_seconds": 2700,
+  "estimated_max_solve_seconds": 960,
+  "startup_planning_allowance_seconds": 1200,
+  "verification_planning_allowance_seconds": 540,
+  "cost_estimate_status": "PLANNING CAPS ONLY; hosted throughput and verification duration unmeasured",
+  "four_GPU_physical_arithmetic_minutes_at_cap": 180,
+  "provider_quota_minutes_at_cap": "UNKNOWN; if Kaggle charges L4x4 at2x wall,90 projected; actual receipt required",
+  "blockers": [
+    "No compute authorization for this candidate screen",
+    "Existing Tier1 v6 batch entrypoint schedules broad qualification; it does not safely express only these four attempts. Do not invoke it for this screen.",
+    "Current runtime/evaluator freeze and opaque holdout/exclusion reconciliation for this new screen are absent"
+  ],
+  "smallest_alternative": "After setup-path verification, propose one explicitly authorized exploratory official score test of the exact frozen archive instead of building another broad local qualification campaign. It bypasses missing normal qualification only through a separately named user-approved exception; never promotion.",
+  "metadata_sources": [
+    {
+      "path": "benchmarks/dev-v2.json",
+      "sha256": "887a10c04eddadaa59bb8b0945013ebef82c59c06a6e03c7cfde97a9de2f0cca"
+    },
+    {
+      "path": "experiments/process-v1/policy.json",
+      "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+    },
+    {
+      "path": "experiments/b00-localization-audit/manifest.json",
+      "sha256": "82043d6b4b9b541ce6ac64374c38bc8e64a609a6c1465e5cb35a49225618b382"
+    },
+    {
+      "path": "experiments/correction-opportunity-2026-10-03/manifest.json",
+      "sha256": "5b2d2262a09e01aedefacd71ec8e92565d37ea61307bcb5ca53478c4d907e4b9"
+    },
+    {
+      "path": "experiments/correction-opportunity-2026-10-03/REPORT.md",
+      "sha256": "e4f2a792d7f93cfe60a4d01bff5d22be0ebe3578380ebdb62c2e55fa98418905"
+    },
+    {
+      "path": "scratch/local-lane-20261007T1801/original-screen-summary-r2.json",
+      "sha256": "dfea745f73818a46e0d427a1d3df5d6aa1b41c4c210db2006bab27d1b085df86"
+    }
+  ],
+  "protected_task_content_read": false,
+  "inference": false,
+  "graders": false,
+  "submission": false
+}

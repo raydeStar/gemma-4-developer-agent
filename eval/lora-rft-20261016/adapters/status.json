@@ -1,0 +1,40 @@
+{
+ "label": "lora-rft-train-w4a16-r32-20261017",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "gpu_mib": 97887,
+ "phases": {
+  "launch_dataset_verified": {
+   "at_min": 0.0,
+   "members": 10
+  },
+  "stack_installed": {
+   "at_min": 2.3,
+   "versions": {
+    "compressed-tensors": "0.15.0.1",
+    "peft": "0.21.2",
+    "torch": "2.10.0+cu128",
+    "transformers": "5.13.1"
+   }
+  },
+  "base_model_verified": {
+   "at_min": 2.3,
+   "files": 8
+  },
+  "ready_to_train": {
+   "at_min": 2.3,
+   "base_linears": 410,
+   "k_eq_v_layers": [
+    5,
+    11,
+    17,
+    23,
+    29,
+    35,
+    41,
+    47,
+    53,
+    59
+   ]
+  }
+ }
+}

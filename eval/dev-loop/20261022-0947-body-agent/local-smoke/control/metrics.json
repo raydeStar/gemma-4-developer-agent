@@ -1,0 +1,39 @@
+{
+  "task": "synthetic_widget_20261022",
+  "arm": "control",
+  "state": "PASS",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 14.101415614999999,
+  "agent_error": "Agent exceeded turns budget (8 turns)",
+  "patch_sha256": "25951860cf7dd408d57d94e3bb456e6f58e4d0c56a6f32460de5f8bcadea3894",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "2 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "981fb3650212604c6b639edf4cea54322dd0cfe5e0f135fac6338b6f152b7989"
+  },
+  "seconds": 15.650657029,
+  "physical_model_calls": 8,
+  "output_tokens": 666,
+  "input_tokens": 31137,
+  "cost_usd": 0.0,
+  "transport_errors": 0,
+  "protocol_errors": 0,
+  "tool_calls": 8,
+  "first_edit_call": 4,
+  "locator_call": null,
+  "locator_before_edit": false,
+  "transport_failure": null
+}

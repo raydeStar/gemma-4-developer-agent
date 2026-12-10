@@ -1,0 +1,51 @@
+{
+  "instance_id": "polyfactory_499",
+  "source_instance_id": "litestar-org__polyfactory-499",
+  "repo": "litestar-org/polyfactory",
+  "base_commit": "c4e3d919368d158f839a6ea6278a28007fb7f5dc",
+  "created_at": "2024-02-07 13:06:42",
+  "version": "unspecified",
+  "environment": "polyfactory",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "polyfactory_499",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.682057187999817,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "litestar-org/polyfactory",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.6903,
+      "targeted_test_files": [
+        "tests/test_msgspec_factory.py",
+        "tests/test_pydantic_factory.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532352]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.59,
+      "artifact": "validation/polyfactory_499/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 552,
+  "snapshot_sha256": "b29f02c2f99660e1a54e5c8996c7b652db3dd461df12c0020cfca240f6b27ca6"
+}

@@ -1,0 +1,169 @@
+{
+ "automatic_retry": false,
+ "config_metadata": {
+  "architecture": "amd64",
+  "config_sha256": "a567c7a6d72891ab8e61fdae7047554ac7858d89894377b811a01cf8665e752a",
+  "declared_task_workdir": "/workspace/frictionless-py",
+  "environment_variable_names": [
+   "GPG_KEY",
+   "LANG",
+   "PATH",
+   "PYTHON_SHA256",
+   "PYTHON_VERSION",
+   "TZ"
+  ],
+  "instance_id": "frictionlessdata_frictionless-py_pr1047",
+  "linux_amd64": true,
+  "os": "linux",
+  "rootfs_diff_ids": [
+   "sha256:0e9c0d844f6d4a687f708198121d012754eb997e0726b7a8cfb8e2ba888bf98f"
+  ],
+  "state": "IMAGE_CONFIG_METADATA_RESOLVED",
+  "working_dir": "/workspace/frictionless-py"
+ },
+ "cpu_cores": 1,
+ "deadline_seconds": 1200,
+ "destination": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/lora/recovery-review-20261012/live-cpu-probe-v2-run-20261013",
+ "engine_identity": {
+  "Architecture": "x86_64",
+  "CgroupDriver": "cgroupfs",
+  "CgroupVersion": "2",
+  "Driver": "overlayfs",
+  "ID": "6a2e059e-14bf-4191-8a5b-38404cda334c",
+  "KernelVersion": "6.18.33.2-microsoft-standard-WSL2",
+  "OSType": "linux",
+  "ServerVersion": "29.7.2"
+ },
+ "gpu_devices": 0,
+ "host_mapping": {
+  "at_utc": "2026-10-13T01:23:04.2367073Z",
+  "containers_created": 0,
+  "files_deleted": 0,
+  "host_volume": {
+   "filesystem": "NTFS",
+   "free_bytes": 100614242304,
+   "root": "C:\\",
+   "size_bytes": 3999701086208
+  },
+  "limitations": [
+   "File allocation is a current observation, not a reservation or a reclaim guarantee.",
+   "VHDX internal free blocks may be reusable without host growth, but were not measured here."
+  ],
+  "physical_allocation_method": "GetCompressedFileSizeW; file length is separately reported.",
+  "script_sha256": "1fc0025d636edff3ba651fe655309438e29901d899936e10d01f0329d9c7472f",
+  "services_stopped": 0,
+  "state": "READ_ONLY_HOST_STORAGE_OBSERVED",
+  "vhdx_compactions": 0,
+  "vhdx_files": [
+   {
+    "attributes": "Archive",
+    "file_length_bytes": 334827094016,
+    "host_volume_root": "C:\\",
+    "path": "C:\\Users\\Ayric\\AppData\\Local\\Docker\\wsl\\disk\\docker_data.vhdx",
+    "physically_allocated_bytes": 334827094016
+   },
+   {
+    "attributes": "Archive",
+    "file_length_bytes": 100663296,
+    "host_volume_root": "C:\\",
+    "path": "C:\\Users\\Ayric\\AppData\\Local\\Docker\\wsl\\main\\ext4.vhdx",
+    "physically_allocated_bytes": 100663296
+   },
+   {
+    "attributes": "Archive, SparseFile",
+    "file_length_bytes": 197774016512,
+    "host_volume_root": "C:\\",
+    "path": "C:\\Users\\Ayric\\AppData\\Local\\Packages\\CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc\\LocalState\\ext4.vhdx",
+    "physically_allocated_bytes": 197477728256
+   }
+  ],
+  "wsl_registrations": [
+   {
+    "BasePath": "C:\\Users\\Ayric\\AppData\\Local\\Packages\\CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc\\LocalState",
+    "DistributionName": "Ubuntu-22.04",
+    "VhdFileName": null
+   },
+   {
+    "BasePath": "\\\\?\\C:\\Users\\Ayric\\AppData\\Local\\Docker\\wsl\\main",
+    "DistributionName": "docker-desktop",
+    "VhdFileName": "ext4.vhdx"
+   }
+  ]
+ },
+ "image_deletion": false,
+ "image_pulls": 0,
+ "limits": [
+  "Export has an 8 GiB byte cap; Docker layers have no hard write quota.",
+  "32 GiB reserve is checked before each container and verification.",
+  "24 GiB working allowance includes the one retained export.",
+  "20-minute interrupt requests shutdown; cleanup/API time can extend elapsed time.",
+  "Scripted token IDs do not validate live engine tokens or thinking."
+ ],
+ "manifest_original_sha256": "1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+ "manifest_text": "[removed: competition task data]",
+ "maximum_capsule_bytes": 8589934592,
+ "maximum_created_containers": 4,
+ "memory_bytes": 4294967296,
+ "minimum_free_bytes": 34359738368,
+ "model_calls": 0,
+ "opaque_destination": "/home/raydestar/gemma4-recon/synthetic-recovery-probe-v2-20261013",
+ "paid_calls": 0,
+ "preparation_observation": {
+  "at_utc": "2026-10-13T02:37:54.671247+00:00",
+  "free_bytes": 100360736768,
+  "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+  "mount": {
+   "fstype": "9p",
+   "source": "C:\\",
+   "target": "/mnt/c"
+  },
+  "physical_space_reserved": false,
+  "total_bytes": 3999701086208,
+  "volume": "C:\\"
+ },
+ "real_task_tests": 0,
+ "root": "/workspace/gemma-recovery-probe",
+ "source_identity": {
+  "config_digest": "sha256:a567c7a6d72891ab8e61fdae7047554ac7858d89894377b811a01cf8665e752a",
+  "docker_image_id": "sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+  "environment_controls_verified": false,
+  "image_id_kind": "manifest",
+  "manifest_digest": "sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+  "reported_bytes": 1033309329,
+  "reported_size_is_not_a_physical_disk_bound": true,
+  "rootfs_diff_ids": [
+   "sha256:0e9c0d844f6d4a687f708198121d012754eb997e0726b7a8cfb8e2ba888bf98f"
+  ],
+  "state": "PULLED_IMAGE_METADATA_MATCHES"
+ },
+ "source_image": "aweaiteam/scaleswe@sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+ "source_root": "/workspace/frictionless-py",
+ "sources": {
+  "collection_patch_paths.py": "596d312f82e1409fa3c6939bac4d773ce53658e088d00707437bbeaef0f772fe",
+  "recovery_attempts.py": "f665acf6bbf30d3a2faaebda973bf21721768cf2fd902ec7ce4521d36c7839d5",
+  "recovery_boundary.py": "fa32095d21bfcfa03a3b4afccf8e00b2ba7eda2a8ef5161504f794928114de1d",
+  "recovery_container_capsule.py": "1b5c621959f37f545a5308ca37b49287f64cb895ce1194d0161c2e4e7bb81444",
+  "recovery_continuation.py": "e20bd7d4930b1177184a3688fc3277531d6b519423f6bf5c79cdef0082b7c2cf",
+  "recovery_correction.py": "1589424820081ce61c9b18593796f50646e43ea7724da0ad69b6b6a92048252b",
+  "recovery_episode.py": "1b6a18a18db09f19b7c874b3f610a1a8a910cb94fd9e2e416ddbc34b48848a1f",
+  "recovery_episode_v2.py": "952681865faaf751c482ed6f3a60166593126a9c607ba130df5a4caf3be18f56",
+  "recovery_final_verification.py": "3f72d13049d8af2eea59395600495a038292666a20eb2eaed84a32da231e2f62",
+  "recovery_graph_runtime.py": "5960db1fe40b1fc8fee29e457a6508aac04e6ba5ece43048aeb5477bbdb85b56",
+  "recovery_graph_state.py": "e05fad504da1508b48ff2f5579b33b36f598ac1a3e338f15042a6b2d2d954f92",
+  "recovery_initial_image.py": "0163163007c21b77e016e88246c8aa21a6a756dbdb37d03e8ca4ff0d0081e42f",
+  "recovery_learner.py": "6a010970df029dfcd1f63551cbe58641cb9f90bcc549f75c31805b08618f4da2",
+  "recovery_live_probe.py": "7d2946dbea03784f869b451a9d638c320f1a32e138d39c3de3920be9e2fe2c7f",
+  "recovery_live_probe_v2.py": "8cb55b97a70259a9bf62ed848d67683584e9a62eff333263b3cee4517af553b7",
+  "recovery_prepared_runtime.py": "4b011549494da79ff2043eaa3e7d29c7efb83062591f9aa6ba3247360f0508eb",
+  "recovery_provider.py": "52adcb7c0b9c616c36e185c9a23ef00179908c72e8e169565d1118b59dc89df3",
+  "recovery_runner.py": "a44bd91789b72758d62b31bfa78e5130c67bfa449ebca5fab99300ae526caa18",
+  "recovery_runner_v2.py": "c39647120fe1fcaaed27b4b7dc26f28aa5bc684edf3aa41986f17657b11a65a0",
+  "recovery_teacher.py": "412de60eacf032056d59a9fb09b66ad6b292d3ef0c0da5f35ec54026f76b12fc",
+  "recovery_verification_v2.py": "d61e7675edbb5fcb9993c573d5526deed77015e9d87121a774129c376d008a5d",
+  "recovery_wire.py": "2c2d16413a465ef8833405e13ee116d6287db3a3851915102803925130bdde2e",
+  "render_sft.py": "7f5074f71f282063cfb1007804d0d844dbef7d7447b41d070b52b057a0ac58d0"
+ },
+ "state": "SYNTHETIC_CPU_PROBE_PROPOSED_NOT_AUTHORIZED",
+ "task_id": "synthetic_lifecycle_probe",
+ "working_allowance_bytes": 25769803776
+}

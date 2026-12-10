@@ -1,0 +1,107 @@
+{
+ "task_id": "pvlib_1782",
+ "resolved": false,
+ "status": "SUCCESS",
+ "duration_seconds": 4.31905484800518,
+ "cost_usd": 0.0,
+ "total_tokens": 0,
+ "total_llm_calls": 0,
+ "error_message": null,
+ "trace_path": null,
+ "metadata": {},
+ "repo": "pvlib/pvlib-python",
+ "test_output": "[removed: competition task data]",
+ "test_exit_code": 1,
+ "trace": null,
+ "tool_calls": 0,
+ "task_index": null,
+ "arm": "empty",
+ "wall_seconds": 4.3405,
+ "targeted_test_files": [
+  "pvlib/tests/test_singlediode.py"
+ ],
+ "runtime": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4",
+  "pytest": "7.4.4"
+ },
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "network_namespace": "net:[4026532416]",
+ "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+ "commands": [
+  {
+   "command": "ls /wheels/*.whl 2>/dev/null | wc -l",
+   "exit_code": 0,
+   "duration_seconds": 0.0026
+  },
+  {
+   "command": "(tar --no-same-owner -I pigz -xf /tmp/pvlib_1782.tgz -C /workspace 2>/dev/null || tar --no-same-owner -xzf /tmp/pvlib_1782.tgz -C /workspace) && rm -f /tmp/pvlib_1782.tgz",
+   "exit_code": 0,
+   "duration_seconds": 0.8327
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0157
+  },
+  {
+   "command": "mkdir -p /workspace/.git/info && printf \"__pycache__/\\n*.pyc\\n.pytest_cache/\\n*.egg-info/\\nbuild/\\ndist/\\n.coverage\\n.adk_exec_*.py\\n\" >> /workspace/.git/info/exclude",
+   "exit_code": 0,
+   "duration_seconds": 0.0028
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0137
+  },
+  {
+   "command": "cd /workspace && git add -A && git commit -m \"eval_baseline\" --allow-empty -q && git tag -f _swegemma_baseline",
+   "exit_code": 0,
+   "duration_seconds": 0.1037
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0049
+  },
+  {
+   "command": "cd /workspace && git clean -f -- pvlib/tests/test_singlediode.py conftest.py pytest.ini sitecustomize.py usercustomize.py _swegemma_stubs.py 2>/dev/null || true",
+   "exit_code": 0,
+   "duration_seconds": 0.0021
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0203
+  },
+  {
+   "command": "rm -f /tmp/tmp6euugmdd.patch*",
+   "exit_code": 0,
+   "duration_seconds": 0.003
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0133
+  },
+  {
+   "command": "rm -f /tmp/_swegemma_junit_e9d7dec202dc.xml",
+   "exit_code": 0,
+   "duration_seconds": 0.0024
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 1,
+   "duration_seconds": 1.4303,
+   "stdout": "[removed: competition task data]",
+   "stderr": "",
+   "workspace": "/home/raydestar/gemma4-heldout-20261011/sandboxes/swegemma_sandbox_28cd21b9-a96/workspace",
+   "tests": 33,
+   "failures": 1,
+   "errors": 0,
+   "skipped": 0
+  }
+ ]
+}

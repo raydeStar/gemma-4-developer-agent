@@ -1,0 +1,176 @@
+{
+ "prompt": "[removed: competition task data]",
+ "e03_native_params": {
+  "stop": [],
+  "parse_tool_calls": true,
+  "chat_format": 3,
+  "prompt": "[removed: competition task data]",
+  "grammar": "gemma4-array ::= \"[\" space (\"]\" | gemma4-value (\",\" space gemma4-value)* space \"]\")\ngemma4-bool ::= json-bool\ngemma4-dict ::= \"{\" space (\"}\" | gemma4-dict-kv (\",\" space gemma4-dict-kv)* space \"}\")\ngemma4-dict-key ::= gemma4-dict-key-name \":\"\ngemma4-dict-key-name ::= [^:}]+\ngemma4-dict-kv ::= gemma4-dict-key space gemma4-value\ngemma4-null ::= json-null\ngemma4-number ::= json-number\ngemma4-string ::= \"<|\\\"|>\" gemma4-string-content \"<|\\\"|>\"\ngemma4-string-content ::= until-28\ngemma4-value ::= gemma4-string | gemma4-dict | gemma4-array | gemma4-number | gemma4-bool | gemma4-null\njson-bool ::= \"true\" | \"false\"\njson-null ::= \"null\"\njson-number ::= \"-\"? (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)? ((\"e\" | \"E\") [+-]? [0-9]+)?\nroot ::= tool-call\nspace ::= | \" \" | \"\\n\"{1,2} [ \\t]{0,20}\ntool-call ::= (\"<|tool_call>call:\" (tool-run-command | tool-read-file | tool-edit-file | tool-write-file | tool-get-status | tool-submit-patch) \"<tool_call|>\")*\ntool-edit-file ::= (\"edit_file\") gemma4-dict\ntool-get-status ::= (\"get_status\") gemma4-dict\ntool-read-file ::= (\"read_file\") gemma4-dict\ntool-run-command ::= (\"run_command\") gemma4-dict\ntool-submit-patch ::= (\"submit_patch\") gemma4-dict\ntool-write-file ::= (\"write_file\") gemma4-dict\nuntil-28 ::= | [<] until-28-01 | [^<] until-28\nuntil-28-01 ::= | [<] until-28-01 | [|] until-28-02 | [^<|] until-28\nuntil-28-02 ::= | [<] until-28-01 | [\"] until-28-03 | [^\"<] until-28\nuntil-28-03 ::= | [<] until-28-01 | [|] until-28-04 | [^<|] until-28\nuntil-28-04 ::= | [<] until-28-01 | [^<>] until-28\n",
+  "grammar_type": "tool_calls",
+  "grammar_lazy": true,
+  "grammar_triggers": [
+   {
+    "type": 1,
+    "value": "<|tool_call>"
+   }
+  ],
+  "preserved_tokens": [
+   "<|channel>",
+   "<channel|>",
+   "<|tool_call>",
+   "<tool_call|>",
+   "<|turn>"
+  ],
+  "generation_prompt": "<|channel>thought\n",
+  "chat_parser": "{\"parsers\":[{\"type\":\"literal\",\"literal\":\"<|turn>model\\n\"},{\"type\":\"repetition\",\"child\":0,\"min_count\":0,\"max_count\":1},{\"type\":\"rule\",\"name\":\"start\",\"child\":1,\"trigger\":false},{\"type\":\"ref\",\"name\":\"start\"},{\"type\":\"literal\",\"literal\":\"<|channel>thought\"},{\"type\":\"space\"},{\"type\":\"sequence\",\"children\":[4,5]},{\"type\":\"until\",\"delimiters\":[\"<channel|>\"]},{\"type\":\"tag\",\"child\":7,\"tag\":\"reasoning\"},{\"type\":\"sequence\",\"children\":[4,5,8]},{\"type\":\"literal\",\"literal\":\"<channel|>\"},{\"type\":\"sequence\",\"children\":[4,5,8,10]},{\"type\":\"rule\",\"name\":\"thought\",\"child\":11,\"trigger\":false},{\"type\":\"ref\",\"name\":\"thought\"},{\"type\":\"literal\",\"literal\":\"<|channel>\"},{\"type\":\"literal\",\"literal\":\"thought\"},{\"type\":\"not\",\"child\":15},{\"type\":\"sequence\",\"children\":[14,16]},{\"type\":\"repetition\",\"child\":17,\"min_count\":0,\"max_count\":-1},{\"type\":\"gbnf\",\"child\":18,\"grammar\":\"\"},{\"type\":\"literal\",\"literal\":\"<|channel>\"},{\"type\":\"and\",\"child\":20},{\"type\":\"sequence\",\"children\":[21,19]},{\"type\":\"ref\",\"name\":\"thought\"},{\"type\":\"sequence\",\"children\":[21,19,12]},{\"type\":\"literal\",\"literal\":\"<|channel>\"},{\"type\":\"not\",\"child\":25},{\"type\":\"choice\",\"children\":[24,26]},{\"type\":\"until\",\"delimiters\":[\"<|\\\"|>\"]},{\"type\":\"rule\",\"name\":\"gemma4-string-content\",\"child\":28,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-string-content\"},{\"type\":\"literal\",\"literal\":\"<|\\\"|>\"},{\"type\":\"ref\",\"name\":\"gemma4-string-content\"},{\"type\":\"sequence\",\"children\":[31,29]},{\"type\":\"literal\",\"literal\":\"<|\\\"|>\"},{\"type\":\"sequence\",\"children\":[31,29,34]},{\"type\":\"rule\",\"name\":\"gemma4-string\",\"child\":35,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-string\"},{\"type\":\"any\"},{\"type\":\"rule\",\"name\":\"json-bool\",\"child\":38,\"trigger\":false},{\"type\":\"literal\",\"literal\":\"true\"},{\"type\":\"literal\",\"literal\":\"false\"},{\"type\":\"choice\",\"children\":[40,41]},{\"type\":\"rule\",\"name\":\"json-bool\",\"child\":42,\"trigger\":false},{\"type\":\"ref\",\"name\":\"json-bool\"},{\"type\":\"rule\",\"name\":\"gemma4-bool\",\"child\":43,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-bool\"},{\"type\":\"any\"},{\"type\":\"rule\",\"name\":\"json-null\",\"child\":47,\"trigger\":false},{\"type\":\"literal\",\"literal\":\"null\"},{\"type\":\"rule\",\"name\":\"json-null\",\"child\":49,\"trigger\":false},{\"type\":\"ref\",\"name\":\"json-null\"},{\"type\":\"rule\",\"name\":\"gemma4-null\",\"child\":50,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-null\"},{\"type\":\"any\"},{\"type\":\"rule\",\"name\":\"json-number\",\"child\":54,\"trigger\":false},{\"type\":\"chars\",\"pattern\":\"[1-9]\",\"ranges\":[{\"start\":49,\"end\":57}],\"negated\":false,\"min_count\":1,\"max_count\":1},{\"type\":\"chars\",\"pattern\":\"[0-9]\",\"ranges\":[{\"start\":48,\"end\":57}],\"negated\":false,\"min_count\":1,\"max_count\":-1},{\"type\":\"literal\",\"literal\":\"0\"},{\"type\":\"chars\",\"pattern\":\"[0-9]\",\"ranges\":[{\"start\":48,\"end\":57}],\"negated\":false,\"min_count\":0,\"max_count\":-1},{\"type\":\"sequence\",\"children\":[56,59]},{\"type\":\"choice\",\"children\":[58,60]},{\"type\":\"literal\",\"literal\":\".\"},{\"type\":\"sequence\",\"children\":[62,57]},{\"type\":\"literal\",\"literal\":\"e\"},{\"type\":\"literal\",\"literal\":\"E\"},{\"type\":\"choice\",\"children\":[64,65]},{\"type\":\"chars\",\"pattern\":\"[+-]\",\"ranges\":[{\"start\":43,\"end\":43},{\"start\":45,\"end\":45}],\"negated\":false,\"min_count\":1,\"max_count\":1},{\"type\":\"repetition\",\"child\":67,\"min_count\":0,\"max_count\":1},{\"type\":\"sequence\",\"children\":[66,68,57]},{\"type\":\"chars\",\"pattern\":\"[0-9.eE+-]\",\"ranges\":[{\"start\":48,\"end\":57},{\"start\":46,\"end\":46},{\"start\":101,\"end\":101},{\"start\":69,\"end\":69},{\"start\":43,\"end\":43},{\"start\":45,\"end\":45}],\"negated\":false,\"min_count\":1,\"max_count\":1},{\"type\":\"not\",\"child\":70},{\"type\":\"literal\",\"literal\":\"-\"},{\"type\":\"repetition\",\"child\":72,\"min_count\":0,\"max_count\":1},{\"type\":\"repetition\",\"child\":63,\"min_count\":0,\"max_count\":1},{\"type\":\"repetition\",\"child\":69,\"min_count\":0,\"max_count\":1},{\"type\":\"sequence\",\"children\":[73,61,74,75,71]},{\"type\":\"rule\",\"name\":\"json-number\",\"child\":76,\"trigger\":false},{\"type\":\"ref\",\"name\":\"json-number\"},{\"type\":\"rule\",\"name\":\"gemma4-number\",\"child\":77,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-number\"},{\"type\":\"chars\",\"pattern\":\"[^:}]\",\"ranges\":[{\"start\":58,\"end\":58},{\"start\":125,\"end\":125}],\"negated\":true,\"min_count\":1,\"max_count\":-1},{\"type\":\"rule\",\"name\":\"gemma4-dict-key-name\",\"child\":81,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-dict-key-name\"},{\"type\":\"literal\",\"literal\":\":\"},{\"type\":\"sequence\",\"children\":[82,84]},{\"type\":\"rule\",\"name\":\"gemma4-dict-key\",\"child\":85,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-dict-key\"},{\"type\":\"ref\",\"name\":\"gemma4-dict-key\"},{\"type\":\"space\"},{\"type\":\"sequence\",\"children\":[86,89]},{\"type\":\"ref\",\"name\":\"gemma4-value\"},{\"type\":\"sequence\",\"children\":[86,89,136]},{\"type\":\"rule\",\"name\":\"gemma4-dict-kv\",\"child\":92,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-dict-kv\"},{\"type\":\"any\"},{\"type\":\"rule\",\"name\":\"gemma4-dict\",\"child\":95,\"trigger\":false},{\"type\":\"space\"},{\"type\":\"ref\",\"name\":\"gemma4-dict-kv\"},{\"type\":\"literal\",\"literal\":\",\"},{\"type\":\"sequence\",\"children\":[99,97,93]},{\"type\":\"repetition\",\"child\":100,\"min_count\":0,\"max_count\":-1},{\"type\":\"sequence\",\"children\":[93,101]},{\"type\":\"literal\",\"literal\":\"{\"},{\"type\":\"literal\",\"literal\":\"}\"},{\"type\":\"literal\",\"literal\":\"}\"},{\"type\":\"sequence\",\"children\":[93,101,97,105]},{\"type\":\"choice\",\"children\":[104,106]},{\"type\":\"sequence\",\"children\":[103,97,107]},{\"type\":\"rule\",\"name\":\"gemma4-dict\",\"child\":108,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"any\"},{\"type\":\"rule\",\"name\":\"gemma4-array\",\"child\":111,\"trigger\":false},{\"type\":\"space\"},{\"type\":\"ref\",\"name\":\"gemma4-value\"},{\"type\":\"literal\",\"literal\":\",\"},{\"type\":\"sequence\",\"children\":[115,113,136]},{\"type\":\"repetition\",\"child\":116,\"min_count\":0,\"max_count\":-1},{\"type\":\"sequence\",\"children\":[136,117]},{\"type\":\"literal\",\"literal\":\"[\"},{\"type\":\"literal\",\"literal\":\"]\"},{\"type\":\"literal\",\"literal\":\"]\"},{\"type\":\"sequence\",\"children\":[136,117,113,121]},{\"type\":\"choice\",\"children\":[120,122]},{\"type\":\"sequence\",\"children\":[119,113,123]},{\"type\":\"rule\",\"name\":\"gemma4-array\",\"child\":124,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-array\"},{\"type\":\"any\"},{\"type\":\"rule\",\"name\":\"gemma4-value\",\"child\":127,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-string\"},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"ref\",\"name\":\"gemma4-array\"},{\"type\":\"ref\",\"name\":\"gemma4-number\"},{\"type\":\"ref\",\"name\":\"gemma4-bool\"},{\"type\":\"ref\",\"name\":\"gemma4-null\"},{\"type\":\"choice\",\"children\":[36,109,125,79,45,52]},{\"type\":\"rule\",\"name\":\"gemma4-value\",\"child\":135,\"trigger\":false},{\"type\":\"ref\",\"name\":\"gemma4-value\"},{\"type\":\"choice\",\"children\":[]},{\"type\":\"literal\",\"literal\":\"run_command\"},{\"type\":\"tag\",\"child\":139,\"tag\":\"tool-name\"},{\"type\":\"atomic\",\"child\":140},{\"type\":\"literal\",\"literal\":\"{\"},{\"type\":\"and\",\"child\":142},{\"type\":\"sequence\",\"children\":[141,143]},{\"type\":\"tag\",\"child\":144,\"tag\":\"tool-open\"},{\"type\":\"atomic\",\"child\":145},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"tag\",\"child\":109,\"tag\":\"tool-args\"},{\"type\":\"sequence\",\"children\":[146,148]},{\"type\":\"tag\",\"child\":149,\"tag\":\"tool\"},{\"type\":\"rule\",\"name\":\"tool-run-command\",\"child\":150,\"trigger\":false},{\"type\":\"ref\",\"name\":\"tool-run-command\"},{\"type\":\"choice\",\"children\":[151]},{\"type\":\"literal\",\"literal\":\"read_file\"},{\"type\":\"tag\",\"child\":154,\"tag\":\"tool-name\"},{\"type\":\"atomic\",\"child\":155},{\"type\":\"literal\",\"literal\":\"{\"},{\"type\":\"and\",\"child\":157},{\"type\":\"sequence\",\"children\":[156,158]},{\"type\":\"tag\",\"child\":159,\"tag\":\"tool-open\"},{\"type\":\"atomic\",\"child\":160},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"tag\",\"child\":109,\"tag\":\"tool-args\"},{\"type\":\"sequence\",\"children\":[161,163]},{\"type\":\"tag\",\"child\":164,\"tag\":\"tool\"},{\"type\":\"rule\",\"name\":\"tool-read-file\",\"child\":165,\"trigger\":false},{\"type\":\"ref\",\"name\":\"tool-read-file\"},{\"type\":\"choice\",\"children\":[151,166]},{\"type\":\"literal\",\"literal\":\"edit_file\"},{\"type\":\"tag\",\"child\":169,\"tag\":\"tool-name\"},{\"type\":\"atomic\",\"child\":170},{\"type\":\"literal\",\"literal\":\"{\"},{\"type\":\"and\",\"child\":172},{\"type\":\"sequence\",\"children\":[171,173]},{\"type\":\"tag\",\"child\":174,\"tag\":\"tool-open\"},{\"type\":\"atomic\",\"child\":175},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"tag\",\"child\":109,\"tag\":\"tool-args\"},{\"type\":\"sequence\",\"children\":[176,178]},{\"type\":\"tag\",\"child\":179,\"tag\":\"tool\"},{\"type\":\"rule\",\"name\":\"tool-edit-file\",\"child\":180,\"trigger\":false},{\"type\":\"ref\",\"name\":\"tool-edit-file\"},{\"type\":\"choice\",\"children\":[151,166,181]},{\"type\":\"literal\",\"literal\":\"write_file\"},{\"type\":\"tag\",\"child\":184,\"tag\":\"tool-name\"},{\"type\":\"atomic\",\"child\":185},{\"type\":\"literal\",\"literal\":\"{\"},{\"type\":\"and\",\"child\":187},{\"type\":\"sequence\",\"children\":[186,188]},{\"type\":\"tag\",\"child\":189,\"tag\":\"tool-open\"},{\"type\":\"atomic\",\"child\":190},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"tag\",\"child\":109,\"tag\":\"tool-args\"},{\"type\":\"sequence\",\"children\":[191,193]},{\"type\":\"tag\",\"child\":194,\"tag\":\"tool\"},{\"type\":\"rule\",\"name\":\"tool-write-file\",\"child\":195,\"trigger\":false},{\"type\":\"ref\",\"name\":\"tool-write-file\"},{\"type\":\"choice\",\"children\":[151,166,181,196]},{\"type\":\"literal\",\"literal\":\"get_status\"},{\"type\":\"tag\",\"child\":199,\"tag\":\"tool-name\"},{\"type\":\"atomic\",\"child\":200},{\"type\":\"literal\",\"literal\":\"{\"},{\"type\":\"and\",\"child\":202},{\"type\":\"sequence\",\"children\":[201,203]},{\"type\":\"tag\",\"child\":204,\"tag\":\"tool-open\"},{\"type\":\"atomic\",\"child\":205},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"tag\",\"child\":109,\"tag\":\"tool-args\"},{\"type\":\"sequence\",\"children\":[206,208]},{\"type\":\"tag\",\"child\":209,\"tag\":\"tool\"},{\"type\":\"rule\",\"name\":\"tool-get-status\",\"child\":210,\"trigger\":false},{\"type\":\"ref\",\"name\":\"tool-get-status\"},{\"type\":\"choice\",\"children\":[151,166,181,196,211]},{\"type\":\"literal\",\"literal\":\"submit_patch\"},{\"type\":\"tag\",\"child\":214,\"tag\":\"tool-name\"},{\"type\":\"atomic\",\"child\":215},{\"type\":\"literal\",\"literal\":\"{\"},{\"type\":\"and\",\"child\":217},{\"type\":\"sequence\",\"children\":[216,218]},{\"type\":\"tag\",\"child\":219,\"tag\":\"tool-open\"},{\"type\":\"atomic\",\"child\":220},{\"type\":\"ref\",\"name\":\"gemma4-dict\"},{\"type\":\"tag\",\"child\":109,\"tag\":\"tool-args\"},{\"type\":\"sequence\",\"children\":[221,223]},{\"type\":\"tag\",\"child\":224,\"tag\":\"tool\"},{\"type\":\"rule\",\"name\":\"tool-submit-patch\",\"child\":225,\"trigger\":false},{\"type\":\"ref\",\"name\":\"tool-submit-patch\"},{\"type\":\"choice\",\"children\":[151,166,181,196,211,226]},{\"type\":\"literal\",\"literal\":\"<|tool_call>call:\"},{\"type\":\"sequence\",\"children\":[229,228]},{\"type\":\"literal\",\"literal\":\"<tool_call|>\"},{\"type\":\"sequence\",\"children\":[229,228,231]},{\"type\":\"repetition\",\"child\":232,\"min_count\":0,\"max_count\":-1},{\"type\":\"rule\",\"name\":\"tool-call\",\"child\":233,\"trigger\":true},{\"type\":\"ref\",\"name\":\"tool-call\"},{\"type\":\"until\",\"delimiters\":[\"<|tool_call>\"]},{\"type\":\"rule\",\"name\":\"scan-to-toolcall\",\"child\":236,\"trigger\":false},{\"type\":\"ref\",\"name\":\"scan-to-toolcall\"},{\"type\":\"until\",\"delimiters\":[\"<|channel>\",\"<channel|>\",\"<|tool_call>\"]},{\"type\":\"tag\",\"child\":239,\"tag\":\"content\"},{\"type\":\"rule\",\"name\":\"content\",\"child\":240,\"trigger\":false},{\"type\":\"ref\",\"name\":\"content\"},{\"type\":\"sequence\",\"children\":[27,241]},{\"type\":\"rule\",\"name\":\"message\",\"child\":243,\"trigger\":false},{\"type\":\"ref\",\"name\":\"message\"},{\"type\":\"repetition\",\"child\":244,\"min_count\":0,\"max_count\":-1},{\"type\":\"sequence\",\"children\":[2,246]},{\"type\":\"sequence\",\"children\":[2,246,237]},{\"type\":\"sequence\",\"children\":[2,246,237,234]}],\"rules\":{\"start\":2,\"thought\":12,\"gemma4-string\":36,\"gemma4-string-content\":29,\"json-bool\":43,\"gemma4-bool\":45,\"tool-edit-file\":181,\"json-null\":50,\"gemma4-null\":52,\"json-number\":77,\"gemma4-number\":79,\"tool-submit-patch\":226,\"gemma4-dict-key-name\":82,\"scan-to-toolcall\":237,\"tool-read-file\":166,\"gemma4-dict-key\":86,\"gemma4-dict-kv\":93,\"gemma4-dict\":109,\"gemma4-array\":125,\"gemma4-value\":136,\"tool-run-command\":151,\"tool-write-file\":196,\"tool-get-status\":211,\"tool-call\":234,\"content\":241,\"message\":244},\"root\":249}",
+  "message_delimiters": [
+   {
+    "role": "user",
+    "delimiter": "<|turn>user"
+   },
+   {
+    "role": "assistant",
+    "delimiter": "<|turn>model"
+   }
+  ],
+  "reasoning_budget_tokens": -1,
+  "reasoning_budget_start_tag": "<|channel>thought",
+  "reasoning_budget_end_tags": [
+   "<channel|>"
+  ],
+  "reasoning_budget_message": "",
+  "reasoning_control": false,
+  "messages": "[removed: competition task data]",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "run_command",
+     "description": "Execute a shell command inside the repository sandbox.\n\n        You can run any shell command (Python scripts, tests, git commands, etc.).\n        The command runs in the repository workspace. No network access.\n\n        Args:\n            command: Shell command to execute (e.g., \"pytest tests/\", \"python3 script.py\").\n        ",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "command": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "command"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "read_file",
+     "description": "Read the contents of a file from the repository workspace.\n\n        Supports reading specific line ranges using start_line and end_line (1-indexed).\n        To avoid overwhelming the context window, large files are automatically truncated\n        to a maximum number of lines (default: 150 lines).\n\n        Args:\n            filepath: Relative path within the workspace directory (e.g., \"fastapi/main.py\", \"pyproject.toml\").\n            start_line: Optional starting line number (1-indexed, inclusive).\n            end_line: Optional ending line number (1-indexed, inclusive).\n\n        Returns:\n            Dictionary containing file content, line range, and truncation status.\n        ",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "filepath": {
+        "type": "string"
+       },
+       "start_line": {
+        "nullable": true,
+        "type": "integer"
+       },
+       "end_line": {
+        "nullable": true,
+        "type": "integer"
+       }
+      },
+      "required": [
+       "filepath"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_file",
+     "description": "Replace a contiguous block of text in an existing file.\n\n        More token-efficient than write_file for targeted changes. Provide 2-4 lines of unique\n        surrounding context in old_string to ensure an unambiguous match.\n\n        Args:\n            filepath: Relative path to the target file.\n            old_string: Text block to replace.\n            new_string: Replacement text block.\n            allow_multiple: Replace all occurrences of old_string if True.\n\n        Returns:\n            Dictionary containing file status, occurrences count, match strategy, and unified diff.\n        ",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "filepath": {
+        "type": "string"
+       },
+       "old_string": {
+        "type": "string"
+       },
+       "new_string": {
+        "type": "string"
+       },
+       "allow_multiple": {
+        "default": false,
+        "type": "boolean"
+       }
+      },
+      "required": [
+       "filepath",
+       "old_string",
+       "new_string"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file in the workspace.\n\n        Args:\n            filepath: Relative path to the file to create or overwrite.\n            content: Full content of the file.\n        ",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "filepath": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "filepath",
+       "content"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "get_status",
+     "description": "Check active budget details (time, tool calls) and active patch details.",
+     "parameters": {
+      "type": "object",
+      "properties": {}
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_patch",
+     "description": "Capture the current working tree modifications as the agent's submission.\n\n        This generates a unified git diff against the baseline commit. The agent\n        can submit multiple times; only the final submission is evaluated.\n        ",
+     "parameters": {
+      "type": "object",
+      "properties": {}
+     }
+    }
+   }
+  ],
+  "temperature": 0.2,
+  "max_completion_tokens": 384,
+  "top_p": 0.95,
+  "top_k": 64.0,
+  "chat_template_kwargs": {
+   "enable_thinking": true
+  },
+  "thinking_token_budget": 4096,
+  "verbose": true,
+  "return_tokens": true
+ }
+}

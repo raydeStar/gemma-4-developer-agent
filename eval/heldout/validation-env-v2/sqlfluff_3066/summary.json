@@ -1,0 +1,54 @@
+{
+  "instance_id": "sqlfluff_3066",
+  "source_instance_id": "sqlfluff__sqlfluff-3066",
+  "repo": "sqlfluff/sqlfluff",
+  "base_commit": "2b93a26e6f15129fd1846bee52f51077eef7ca0c",
+  "version": "0.12",
+  "gold_files": [
+    "src/sqlfluff/core/templaters/slicers/tracer.py"
+  ],
+  "changed_lines": 20,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sqlfluff_3066",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.047338996999315,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sqlfluff/sqlfluff",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.0697,
+      "targeted_test_files": [
+        "test/core/templaters/jinja_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532562]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.4801,
+      "artifact": "validation-env-v2/sqlfluff_3066/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 4284,
+  "snapshot_sha256": "db7d86e7c744fd106d87da3c775d989ba928bb2f07da9f3a648bd8712354ae7b"
+}

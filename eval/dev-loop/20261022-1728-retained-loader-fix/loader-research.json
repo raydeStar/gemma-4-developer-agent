@@ -1,0 +1,25 @@
+{
+  "upstream_reports": [
+    "https://github.com/ggml-org/llama.cpp/issues/27454",
+    "https://github.com/ggml-org/llama.cpp/issues/28964"
+  ],
+  "sources": {
+    "src/llama-model.cpp": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b11146/src/llama-model.cpp",
+      "path": "eval/dev-loop/20261022-1728-retained-loader-fix/upstream-source/src_llama-model.cpp",
+      "sha256": "530dff0cd544382346cc18520cbdb7d7a6f6743c35f7af52aae0bec11d18992a"
+    },
+    "common/speculative.cpp": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b11146/common/speculative.cpp",
+      "path": "eval/dev-loop/20261022-1728-retained-loader-fix/upstream-source/common_speculative.cpp",
+      "sha256": "c5f070dfc9d3d1af31f92567900d6bb06a8d35fe5fcef6df7cd416be1758dbc2"
+    },
+    "common/arg.cpp": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b11146/common/arg.cpp",
+      "path": "eval/dev-loop/20261022-1728-retained-loader-fix/upstream-source/common_arg.cpp",
+      "sha256": "25c465a79b18a360d8bbe422feafa292ebca1f570985b21d69bbdc0f3df6e1f9"
+    }
+  },
+  "hypothesis": "Recorded failure is consistent with zero-free-memory normalization producing an out-of-range device index. Earlier failed run has no stack or at-load CUDA memory sample, so attribution remains probable, not directly proven.",
+  "workaround": "Explicit tensor-split 1 is inherited by the draft and equals automatic normalized allocation on a healthy single-device system. No offload/context/MTP change."
+}

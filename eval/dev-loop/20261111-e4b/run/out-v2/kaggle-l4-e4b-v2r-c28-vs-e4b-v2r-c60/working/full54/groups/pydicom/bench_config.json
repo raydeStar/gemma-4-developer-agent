@@ -1,0 +1,30 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 0.75,
+  "model_handle": "google/gemma-4/other/gemma-4-e4b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "pydicom_1000",
+    "pydicom_1050",
+    "pydicom_800",
+    "pydicom_965"
+  ],
+  "bundles": [
+    "e4b-v2r-c28",
+    "e4b-v2r-c60"
+  ],
+  "max_bench_minutes": 490,
+  "note": "E4B small-model baseline (23 tasks: swing20 + canaries): e4b-v2r-c28 and e4b-v2r-c60, both v2-reads60 with the model changed to gemma-4-e4b-it-qat-w4a16-ct (and 60 calls in the second); no 31B arm. 2 arms concurrent per task, task_parallel=1. The Kaggle 4xL4 kernel overrides time_scale to 0.75 (calibrated for 31B). No promotion. | Kaggle 4xL4 override time_scale 0.75 (0.61 x measured L4 ratio)",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1795250023.8856373,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-e4b-it-qat-w4a16-ct/2"
+  }
+}

@@ -1,0 +1,93 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-20261016",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+   "RDT_977"
+  ],
+  "patch_validation": true,
+  "bundles": [
+   "gold",
+   "empty"
+  ],
+  "group_parallel": 2,
+  "max_bench_minutes": 360,
+  "sandbox_root": "/content/heldout-sandboxes",
+  "patch_network_isolation": true,
+  "note": "LoRA pool CPU control: gold must resolve and empty must not. No model.",
+  "_heldout_worker": true
+ },
+ "runs": [
+  {
+   "task_id": "RDT_977",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 4.613861999000164,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "sdv-dev/RDT",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "RDT_977",
+   "bundle": "gold",
+   "wall_seconds": 4.635794648000001,
+   "observations": [
+    {
+     "tests": 32,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/RDT_977/bin/python"
+  },
+  {
+   "task_id": "RDT_977",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 4.6575742079999145,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "sdv-dev/RDT",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "RDT_977",
+   "bundle": "empty",
+   "wall_seconds": 4.680609306999941,
+   "observations": [
+    {
+     "tests": 32,
+     "failures": 1,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/RDT_977/bin/python"
+  }
+ ],
+ "cpu_only": true,
+ "python": "/content/heldout-runtime/envs/RDT_977/bin/python",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ }
+}

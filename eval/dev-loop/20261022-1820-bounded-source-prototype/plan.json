@@ -1,0 +1,207 @@
+{
+  "created_utc": "2026-10-23T00:22:39.448709+00:00",
+  "scope": "CPU-only infrastructure prototype; no model inference or promotion evidence",
+  "mechanism": "Carry bounded exact successful read_file observations through actual ADK compaction, independently of generated summary text.",
+  "refutation": "Absent/altered source after real compaction, stale carried source after mutation, cap violation, duplicate carry, cross-session leakage, or non-CPU execution.",
+  "limit_chars": 8000,
+  "eligibility": "Complete, untruncated Python read_file observations only; preserve tool-returned text, not original file bytes.",
+  "invalidation": "Clear all carried source before any tool except read_file/get_status/submit_patch; failed or partial reads supersede older observations.",
+  "schedule": [
+    "control",
+    "bounded"
+  ],
+  "script": [
+    [
+      "run_command",
+      {
+        "command": "git ls-files"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "channels.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "advisory.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "tests/test_delivery.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_00.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_01.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_02.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_03.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_04.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_05.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_06.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_07.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_08.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_09.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_10.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_11.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_12.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_13.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_14.txt"
+      }
+    ]
+  ],
+  "compaction": {
+    "compaction_interval": 5,
+    "overlap_size": 2,
+    "token_threshold": 14336,
+    "event_retention_size": 5
+  },
+  "limits": {
+    "tool_calls": 28,
+    "minutes": 8,
+    "turns": 40,
+    "scripted_upstream_requests": 12,
+    "concurrency": 1,
+    "automatic_retries": 0
+  },
+  "acceptance": [
+    "CPU safety contracts pass",
+    "Both fixture arms trigger actual compaction and lose original source tool messages",
+    "Same scripted responder: control lacks exact source and fails; bounded can derive exact edit from request and passes independent 6-test grader",
+    "Carried block stays <=8000 chars, appears once per request, preserves hashes, and drops stale entries immediately after mutation"
+  ],
+  "resources": {
+    "inference_calls": 0,
+    "owned_gpu_minutes": 0,
+    "api_usd": 0,
+    "vertex_usd": 0,
+    "full_panel": "PARK"
+  },
+  "prior_gpu_minutes_today": 48.130048461755116,
+  "bundle_members": {
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf"
+  },
+  "fixture_members": {
+    "files.json": "f64d77359cb6ea7168cbde18074f0e69f3f8559a9edbbf1209f7650f6baefb2d",
+    "task.json": "c184b9e7a52b8b6bf2b20865af066c1ccf3ccca40fa5f0e26077c5c98b894c22",
+    "toy.tgz": "f130a7e99917bce533cf7e29f11a280ce20f7e73657413b6fe88a9ca7244ebd9"
+  },
+  "prototype_files": {
+    "bounded_source.py": "992ac5683d468d399bc670cf6f10775ff4b08309dbccea30d379557644f8abdd",
+    "common.py": "5e2adcfad36b86cc7272262d5c238fd347b3efe487ac6a9bbce0e33258d573c5",
+    "cpu_guard.py": "8292cd75310d63dba47a54c7019716f13f325ad2b006d65f932b588c56e640b5",
+    "episode.py": "8a6a89589a34d5f9fa8bac8b93e44993d248a354d98cbb3bf9419a80e3a3f242",
+    "long_proxy.py": "32cc6fc431caf2b6b78b723ac7c30e1478716db23ca21431c9f6fdab5c5079bb",
+    "prepare.py": "34ad806bfb921aa2f3979ae52dfd448f0bcd5fd3c400c4aee0ff093d53ff5559",
+    "probe.py": "9b3683450ea4bf66be43d495d60fdb71575cfc183060bee2b1bd10d8cdd7f2ec",
+    "run_cpu.py": "efc1594ce38c198e46a9f0b9772163c9c49990a57d9e77b96da9c8ec7f04ec93",
+    "strict_proxy.py": "6b17a20a09202d01b6a96dc8c90f59f976a8c279f5c2febe4fb41c58657a66cd",
+    "test_cpu.py": "f11821aff121e609afd2f1a4264c0faa51e2959338ea20bf6af88f48b6b667fb"
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "runtime_files": {
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/apps/compaction.py": "a80fbd53ecc372c3811ed79533dff031ddbc3402447bfdfc212c73b8f36d8682",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/apps/llm_event_summarizer.py": "51ca4af8bda8b7d2a547ca1c85008a43eb63b8213fdee68f7a250b03413cd9e4",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/flows/llm_flows/contents.py": "f0441e4903e0f9f41cd99b6f8fdbfdac9843923dabc1d998e19112d20d2ce6fa",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/harness/agent_runner.py": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/tools/workspace.py": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6"
+  },
+  "limitations": [
+    "Harness-only extension; competition bundle integration unproven",
+    "Scripted responder pass/fail is not model behavior",
+    "No extra source retrieval; no retained-source/no-compaction arm",
+    "Normal summary overhead remains; source overhead is capped in characters, not tokens"
+  ]
+}

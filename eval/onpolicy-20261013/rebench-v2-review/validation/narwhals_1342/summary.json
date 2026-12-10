@@ -1,0 +1,52 @@
+{
+  "instance_id": "narwhals_1342",
+  "source_instance_id": "narwhals-dev__narwhals-1342",
+  "repo": "narwhals-dev/narwhals",
+  "base_commit": "74dd9db65c886616703dce4865b9549e1f14dc56",
+  "created_at": "2024-11-09 20:41:41",
+  "version": "unspecified",
+  "environment": "narwhals",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "narwhals_1342",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.1017585470000313,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": "Required test node did not pass: test_rank_expr",
+      "trace_path": null,
+      "metadata": {},
+      "repo": "narwhals-dev/narwhals",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.1115,
+      "targeted_test_files": [
+        "tests/expr_and_series/rank_test.py",
+        "tests/frame/to_arrow_test.py",
+        "tests/frame/write_parquet_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532229]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.0375,
+      "artifact": "validation/narwhals_1342/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2251,
+  "snapshot_sha256": "3e899975c0336453f8a41e7f4c1f6f01394dba670183579cc4071ade23b67008"
+}

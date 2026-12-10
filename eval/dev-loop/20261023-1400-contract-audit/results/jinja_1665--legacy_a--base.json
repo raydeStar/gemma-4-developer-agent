@@ -1,0 +1,222 @@
+{
+  "run_id": "jinja_1665--legacy_a--base",
+  "pytest_exit": 0,
+  "pytest_seconds": 0.17506619499999942,
+  "reports": [
+    {
+      "node": "tests/test_idtracking.py::test_basics",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.000147414000025492,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_basics",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00022125099997083453,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_basics",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00015422399997078173,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_complex",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 9.741999997459061e-05,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_complex",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00048805299991272477,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_complex",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00014917099997546757,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_stores",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00015489000008983567,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_stores",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00018328099997688696,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_stores",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001139390000162166,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_stores_undefined",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 9.680499999831227e-05,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_stores_undefined",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00024120399996263586,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_stores_undefined",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00010116399994331005,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_multi_scope",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 9.263499998724001e-05,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_multi_scope",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0002261280000084298,
+      "failure": null
+    },
+    {
+      "node": "tests/test_idtracking.py::test_if_branching_multi_scope",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011019800001577096,
+      "failure": null
+    }
+  ],
+  "collection_errors": [],
+  "observed_changed_functions": {
+    "tests/test_idtracking.py::test_basics": [
+      "src/jinja2/idtracking.py:115:declare_parameter",
+      "src/jinja2/idtracking.py:119:load",
+      "src/jinja2/idtracking.py:178:__init__",
+      "src/jinja2/idtracking.py:181:_simple_visit",
+      "src/jinja2/idtracking.py:205:visit_For",
+      "src/jinja2/idtracking.py:238:__init__",
+      "src/jinja2/idtracking.py:241:visit_Name",
+      "src/jinja2/idtracking.py:25:symbols_for_node",
+      "src/jinja2/idtracking.py:289:visit_Assign",
+      "src/jinja2/idtracking.py:294:visit_For",
+      "src/jinja2/idtracking.py:34:__init__",
+      "src/jinja2/idtracking.py:49:analyze_node",
+      "src/jinja2/idtracking.py:53:_define_ref",
+      "src/jinja2/idtracking.py:71:find_ref",
+      "src/jinja2/idtracking.py:97:store"
+    ],
+    "tests/test_idtracking.py::test_complex": [
+      "src/jinja2/idtracking.py:115:declare_parameter",
+      "src/jinja2/idtracking.py:119:load",
+      "src/jinja2/idtracking.py:123:branch_update",
+      "src/jinja2/idtracking.py:150:dump_stores",
+      "src/jinja2/idtracking.py:178:__init__",
+      "src/jinja2/idtracking.py:181:_simple_visit",
+      "src/jinja2/idtracking.py:205:visit_For",
+      "src/jinja2/idtracking.py:238:__init__",
+      "src/jinja2/idtracking.py:241:visit_Name",
+      "src/jinja2/idtracking.py:255:visit_If",
+      "src/jinja2/idtracking.py:259:inner_visit",
+      "src/jinja2/idtracking.py:25:symbols_for_node",
+      "src/jinja2/idtracking.py:273:visit_Macro",
+      "src/jinja2/idtracking.py:289:visit_Assign",
+      "src/jinja2/idtracking.py:294:visit_For",
+      "src/jinja2/idtracking.py:317:visit_Block",
+      "src/jinja2/idtracking.py:34:__init__",
+      "src/jinja2/idtracking.py:49:analyze_node",
+      "src/jinja2/idtracking.py:53:_define_ref",
+      "src/jinja2/idtracking.py:71:find_ref",
+      "src/jinja2/idtracking.py:89:copy",
+      "src/jinja2/idtracking.py:97:store"
+    ],
+    "tests/test_idtracking.py::test_if_branching_stores": [
+      "src/jinja2/idtracking.py:119:load",
+      "src/jinja2/idtracking.py:123:branch_update",
+      "src/jinja2/idtracking.py:150:dump_stores",
+      "src/jinja2/idtracking.py:178:__init__",
+      "src/jinja2/idtracking.py:181:_simple_visit",
+      "src/jinja2/idtracking.py:238:__init__",
+      "src/jinja2/idtracking.py:241:visit_Name",
+      "src/jinja2/idtracking.py:255:visit_If",
+      "src/jinja2/idtracking.py:259:inner_visit",
+      "src/jinja2/idtracking.py:25:symbols_for_node",
+      "src/jinja2/idtracking.py:289:visit_Assign",
+      "src/jinja2/idtracking.py:34:__init__",
+      "src/jinja2/idtracking.py:49:analyze_node",
+      "src/jinja2/idtracking.py:53:_define_ref",
+      "src/jinja2/idtracking.py:71:find_ref",
+      "src/jinja2/idtracking.py:89:copy",
+      "src/jinja2/idtracking.py:97:store"
+    ],
+    "tests/test_idtracking.py::test_if_branching_stores_undefined": [
+      "src/jinja2/idtracking.py:119:load",
+      "src/jinja2/idtracking.py:123:branch_update",
+      "src/jinja2/idtracking.py:150:dump_stores",
+      "src/jinja2/idtracking.py:178:__init__",
+      "src/jinja2/idtracking.py:181:_simple_visit",
+      "src/jinja2/idtracking.py:238:__init__",
+      "src/jinja2/idtracking.py:241:visit_Name",
+      "src/jinja2/idtracking.py:255:visit_If",
+      "src/jinja2/idtracking.py:259:inner_visit",
+      "src/jinja2/idtracking.py:25:symbols_for_node",
+      "src/jinja2/idtracking.py:289:visit_Assign",
+      "src/jinja2/idtracking.py:34:__init__",
+      "src/jinja2/idtracking.py:49:analyze_node",
+      "src/jinja2/idtracking.py:53:_define_ref",
+      "src/jinja2/idtracking.py:71:find_ref",
+      "src/jinja2/idtracking.py:89:copy",
+      "src/jinja2/idtracking.py:97:store"
+    ],
+    "tests/test_idtracking.py::test_if_branching_multi_scope": [
+      "src/jinja2/idtracking.py:115:declare_parameter",
+      "src/jinja2/idtracking.py:119:load",
+      "src/jinja2/idtracking.py:123:branch_update",
+      "src/jinja2/idtracking.py:178:__init__",
+      "src/jinja2/idtracking.py:181:_simple_visit",
+      "src/jinja2/idtracking.py:205:visit_For",
+      "src/jinja2/idtracking.py:238:__init__",
+      "src/jinja2/idtracking.py:241:visit_Name",
+      "src/jinja2/idtracking.py:255:visit_If",
+      "src/jinja2/idtracking.py:259:inner_visit",
+      "src/jinja2/idtracking.py:25:symbols_for_node",
+      "src/jinja2/idtracking.py:289:visit_Assign",
+      "src/jinja2/idtracking.py:294:visit_For",
+      "src/jinja2/idtracking.py:34:__init__",
+      "src/jinja2/idtracking.py:49:analyze_node",
+      "src/jinja2/idtracking.py:53:_define_ref",
+      "src/jinja2/idtracking.py:71:find_ref",
+      "src/jinja2/idtracking.py:89:copy",
+      "src/jinja2/idtracking.py:97:store"
+    ]
+  },
+  "loaded_project_modules": {},
+  "wrong_source_modules": {},
+  "blocked_operations": [],
+  "targets": [
+    "tests/test_idtracking.py"
+  ],
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/base"
+}

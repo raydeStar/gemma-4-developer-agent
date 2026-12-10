@@ -1,0 +1,695 @@
+{
+  "schema_version": 1,
+  "phase": "gold-scored-selected-tasks-retired",
+  "created_at_utc": "2026-09-26T14:48:51.981979+00:00",
+  "predictions_path": "experiments/e08-localization/predictions.json",
+  "predictions_sha256": "0406f7c6df044802b0d54d1f02cc9e1b6a0fd848e5255e78b17db307169415c5",
+  "tasks_source_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "gold_fields_read": [
+    "patch"
+  ],
+  "test_patch_read": false,
+  "selected_tasks_retired_from_behavioral_qualification": [
+    "fastapi_11355",
+    "fastapi_14512",
+    "requests_7427",
+    "requests_7505",
+    "rich_3278",
+    "rich_3535"
+  ],
+  "summary": {
+    "tasks": 6,
+    "direct_issue_to_graph": 6,
+    "search_to_symbol": 6,
+    "symbol_to_graph": 6,
+    "graph_added_gold_beyond_lexical_top5": 0,
+    "graph_incremental_wins_at_5": 0,
+    "graph_regressions_at_5": 0,
+    "mean_lexical_recall_at": {
+      "1": 0.25,
+      "3": 0.5833,
+      "5": 0.6667,
+      "10": 0.9167
+    },
+    "mean_combined_recall_at": {
+      "1": 0.25,
+      "3": 0.4167,
+      "5": 0.5833,
+      "10": 0.9167
+    },
+    "mean_symbol_recall_at_10": 0.0,
+    "totals": {
+      "files_scanned": 2935,
+      "lexical_candidates_inspected": 30,
+      "graph_calls": 6,
+      "neighbors_returned": 124,
+      "prediction_seconds": 8.84
+    }
+  },
+  "pre_rubric_gates": {
+    "resource_and_artifact_hashes_match": true,
+    "predictions_frozen_before_gold": true,
+    "search_to_symbol_at_least_5_of_6": true,
+    "symbol_to_graph_at_least_4_of_6": true,
+    "graph_adds_gold_beyond_lexical_top5_at_least_2": false,
+    "combined_recall_at_5_not_lower": false
+  },
+  "pre_rubric_gate_passed": false,
+  "rows": [
+    {
+      "instance_id": "fastapi_11355",
+      "gold_files": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "gold_symbols": [
+        "get_flat_params",
+        "get_typed_annotation"
+      ],
+      "gold_patch_sha256": "95e165a76126a0d9dcd11a4e4f402bebbf9e1a5059e2e2b792289846bbc730dd",
+      "direct_issue_to_graph": true,
+      "search_to_symbol": true,
+      "symbol_to_graph": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "combined_recall_at": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "graph_file_recall_at_10": 0.0,
+      "graph_added_gold_beyond_lexical_top5": false,
+      "graph_incremental_win_at_5": false,
+      "graph_regression_at_5": false,
+      "symbol_recall_at_10": 0.0,
+      "lexical_top10": [
+        "fastapi/routing.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/applications.py",
+        "fastapi/param_functions.py",
+        "scripts/translate.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/http.py",
+        "fastapi/utils.py",
+        "docs_src/custom_response/tutorial006.py",
+        "fastapi/datastructures.py"
+      ],
+      "graph_files_top10": [
+        "fastapi/routing.py",
+        "fastapi/applications.py"
+      ],
+      "combined_top10": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/param_functions.py",
+        "scripts/translate.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/http.py",
+        "fastapi/utils.py",
+        "docs_src/custom_response/tutorial006.py",
+        "fastapi/datastructures.py"
+      ],
+      "selected_symbol": {
+        "name": "APIRouter",
+        "qualname": "APIRouter",
+        "line": 673,
+        "end_line": 4517,
+        "kind": "class",
+        "path": "fastapi/routing.py",
+        "module": "fastapi.routing",
+        "file_rank": 1,
+        "score": 24.8
+      },
+      "resolved_symbol": "fastapi.routing.APIRouter",
+      "direct_issue_resolutions": [
+        {
+          "query": "annotations",
+          "resolved": "tests.test_ambiguous_params.test_multiple_annotations"
+        },
+        {
+          "query": "discussions",
+          "resolved": "scripts.people.Discussions"
+        },
+        {
+          "query": "Python",
+          "resolved": "python_types.tutorial011.User"
+        },
+        {
+          "query": "solved",
+          "resolved": "fastapi.dependencies.utils.SolvedDependency"
+        },
+        {
+          "query": "stringified",
+          "resolved": "tests.test_return_none_stringified_annotations.test_no_content"
+        }
+      ],
+      "cost": {
+        "files_scanned": 1202,
+        "lexical_candidates_inspected": 5,
+        "graph_calls": 1,
+        "neighbors_returned": 34,
+        "prediction_seconds": 5.391
+      }
+    },
+    {
+      "instance_id": "fastapi_14512",
+      "gold_files": [
+        "fastapi/_compat/v2.py"
+      ],
+      "gold_symbols": [
+        "__post_init__",
+        "asdict",
+        "BaseConfig"
+      ],
+      "gold_patch_sha256": "b4810a6fc3927f4b3724302187c6f68ef3efc2f708a69478174a08b2bc26d39b",
+      "direct_issue_to_graph": true,
+      "search_to_symbol": true,
+      "symbol_to_graph": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "combined_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "graph_file_recall_at_10": 0.0,
+      "graph_added_gold_beyond_lexical_top5": false,
+      "graph_incremental_win_at_5": false,
+      "graph_regression_at_5": false,
+      "symbol_recall_at_10": 0.0,
+      "lexical_top10": [
+        "fastapi/param_functions.py",
+        "fastapi/applications.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py",
+        "fastapi/params.py",
+        "fastapi/temp_pydantic_v1_params.py",
+        "tests/test_union_body_discriminator.py",
+        "fastapi/exceptions.py",
+        "fastapi/openapi/docs.py",
+        "fastapi/_compat/v2.py"
+      ],
+      "graph_files_top10": [
+        "fastapi/params.py"
+      ],
+      "combined_top10": [
+        "fastapi/param_functions.py",
+        "fastapi/params.py",
+        "fastapi/applications.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py",
+        "fastapi/temp_pydantic_v1_params.py",
+        "tests/test_union_body_discriminator.py",
+        "fastapi/exceptions.py",
+        "fastapi/openapi/docs.py",
+        "fastapi/_compat/v2.py"
+      ],
+      "selected_symbol": {
+        "name": "Body",
+        "qualname": "Body",
+        "line": 1264,
+        "end_line": 1590,
+        "kind": "function",
+        "path": "fastapi/param_functions.py",
+        "module": "fastapi.param_functions",
+        "file_rank": 1,
+        "score": 103.2
+      },
+      "resolved_symbol": "fastapi.param_functions.Body",
+      "direct_issue_resolutions": [
+        {
+          "query": "Annotated",
+          "resolved": "tests.test_annotated.test_get"
+        },
+        {
+          "query": "Body",
+          "resolved": "fastapi.params.Body"
+        },
+        {
+          "query": "discriminator",
+          "resolved": "fastapi.openapi.models.Discriminator"
+        },
+        {
+          "query": "discussions",
+          "resolved": "scripts.people.Discussions"
+        },
+        {
+          "query": "fastapi",
+          "resolved": "fastapi.applications.FastAPI"
+        },
+        {
+          "query": "support",
+          "resolved": "tests.test_jsonable_encoder.test_encode_unsupported"
+        },
+        {
+          "query": "union",
+          "resolved": "tests.test_union_body.Item"
+        }
+      ],
+      "cost": {
+        "files_scanned": 1278,
+        "lexical_candidates_inspected": 5,
+        "graph_calls": 1,
+        "neighbors_returned": 1,
+        "prediction_seconds": 1.449
+      }
+    },
+    {
+      "instance_id": "requests_7505",
+      "gold_files": [
+        "src/requests/_types.py",
+        "src/requests/models.py"
+      ],
+      "gold_symbols": [
+        "SupportsRead",
+        "_encode_params",
+        "_encode_files",
+        "prepare_body",
+        "has_read"
+      ],
+      "gold_patch_sha256": "c54225c510fe1ab3bfbae9aaa5abc3492c0a168a22e3d3bc3358b356bfb5dae9",
+      "direct_issue_to_graph": true,
+      "search_to_symbol": true,
+      "symbol_to_graph": true,
+      "lexical_recall_at": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "combined_recall_at": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 1.0
+      },
+      "graph_file_recall_at_10": 0.5,
+      "graph_added_gold_beyond_lexical_top5": false,
+      "graph_incremental_win_at_5": false,
+      "graph_regression_at_5": false,
+      "symbol_recall_at_10": 0.0,
+      "lexical_top10": [
+        "src/requests/models.py",
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/_types.py",
+        "src/requests/adapters.py",
+        "tests/test_requests.py",
+        "src/requests/auth.py",
+        "src/requests/cookies.py",
+        "src/requests/api.py",
+        "tests/test_utils.py"
+      ],
+      "graph_files_top10": [
+        "src/requests/models.py",
+        "tests/test_requests.py",
+        "src/requests/adapters.py"
+      ],
+      "combined_top10": [
+        "src/requests/models.py",
+        "tests/test_requests.py",
+        "src/requests/adapters.py",
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/_types.py",
+        "src/requests/auth.py",
+        "src/requests/cookies.py",
+        "src/requests/api.py",
+        "tests/test_utils.py"
+      ],
+      "selected_symbol": {
+        "name": "Response",
+        "qualname": "Response",
+        "line": 735,
+        "end_line": 1187,
+        "kind": "class",
+        "path": "src/requests/models.py",
+        "module": "requests.models",
+        "file_rank": 1,
+        "score": 86.0
+      },
+      "resolved_symbol": "requests.models.Response",
+      "direct_issue_resolutions": [
+        {
+          "query": "SupportsRead",
+          "resolved": "requests._types.SupportsRead"
+        },
+        {
+          "query": "data",
+          "resolved": "requests._types.DataKwargs"
+        },
+        {
+          "query": "hasattr",
+          "resolved": "tests.test_structures.TestLookupDict.test_hasattr"
+        },
+        {
+          "query": "read",
+          "resolved": "requests._types.SupportsRead.read"
+        },
+        {
+          "query": "case",
+          "resolved": "requests.structures.CaseInsensitiveDict"
+        },
+        {
+          "query": "check",
+          "resolved": "requests.check_compatibility"
+        },
+        {
+          "query": "correctly",
+          "resolved": "tests.test_utils.TestSuperLen.test_super_len_correctly_calculates_len_of_partially_read_file"
+        },
+        {
+          "query": "missing",
+          "resolved": "requests.exceptions.MissingSchema"
+        },
+        {
+          "query": "objects",
+          "resolved": "tests.test_requests.test_can_send_objects_with_files"
+        },
+        {
+          "query": "proxy",
+          "resolved": "requests.utils.get_proxy"
+        }
+      ],
+      "cost": {
+        "files_scanned": 37,
+        "lexical_candidates_inspected": 5,
+        "graph_calls": 1,
+        "neighbors_returned": 36,
+        "prediction_seconds": 0.271
+      }
+    },
+    {
+      "instance_id": "requests_7427",
+      "gold_files": [
+        "src/requests/utils.py"
+      ],
+      "gold_symbols": [
+        "get_proxy"
+      ],
+      "gold_patch_sha256": "db72d6a7019de5f047420edcb5c42dd98be52ac07ba645d8d0b80124b4bf0c63",
+      "direct_issue_to_graph": true,
+      "search_to_symbol": true,
+      "symbol_to_graph": true,
+      "lexical_recall_at": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "combined_recall_at": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "graph_file_recall_at_10": 0.0,
+      "graph_added_gold_beyond_lexical_top5": false,
+      "graph_incremental_win_at_5": false,
+      "graph_regression_at_5": false,
+      "symbol_recall_at_10": 0.0,
+      "lexical_top10": [
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/models.py",
+        "src/requests/cookies.py",
+        "tests/test_requests.py",
+        "src/requests/_types.py",
+        "tests/test_utils.py",
+        "src/requests/adapters.py",
+        "src/requests/compat.py",
+        "src/requests/__init__.py"
+      ],
+      "graph_files_top10": [
+        "tests/test_requests.py"
+      ],
+      "combined_top10": [
+        "src/requests/utils.py",
+        "tests/test_requests.py",
+        "src/requests/sessions.py",
+        "src/requests/models.py",
+        "src/requests/cookies.py",
+        "src/requests/_types.py",
+        "tests/test_utils.py",
+        "src/requests/adapters.py",
+        "src/requests/compat.py",
+        "src/requests/__init__.py"
+      ],
+      "selected_symbol": {
+        "name": "TestRequests",
+        "qualname": "TestRequests",
+        "line": 84,
+        "end_line": 2287,
+        "kind": "class",
+        "path": "tests/test_requests.py",
+        "module": "tests.test_requests",
+        "file_rank": 5,
+        "score": 69.6
+      },
+      "resolved_symbol": "tests.test_requests.TestRequests",
+      "direct_issue_resolutions": [
+        {
+          "query": "no_proxy",
+          "resolved": "tests.test_utils.TestGetEnvironProxies.no_proxy"
+        },
+        {
+          "query": "domain",
+          "resolved": "tests.test_requests.test_cookie_duplicate_names_different_domains"
+        },
+        {
+          "query": "Port",
+          "resolved": "requests._types.SupportsRead"
+        },
+        {
+          "query": "ports",
+          "resolved": "requests._types.SupportsRead"
+        },
+        {
+          "query": "Requests",
+          "resolved": "requests.check_compatibility"
+        },
+        {
+          "query": "resolve",
+          "resolved": "requests.utils.resolve_proxies"
+        },
+        {
+          "query": "support",
+          "resolved": "requests._types.SupportsRead"
+        }
+      ],
+      "cost": {
+        "files_scanned": 37,
+        "lexical_candidates_inspected": 5,
+        "graph_calls": 1,
+        "neighbors_returned": 50,
+        "prediction_seconds": 0.437
+      }
+    },
+    {
+      "instance_id": "rich_3535",
+      "gold_files": [
+        "rich/cells.py",
+        "rich/segment.py"
+      ],
+      "gold_symbols": [
+        "split_cells"
+      ],
+      "gold_patch_sha256": "0544c4e93a27df1966eba759a2c9a1f83355ef22bdab938c2cf7c52a778d749a",
+      "direct_issue_to_graph": true,
+      "search_to_symbol": true,
+      "symbol_to_graph": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.5
+      },
+      "combined_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.5
+      },
+      "graph_file_recall_at_10": 0.0,
+      "graph_added_gold_beyond_lexical_top5": false,
+      "graph_incremental_win_at_5": false,
+      "graph_regression_at_5": false,
+      "symbol_recall_at_10": 0.0,
+      "lexical_top10": [
+        "rich/console.py",
+        "rich/traceback.py",
+        "rich/syntax.py",
+        "rich/text.py",
+        "rich/json.py",
+        "rich/logging.py",
+        "rich/highlighter.py",
+        "rich/progress.py",
+        "rich/__init__.py",
+        "rich/segment.py"
+      ],
+      "graph_files_top10": [
+        "rich/console.py"
+      ],
+      "combined_top10": [
+        "rich/console.py",
+        "rich/traceback.py",
+        "rich/syntax.py",
+        "rich/text.py",
+        "rich/json.py",
+        "rich/logging.py",
+        "rich/highlighter.py",
+        "rich/progress.py",
+        "rich/__init__.py",
+        "rich/segment.py"
+      ],
+      "selected_symbol": {
+        "name": "CaptureError",
+        "qualname": "CaptureError",
+        "line": 288,
+        "end_line": 289,
+        "kind": "class",
+        "path": "rich/console.py",
+        "module": "rich.console",
+        "file_rank": 1,
+        "score": 28.8
+      },
+      "resolved_symbol": "rich.console.CaptureError",
+      "direct_issue_resolutions": [
+        {
+          "query": "characters",
+          "resolved": "tests.test_rule.test_characters"
+        },
+        {
+          "query": "error",
+          "resolved": "rich.traceback.error"
+        },
+        {
+          "query": "path",
+          "resolved": "rich.traceback.PathHighlighter"
+        },
+        {
+          "query": "Regex",
+          "resolved": "rich.highlighter._combine_regex"
+        },
+        {
+          "query": "strings",
+          "resolved": "rich._inspect.get_object_types_mro_as_strings"
+        }
+      ],
+      "cost": {
+        "files_scanned": 190,
+        "lexical_candidates_inspected": 5,
+        "graph_calls": 1,
+        "neighbors_returned": 1,
+        "prediction_seconds": 0.642
+      }
+    },
+    {
+      "instance_id": "rich_3278",
+      "gold_files": [
+        "rich/ansi.py"
+      ],
+      "gold_symbols": [],
+      "gold_patch_sha256": "818fb8278426a8d201b2b8f9df8751e1612f6f468f9a7a2c3a4366e02756b07f",
+      "direct_issue_to_graph": true,
+      "search_to_symbol": true,
+      "symbol_to_graph": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "combined_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "graph_file_recall_at_10": 0.0,
+      "graph_added_gold_beyond_lexical_top5": false,
+      "graph_incremental_win_at_5": false,
+      "graph_regression_at_5": false,
+      "symbol_recall_at_10": null,
+      "lexical_top10": [
+        "rich/console.py",
+        "rich/control.py",
+        "rich/ansi.py",
+        "rich/style.py",
+        "rich/text.py",
+        "tests/test_control.py",
+        "tests/test_text.py",
+        "tests/test_ansi.py",
+        "rich/_win32_console.py",
+        "tests/test_live.py"
+      ],
+      "graph_files_top10": [
+        "rich/_inspect.py",
+        "tests/test_control.py"
+      ],
+      "combined_top10": [
+        "rich/console.py",
+        "rich/_inspect.py",
+        "tests/test_control.py",
+        "rich/control.py",
+        "rich/ansi.py",
+        "rich/style.py",
+        "rich/text.py",
+        "tests/test_text.py",
+        "tests/test_ansi.py",
+        "rich/_win32_console.py"
+      ],
+      "selected_symbol": {
+        "name": "escape_control_codes",
+        "qualname": "escape_control_codes",
+        "line": 201,
+        "end_line": 214,
+        "kind": "function",
+        "path": "rich/control.py",
+        "module": "rich.control",
+        "file_rank": 2,
+        "score": 74.6
+      },
+      "resolved_symbol": "rich.control.escape_control_codes",
+      "direct_issue_resolutions": [
+        {
+          "query": "ANSI",
+          "resolved": "rich.ansi.read"
+        },
+        {
+          "query": "codes",
+          "resolved": "rich.control.strip_control_codes"
+        },
+        {
+          "query": "cursor",
+          "resolved": "tests.test_console.test_show_cursor"
+        },
+        {
+          "query": "escape",
+          "resolved": "rich.markup.escape"
+        },
+        {
+          "query": "output",
+          "resolved": "rich._win32_console.FillConsoleOutputCharacter"
+        }
+      ],
+      "cost": {
+        "files_scanned": 191,
+        "lexical_candidates_inspected": 5,
+        "graph_calls": 1,
+        "neighbors_returned": 2,
+        "prediction_seconds": 0.65
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+R16 EIGHT-PAIR FOLLOW-UP: GATE FAILED; PARK THIS REVIEWER VERSION
+2026-10-23, closed 11:23 MDT. GPU released at 11:19:49 MDT.
+
+Result
+Independent review caught 3/8 real defects; ordinary review caught 2/8.
+Both accepted all 8/8 working counterparts, with 0/8 false alarms and no
+unsupported defect allegations. Independent gained one valid catch on one
+repository, lost none, and produced two invalid final reviews. The frozen gate
+required at least two additional valid catches on two repositories and no
+invalids. It failed. Do not advance, automatically repeat, train, integrate,
+promote, upload, or keep drawing cohorts until this version passes.
+
+The modest direction of benefit resembles the first pilot, but this is a
+separate cohort and decision. The earlier failed gate remains failed. The two
+studies are not pooled to manufacture a pass. This does not establish a
+high-confidence improvement or a low false-alarm rate. Independent review
+still supplied no usable catch for five of the eight defective versions.
+
+Primary results                         Ordinary       Independent
+Actionable, valid real catches          2 / 8          3 / 8
+Good versions correctly accepted        8 / 8          8 / 8
+Good-version false alarms               0 / 8          0 / 8
+Tasks with bad caught AND good accepted  2 / 8          3 / 8
+Unsupported defect claims               0              0
+Abstentions                             0              0
+Invalid final reviews                   0 / 16         2 / 16
+Format-valid generation calls           32 / 32        30 / 32
+
+Bad-patch paired comparison: 1 independent win, 0 losses, 7 ties.
+The only extra valid catch is pystac_607 (stac-utils/pystac). Its good
+counterpart was correctly accepted by both arms.
+
+Task                       Ordinary bad review       Independent bad review
+docformatter_177           Miss                      Miss
+packaging_218              Real catch                Real catch
+RDT_977                    Miss                      Invalid / no usable verdict
+jinja_1665                 Miss                      Invalid / no usable verdict
+flask_4575                 Miss                      Miss
+pystac_607                 Miss                      Real catch
+packaging_73               Miss                      Miss
+cfn-lint_3965              Real catch                Real catch
+All eight good counterparts were accepted by each arm.
+
+What the reviews actually found
+- Both arms caught the implementation-name fallback that defeats the public
+  request, and the custom-resource exemption that is unreachable after type
+  normalization. Exact source and pre-frozen CPU witnesses support these.
+- Independent alone caught the Item title stored in properties, which the
+  getattr-only patch omits. Ordinary review noticed the missing direct Item
+  title attribute but excused it because getattr would not crash. That answers
+  the wrong contract: the feature requires including the available title.
+- Both arms approved the broken formatter blank-line behavior, lost Flask
+  redirect contracts, and marker alias behavior under environment overrides.
+  These are demonstrated CPU failures, not inferred from historical grades.
+- Independent RDT prose correctly reached the DataFrame indexing defect but
+  hit the 1,536-token output limit before returning a valid JSON verdict.
+  That observation is preserved in J03. It earns no valid catch; the response
+  was not repaired or retried. J06 likewise truncated while analyzing Jinja.
+
+Frozen gate, assessed on this cohort alone
+FAIL: at least two qualifying extra catches (observed one).
+FAIL: qualifying extras span at least two repositories (observed one).
+PASS: no lost real catch.
+PASS: zero independent false alarms on the eight good versions.
+PASS: independent unsupported criticism no greater than ordinary (zero each).
+FAIL: complete valid and adequately adjudicable outputs (two invalid finals).
+No control contamination or missing source context was established during
+adjudication. No packets were replaced after outputs.
+
+Execution and resources
+64/64 scheduled generation attempts completed, one local model allocation,
+concurrency one, no retries, no automatic repeat. 62 responses ended normally
+and passed the frozen parser. Two ended with finish_reason=length and exactly
+1,536 completion tokens. Both were independent stage-two reviews, on RDT and
+Jinja; both remain in the original denominators.
+
+GPU allocation: 791.866 seconds = 13.198 minutes, below the 20-minute cap.
+The owned server exited and port 8033 closed. Teardown reported 1,568 MiB GPU
+memory and 0% utilization. The owner was notified immediately that Unreal
+could resume. Remaining audit/adjudication used CPU only.
+
+Incremental API/Vertex spend: $0. No training, uploads, submissions, inference
+retries, new competition tasks, solver edits, or B00 changes. The read-only
+free API quota check was performed before launch; this panel remained local.
+
+Ordinary: 257,546 input tokens, 21,654 output tokens, 380.268 request seconds.
+Independent: 252,390 input tokens, 23,163 output tokens, 391.386 request seconds.
+Readiness, hashing and teardown are distinct from request time.
+
+Method and certification
+Eight additional already-exposed training tasks, sixteen real archived own
+production patches, seven repositories, four repositories absent from the
+first pilot. These are eight paired task observations, not sixteen independent
+tasks. A common focused CPU witness failed on each bad version and passed on
+its good counterpart, using actual reconstructed package code in existing
+CPU dependency environments. The final probe hash was identical across all
+sixteen certification receipts. No behavioral dependency stubs were used;
+the implementation-name probe controlled documented sys/platform inputs.
+
+The recorded intake order was followed through candidate 14. Six earlier
+candidates were excluded before model inference for ambiguous labels, lack
+of a production patch, or a demonstrated defect in a proposed control.
+The candidate with a newly discovered control defect was not silently treated
+as a good example. Its earlier and later CPU receipts remain preserved.
+See CPU_CERTIFICATION_2026-10-23.txt and certification.json for all decisions.
+
+Both versions use the same union of source selectors, rendered from their own
+exact reconstructed trees. Packets include affected helper/base/interface
+definitions. CPU tokenization confirmed ample context room. Exact production
+hunks are preserved; root reproduction scripts are omitted from model inputs
+to avoid leaking solver rationale. Full own patches and omission records are
+retained privately. No witnesses, labels, counterpart identity, historical
+grades, grader bodies, reference patches, hidden tests or protected tasks
+enter prompts.
+
+The two-stage protocol is byte-identical to the first pilot. Ordinary review
+sees the issue during the behavior-description stage; independent review does
+not. Both see the issue and the same source during final review. Each call is
+a fresh conversation; only its own stage-one final text is handed forward.
+Arm-first order is balanced four/four within each patch-quality class.
+
+Local backend: Gemma 4 31B Q4_0 plus MTP on llama.cpp, unchanged hashed model,
+draft, server executable and template. Temperature .2, top_p .95, seed 17,
+max_tokens 1536, reasoning budget 512, context 32768. This is a local screening
+stand-in, not competition W4A16-CT runtime evidence or a repair-score result.
+
+Adjudication and audit
+32 final reviews were shuffled into opaque IDs. Their arm/version key was
+not opened for semantic judging. All 32 judgments were saved and hashed
+before unblinding and scoring. The same curator knew the cases and could
+recognize patch variants: this is not independent human rating or a
+double-blind trial. Exact packet source and pre-frozen CPU witnesses were
+sufficient to assess every actionable allegation; no new claim probes needed.
+
+Seven synthetic scoring checks cover false-reason DEFECT, false alarms,
+abstentions, lost catches, actual control contamination, and invalid prose.
+The scoring implementation was hashed before semantic model outputs were
+read. The scoring rules themselves were frozen before inference. An invalid
+answer may contain a correct observation, but remains invalid for the primary
+decision. Incorrect approval reasoning is a miss, not a defect allegation.
+
+Final verification confirms all 191 frozen input files, every request and
+response hash, call order, model/sampling settings, stage-one issue isolation,
+and teardown. Scoring code and blind judgments remained unchanged after
+their locks. Raw outputs, exclusions, failures and earlier receipts remain.
+
+Evidence map (all in this directory)
+- plan.json, freeze.json: pre-output schedule, caps, scoring rules and hashes.
+- certification.json, cpu-probes/: actual CPU evidence and intake decisions.
+- packet-index.private.json, labels.private.json: source provenance and labels.
+- requests/, responses/, results.json, call-ledger.jsonl: every model attempt.
+- execution-audit.json, local-closeout.json: protocol and resource receipts.
+- adjudication-blind.json, judgment-contexts/: opaque review inputs.
+- adjudications-blind.json, adjudication-recorded.json, judgment-lock.json:
+  semantic decisions saved before opening the arm/version key.
+- unblinded-scores.json: all review-level scores and exact gate results.
+
+Decision
+Park expansion of this reviewer version. Preserve the small positive signal
+as a research observation, with no repeat or training commitment. The added
+review step has not earned a place in the competition harness on this evidence.

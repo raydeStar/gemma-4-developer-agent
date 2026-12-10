@@ -1,0 +1,698 @@
+{
+  "at_utc": "2026-10-22T21:52:54.077990+00:00",
+  "decision": "PARK",
+  "stages": {
+    "screen": {
+      "rows": [
+        {
+          "task": "click_2397",
+          "arm": "control",
+          "state": "FAIL",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 161.802915192,
+          "agent_error": null,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "patch_nonempty": false,
+          "verdict": {
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "summary_counts": [
+              "3 failed",
+              "155 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "8c0a4b808ecd8d7bad34b30160b867c7e9152bb06d7273e56eb6471b3be55192"
+          },
+          "seconds": 163.719633343,
+          "physical_model_calls": 33,
+          "output_tokens": 12956,
+          "input_tokens": 291857,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 30,
+          "first_edit_call": null,
+          "locator_call": null,
+          "locator_before_edit": false,
+          "transport_failure": null
+        },
+        {
+          "task": "click_2397",
+          "arm": "candidate",
+          "state": "FAIL",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 111.40661091600003,
+          "agent_error": null,
+          "patch_sha256": "97644fb850f780c315e71e342f9d935d1707491e30aa6d5089568f4defd746cc",
+          "patch_nonempty": true,
+          "verdict": {
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "summary_counts": [
+              "3 failed",
+              "155 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "0ed4412fbf302b1b2e176698e2ca016fda7c966bc4c4d3b4cfd2639b01357019"
+          },
+          "seconds": 113.14094354299999,
+          "physical_model_calls": 34,
+          "output_tokens": 6566,
+          "input_tokens": 325080,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 30,
+          "first_edit_call": 29,
+          "locator_call": 3,
+          "locator_before_edit": true,
+          "transport_failure": null
+        },
+        {
+          "task": "werkzeug_2692",
+          "arm": "candidate",
+          "state": "PASS",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 114.92147327999999,
+          "agent_error": null,
+          "patch_sha256": "42cad58de83ce42ed54a497c8112549bdf9cb42ac593f1f83308c4e2ba0dfbf7",
+          "patch_nonempty": true,
+          "verdict": {
+            "resolved": true,
+            "test_exit_code": 0,
+            "has_error": false,
+            "summary_counts": [
+              "72 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "abcbfa0e76f14526ca4e20dd4ce41a585a2938716ea885851f9d45548585c502"
+          },
+          "seconds": 116.723384001,
+          "physical_model_calls": 34,
+          "output_tokens": 8078,
+          "input_tokens": 307993,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 31,
+          "first_edit_call": null,
+          "locator_call": 4,
+          "locator_before_edit": false,
+          "transport_failure": null
+        },
+        {
+          "task": "werkzeug_2692",
+          "arm": "control",
+          "state": "FAIL",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 110.52743905199998,
+          "agent_error": null,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "patch_nonempty": false,
+          "verdict": {
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "summary_counts": [
+              "1 failed",
+              "71 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "1104392660f1b4ae229cd65dd4663438720bcbdb1dbef44a8659d08805091641"
+          },
+          "seconds": 113.13930113000004,
+          "physical_model_calls": 32,
+          "output_tokens": 7747,
+          "input_tokens": 279335,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 30,
+          "first_edit_call": null,
+          "locator_call": null,
+          "locator_before_edit": false,
+          "transport_failure": null
+        },
+        {
+          "task": "cfn-lint_3947",
+          "arm": "control",
+          "state": "FAIL",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 158.61089338700003,
+          "agent_error": null,
+          "patch_sha256": "5fc4f67faa13872354db32f704c7cf39d85b65e69f829b00fad2ce323b68f4fc",
+          "patch_nonempty": true,
+          "verdict": {
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "summary_counts": [
+              "2 failed",
+              "42 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "71cf1f8ffb232cfb46fe90f24cc3e89fe4be57b98f7fb75289577207e16b89fc"
+          },
+          "seconds": 163.060704537,
+          "physical_model_calls": 33,
+          "output_tokens": 11002,
+          "input_tokens": 345684,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 30,
+          "first_edit_call": 7,
+          "locator_call": null,
+          "locator_before_edit": false,
+          "transport_failure": null
+        },
+        {
+          "task": "cfn-lint_3947",
+          "arm": "candidate",
+          "state": "FAIL",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 168.281672898,
+          "agent_error": null,
+          "patch_sha256": "748f88d45d60990407d0fedca2df2f858ec29ee2e3bb91446e03d4e5acc35603",
+          "patch_nonempty": true,
+          "verdict": {
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "summary_counts": [
+              "2 failed",
+              "42 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "dff62d07544627d90cc6c95c27db82be0ec36b8db8f95cf074f85b51b5319076"
+          },
+          "seconds": 173.815412477,
+          "physical_model_calls": 34,
+          "output_tokens": 11966,
+          "input_tokens": 355771,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 30,
+          "first_edit_call": 8,
+          "locator_call": 3,
+          "locator_before_edit": true,
+          "transport_failure": null
+        },
+        {
+          "task": "cfn-lint_4023",
+          "arm": "candidate",
+          "state": "PASS",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 58.260947607999924,
+          "agent_error": null,
+          "patch_sha256": "845b6b99ac6c1be07360b1f54d847ba6b3707bfa95cd2b991d38e28952c636e3",
+          "patch_nonempty": true,
+          "verdict": {
+            "resolved": true,
+            "test_exit_code": 0,
+            "has_error": false,
+            "summary_counts": [
+              "14 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "54314c18ea552f67e07635be9832b44b4af6e415ccb728c116a4e0ce82ad02ac"
+          },
+          "seconds": 62.989237453999976,
+          "physical_model_calls": 16,
+          "output_tokens": 3925,
+          "input_tokens": 159272,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 15,
+          "first_edit_call": 4,
+          "locator_call": 3,
+          "locator_before_edit": true,
+          "transport_failure": null
+        },
+        {
+          "task": "cfn-lint_4023",
+          "arm": "control",
+          "state": "PASS",
+          "attempt": 1,
+          "packages": {
+            "swegemma": "0.2.11",
+            "adk-submission": "0.2.13",
+            "adk-eval-core": "0.1.0",
+            "google-adk": "1.36.1",
+            "litellm": "1.82.4"
+          },
+          "agent_seconds": 84.76196066700015,
+          "agent_error": null,
+          "patch_sha256": "845b6b99ac6c1be07360b1f54d847ba6b3707bfa95cd2b991d38e28952c636e3",
+          "patch_nonempty": true,
+          "verdict": {
+            "resolved": true,
+            "test_exit_code": 0,
+            "has_error": false,
+            "summary_counts": [
+              "14 passed"
+            ],
+            "collection_error": false,
+            "test_output_sha256": "de61304a620e09fae98b0ea3e8e28a6e318335ca9d282a085b2b30d35ed46c93"
+          },
+          "seconds": 89.40205731699996,
+          "physical_model_calls": 24,
+          "output_tokens": 5474,
+          "input_tokens": 198926,
+          "cost_usd": 0.0,
+          "transport_errors": 0,
+          "protocol_errors": 0,
+          "tool_calls": 22,
+          "first_edit_call": 11,
+          "locator_call": null,
+          "locator_before_edit": false,
+          "transport_failure": null
+        }
+      ],
+      "gate": {
+        "pass": false,
+        "scheduled_attempts": 8,
+        "recorded_attempts": 8,
+        "distinct_tasks": 4,
+        "repositories": 3,
+        "complete": true,
+        "wins": [
+          "werkzeug_2692"
+        ],
+        "losses": [],
+        "ties": [
+          "click_2397",
+          "cfn-lint_3947",
+          "cfn-lint_4023"
+        ],
+        "incomplete_pairs": [],
+        "both_solved_controls_preserved": false,
+        "joint_solve_cost_ratios": {
+          "agent_seconds": 0.6873478049532931,
+          "physical_model_calls": 0.6666666666666666,
+          "output_tokens": 0.717025940811107
+        },
+        "per_pair_cost_ratios": {
+          "cfn-lint_4023": {
+            "agent_seconds": 0.6873478049532931,
+            "physical_model_calls": 0.6666666666666666,
+            "output_tokens": 0.717025940811107
+          }
+        },
+        "within_cost": true,
+        "candidate_protocol_clean": true,
+        "locator_before_winning_edit": false,
+        "decision": "PARK"
+      }
+    }
+  },
+  "counts": {
+    "screen": {
+      "control": {
+        "pass": 1,
+        "fail": 3,
+        "error_or_incomplete": 0,
+        "recorded": 4,
+        "scheduled": 4
+      },
+      "candidate": {
+        "pass": 2,
+        "fail": 2,
+        "error_or_incomplete": 0,
+        "recorded": 4,
+        "scheduled": 4
+      }
+    }
+  },
+  "repeat": null,
+  "mechanism": [
+    {
+      "stage": "screen",
+      "task": "click_2397",
+      "arm": "control",
+      "first_three_tools": [
+        "run_command",
+        "read_file",
+        "run_command"
+      ],
+      "startup_events": [],
+      "load_install_lookup_first": false,
+      "locator_body_before_edit": false,
+      "first_edit_call": null,
+      "budget_denials": 1,
+      "rejected_edits": [],
+      "agent_error": null,
+      "trace_sha256": "5ecc8f4636d96d6d17b7e9abf9319b06aaba0066cdd203690a32b19018549b3b",
+      "transport_sha256": "6dbdb7512b8465bcc3b7414a68fa1fdb88e4bf3ec453764392455c6c4290006a"
+    },
+    {
+      "stage": "screen",
+      "task": "click_2397",
+      "arm": "candidate",
+      "first_three_tools": [
+        "load_skill",
+        "run_skill_script",
+        "run_command"
+      ],
+      "startup_events": [
+        {
+          "call": 1,
+          "name": "load_skill",
+          "status": null,
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 2,
+          "name": "run_skill_script",
+          "status": "success",
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 3,
+          "name": "run_command",
+          "status": "ok",
+          "error_type": null,
+          "exit_code": 0
+        }
+      ],
+      "load_install_lookup_first": true,
+      "locator_body_before_edit": true,
+      "first_edit_call": 29,
+      "budget_denials": 0,
+      "rejected_edits": [],
+      "agent_error": null,
+      "trace_sha256": "44edeb9674f9f8b3018c7568a77ba38481cf45205abca667325c19c81187d4f2",
+      "transport_sha256": "d4e7e082099f5aac7d0e9f6b1248b1d055176d9c73e9164bce529601072a863d"
+    },
+    {
+      "stage": "screen",
+      "task": "werkzeug_2692",
+      "arm": "candidate",
+      "first_three_tools": [
+        "run_command",
+        "load_skill",
+        "run_skill_script"
+      ],
+      "startup_events": [
+        {
+          "call": 2,
+          "name": "load_skill",
+          "status": null,
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 3,
+          "name": "run_skill_script",
+          "status": "success",
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 4,
+          "name": "run_command",
+          "status": "ok",
+          "error_type": null,
+          "exit_code": 0
+        }
+      ],
+      "load_install_lookup_first": false,
+      "locator_body_before_edit": false,
+      "first_edit_call": null,
+      "budget_denials": 1,
+      "rejected_edits": [],
+      "agent_error": null,
+      "trace_sha256": "2987555dd13f44a06a6c2e2076eabbe75286272578b928065ba3d0a697f526fa",
+      "transport_sha256": "bfc5d8f20f68cc1ec22f3eab1f004ba4c9340664d04252380291b7940ca4a407"
+    },
+    {
+      "stage": "screen",
+      "task": "werkzeug_2692",
+      "arm": "control",
+      "first_three_tools": [
+        "run_command",
+        "run_command",
+        "read_file"
+      ],
+      "startup_events": [],
+      "load_install_lookup_first": false,
+      "locator_body_before_edit": false,
+      "first_edit_call": null,
+      "budget_denials": 1,
+      "rejected_edits": [
+        21
+      ],
+      "agent_error": null,
+      "trace_sha256": "521b9fa59458adc0409ecbdc681024a91f1f9860c96b23fc7432c09cc8939987",
+      "transport_sha256": "c60edc0c7654dcfee9da8080c2447dfc4899cb9a067ec9b7a7f172fe4cc30b24"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_3947",
+      "arm": "control",
+      "first_three_tools": [
+        "run_command",
+        "read_file",
+        "run_command"
+      ],
+      "startup_events": [],
+      "load_install_lookup_first": false,
+      "locator_body_before_edit": false,
+      "first_edit_call": 7,
+      "budget_denials": 1,
+      "rejected_edits": [
+        22
+      ],
+      "agent_error": null,
+      "trace_sha256": "0fa1dad1a6effd3c1beab2311f4a7c4fd9ed9dd5676e7f4b369467c3ada5c5bd",
+      "transport_sha256": "34823ae66a0eaf21983bf8f44d8c54b8100770ba084a47822744c18aa5af9277"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_3947",
+      "arm": "candidate",
+      "first_three_tools": [
+        "load_skill",
+        "run_skill_script",
+        "run_command"
+      ],
+      "startup_events": [
+        {
+          "call": 1,
+          "name": "load_skill",
+          "status": null,
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 2,
+          "name": "run_skill_script",
+          "status": "success",
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 3,
+          "name": "run_command",
+          "status": "ok",
+          "error_type": null,
+          "exit_code": 0
+        }
+      ],
+      "load_install_lookup_first": true,
+      "locator_body_before_edit": true,
+      "first_edit_call": 8,
+      "budget_denials": 0,
+      "rejected_edits": [
+        19
+      ],
+      "agent_error": null,
+      "trace_sha256": "83b55bb305c49aac9031fb2ee350759058e5022597636f3f6450c667b77e4c56",
+      "transport_sha256": "b55375ca90d8f41f2c4bb4c87ad2945f645811485e13d74959c8b88b74f8e53c"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_4023",
+      "arm": "candidate",
+      "first_three_tools": [
+        "load_skill",
+        "run_skill_script",
+        "run_command"
+      ],
+      "startup_events": [
+        {
+          "call": 1,
+          "name": "load_skill",
+          "status": null,
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 2,
+          "name": "run_skill_script",
+          "status": "success",
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 3,
+          "name": "run_command",
+          "status": "ok",
+          "error_type": null,
+          "exit_code": 0
+        }
+      ],
+      "load_install_lookup_first": true,
+      "locator_body_before_edit": true,
+      "first_edit_call": 4,
+      "budget_denials": 0,
+      "rejected_edits": [],
+      "agent_error": null,
+      "trace_sha256": "ad93a265304f6c7c5da7f31a903b4e03cc8cd2d2fbf4e4e9e1635d99b969ddcd",
+      "transport_sha256": "1a695b6536b053e34bc0e33310b9462bc83565627041b55ae07882b3e7e75fcc"
+    },
+    {
+      "stage": "screen",
+      "task": "cfn-lint_4023",
+      "arm": "control",
+      "first_three_tools": [
+        "run_command",
+        "read_file",
+        "run_command"
+      ],
+      "startup_events": [],
+      "load_install_lookup_first": false,
+      "locator_body_before_edit": false,
+      "first_edit_call": 11,
+      "budget_denials": 0,
+      "rejected_edits": [],
+      "agent_error": null,
+      "trace_sha256": "e416a8b1ea25d7d792b42fe988e0271fdc8b653d9a963ea39fcddbe76343cd47",
+      "transport_sha256": "68a4e742faf5ca42d16b68f828680f14b1ddf6faa1ac5030245af8bee430687f"
+    }
+  ],
+  "local_gpu_seconds_this_run": 1034.9724020957947,
+  "local_gpu_seconds_today": 2268.2086691856384,
+  "remaining_local_gpu_seconds": 12131.791330814362,
+  "additional_api_usd": 0,
+  "vertex_usd": 0,
+  "colab_cu": 0,
+  "kaggle_gpu_hours": 0,
+  "owned_compute_released": true,
+  "automatic_relaunch": false,
+  "promotion_or_submission": false,
+  "best_reported_competition_score": 0.15,
+  "candidate_manifest_sha256": "cec0eb2904fdb358c06907fc84126e3e326cdc2a1a3bfcbcb5ce6cbeb8d2512e",
+  "plan_sha256": "be475ac7fce23ba52604a9c1f85061bb3df68a9f6f6efbeeef3a871f37582c01",
+  "screen_deadline_utc": "2026-10-22T23:00:00Z",
+  "repeat_deadline_utc": "2026-10-23T00:00:00Z",
+  "supplemental_mechanism_review": {
+    "path": "mechanism-review.json",
+    "sha256": "532a2d336413e26dd2556529274b82b92c409ef4e1ff28977f7a92b030664638",
+    "metric_corrections": [
+      {
+        "task": "werkzeug_2692",
+        "arm": "candidate",
+        "grade": "PASS",
+        "first_four_tools": [
+          "run_command",
+          "load_skill",
+          "run_skill_script",
+          "run_command"
+        ],
+        "startup_at_calls_1_to_3": false,
+        "lookup_events": [
+          {
+            "call": 4,
+            "status": "ok",
+            "contains_complete_body": true,
+            "returned_python_paths": [
+              "src/werkzeug/urls.py",
+              "src/werkzeug/wsgi.py"
+            ],
+            "complete_body_paths": [
+              "src/werkzeug/urls.py"
+            ],
+            "output_characters": 4599
+          }
+        ],
+        "first_edit_frozen_metric": null,
+        "first_edit_trace_review": 29,
+        "metric_correction": {
+          "reason": "Successful Python writelines source mutation missed by the frozen regex",
+          "call": 29,
+          "command_sha256": "d6eb998f79867c2b0cae8924d491e7728c52c14216c9b74071b778e96cd87b23"
+        },
+        "locator_before_edit_trace_review": true,
+        "edited_source_paths": [
+          "src/werkzeug/urls.py",
+          "src/werkzeug/wsgi.py"
+        ],
+        "locator_paths_overlapping_patch": [
+          "src/werkzeug/urls.py"
+        ],
+        "read_file_calls_after_lookup_before_edit": 18,
+        "skill_metadata_loads": 1,
+        "agent_error": null,
+        "trace_sha256": "2987555dd13f44a06a6c2e2076eabbe75286272578b928065ba3d0a697f526fa",
+        "patch_sha256": "42cad58de83ce42ed54a497c8112549bdf9cb42ac593f1f83308c4e2ba0dfbf7"
+      }
+    ],
+    "repeat_gate_with_writelines_detection": false
+  }
+}

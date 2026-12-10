@@ -1,0 +1,75 @@
+{
+  "objective": "Continue Gemma research from the preserved R2 transport failure without an automatic retry",
+  "completed": [
+    {
+      "summary": "Fresh preflight and GPU guard passed; R2 stopped before any generation because native parsing rejected null reasoning_content",
+      "evidence": "experiments/replay-adherence-2026-10-03-r2/results.json and runs/capture/0001-meta.json"
+    },
+    {
+      "summary": "CPU extracted-parser canary verified 26 expected outcomes and a narrow inactive wire correction",
+      "evidence": "experiments/replay-transport-audit-2026-10-05/cpu-receipt.json"
+    }
+  ],
+  "unresolved": [
+    "Full template/tokenizer/live-generation qualification of corrected bodies remains unproven",
+    "No adherence/repair or leaderboard gain observed; rubric remains 14/25",
+    "The old prepared-preflight command must reject R2 reuse because an attempt now exists"
+  ],
+  "rejected": [
+    "Automatic rerun of the frozen R2 directory",
+    "Treating instrument repair as candidate uplift"
+  ],
+  "next_action": "Read the dated report; separately freeze a full-panel continuation with corrected request identities and transport canary before any further GPU execution.",
+  "authoritative_refs": [
+    "AGENTS.md",
+    "PROMOTION_POLICY.md",
+    "CONFIDENCE_RUBRIC.md",
+    "experiments/replay-adherence-2026-10-03-r2/runbook.json"
+  ],
+  "data_boundaries": {
+    "consumed": [
+      "Previously invented synthetic continuation requests and local runtime/parser source"
+    ],
+    "untouched": [
+      "All real competition task bodies, hidden tests, quarantined and holdout content"
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "experiments/replay-adherence-2026-10-03-r2/results.json",
+      "sha256": "58e955f9e0b3422da77e8683b158b53e70ba5e558039752d049b59f140e3640a"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-03-r2/runs/capture/0001-meta.json",
+      "sha256": "424a585d1a1dcae8cf64c807ac510496e89b6c8954d9c765defd53598627e0e0"
+    },
+    {
+      "path": "experiments/replay-transport-audit-2026-10-05/plan.json",
+      "sha256": "88a9b38fc0a8d66ebe2c9b64b69d9cd6ea76afe89721882689aa4dae03b639e9"
+    },
+    {
+      "path": "experiments/replay-transport-audit-2026-10-05/cpu-receipt.json",
+      "sha256": "2a4b0a3ace8d3835333c12d85409c98e2e1ba06440b0e66f40177fc1a292d7c4"
+    },
+    {
+      "path": "experiments/replay-transport-audit-2026-10-05/adjudication.json",
+      "sha256": "9399993a73a059ffeb8f55f8ec6d2ac6fce78c9e3a393dee93166251af8cf108"
+    },
+    {
+      "path": "experiments/replay-transport-audit-2026-10-05/REPORT.md",
+      "sha256": "e69c3749f43fa79d949f8aa06ec265fafffaa027974a5494b71a826ea037d8ff"
+    },
+    {
+      "path": "experiments/replay-transport-audit-2026-10-05/normalize.py",
+      "sha256": "0168f33cf069e565cad9d8d441907eda952009ce5fded41f4ecb4b515aa86887"
+    },
+    {
+      "path": "artifacts/replay-resume-2026-10-05/cleanup.json",
+      "sha256": "23bb849fa57977a8caed59189aec9230240473161fc8c516179b94031a751795"
+    },
+    {
+      "path": "experiments/replay-transport-audit-2026-10-05/inventory.json",
+      "sha256": "be7dbcfded1aaf18faf668608d3b5a4b9ebd2c85378d71e5bc890b4d886397df"
+    }
+  ]
+}

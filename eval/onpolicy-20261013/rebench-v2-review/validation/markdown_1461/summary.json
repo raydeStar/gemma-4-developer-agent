@@ -1,0 +1,152 @@
+{
+  "instance_id": "markdown_1461",
+  "source_instance_id": "python-markdown__markdown-1461",
+  "repo": "Python-Markdown/markdown",
+  "base_commit": "993b57b8ea577f2120f7d0c81b45ee5ed74a0f57",
+  "created_at": "2024-04-24 15:47:07",
+  "version": "unspecified",
+  "environment": "markdown",
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "markdown_1461",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 1.9828975939999793,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "Python-Markdown/markdown",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.9931,
+      "targeted_test_files": [
+        "tests/test_syntax/extensions/test_abbr.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532373]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8816,
+      "artifact": "validation/markdown_1461/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "markdown_1461",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.975424136000015,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "Python-Markdown/markdown",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.9861,
+      "targeted_test_files": [
+        "tests/test_syntax/extensions/test_abbr.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532491]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.7822,
+      "artifact": "validation/markdown_1461/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "markdown_1461",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 1.9903283249999788,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "Python-Markdown/markdown",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.0005,
+      "targeted_test_files": [
+        "tests/test_syntax/extensions/test_abbr.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532259]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8307,
+      "artifact": "validation/markdown_1461/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "markdown_1461",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.9757711570000254,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "Python-Markdown/markdown",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.9857,
+      "targeted_test_files": [
+        "tests/test_syntax/extensions/test_abbr.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532464]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8331,
+      "artifact": "validation/markdown_1461/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 1589,
+  "snapshot_sha256": "0a2418778d7e0a04ee41bd966d7540326cf43fb14383674553ac89d9902ec6da"
+}

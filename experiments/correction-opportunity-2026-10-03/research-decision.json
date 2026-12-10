@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "decision": "NO_GO_MORE_PRECISE_EVIDENCE",
+  "prior_admission_sha256": "ff8eec82c675cc4ac583d0b52529ef9620856aa562c4562cd453fa7cb539cc87",
+  "prior_highest_score": 13,
+  "score_changed": false,
+  "candidate_created": false,
+  "findings": [
+    {
+      "id": "first_run_reproductions_and_suite_were_not_enough",
+      "task_id": "rich_4006",
+      "distinct_tasks": 1,
+      "refs": [
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:11",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:12"
+      ],
+      "finding": "Two reported 60s timeouts precede an edit, both reproductions then complete and 56 local tests pass; verifier still FAIL.",
+      "causal_limit": "Budget reserve alone does not supply the missing semantic correction."
+    },
+    {
+      "id": "repeat_abandons_a_known_timeout_case",
+      "task_id": "rich_4006",
+      "distinct_tasks": 1,
+      "refs": [
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:7",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:9"
+      ],
+      "finding": "A timed-out probe's function remains defined but is omitted from the executed main call path before the source edit.",
+      "causal_limit": "Later zero-exit success checks a different case, not repair of the known timeout."
+    },
+    {
+      "id": "repeat_literal_input_drift",
+      "task_id": "rich_4006",
+      "distinct_tasks": 1,
+      "refs": [
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:18:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:19",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:20:call:0"
+      ],
+      "finding": "Temporary post-edit probes pass literal backslash escape text instead of actual Unicode; later script revision restores Unicode literals.",
+      "causal_limit": "Printed success is not an assertion of repaired behavior; revised variable bindings stay conservative in the AST export."
+    },
+    {
+      "id": "repeat_genuine_probe_times_out_late",
+      "task_id": "rich_4006",
+      "distinct_tasks": 1,
+      "refs": [
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:24:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:25:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:6:call:0"
+      ],
+      "finding": "A genuine input with the same hashed literal as a first-run baseline timeout is attempted after the repeat edit and reports a 7s timeout.",
+      "causal_limit": "Finite timeout is consistent with remaining nontermination but does not prove an infinite loop or its root cause."
+    },
+    {
+      "id": "late_runtime_counterexample_without_completed_recheck",
+      "task_id": "rich_3934",
+      "distinct_tasks": 1,
+      "refs": [
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:40:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:41",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:42:call:0"
+      ],
+      "finding": "A runtime exception precedes the last successful source edit; the identical command recheck is budget-rejected.",
+      "causal_limit": "Recorded goal is underspecified; the exception may be a legitimate unsupported-input rejection, and final-edit correctness is unknown."
+    }
+  ],
+  "official_source_refs": [
+    {
+      "wheel_path": "experiments/runtime-contract-2026-10-03/wheels-v28/swegemma-0.2.7-py3-none-any.whl",
+      "wheel_sha256": "27a2f60f8db46c8fef5defc16df722dac0402446c9a6252e7e6b4c280e843c81",
+      "member": "swegemma/context.py",
+      "member_sha256": "97f06280c50df3132d1af7ef6126884b66b48887a1cf94b293af01e5907dc2a7",
+      "reviewed_lines": [
+        435,
+        465
+      ],
+      "boundary": "Current v28 accounting implementation; not a certified mapping of historical trace clocks"
+    },
+    {
+      "wheel_path": "experiments/runtime-contract-2026-10-03/wheels-v28/swegemma-0.2.7-py3-none-any.whl",
+      "wheel_sha256": "27a2f60f8db46c8fef5defc16df722dac0402446c9a6252e7e6b4c280e843c81",
+      "member": "swegemma/tools/execution.py",
+      "member_sha256": "f2ce1cefb41edddaeffeacbff910a54bcd0174b548efa9c6c283320e5a509912",
+      "reviewed_lines": [
+        31,
+        41
+      ],
+      "boundary": "Current v28 accounting implementation; not a certified mapping of historical trace clocks"
+    }
+  ],
+  "independent_candidate_benefit_evidence": null,
+  "eligible_validation_attestation": null,
+  "next_evidence_needed": [
+    "A contamination-safe acceptance-contract summary for the consumed failures, without gold or hidden predicates.",
+    "Independent evidence that preserving a faithful failure predicate and a correction reserve changes target-model outcomes beneficially.",
+    "A reviewer-bound metadata-only split/consumption/holdout-exclusion attestation for any future fresh validation cohort."
+  ],
+  "inference_calls": 0,
+  "historical_commands_executed": 0,
+  "new_design_tasks": 0,
+  "uploads": 0
+}

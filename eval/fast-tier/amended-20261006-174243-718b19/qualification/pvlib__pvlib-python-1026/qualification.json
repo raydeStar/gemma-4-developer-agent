@@ -1,0 +1,51 @@
+{
+  "instance_id": "pvlib__pvlib-python-1026",
+  "repo": "pvlib/pvlib-python",
+  "base_commit": "27872b83b0932cc419116f79e442963cced935bb",
+  "version": "0.7",
+  "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1026:latest",
+  "validation_eligible": false,
+  "exclusion_reason": null,
+  "qualification": "CONTROL_ERROR",
+  "conditions": {
+    "gold": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pvlib__pvlib-python-1026",
+      "condition": "gold",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-06T23:49:54.031718+00:00",
+      "image_id": "sha256:5572429a5029e74c47fb94118af3915531dfdf991da76bafc8831bc8e9f4afe8",
+      "error_type": "ParseError",
+      "error_code": "GRADER_EXCEPTION",
+      "error_sha256": "d5d346f34d9a5a844320bced662c280eabc4eb0089a3518a75689ce42c2b1588",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "cleanup_verified": true
+    },
+    "empty": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pvlib__pvlib-python-1026",
+      "condition": "empty",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-06T23:50:14.445289+00:00",
+      "image_id": "sha256:5572429a5029e74c47fb94118af3915531dfdf991da76bafc8831bc8e9f4afe8",
+      "error_type": "ParseError",
+      "error_code": "GRADER_EXCEPTION",
+      "error_sha256": "d5d346f34d9a5a844320bced662c280eabc4eb0089a3518a75689ce42c2b1588",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "cleanup_verified": true
+    }
+  },
+  "binding": {
+    "image_id": "sha256:5572429a5029e74c47fb94118af3915531dfdf991da76bafc8831bc8e9f4afe8",
+    "registry_digests": [
+      "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1026@sha256:5572429a5029e74c47fb94118af3915531dfdf991da76bafc8831bc8e9f4afe8"
+    ],
+    "source_sha256": "642feb3dba3fccd73d64df08a031868de8b7fd2c6c4d6039ce7738cc90e481ae",
+    "control_sha256": "272edffe8e6195a6694ae013652763add12a1a79ee7bdf24252bd49c6f012a76",
+    "source_tree": "6320d73e3a58e9e4bf204eac3fb4c569fa917ce0",
+    "error_code": null,
+    "error_type": null
+  }
+}

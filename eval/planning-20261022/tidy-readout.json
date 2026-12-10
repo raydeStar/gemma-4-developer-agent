@@ -1,0 +1,121 @@
+{
+  "rows": 108,
+  "distinct_tasks": 54,
+  "per_bundle": {
+    "ext-budgetaware-v2": {
+      "returned": 54,
+      "resolved": 10,
+      "mean_seconds": 260.6685185185185,
+      "sum_seconds": 14076.1,
+      "mean_llm_calls": 24.25925925925926,
+      "timeouts": 22,
+      "exceptions": 0,
+      "skipped": 0,
+      "status_counts": {
+        "SUCCESS": 54
+      }
+    },
+    "v2-tidy": {
+      "returned": 54,
+      "resolved": 9,
+      "mean_seconds": 247.4185185185185,
+      "sum_seconds": 13360.6,
+      "mean_llm_calls": 24.61111111111111,
+      "timeouts": 20,
+      "exceptions": 0,
+      "skipped": 0,
+      "status_counts": {
+        "SUCCESS": 54
+      }
+    }
+  },
+  "flagged_rows": [
+    {
+      "task": "marshmallow_1524",
+      "bundle": "ext-budgetaware-v2",
+      "resolved": false,
+      "status": "SUCCESS",
+      "test_exit_code": 1,
+      "error_message": "Agent exceeded session timeout (4.88 min)"
+    },
+    {
+      "task": "marshmallow_1524",
+      "bundle": "v2-tidy",
+      "resolved": true,
+      "status": "SUCCESS",
+      "test_exit_code": 0,
+      "error_message": null
+    },
+    {
+      "task": "pydicom_901",
+      "bundle": "v2-tidy",
+      "resolved": false,
+      "status": "SUCCESS",
+      "test_exit_code": 2,
+      "error_message": null
+    },
+    {
+      "task": "sqlfluff_4778",
+      "bundle": "v2-tidy",
+      "resolved": false,
+      "status": "SUCCESS",
+      "test_exit_code": 4,
+      "error_message": null
+    }
+  ],
+  "paired_counts": {
+    "win": 3,
+    "tie": 47,
+    "loss": 4
+  },
+  "discordant": [
+    {
+      "task": "marshmallow_1524",
+      "outcome": "win"
+    },
+    {
+      "task": "pvlib_1154",
+      "outcome": "win"
+    },
+    {
+      "task": "pvlib_1349",
+      "outcome": "loss"
+    },
+    {
+      "task": "pvlib_1606",
+      "outcome": "win"
+    },
+    {
+      "task": "pydicom_1000",
+      "outcome": "loss"
+    },
+    {
+      "task": "pydicom_1050",
+      "outcome": "loss"
+    },
+    {
+      "task": "sqlfluff_2573",
+      "outcome": "loss"
+    }
+  ],
+  "latency_estimate": {
+    "windows": 54,
+    "mean_streams": 1.64,
+    "itl_ms": 25.5,
+    "prefill_s": 0.66,
+    "per_call_vs_ref": 1.008,
+    "hosted_equivalent_time_scale": 0.605
+  },
+  "note": "Metadata-only readout. Test output tails, patches and task content were not inspected. Exit codes flag unresolved validity questions, not adjudications.",
+  "candidate_mean_wall_reduction_percent": 5.083,
+  "sensitivity_excluding_exposure_flag": {
+    "excluded_task": "marshmallow_1524",
+    "tasks": 53,
+    "ext-budgetaware-v2_resolved": 10,
+    "v2-tidy_resolved": 8,
+    "wins": 2,
+    "losses": 4,
+    "ties": 47,
+    "note": "Supplementary sensitivity view; original cohort retained."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-10-23T00:05:13.143460+00:00",
+  "authority": "PREPARED ONLY. The user-authorized pair has not begun; an explicit server relaunch is still required under the no-auto-relaunch rule.",
+  "schedule": [
+    "compacted",
+    "retained"
+  ],
+  "repeat_index": 1,
+  "distinct_synthetic_tasks": 1,
+  "max_server_launches": 1,
+  "max_agent_episodes": 2,
+  "retries": 0,
+  "allocation_seconds": 1500,
+  "daily_gpu_limit_seconds": 14400,
+  "prior_gpu_seconds_today": 2772.8241806030273,
+  "no_inference_after_utc": "2026-10-23T03:30:00+00:00",
+  "max_physical_requests_per_arm": 12,
+  "max_tool_calls_per_arm": 28,
+  "max_agent_seconds_per_arm": 480,
+  "fix_flags": [
+    "--tensor-split",
+    "1",
+    "-lv",
+    "4"
+  ],
+  "vertex_usd": 0,
+  "api_usd": 0,
+  "full_panel_parked": true,
+  "frozen_episode_source": "eval/dev-loop/20261022-1625-actual-compaction",
+  "repaired_backend_source": "eval/dev-loop/20261022-1728-retained-loader-fix",
+  "dispatch_rule": "Run each predeclared condition once in original compacted-then-retained order. An expected local physical-request-cap finalization error is retained and does not prevent the other separately scheduled condition on a healthy server. Stop before the next arm on unknown infrastructure/transport failure, Unreal activity, missing accounting, or insufficient release margin. Never retry either condition.",
+  "execution_changes": "New dated dispatch and read-only CPU/resource checks only; episode, proxy, fixture, bundle, generation, compaction and per-arm limits byte-identical. Same repaired loader flags for both arms.",
+  "decision_rule": "Report all four historical/repeat rows. Original exact failure-chain and recovery gates unchanged. Separately assess whether the no-edit loop recurs with compaction and retained recovery repeats. One repeated synthetic task is not two independent tasks or broad validation.",
+  "comparison_limitations": [
+    "Fixed order and no controlled seed",
+    "Earlier retained run had brief Unreal overlap",
+    "Earlier compacted run preceded loader workaround",
+    "Prompt-cache reuse can differ between cold and warm server sessions; no speed attribution"
+  ],
+  "host_guard_repair": "Windows task inventory runs in the Windows launcher. WSL validates its fresh JSON snapshot without invoking a Windows executable.",
+  "launch_permission": "PENDING_EXPLICIT_USER_RELAUNCH"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "DRAFT_ONLY_NOT_RUN",
+  "scope": "Synthetic CPU-only test specification for the organizer-side exception draft; no real inference, shell, Docker or task material",
+  "runtime": "Exact byte-hashed swegemma 0.2.7 runner plus real dispatch, recovery, extraction and verifier entry with mocked I/O",
+  "fixtures": "Invented one-file diff and invented verifier result; never reuse reference or test patches",
+  "cases": [
+    {"name": "generic_exception_after_valid_edit", "model_sequence": ["invented valid edit tool call", "raise RuntimeError('synthetic execution failure')"], "submit_called": false, "mock_diff": "invented nonempty binary-compatible diff", "expected_after_draft": {"returned_patch_equals_mock_diff": true, "original_error_preserved": true, "verifier_called_once": true, "no_inference_retry": true}, "expected_current_source": "generic exception bypasses fallback; empty patch and unresolved result"},
+    {"name": "generic_exception_without_edit", "model_sequence": ["raise RuntimeError('synthetic execution failure')"], "mock_diff": "", "expected_after_draft": {"empty_patch": true, "original_error_preserved": true, "verifier_called": false}},
+    {"name": "turn_limit_after_edit", "model_sequence": ["invented valid edit tool call", "raise LlmCallsLimitExceededError"], "expected_after_draft": "unchanged automatic recovery with budget error retained; grader may pass or fail"},
+    {"name": "timeout_after_edit", "model_sequence": ["invented valid edit tool call", "raise TimeoutError"], "expected_after_draft": "unchanged automatic recovery with timeout error retained"},
+    {"name": "explicit_submission", "model_sequence": ["invented valid edit tool call", "submit_patch"], "expected_after_draft": "unchanged submitted patch path; no fallback overwrite"},
+    {"name": "setup_failure_or_cancellation", "exception": "ContainerSetupError or BaseException cancellation", "expected_after_draft": "not converted to gradeable success; no retry or synthetic recovery claim"},
+    {"name": "fallback_diff_failure", "model_sequence": ["raise RuntimeError('synthetic execution failure')"], "mock_diff": "raise synthetic sandbox error", "expected_after_draft": "original execution error retained; empty patch remains unresolved"}
+  ],
+  "admission": "Run only under a separately authorized future harness study after exact hosted contract identification; do not change or run Batch 2"
+}

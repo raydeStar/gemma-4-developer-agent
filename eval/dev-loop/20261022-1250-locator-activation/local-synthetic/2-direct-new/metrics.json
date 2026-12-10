@@ -1,0 +1,90 @@
+{
+ "task": "synthetic_activation_direct",
+ "arm": "new",
+ "state": "PASS",
+ "attempt": 1,
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "adk-eval-core": "0.1.0",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ },
+ "agent_seconds": 16.652963495999998,
+ "agent_error": "Agent exceeded turns budget (8 turns)",
+ "patch_sha256": "09bda653bdce59599de833d5ae4506d41b859ffacebd7937e9b556b6e1584b0d",
+ "patch_nonempty": true,
+ "verdict": {
+  "resolved": true,
+  "test_exit_code": 0,
+  "has_error": false,
+  "summary_counts": [
+   "2 passed"
+  ],
+  "collection_error": false,
+  "test_output_sha256": "d91195ae9a35c492a790764a9118e1f5e615558bc0acdf534e4fca10f628e81b"
+ },
+ "seconds": 18.167385166999992,
+ "physical_model_calls": 8,
+ "output_tokens": 701,
+ "input_tokens": 40973,
+ "cost_usd": 0.0,
+ "transport_errors": 0,
+ "protocol_errors": 0,
+ "tool_calls": 8,
+ "first_edit_call": 4,
+ "locator_call": 3,
+ "locator_before_edit": true,
+ "first_three": [
+  {
+   "name": "load_skill",
+   "args": {
+    "skill_name": "g4-locate"
+   },
+   "observation": {
+    "skill_name": "g4-locate",
+    "instructions": "After this load_skill call, the next call is run_skill_script with skill_name = g4-locate and file_path = scripts/install.py, plain strings and no args. Install once only.\nAfter successful installation, the next call is run_command with one string such as python3 /tmp/locate.py \"parse_header HTTPConnection 'invalid header value'\".\nUse exact identifiers or messages from the issue. Complete bodies are exact source; RANGE_ONLY explicitly marks a body that did not fit. Read a marked range only if needed; otherwise edit from the returned source. The locator never edits the repository.\n\nThe actual output ceiling is 4800 characters, within the 8000-character design cap and the unchanged harness command-output limit of 5000.",
+    "frontmatter": {
+     "name": "g4-locate",
+     "description": "Install a read-only source locator that returns ranked complete Python function bodies, file paths and line ranges within 8000 characters.",
+     "license": null,
+     "compatibility": null,
+     "allowed_tools": null,
+     "metadata": {}
+    }
+   }
+  },
+  {
+   "name": "run_skill_script",
+   "args": {
+    "file_path": "scripts/install.py",
+    "skill_name": "g4-locate"
+   },
+   "observation": {
+    "skill_name": "g4-locate",
+    "file_path": "scripts/install.py",
+    "stdout": "[removed: competition task data]",
+    "stderr": "",
+    "status": "success"
+   }
+  },
+  {
+   "name": "run_command",
+   "args": {
+    "command": "python3 /tmp/locate.py \"clamp_widget\""
+   },
+   "observation": {
+    "status": "ok",
+    "stdout": "[removed: competition task data]",
+    "stderr": "",
+    "exit_code": 0
+   }
+  }
+ ],
+ "startup_sequence": true,
+ "locator_install_success": true,
+ "fixture": "direct",
+ "exitcode": 0,
+ "transport_failure": null,
+ "activation_pass": true
+}

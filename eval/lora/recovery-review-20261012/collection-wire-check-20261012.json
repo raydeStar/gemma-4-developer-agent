@@ -1,0 +1,45 @@
+{
+  "at_utc": "2026-10-12T21:24:36.185552+00:00",
+  "state": "SYNTHETIC_PROVIDER_TRANSPORT_CAPTURE_VERIFIED",
+  "tests": {
+    "wire_integration": 6,
+    "adk_boundary_regression": 9,
+    "installed_runner_regression": 2,
+    "total": 17,
+    "all_exit_codes": 0
+  },
+  "scope": "Installed ADK/LiteLLM/OpenAI SDK with HTTPX MockTransport, scripted chunked response bodies, and real network transports patched to fail.",
+  "verified": {
+    "serialized_requests": 2,
+    "upstream_mock_requests": 1,
+    "nominated_next_request_sent": false,
+    "original_response_bytes_preserved": true,
+    "provider_reported_prompt_and_output_ids_preserved": true,
+    "usage_counts_checked": true,
+    "matching_tool_call_and_error_in_next_request": true,
+    "http_500_retries": 0,
+    "capture_failure_extra_requests": 0,
+    "headers_saved": false,
+    "fixture_credential_found_in_saved_files": false
+  },
+  "source_hashes": {
+    "dev/lora/recovery_wire.py": "4ecb074c2b4be62c70f7ad54b6023f49da30204872b43dc03f306cc0e8c395ae",
+    "dev/lora/test_recovery_wire.py": "ff3c232f48f790baa7f274357862ea3c41b0b61b770e43c4db3d4012899e0993",
+    "dev/lora/recovery_boundary.py": "fa32095d21bfcfa03a3b4afccf8e00b2ba7eda2a8ef5161504f794928114de1d",
+    "dev/lora/test_recovery_boundary.py": "61d6bce10a78d7a4222c9fdee3be1bac6aaeec87db2549c2fbfd9d042d90be9e",
+    "dev/lora/recovery_runner.py": "e03a955ba1943353e7e61b58db562996b3e9b2b9d1315c38f08d888867187c7e",
+    "dev/lora/test_recovery_runner.py": "9d1f98febb814b7254763ce926bc3da7bdc891aac7a772f2e427b132757e0986"
+  },
+  "limits": [
+    "Synthetic token IDs only; actual vLLM wheel/engine and tokenizer agreement remain unverified.",
+    "Transport deferral is opt-in at the ADK hook; collect_agent still uses its default ADK stop until provider/client/state capture are bound together.",
+    "No live sandbox quiescence or full environment restoration proof.",
+    "The next serialized request is a preview and has no provider response or actual served prompt-token IDs.",
+    "Three selected image tags remain unavailable; initial environment controls, teacher/provider and full cost bound remain open."
+  ],
+  "new_model_inference": 0,
+  "paid_calls": 0,
+  "containers_started": 0,
+  "training": false,
+  "campaign_launchable": false
+}

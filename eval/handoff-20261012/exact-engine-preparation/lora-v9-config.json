@@ -1,0 +1,61 @@
+{
+  "mode": "bench",
+  "bench_dataset": "raydestar/gemma-handoff-20261012",
+  "tasks": [
+    "fastapi_9425",
+    "fastapi_5624",
+    "rich_4079",
+    "rich_3777",
+    "fastapi_14873",
+    "fastapi_14419",
+    "rich_3052",
+    "rich_3468",
+    "fastapi_14459",
+    "fastapi_9753",
+    "fastapi_15589",
+    "rich_3006",
+    "fastapi_14430",
+    "fastapi_14485",
+    "rich_4075",
+    "rich_3454",
+    "rich_3180",
+    "fastapi_13537",
+    "fastapi_13713",
+    "fastapi_13786",
+    "fastapi_13920",
+    "fastapi_14186",
+    "fastapi_14258",
+    "fastapi_14262",
+    "fastapi_14266",
+    "fastapi_14297",
+    "fastapi_14303",
+    "fastapi_14306",
+    "fastapi_14360",
+    "fastapi_14371",
+    "fastapi_14448",
+    "fastapi_14455"
+  ],
+  "max_bench_minutes": 120,
+  "supplemental_wheels": true,
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.3,
+  "bundles": [
+    "bf-tools36",
+    "bf-tools36-lora"
+  ],
+  "adapter_sources": {
+    "bf-tools36-lora": {
+      "sft": "sft_v9_r64_e1"
+    }
+  },
+  "note": "Conditional v9 development test after probe2 screen: 32 previously exposed public training tasks from prior A/B LoRA evaluations; not reserved validation. Fresh base/v9 pair, six request slots, time_scale 1.3 from prior Colab calibration. No retries or selection/promotion.",
+  "adapter_sha256": {
+    "bf-tools36-lora": {
+      "sft": {
+        "adapter_config.json": "a915c5024441b6adb41a57a5929c901679909792ee37c52fadbdf9ffb00dd3f0",
+        "adapter_model.safetensors": "01658cb5f750ad213f5e232eca6a2682f94a4bfcd16afb3b087b55bfcc65b62d"
+      }
+    }
+  }
+}

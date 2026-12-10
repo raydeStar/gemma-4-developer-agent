@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "screen_id": "B00-neutral-quick-v1",
+  "created_at_utc": "2026-09-26T00:20:06.137008+00:00",
+  "stamp": "20260926t002006",
+  "purpose": "Post-outcome regression sentinel; not an unbiased solve-rate estimate.",
+  "arm": "neutral",
+  "submission": "e0-neutral",
+  "experiment_id": "B00-neutral",
+  "trial": 3,
+  "wall_allowance_seconds": 1200,
+  "admission_margin_seconds": 60,
+  "task_budget": {
+    "agent_minutes": 4,
+    "max_tool_calls": 60,
+    "max_turns": 40,
+    "shell_timeout_seconds": 60,
+    "concurrency": 1
+  },
+  "inputs": {
+    "full_plan_sha256": "688e6eb7067f39a1b257493681847902ddb6da8f8fb07ca51253845738de3bbe",
+    "quick_runner_sha256": "a73810a8903b4befb7e0431954974b681c4c289bc6094400cdba0ac0e211e460",
+    "runner_sha256": "3bc49cf6869ec7c863453479b7bd739d3250534149089b6b94cddd7e0a845afc",
+    "supervisor_sha256": "235d0b8dc0ed849a534d00ef2324e4f82cf6d706e03b2d77ae87de9687625496",
+    "dev_sha256": "887a10c04eddadaa59bb8b0945013ebef82c59c06a6e03c7cfde97a9de2f0cca",
+    "sandbox_compat_sha256": "854aef64a5ff3593248e43faaefd9e1b42754bcd78b974ce8943cc6c1f155c9b",
+    "qualified_speed_manifest_sha256": "243db5c89b2f26c6076332cabd38d29a9588cf975d688aa41e395f39448f2961",
+    "neutral_agent_sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+    "verifier_controls": {
+      "fastapi_14786": {
+        "receipt_sha256": "3a51a4a681796d48a64cc3f4e32458c392a6790ac1963f16b1dd01d735c8e2e9",
+        "manifest_sha256": "067c2366dd5da02f7a6815b40268fa4d92b91578e76f86290d13c8e055b43ce2"
+      },
+      "rich_4077": {
+        "receipt_sha256": "f0233b847933a3c09400e9f112f6e6ce90f854e826e3d9c5cd13db0af6599065",
+        "manifest_sha256": "768818c6be75684d3f0e38fd541f1fab447608dc5b3ba068a2ae27272922ebb0"
+      },
+      "fastapi_14482": {
+        "receipt_sha256": "9af48874bce85a23603959441fc4e7275a1ac9ea3d179c8a937ce6236777ec9d",
+        "manifest_sha256": "3c944bf51bfb3fc37a0a444d10b7d9201686433093db607813b6f4b9f42e21fd"
+      },
+      "rich_3934": {
+        "receipt_sha256": "552ad679dd8e56ded2cb826eae68377846eb588967455058e001d99a1b79ec37",
+        "manifest_sha256": "68ff9cc8fde468ca7fc6e990d80ff104445e5c9b07b3d505e4b0b5a9b699608e"
+      }
+    }
+  },
+  "schedule": [
+    {
+      "sequence": 1,
+      "task_id": "fastapi_14786",
+      "historical_full_run_seconds": 125.297,
+      "original_first_pass_outcome": "PASS",
+      "run_name": "gguf-bench-quick-neutral-fastapi_14786-r3-20260926t00200601"
+    },
+    {
+      "sequence": 2,
+      "task_id": "rich_4077",
+      "historical_full_run_seconds": 184.97,
+      "original_first_pass_outcome": "PASS",
+      "run_name": "gguf-bench-quick-neutral-rich_4077-r3-20260926t00200602"
+    },
+    {
+      "sequence": 3,
+      "task_id": "fastapi_14482",
+      "historical_full_run_seconds": 220.969,
+      "original_first_pass_outcome": "FAIL",
+      "run_name": "gguf-bench-quick-neutral-fastapi_14482-r3-20260926t00200603"
+    },
+    {
+      "sequence": 4,
+      "task_id": "rich_3934",
+      "historical_full_run_seconds": 212.33,
+      "original_first_pass_outcome": "FAIL",
+      "run_name": "gguf-bench-quick-neutral-rich_3934-r3-20260926t00200604"
+    }
+  ]
+}

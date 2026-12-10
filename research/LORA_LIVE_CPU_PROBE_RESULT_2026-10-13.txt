@@ -1,0 +1,66 @@
+Real Docker recovery probe passed
+Owner-local time: October 12, 2026, about 9:04 p.m. MDT
+
+The successful synthetic run completed its measured lifecycle in 75.854 seconds.
+It used real Docker containers and scripted target-model/teacher responses:
+
+- Built a clean toy repository in a dedicated initial image.
+- Ran two scripted target requests, including a failed edit.
+- Saved the complete idle container filesystem/configuration and agent boundary.
+- Restored that environment and executed one scripted corrective edit.
+- Continued for three target requests with the original remaining budgets.
+- Verified the final patch in a fresh container from the ORIGINAL clean image.
+- Both expected toy tests passed; pytest exited zero with no collection errors.
+- All four containers were removed. A fresh Docker query found none remaining.
+
+This validates one real Docker capture/restore/verification lifecycle. It uses
+no actual model, GPU or paid call and consumes no real repository-repair task.
+It does not establish target-engine fidelity, teacher quality or LoRA improvement.
+No new training examples were admitted. The owner's GPU hold remains active.
+
+The path to the pass is preserved
+1. Initial approved probe: configuration equality failure after 9.288 seconds;
+   one container removed, image retained. Empty image metadata fields differed
+   from container defaults. The corrected run now saves both representations;
+   User and Entrypoint are the actual literal differences it normalizes.
+2. Corrected v2: configuration passed, unsupported init mount stopped startup
+   after 18.028 seconds; two containers removed. No scripted model request sent.
+3. One CPU diagnostic container identified the read-only /usr/sbin/docker-init
+   mount, reached through /sbin/docker-init in this merged-/usr image; removed.
+4. V3 recognizes only that verified alias, binds its executable digest, and
+   continues rejecting unexpected or writable mounts. Thirty targeted CPU
+   checks passed before this real run. The prior config correction passed59.
+
+Storage observations
+- Complete exported image: 1,033,320,448 bytes (about 0.962 GiB).
+- Export SHA256: ff78db77476d8b84ed0f43afb1d77ff7bef2ef3bd0b0bf21d58873c2cdcd9620
+- Recorded run artifacts: 1,033,894,752 bytes, before the final result receipt.
+- Shared host free space decreased by 2,074,935,296 bytes (about 1.932 GiB).
+- That host delta includes unrelated activity and is not exact attributable
+  allocation. Derived images, the export and earlier failed evidence remain.
+- One toy image does not establish the storage bound for all16 proposed tasks.
+
+Evidence was checked against the exact frozen plan, current sources, capsule
+manifest, terminal artifact hashes and the actual six pytest phase events.
+Verification used Python3.11.14/pytest8.4.2 with the fixed300-second timeout.
+The restored checkpoint and final verification images are deliberately distinct;
+the verifier used the original clean initial image and the recorded final patch.
+The pinned original source image remains unchanged.
+
+Authority and next work
+The owner explicitly granted continuing CPU work: "no need to ask approval to
+use the CPU -- you have approval, please proceed". Do not repeat CPU approval
+questions for this project. Preserve failed attempts and verify corrections;
+do not duplicate unchanged runs. GPU, paid-compute and upload boundaries remain.
+
+Next CPU work concerns full-roster readiness, collection-driver integration and
+storage accounting. Five of16 environments remain unresolved; live target-engine
+and teacher-provider checks and a new recovery-data release remain incomplete.
+
+Result and closeout:
+eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/result.json
+eval/lora/recovery-review-20261012/live-cpu-probe-v3-20261013/closeout.json
+Successful frozen plan SHA256:
+3ecd500ab4f7ac96b6eedfecff59652ce8451b111508fc4c5b79b6986aff966c
+
+The plumbing survived a real bath. The model still has its own examination.

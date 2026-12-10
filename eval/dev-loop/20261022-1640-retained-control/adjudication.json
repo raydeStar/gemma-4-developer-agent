@@ -1,0 +1,127 @@
+{
+  "created_utc": "2026-10-22T22:45:15.831835+00:00",
+  "decision": "INCONCLUSIVE_RETAINED_SERVER_STARTUP_FAILURE",
+  "retained_state": "SERVER_STARTUP_ERROR_BEFORE_AGENT",
+  "diagnostic_scheduled": 1,
+  "agent_episodes_started": 0,
+  "physical_model_requests": 0,
+  "retained_grade": null,
+  "retained_trace": null,
+  "complete_paired_comparison": false,
+  "compaction_causal_attribution": "Unresolved; missing retained-source model behavior.",
+  "server_error": "llama_model_load: error loading model: invalid vector subscript; failed to load draft model",
+  "root_cause": "Unresolved. No allocation/OOM error appears in this log.",
+  "startup_allocations": 1,
+  "relaunches": 0,
+  "inference_retries": 0,
+  "frozen_execution_verified": true,
+  "prior_evidence_files_verified": 111,
+  "prior_compacted": {
+    "state": "AGENT_INFRASTRUCTURE_ERROR",
+    "physical_model_calls": 12,
+    "compaction_requests": 2,
+    "first_edit_call": null,
+    "source_tool_ids_lost": true,
+    "literal_source_in_first_agent_request": false,
+    "patch_nonempty": false,
+    "verdict": {
+      "resolved": false,
+      "test_exit_code": 1,
+      "has_error": false,
+      "summary_counts": [
+        "5 failed",
+        "1 passed"
+      ],
+      "collection_error": false,
+      "test_output_sha256": "be9f9a3a05dcba50812ba6c2ebbbc8f32073bd62fdacfdbc075a612a423b4cd5"
+    },
+    "agent_error": "Sandbox execution error: litellm.BadGatewayError: BadGatewayError: OpenAIException - Physical request cap reached"
+  },
+  "prior_compacted_actions_after_prelude": [
+    {
+      "call": 21,
+      "tool": "run_command",
+      "arguments": {
+        "command": "grep -rnE \"def (pack|unpack|byte_count|forward|receive)\" . | grep -E \"packets|channels\""
+      },
+      "status": "ok"
+    },
+    {
+      "call": 22,
+      "tool": "read_file",
+      "arguments": {
+        "filepath": "packets.py"
+      },
+      "status": "ok"
+    },
+    {
+      "call": 23,
+      "tool": "read_file",
+      "arguments": {
+        "filepath": "channels.py"
+      },
+      "status": "ok"
+    },
+    {
+      "call": 24,
+      "tool": "run_command",
+      "arguments": {
+        "command": "ls -R ."
+      },
+      "status": "ok"
+    },
+    {
+      "call": 25,
+      "tool": "read_file",
+      "arguments": {
+        "filepath": "advisory.py"
+      },
+      "status": "ok"
+    },
+    {
+      "call": 26,
+      "tool": "read_file",
+      "arguments": {
+        "filepath": "tests/test_delivery.py"
+      },
+      "status": "ok"
+    },
+    {
+      "call": 27,
+      "tool": "run_command",
+      "arguments": {
+        "command": "python3 -m pytest tests/test_delivery.py"
+      },
+      "status": "error"
+    },
+    {
+      "call": 28,
+      "tool": "run_command",
+      "arguments": {
+        "command": "grep -r \"advisory_scope\" ."
+      },
+      "status": "ok"
+    },
+    {
+      "call": 29,
+      "tool": "get_status",
+      "arguments": {},
+      "status": "ok"
+    },
+    {
+      "call": 30,
+      "tool": "submit_patch",
+      "arguments": {},
+      "status": "ok"
+    }
+  ],
+  "new_owned_gpu_seconds": 12.202157497406006,
+  "owned_gpu_minutes_today": 43.721430802345274,
+  "remaining_gpu_minutes_today": 196.27856919765472,
+  "additional_api_usd": 0,
+  "additional_vertex_usd": 0,
+  "cloud_allocations": 0,
+  "owned_processes_released": true,
+  "full_panel_parked": true,
+  "next_action": "Investigate draft-loader startup without changing the frozen condition. A further server launch requires explicit authorization under the no-relaunch rule. No broader panel or backend change is justified."
+}

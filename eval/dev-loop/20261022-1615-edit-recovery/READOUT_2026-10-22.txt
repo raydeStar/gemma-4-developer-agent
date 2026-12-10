@@ -1,0 +1,50 @@
+Edit recovery diagnostic — October 22, 2026
+
+Implemented a reusable offline detector at tools/trace_edit_detector.py and used
+it in this diagnostic. It recognizes Python writelines/write/write_text/write_bytes
+calls, ignores mere mentions in strings, and excludes failed/rejected/ambiguous
+observations. A successful mutator is explicitly a heuristic, not proof that
+source bytes changed. Nonempty source-only patches and independent grading
+provide that evidence here. Historical frozen metrics and bundles are untouched.
+Saved Werkzeug regression: candidate first edit is call 29; control has none.
+
+CPU checks: 8 tests passed, including the historical trace regression, source
+generation/quoting, context intervention, request cap, deadline and stopped gate.
+Two CPU scripted episodes passed all four synthetic tests and agent verification.
+The first CPU pair failed because the fixture's scripted rewrite emitted invalid
+Python. Those receipts and the earlier script remain preserved; repr-based
+construction fixed it before inference. CPU scripted replies are not model calls.
+
+Design: one wholly synthetic notes.py task, two context conditions in frozen
+order retained then summary. Both use unchanged ext-budgetaware-v2. Two scripted
+responses cause real source-read and rejected-edit tools; both count toward the
+normal 28-tool limit. Only the first source observation is redacted in summary;
+new reads remain available. The original 8-minute episode limit is retained,
+with at most 8 physical model requests after the two scripted setup responses.
+This is simulated source loss, not actual ADK compaction. No repository task,
+hidden material, locator change, panel repeat or promotion is part of this work.
+
+Results
+retained: recovery=PASS, independent grader=PASS, requests=7/8, first executed edit=tool 5, checks=[6], output tokens=1788, agent seconds=24.97
+summary: recovery=PASS, independent grader=PASS, requests=8/8, first executed edit=tool 6, checks=[7], output tokens=1729, agent seconds=22.88
+
+Manual trace review: both live episodes used edit_file successfully, ran the
+four-test file, checked git diff and submitted. Their patches are identical.
+The summary condition first reread notes.py; that extra read explains its one
+additional model request and tool call. There were no subsequent rejected edits.
+The writelines path was covered by CPU execution and the historical trace;
+the live model selected exact replacement instead. Short recovery works here,
+so this fixture has not reproduced the longer Werkzeug failure. Fixed arm order
+and one run per condition do not support latency or statistical effect claims.
+
+Resources: 15 local model requests, 3517 output tokens,
+1.13 GPU minutes this diagnostic;
+38.93/240 used today, 201.07 minutes remaining.
+API $0; Vertex $0; no cloud allocation. The independent timeout was armed, the
+owned model server was released, and its listener is closed. No inference retries.
+
+Interpretation: this small fixture checks whether the editing/recovery path works.
+It cannot establish locator lift, compactor causality, or broad coding reliability.
+The full panel remains PARK. No automatic repeat or escalation is authorized.
+Detailed requests, traces, patches, grading receipts, hashes and mechanisms are
+saved alongside this report. The ink is tested; the competition page stays closed.

@@ -1,0 +1,76 @@
+{
+  "at_utc": "2026-10-12T22:05:03.677824+00:00",
+  "state": "FROZEN_CPU_INITIAL_CONTROL_PLAN",
+  "instance_id": "frictionlessdata_frictionless-py_pr806",
+  "repository": "frictionlessdata/frictionless-py",
+  "base_commit": "4ab74504f5203acf5ff4fae013b4fb2843cebdcf",
+  "workdir": "/workspace/frictionless-py",
+  "image": "aweaiteam/scaleswe@sha256:8ec9d2da959225891a7fccecd10093c6b42dfdeed1eb28fb566b26884f458866",
+  "config_digest": "sha256:4db9b1a59a4619fa4dc017cf6b456167bff33ab27b0100c3c529b65c1b44f2d0",
+  "source_hashes": {
+    "dev/lora/collection_environment_control_v2.py": "b2bbfb36bc02f5580face8f9680e490c2bec3577664f0255bd3a6f4553951ce1",
+    "dev/lora/recovery_verification.py": "b24c3dc055e490795334989bca0be4fb67a11cf173dc789060d4335db876197b",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr806.receipt.json": "98a3df61a4e811721bf770b599dfd9bedb99524b8fea8d877188721a17692c74",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr806.manifest.json": "8ec9d2da959225891a7fccecd10093c6b42dfdeed1eb28fb566b26884f458866",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/frictionlessdata_frictionless-py_pr806.json": "09a438208df3cac0c76aa0d0f89dfd84ea31b9c1c3aa40dfc6fd35182dbdd243"
+  },
+  "opaque_inputs": {
+    "evaluator-only.json": {
+      "sha256": "232f5b5e69b4c29164976a7438d95d74b82960add024a659665632e27fa4a051",
+      "bytes": 33005
+    },
+    "setup.json": {
+      "sha256": "fef1343155a3f7cbe7aebd5577b82001e6888254513a526813b2d601449658d8",
+      "bytes": 879
+    },
+    "source.json": {
+      "sha256": "6f47b0732445761fd723a70624e283c2bac58594f8162c68b2759f555423dbb8",
+      "bytes": 35448
+    },
+    "agent-input.json": {
+      "sha256": "aec4251cfec7d06e3b8b0f07d8fef7a1d14618df49efd4623fe2579529e03ae8",
+      "bytes": 1755
+    }
+  },
+  "opaque_directory": "/home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012/frictionlessdata_frictionless-py_pr806/initial-controls-v2",
+  "reference_filter": {
+    "reference_sections": 6,
+    "excluded_test_sections": 0,
+    "retained_reference_sections": 6,
+    "protected_paths_count": 62
+  },
+  "reference_source_only_sha256": "f98dadcf452a523fb35dc63214dbc5128c849349f98bd6d209f849824b11c801",
+  "f2p_count": 2,
+  "p2p_count": 365,
+  "schedule": [
+    "empty",
+    "reference"
+  ],
+  "reference_condition": "Run only if empty has all declared F2P failed and all P2P passed, without infrastructure errors.",
+  "cpu_cores": 1,
+  "memory_bytes": 4294967296,
+  "pids_limit": 512,
+  "network": "none",
+  "gpu_devices": 0,
+  "container_runtime": "runc",
+  "setup_timeout_seconds": 300,
+  "verification_timeout_seconds": 300,
+  "max_containers": 2,
+  "minimum_free_disk_before_pull": 32212254720,
+  "maximum_reported_image_bytes": 8589934592,
+  "automatic_retry": false,
+  "model_calls": 0,
+  "runner_version": 2,
+  "image_identity_policy": "Require frozen registry digest, manifest/config relation, platform, workdir and rootfs; Docker Id may be the bound manifest or configuration digest.",
+  "test_identity_policy": "Exact node IDs and all phases; no summary or marker fallback.",
+  "setup_policy": "Reviewed source setup only in a newly owned no-mount task container. Every failure stops the attempt.",
+  "output_policy": "Raw patch/test/output data stays outside workspace. User-facing receipts contain counts and hashes only."
+}

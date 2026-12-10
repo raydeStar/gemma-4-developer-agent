@@ -1,0 +1,162 @@
+{
+  "instance_id": "pvlib_1832",
+  "source_instance_id": "pvlib__pvlib-python-1832",
+  "repo": "pvlib/pvlib-python",
+  "base_commit": "80edabe7b37ac798a9202b1424777c0cefbac0fe",
+  "version": "0.9",
+  "gold_files": [
+    "pvlib/iam.py",
+    "pvlib/modelchain.py",
+    "pvlib/pvsystem.py"
+  ],
+  "changed_lines": 55,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pvlib_1832",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 5.0969748869974865,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pvlib/pvlib-python",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.1152,
+      "targeted_test_files": [
+        "pvlib/tests/test_modelchain.py",
+        "pvlib/tests/test_pvsystem.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532419]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.6371,
+      "artifact": "validation/pvlib_1832/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "pvlib_1832",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 5.1892379079945385,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pvlib/pvlib-python",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.2108,
+      "targeted_test_files": [
+        "pvlib/tests/test_modelchain.py",
+        "pvlib/tests/test_pvsystem.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532562]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.7412,
+      "artifact": "validation/pvlib_1832/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "pvlib_1832",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 4.9610925289889565,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pvlib/pvlib-python",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.9862,
+      "targeted_test_files": [
+        "pvlib/tests/test_modelchain.py",
+        "pvlib/tests/test_pvsystem.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532419]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.4798,
+      "artifact": "validation/pvlib_1832/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "pvlib_1832",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 5.616253676998895,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pvlib/pvlib-python",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.6376,
+      "targeted_test_files": [
+        "pvlib/tests/test_modelchain.py",
+        "pvlib/tests/test_pvsystem.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532439]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.2883,
+      "artifact": "validation/pvlib_1832/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 1533,
+  "snapshot_sha256": "80bfe87eddfbfc7c9b6c634a7c57d4a5a9ecfb13df0302b8e96a775b1d03e47d"
+}

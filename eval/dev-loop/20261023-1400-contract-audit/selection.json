@@ -1,0 +1,1658 @@
+{
+  "method": "Legacy name/file heuristic versus top-eight issue-token-ranked native test nodes",
+  "scope": "Deterministic evidence availability audit; not TestPrune, Gemma selection, or production candidate",
+  "legacy_parity": "Reimplemented string/name matching on exact base test files; no archived verifier execution or 90s/retry behavior",
+  "candidate_rule": "Distinct issue-word body matches + 3 times test-name matches; lexical tie break; max 8 nodes; no tuning",
+  "all_selection_before_execution": true,
+  "source_sha256": "494350deb9e9f7e2a29b921657fc25946ab0a7511014cc9f449d9eb771d1f974",
+  "records": [
+    {
+      "task": "RDT_977",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+      "prefix": "rdt/",
+      "issue_sha256": "5b740f271ab4af57a48b0ce7f7a2ee07f453eaf7a89da0d64b43d8103ac0e55f",
+      "changed_files_union_for_observation_only": [
+        "rdt/transformers/datetime.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "rdt/transformers/datetime.py"
+          ],
+          "names": [
+            "UnixTimestampEncoder"
+          ],
+          "selected_files": [
+            "tests/unit/test_hyper_transformer.py",
+            "tests/integration/test_transformers.py",
+            "tests/unit/transformers/test___init__.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "rdt/transformers/datetime.py"
+          ],
+          "names": [
+            "UnixTimestampEncoder"
+          ],
+          "selected_files": [
+            "tests/unit/test_hyper_transformer.py",
+            "tests/integration/test_transformers.py",
+            "tests/unit/transformers/test___init__.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "tests/unit/test_hyper_transformer.py",
+            "tests/integration/test_transformers.py",
+            "tests/unit/transformers/test___init__.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_replacement_random",
+            "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_generation_none",
+            "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_no_nulls",
+            "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_with_nulls",
+            "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_random_no_nulls",
+            "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_from_manually_set_parameters_nans",
+            "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__fit_missing_value_generation",
+            "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_helper_nulls"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_replacement_random",
+          "path": "tests/integration/transformers/test_datetime.py",
+          "line": 76,
+          "name": "TestUnixTimestampEncoder test_unixtimestampencoder_with_missing_value_replacement_random",
+          "score": 28,
+          "body_matches": [
+            "column",
+            "datetime",
+            "encoder",
+            "frame",
+            "missing",
+            "random",
+            "replace",
+            "replacement",
+            "timestamp",
+            "unix"
+          ],
+          "name_matches": [
+            "encoder",
+            "missing",
+            "random",
+            "replacement",
+            "timestamp",
+            "unix"
+          ]
+        },
+        {
+          "node": "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_generation_none",
+          "path": "tests/integration/transformers/test_datetime.py",
+          "line": 50,
+          "name": "TestUnixTimestampEncoder test_unixtimestampencoder_with_missing_value_generation_none",
+          "score": 27,
+          "body_matches": [
+            "column",
+            "datetime",
+            "encoder",
+            "frame",
+            "generation",
+            "mean",
+            "missing",
+            "random",
+            "replace",
+            "replacement",
+            "timestamp",
+            "unix"
+          ],
+          "name_matches": [
+            "encoder",
+            "generation",
+            "missing",
+            "timestamp",
+            "unix"
+          ]
+        },
+        {
+          "node": "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_no_nulls",
+          "path": "tests/unit/transformers/test_null.py",
+          "line": 519,
+          "name": "TestNullTransformer test_reverse_transform__missing_value_generation_from_column_no_nulls",
+          "score": 26,
+          "body_matches": [
+            "array",
+            "column",
+            "found",
+            "generation",
+            "missing",
+            "null",
+            "nulls",
+            "transformer"
+          ],
+          "name_matches": [
+            "column",
+            "generation",
+            "missing",
+            "null",
+            "nulls",
+            "transformer"
+          ]
+        },
+        {
+          "node": "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_with_nulls",
+          "path": "tests/unit/transformers/test_null.py",
+          "line": 492,
+          "name": "TestNullTransformer test_reverse_transform__missing_value_generation_from_column_with_nulls",
+          "score": 26,
+          "body_matches": [
+            "array",
+            "column",
+            "generation",
+            "missing",
+            "null",
+            "nulls",
+            "replace",
+            "transformer"
+          ],
+          "name_matches": [
+            "column",
+            "generation",
+            "missing",
+            "null",
+            "nulls",
+            "transformer"
+          ]
+        },
+        {
+          "node": "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_random_no_nulls",
+          "path": "tests/unit/transformers/test_null.py",
+          "line": 567,
+          "name": "TestNullTransformer test_reverse_transform__missing_value_generation_random_no_nulls",
+          "score": 26,
+          "body_matches": [
+            "array",
+            "generation",
+            "missing",
+            "null",
+            "nulls",
+            "random",
+            "replacement",
+            "transformer"
+          ],
+          "name_matches": [
+            "generation",
+            "missing",
+            "null",
+            "nulls",
+            "random",
+            "transformer"
+          ]
+        },
+        {
+          "node": "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_from_manually_set_parameters_nans",
+          "path": "tests/integration/transformers/test_datetime.py",
+          "line": 250,
+          "name": "TestUnixTimestampEncoder test__reverse_transform_from_manually_set_parameters_nans",
+          "score": 25,
+          "body_matches": [
+            "column",
+            "datetime",
+            "datetime64",
+            "dtype",
+            "encoder",
+            "frame",
+            "generation",
+            "missing",
+            "null",
+            "parameters",
+            "timestamp",
+            "transformer",
+            "unix"
+          ],
+          "name_matches": [
+            "encoder",
+            "parameters",
+            "timestamp",
+            "unix"
+          ]
+        },
+        {
+          "node": "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__fit_missing_value_generation",
+          "path": "tests/unit/transformers/test_datetime.py",
+          "line": 345,
+          "name": "TestUnixTimestampEncoder test__fit_missing_value_generation",
+          "score": 25,
+          "body_matches": [
+            "column",
+            "contains",
+            "encoder",
+            "generation",
+            "missing",
+            "null",
+            "sdtype",
+            "timestamp",
+            "transformer",
+            "unix"
+          ],
+          "name_matches": [
+            "encoder",
+            "generation",
+            "missing",
+            "timestamp",
+            "unix"
+          ]
+        },
+        {
+          "node": "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_helper_nulls",
+          "path": "tests/unit/transformers/test_datetime.py",
+          "line": 202,
+          "name": "TestUnixTimestampEncoder test__reverse_transform_helper_nulls",
+          "score": 25,
+          "body_matches": [
+            "array",
+            "datetime",
+            "encoder",
+            "mean",
+            "missing",
+            "null",
+            "nulls",
+            "numpy",
+            "pandas",
+            "replacement",
+            "timestamp",
+            "transformer",
+            "unix"
+          ],
+          "name_matches": [
+            "encoder",
+            "nulls",
+            "timestamp",
+            "unix"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 717,
+      "parse_errors": [],
+      "selection_seconds": 0.7307914000120945
+    },
+    {
+      "task": "cfn-lint_3965",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+      "prefix": "src/cfnlint/",
+      "issue_sha256": "7c74ddbfa55b4df42b6c400ba1f8796944885b31b51f75f1304bc0910040bc46",
+      "changed_files_union_for_observation_only": [
+        "src/cfnlint/rules/functions/RefFormat.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "src/cfnlint/rules/functions/RefFormat.py"
+          ],
+          "names": [
+            "RefFormat"
+          ],
+          "selected_files": [
+            "test/unit/rules/functions/test_ref_format.py",
+            "test/unit/module/rule/test_rule.py",
+            "test/unit/module/rule/test_rules.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "src/cfnlint/rules/functions/RefFormat.py"
+          ],
+          "names": [
+            "RefFormat"
+          ],
+          "selected_files": [
+            "test/unit/rules/functions/test_ref_format.py",
+            "test/unit/module/rule/test_rule.py",
+            "test/unit/module/rule/test_rules.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "test/unit/rules/functions/test_ref_format.py",
+            "test/unit/module/rule/test_rule.py",
+            "test/unit/module/rule/test_rules.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_configured",
+            "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules",
+            "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_suppressed",
+            "test/unit/module/custom_rules/test_custom_rules.py::TestCustomRuleParsing::test_invalid_resource_type",
+            "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+            "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+            "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+            "test/unit/module/template/test_template.py::TestTemplate::test_is_cdk_bad_resource_props"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_configured",
+          "path": "test/unit/module/rule/test_rule_child.py",
+          "line": 118,
+          "name": "TestCloudFormationRuleChild test_child_rules_configured",
+          "score": 14,
+          "body_matches": [
+            "cloud",
+            "description",
+            "formation",
+            "lint",
+            "match",
+            "resources",
+            "template",
+            "type"
+          ],
+          "name_matches": [
+            "cloud",
+            "formation"
+          ]
+        },
+        {
+          "node": "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules",
+          "path": "test/unit/module/rule/test_rule_child.py",
+          "line": 18,
+          "name": "TestCloudFormationRuleChild test_child_rules",
+          "score": 13,
+          "body_matches": [
+            "cloud",
+            "description",
+            "formation",
+            "lint",
+            "match",
+            "resources",
+            "template"
+          ],
+          "name_matches": [
+            "cloud",
+            "formation"
+          ]
+        },
+        {
+          "node": "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_suppressed",
+          "path": "test/unit/module/rule/test_rule_child.py",
+          "line": 71,
+          "name": "TestCloudFormationRuleChild test_child_rules_suppressed",
+          "score": 13,
+          "body_matches": [
+            "cloud",
+            "description",
+            "formation",
+            "lint",
+            "match",
+            "resources",
+            "template"
+          ],
+          "name_matches": [
+            "cloud",
+            "formation"
+          ]
+        },
+        {
+          "node": "test/unit/module/custom_rules/test_custom_rules.py::TestCustomRuleParsing::test_invalid_resource_type",
+          "path": "test/unit/module/custom_rules/test_custom_rules.py",
+          "line": 135,
+          "name": "TestCustomRuleParsing test_invalid_resource_type",
+          "score": 12,
+          "body_matches": [
+            "custom",
+            "resource",
+            "type"
+          ],
+          "name_matches": [
+            "custom",
+            "resource",
+            "type"
+          ]
+        },
+        {
+          "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+          "path": "test/unit/module/rule/test_rule.py",
+          "line": 35,
+          "name": "TestCloudFormationRule test_config",
+          "score": 12,
+          "body_matches": [
+            "cloud",
+            "description",
+            "formation",
+            "lint",
+            "resources",
+            "type"
+          ],
+          "name_matches": [
+            "cloud",
+            "formation"
+          ]
+        },
+        {
+          "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+          "path": "test/unit/module/rule/test_rule.py",
+          "line": 103,
+          "name": "TestCloudFormationRule test_experimental",
+          "score": 12,
+          "body_matches": [
+            "cloud",
+            "description",
+            "formation",
+            "lint",
+            "resources",
+            "type"
+          ],
+          "name_matches": [
+            "cloud",
+            "formation"
+          ]
+        },
+        {
+          "node": "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+          "path": "test/unit/module/template/test_template.py",
+          "line": 37,
+          "name": "TestTemplate test_build_graph",
+          "score": 12,
+          "body_matches": [
+            "cloud",
+            "custom",
+            "expected",
+            "formation",
+            "produce",
+            "properties",
+            "resource",
+            "template",
+            "type"
+          ],
+          "name_matches": [
+            "template"
+          ]
+        },
+        {
+          "node": "test/unit/module/template/test_template.py::TestTemplate::test_is_cdk_bad_resource_props",
+          "path": "test/unit/module/template/test_template.py",
+          "line": 1422,
+          "name": "TestTemplate test_is_cdk_bad_resource_props",
+          "score": 12,
+          "body_matches": [
+            "properties",
+            "resource",
+            "resources",
+            "template",
+            "type",
+            "version"
+          ],
+          "name_matches": [
+            "resource",
+            "template"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 503,
+      "parse_errors": [],
+      "selection_seconds": 1.8018643999967026
+    },
+    {
+      "task": "docformatter_177",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/docformatter_177/bin/python",
+      "prefix": "src/docformatter/",
+      "issue_sha256": "ca49fe32dba0165995c7dd8c51a28bc75d329bdb911118ce5e6363fb59e179c2",
+      "changed_files_union_for_observation_only": [
+        "src/docformatter/format.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "src/docformatter/format.py"
+          ],
+          "names": [
+            "Formatter"
+          ],
+          "selected_files": [
+            "tests/test_format_code.py",
+            "tests/test_format_docstring.py",
+            "tests/test_configuration_functions.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "src/docformatter/format.py"
+          ],
+          "names": [
+            "Formatter"
+          ],
+          "selected_files": [
+            "tests/test_format_code.py",
+            "tests/test_format_docstring.py",
+            "tests/test_configuration_functions.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "tests/test_format_code.py",
+            "tests/test_format_docstring.py",
+            "tests/test_configuration_functions.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "tests/test_format_docstring.py::TestFormatDocstring::test_format_docstring_leave_blank_line_after_variable_def",
+            "tests/test_format_code.py::TestFormatCode::test_format_code_extra_newline_following_comment",
+            "tests/test_format_code.py::TestFormatCode::test_format_code_strip_blank_line_after_method_docstring",
+            "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_keep_blank_line",
+            "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_remove_blank_line",
+            "tests/test_format_docstring.py::TestFormatStyleOptions::test_format_docstring_with_no_post_description_blank",
+            "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_for_one_line_summary_alone_but_too_long",
+            "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_with_class_attributes"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "tests/test_format_docstring.py::TestFormatDocstring::test_format_docstring_leave_blank_line_after_variable_def",
+          "path": "tests/test_format_docstring.py",
+          "line": 335,
+          "name": "TestFormatDocstring test_format_docstring_leave_blank_line_after_variable_def",
+          "score": 10,
+          "body_matches": [
+            "because",
+            "blank",
+            "cannot",
+            "docstring"
+          ],
+          "name_matches": [
+            "blank",
+            "docstring"
+          ]
+        },
+        {
+          "node": "tests/test_format_code.py::TestFormatCode::test_format_code_extra_newline_following_comment",
+          "path": "tests/test_format_code.py",
+          "line": 864,
+          "name": "TestFormatCode test_format_code_extra_newline_following_comment",
+          "score": 9,
+          "body_matches": [
+            "comment",
+            "docstring",
+            "following"
+          ],
+          "name_matches": [
+            "comment",
+            "following"
+          ]
+        },
+        {
+          "node": "tests/test_format_code.py::TestFormatCode::test_format_code_strip_blank_line_after_method_docstring",
+          "path": "tests/test_format_code.py",
+          "line": 1013,
+          "name": "TestFormatCode test_format_code_strip_blank_line_after_method_docstring",
+          "score": 9,
+          "body_matches": [
+            "blank",
+            "docstring",
+            "long"
+          ],
+          "name_matches": [
+            "blank",
+            "docstring"
+          ]
+        },
+        {
+          "node": "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_keep_blank_line",
+          "path": "tests/test_format_code.py",
+          "line": 984,
+          "name": "TestFormatCode test_format_code_class_docstring_keep_blank_line",
+          "score": 8,
+          "body_matches": [
+            "blank",
+            "docstring"
+          ],
+          "name_matches": [
+            "blank",
+            "docstring"
+          ]
+        },
+        {
+          "node": "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_remove_blank_line",
+          "path": "tests/test_format_code.py",
+          "line": 949,
+          "name": "TestFormatCode test_format_code_class_docstring_remove_blank_line",
+          "score": 8,
+          "body_matches": [
+            "blank",
+            "docstring"
+          ],
+          "name_matches": [
+            "blank",
+            "docstring"
+          ]
+        },
+        {
+          "node": "tests/test_format_docstring.py::TestFormatStyleOptions::test_format_docstring_with_no_post_description_blank",
+          "path": "tests/test_format_docstring.py",
+          "line": 1288,
+          "name": "TestFormatStyleOptions test_format_docstring_with_no_post_description_blank",
+          "score": 8,
+          "body_matches": [
+            "blank",
+            "docstring"
+          ],
+          "name_matches": [
+            "blank",
+            "docstring"
+          ]
+        },
+        {
+          "node": "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_for_one_line_summary_alone_but_too_long",
+          "path": "tests/test_format_docstring.py",
+          "line": 850,
+          "name": "TestFormatWrap test_format_docstring_for_one_line_summary_alone_but_too_long",
+          "score": 8,
+          "body_matches": [
+            "docstring",
+            "long"
+          ],
+          "name_matches": [
+            "docstring",
+            "long"
+          ]
+        },
+        {
+          "node": "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_with_class_attributes",
+          "path": "tests/test_format_docstring.py",
+          "line": 1255,
+          "name": "TestFormatWrap test_format_docstring_with_class_attributes",
+          "score": 7,
+          "body_matches": [
+            "docformatter",
+            "docstring",
+            "long",
+            "reformatted"
+          ],
+          "name_matches": [
+            "docstring"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 202,
+      "parse_errors": [],
+      "selection_seconds": 0.14231009999639355
+    },
+    {
+      "task": "flask_4575",
+      "python": "/home/raydestar/gemma4-onpolicy-public-20261013/envs/flask/bin/python",
+      "prefix": "src/flask/",
+      "issue_sha256": "009f388a0272a6905da9602def1d3fc35850cc704b1b53aaba43c543f20f4158",
+      "changed_files_union_for_observation_only": [
+        "src/flask/__init__.py",
+        "src/flask/app.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "src/flask/__init__.py",
+            "src/flask/app.py"
+          ],
+          "names": [
+            "Flask",
+            "redirect"
+          ],
+          "selected_files": [
+            "tests/test_signals.py",
+            "tests/test_testing.py",
+            "tests/test_cli.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "src/flask/__init__.py",
+            "src/flask/app.py"
+          ],
+          "names": [
+            "Flask",
+            "redirect"
+          ],
+          "selected_files": [
+            "tests/test_signals.py",
+            "tests/test_testing.py",
+            "tests/test_cli.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "tests/test_signals.py",
+            "tests/test_testing.py",
+            "tests/test_cli.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "tests/test_testing.py::test_environbuilder_json_dumps",
+            "tests/test_basic.py::test_json_dump_dataclass",
+            "tests/test_json.py::test_blueprint_json_customization",
+            "tests/test_json.py::test_html_method",
+            "tests/test_json.py::test_json_as_unicode",
+            "tests/test_json.py::test_json_attr",
+            "tests/test_json.py::test_json_customization",
+            "tests/test_json.py::test_json_decimal"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "tests/test_testing.py::test_environbuilder_json_dumps",
+          "path": "tests/test_testing.py",
+          "line": 112,
+          "name": "test_environbuilder_json_dumps",
+          "score": 8,
+          "body_matches": [
+            "dumps",
+            "json"
+          ],
+          "name_matches": [
+            "dumps",
+            "json"
+          ]
+        },
+        {
+          "node": "tests/test_basic.py::test_json_dump_dataclass",
+          "path": "tests/test_basic.py",
+          "line": 1323,
+          "name": "test_json_dump_dataclass",
+          "score": 6,
+          "body_matches": [
+            "dumps",
+            "flask",
+            "json"
+          ],
+          "name_matches": [
+            "json"
+          ]
+        },
+        {
+          "node": "tests/test_json.py::test_blueprint_json_customization",
+          "path": "tests/test_json.py",
+          "line": 259,
+          "name": "test_blueprint_json_customization",
+          "score": 6,
+          "body_matches": [
+            "dumps",
+            "flask",
+            "json"
+          ],
+          "name_matches": [
+            "json"
+          ]
+        },
+        {
+          "node": "tests/test_json.py::test_html_method",
+          "path": "tests/test_json.py",
+          "line": 402,
+          "name": "test_html_method",
+          "score": 6,
+          "body_matches": [
+            "dumps",
+            "json",
+            "method"
+          ],
+          "name_matches": [
+            "method"
+          ]
+        },
+        {
+          "node": "tests/test_json.py::test_json_as_unicode",
+          "path": "tests/test_json.py",
+          "line": 50,
+          "name": "test_json_as_unicode",
+          "score": 6,
+          "body_matches": [
+            "dumps",
+            "flask",
+            "json"
+          ],
+          "name_matches": [
+            "json"
+          ]
+        },
+        {
+          "node": "tests/test_json.py::test_json_attr",
+          "path": "tests/test_json.py",
+          "line": 196,
+          "name": "test_json_attr",
+          "score": 6,
+          "body_matches": [
+            "dumps",
+            "flask",
+            "json"
+          ],
+          "name_matches": [
+            "json"
+          ]
+        },
+        {
+          "node": "tests/test_json.py::test_json_customization",
+          "path": "tests/test_json.py",
+          "line": 223,
+          "name": "test_json_customization",
+          "score": 6,
+          "body_matches": [
+            "dumps",
+            "flask",
+            "json"
+          ],
+          "name_matches": [
+            "json"
+          ]
+        },
+        {
+          "node": "tests/test_json.py::test_json_decimal",
+          "path": "tests/test_json.py",
+          "line": 191,
+          "name": "test_json_decimal",
+          "score": 6,
+          "body_matches": [
+            "dumps",
+            "flask",
+            "json"
+          ],
+          "name_matches": [
+            "json"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 291,
+      "parse_errors": [],
+      "selection_seconds": 0.3082533999986481
+    },
+    {
+      "task": "jinja_1665",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+      "prefix": "src/jinja2/",
+      "issue_sha256": "ffd3f7258edee6c179a1ca1eeaf63b186a63e0523ac4bc9bfde6bb0e30239609",
+      "changed_files_union_for_observation_only": [
+        "src/jinja2/idtracking.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "src/jinja2/idtracking.py"
+          ],
+          "names": [
+            "Symbols"
+          ],
+          "selected_files": [
+            "tests/test_idtracking.py",
+            "src/jinja2/tests.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "src/jinja2/idtracking.py"
+          ],
+          "names": [
+            "Symbols"
+          ],
+          "selected_files": [
+            "tests/test_idtracking.py",
+            "src/jinja2/tests.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "tests/test_idtracking.py",
+            "src/jinja2/tests.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "tests/test_filters.py::TestFilter::test_filter_undefined_in_elif",
+            "tests/test_filters.py::TestFilter::test_filter_undefined_in_else",
+            "tests/test_api.py::TestExtendedAPI::test_get_template_undefined",
+            "tests/test_api.py::TestUndefined::test_logging_undefined",
+            "tests/test_debug.py::TestDebug::test_syntax_error",
+            "tests/test_filters.py::TestFilter::test_filter_undefined_in_if",
+            "tests/test_filters.py::TestFilter::test_filter_undefined_in_nested_if",
+            "tests/test_tests.py::TestTestsCase::test_defined"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "tests/test_filters.py::TestFilter::test_filter_undefined_in_elif",
+          "path": "tests/test_filters.py",
+          "line": 847,
+          "name": "TestFilter test_filter_undefined_in_elif",
+          "score": 13,
+          "body_matches": [
+            "defined",
+            "elif",
+            "else",
+            "endif",
+            "render",
+            "template",
+            "undefined"
+          ],
+          "name_matches": [
+            "elif",
+            "undefined"
+          ]
+        },
+        {
+          "node": "tests/test_filters.py::TestFilter::test_filter_undefined_in_else",
+          "path": "tests/test_filters.py",
+          "line": 856,
+          "name": "TestFilter test_filter_undefined_in_else",
+          "score": 12,
+          "body_matches": [
+            "defined",
+            "else",
+            "endif",
+            "render",
+            "template",
+            "undefined"
+          ],
+          "name_matches": [
+            "else",
+            "undefined"
+          ]
+        },
+        {
+          "node": "tests/test_api.py::TestExtendedAPI::test_get_template_undefined",
+          "path": "tests/test_api.py",
+          "line": 112,
+          "name": "TestExtendedAPI test_get_template_undefined",
+          "score": 9,
+          "body_matches": [
+            "message",
+            "template",
+            "undefined"
+          ],
+          "name_matches": [
+            "template",
+            "undefined"
+          ]
+        },
+        {
+          "node": "tests/test_api.py::TestUndefined::test_logging_undefined",
+          "path": "tests/test_api.py",
+          "line": 285,
+          "name": "TestUndefined test_logging_undefined",
+          "score": 9,
+          "body_matches": [
+            "defined",
+            "make",
+            "missing",
+            "render",
+            "template",
+            "undefined"
+          ],
+          "name_matches": [
+            "undefined"
+          ]
+        },
+        {
+          "node": "tests/test_debug.py::TestDebug::test_syntax_error",
+          "path": "tests/test_debug.py",
+          "line": 48,
+          "name": "TestDebug test_syntax_error",
+          "score": 9,
+          "body_matches": [
+            "block",
+            "else",
+            "endif",
+            "exceptions",
+            "following",
+            "html",
+            "jinja",
+            "jinja2",
+            "template"
+          ],
+          "name_matches": []
+        },
+        {
+          "node": "tests/test_filters.py::TestFilter::test_filter_undefined_in_if",
+          "path": "tests/test_filters.py",
+          "line": 841,
+          "name": "TestFilter test_filter_undefined_in_if",
+          "score": 9,
+          "body_matches": [
+            "defined",
+            "else",
+            "endif",
+            "render",
+            "template",
+            "undefined"
+          ],
+          "name_matches": [
+            "undefined"
+          ]
+        },
+        {
+          "node": "tests/test_filters.py::TestFilter::test_filter_undefined_in_nested_if",
+          "path": "tests/test_filters.py",
+          "line": 864,
+          "name": "TestFilter test_filter_undefined_in_nested_if",
+          "score": 9,
+          "body_matches": [
+            "defined",
+            "else",
+            "endif",
+            "render",
+            "template",
+            "undefined"
+          ],
+          "name_matches": [
+            "undefined"
+          ]
+        },
+        {
+          "node": "tests/test_tests.py::TestTestsCase::test_defined",
+          "path": "tests/test_tests.py",
+          "line": 14,
+          "name": "TestTestsCase test_defined",
+          "score": 9,
+          "body_matches": [
+            "defined",
+            "missing",
+            "render"
+          ],
+          "name_matches": [
+            "case",
+            "defined"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 633,
+      "parse_errors": [],
+      "selection_seconds": 0.3899829000001773
+    },
+    {
+      "task": "packaging_218",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+      "prefix": "packaging/",
+      "issue_sha256": "fcd6dbaf345cfd645459eeba1bade31f6413bda0ed9629a104f63603c4b69026",
+      "changed_files_union_for_observation_only": [
+        "packaging/tags.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "packaging/tags.py"
+          ],
+          "names": [
+            "_generic_platforms"
+          ],
+          "selected_files": [
+            "tests/test_tags.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "packaging/tags.py"
+          ],
+          "names": [
+            "_generic_platforms"
+          ],
+          "selected_files": [
+            "tests/test_tags.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "tests/test_tags.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "tests/test_tags.py::test_pypy_tags",
+            "tests/test_tags.py::test_sys_tags_linux_cpython",
+            "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+            "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+            "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+            "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+            "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+            "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "tests/test_tags.py::test_pypy_tags",
+          "path": "tests/test_tags.py",
+          "line": 375,
+          "name": "test_pypy_tags",
+          "score": 6,
+          "body_matches": [
+            "implementation",
+            "platform",
+            "tags"
+          ],
+          "name_matches": [
+            "tags"
+          ]
+        },
+        {
+          "node": "tests/test_tags.py::test_sys_tags_linux_cpython",
+          "path": "tests/test_tags.py",
+          "line": 652,
+          "name": "test_sys_tags_linux_cpython",
+          "score": 6,
+          "body_matches": [
+            "implementation",
+            "platform",
+            "tags"
+          ],
+          "name_matches": [
+            "tags"
+          ]
+        },
+        {
+          "node": "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+          "path": "tests/test_tags.py",
+          "line": 326,
+          "name": "test_sys_tags_on_mac_cpython",
+          "score": 6,
+          "body_matches": [
+            "implementation",
+            "platform",
+            "tags"
+          ],
+          "name_matches": [
+            "tags"
+          ]
+        },
+        {
+          "node": "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+          "path": "tests/test_tags.py",
+          "line": 389,
+          "name": "test_sys_tags_on_mac_pypy",
+          "score": 6,
+          "body_matches": [
+            "implementation",
+            "platform",
+            "tags"
+          ],
+          "name_matches": [
+            "tags"
+          ]
+        },
+        {
+          "node": "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+          "path": "tests/test_tags.py",
+          "line": 439,
+          "name": "test_sys_tags_on_windows_cpython",
+          "score": 6,
+          "body_matches": [
+            "implementation",
+            "platform",
+            "tags"
+          ],
+          "name_matches": [
+            "tags"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+          "path": "tests/test_markers.py",
+          "line": 122,
+          "name": "TestDefaultEnvironment test_matches_expected_deleted_sys_implementation",
+          "score": 5,
+          "body_matches": [
+            "implementation",
+            "platform"
+          ],
+          "name_matches": [
+            "implementation"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+          "path": "tests/test_markers.py",
+          "line": 102,
+          "name": "TestDefaultEnvironment test_matches_expected_no_sys_implementation",
+          "score": 5,
+          "body_matches": [
+            "implementation",
+            "platform"
+          ],
+          "name_matches": [
+            "implementation"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+          "path": "tests/test_markers.py",
+          "line": 172,
+          "name": "TestDefaultEnvironment test_monkeypatch_sys_implementation",
+          "score": 5,
+          "body_matches": [
+            "implementation",
+            "platform"
+          ],
+          "name_matches": [
+            "implementation"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 65,
+      "parse_errors": [],
+      "selection_seconds": 0.09326229999714997
+    },
+    {
+      "task": "packaging_73",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_73/bin/python",
+      "prefix": "packaging/",
+      "issue_sha256": "0944cf618bc454a0fbbb11f93e427ccaee096ee077d0fcef06bbb5a7a7be8946",
+      "changed_files_union_for_observation_only": [
+        "packaging/markers.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "packaging/markers.py"
+          ],
+          "names": [
+            "Value"
+          ],
+          "selected_files": [
+            "tests/test_markers.py",
+            "tests/test_requirements.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "packaging/markers.py"
+          ],
+          "names": [
+            "Value",
+            "default_environment"
+          ],
+          "selected_files": [
+            "tests/test_markers.py",
+            "tests/test_requirements.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "tests/test_markers.py",
+            "tests/test_requirements.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+            "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+            "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+            "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers",
+            "tests/test_markers.py::TestMarker::test_evaluates",
+            "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+            "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+            "tests/test_markers.py::TestMarker::test_parses_invalid"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+          "path": "tests/test_markers.py",
+          "line": 100,
+          "name": "TestDefaultEnvironment test_matches_expected_deleted_sys_implementation",
+          "score": 6,
+          "body_matches": [
+            "full",
+            "implementation",
+            "platform"
+          ],
+          "name_matches": [
+            "implementation"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+          "path": "tests/test_markers.py",
+          "line": 81,
+          "name": "TestDefaultEnvironment test_matches_expected_no_sys_implementation",
+          "score": 6,
+          "body_matches": [
+            "full",
+            "implementation",
+            "platform"
+          ],
+          "name_matches": [
+            "implementation"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+          "path": "tests/test_markers.py",
+          "line": 150,
+          "name": "TestDefaultEnvironment test_monkeypatch_sys_implementation",
+          "score": 6,
+          "body_matches": [
+            "full",
+            "implementation",
+            "platform"
+          ],
+          "name_matches": [
+            "implementation"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers",
+          "path": "tests/test_markers.py",
+          "line": 345,
+          "name": "TestMarker test_evaluate_pep345_markers",
+          "score": 5,
+          "body_matches": [
+            "else",
+            "marker"
+          ],
+          "name_matches": [
+            "marker"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestMarker::test_evaluates",
+          "path": "tests/test_markers.py",
+          "line": 300,
+          "name": "TestMarker test_evaluates",
+          "score": 5,
+          "body_matches": [
+            "else",
+            "marker"
+          ],
+          "name_matches": [
+            "marker"
+          ]
+        },
+        {
+          "node": "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+          "path": "tests/test_requirements.py",
+          "line": 110,
+          "name": "TestRequirements test_complex_url_and_marker",
+          "score": 5,
+          "body_matches": [
+            "https",
+            "marker"
+          ],
+          "name_matches": [
+            "marker"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+          "path": "tests/test_markers.py",
+          "line": 251,
+          "name": "TestMarker test_extra_with_no_extra_in_environment",
+          "score": 4,
+          "body_matches": [
+            "marker"
+          ],
+          "name_matches": [
+            "marker"
+          ]
+        },
+        {
+          "node": "tests/test_markers.py::TestMarker::test_parses_invalid",
+          "path": "tests/test_markers.py",
+          "line": 205,
+          "name": "TestMarker test_parses_invalid",
+          "score": 4,
+          "body_matches": [
+            "marker"
+          ],
+          "name_matches": [
+            "marker"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 40,
+      "parse_errors": [],
+      "selection_seconds": 0.06757509999442846
+    },
+    {
+      "task": "pystac_607",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+      "prefix": "pystac/",
+      "issue_sha256": "4cfbdb006c8f842f3aca6262bac8e6f45aa250f29d8d868db73a717b3291592f",
+      "changed_files_union_for_observation_only": [
+        "pystac/link.py"
+      ],
+      "legacy_by_version": {
+        "a": {
+          "files": [
+            "pystac/link.py"
+          ],
+          "names": [
+            "Link"
+          ],
+          "selected_files": [
+            "tests/test_link.py",
+            "tests/test_catalog.py",
+            "tests/extensions/test_eo.py"
+          ]
+        },
+        "b": {
+          "files": [
+            "pystac/link.py"
+          ],
+          "names": [
+            "Link"
+          ],
+          "selected_files": [
+            "tests/test_link.py",
+            "tests/test_catalog.py",
+            "tests/extensions/test_eo.py"
+          ]
+        }
+      },
+      "suites": [
+        {
+          "id": "legacy_a",
+          "targets": [
+            "tests/test_link.py",
+            "tests/test_catalog.py",
+            "tests/extensions/test_eo.py"
+          ]
+        },
+        {
+          "id": "issue_nodes",
+          "targets": [
+            "tests/test_link.py::LinkTest::test_resolve_stac_object_no_root_and_target_is_item",
+            "tests/test_link.py::LinkTest::test_get_target_str_no_href",
+            "tests/test_catalog.py::CatalogTest::test_generate_subcatalogs_does_not_change_item_count",
+            "tests/test_catalog.py::CatalogTest::test_normalize_hrefs_makes_absolute_href",
+            "tests/test_item_collection.py::TestItemCollection::test_identify_0_8_itemcollection_type",
+            "tests/test_item_collection.py::TestItemCollection::test_identify_0_9_itemcollection",
+            "tests/test_stac_io.py::StacIOTest::test_read_item_collection_raises_exception",
+            "tests/test_catalog.py::CatalogTest::test_full_copy_and_normalize_works_with_created_stac"
+          ]
+        }
+      ],
+      "selected_issue_nodes": [
+        {
+          "node": "tests/test_link.py::LinkTest::test_resolve_stac_object_no_root_and_target_is_item",
+          "path": "tests/test_link.py",
+          "line": 83,
+          "name": "LinkTest test_resolve_stac_object_no_root_and_target_is_item",
+          "score": 17,
+          "body_matches": [
+            "item",
+            "link",
+            "pystac",
+            "stac",
+            "target"
+          ],
+          "name_matches": [
+            "item",
+            "link",
+            "stac",
+            "target"
+          ]
+        },
+        {
+          "node": "tests/test_link.py::LinkTest::test_get_target_str_no_href",
+          "path": "tests/test_link.py",
+          "line": 110,
+          "name": "LinkTest test_get_target_str_no_href",
+          "score": 14,
+          "body_matches": [
+            "href",
+            "item",
+            "link",
+            "pystac",
+            "target"
+          ],
+          "name_matches": [
+            "href",
+            "link",
+            "target"
+          ]
+        },
+        {
+          "node": "tests/test_catalog.py::CatalogTest::test_generate_subcatalogs_does_not_change_item_count",
+          "path": "tests/test_catalog.py",
+          "line": 395,
+          "name": "CatalogTest test_generate_subcatalogs_does_not_change_item_count",
+          "score": 13,
+          "body_matches": [
+            "catalog",
+            "change",
+            "item",
+            "pystac"
+          ],
+          "name_matches": [
+            "catalog",
+            "change",
+            "item"
+          ]
+        },
+        {
+          "node": "tests/test_catalog.py::CatalogTest::test_normalize_hrefs_makes_absolute_href",
+          "path": "tests/test_catalog.py",
+          "line": 362,
+          "name": "CatalogTest test_normalize_hrefs_makes_absolute_href",
+          "score": 12,
+          "body_matches": [
+            "catalog",
+            "href",
+            "makes"
+          ],
+          "name_matches": [
+            "catalog",
+            "href",
+            "makes"
+          ]
+        },
+        {
+          "node": "tests/test_item_collection.py::TestItemCollection::test_identify_0_8_itemcollection_type",
+          "path": "tests/test_item_collection.py",
+          "line": 137,
+          "name": "TestItemCollection test_identify_0_8_itemcollection_type",
+          "score": 12,
+          "body_matches": [
+            "collection",
+            "default",
+            "item",
+            "pystac",
+            "spec",
+            "stac"
+          ],
+          "name_matches": [
+            "collection",
+            "item"
+          ]
+        },
+        {
+          "node": "tests/test_item_collection.py::TestItemCollection::test_identify_0_9_itemcollection",
+          "path": "tests/test_item_collection.py",
+          "line": 149,
+          "name": "TestItemCollection test_identify_0_9_itemcollection",
+          "score": 12,
+          "body_matches": [
+            "collection",
+            "default",
+            "item",
+            "pystac",
+            "spec",
+            "stac"
+          ],
+          "name_matches": [
+            "collection",
+            "item"
+          ]
+        },
+        {
+          "node": "tests/test_stac_io.py::StacIOTest::test_read_item_collection_raises_exception",
+          "path": "tests/test_stac_io.py",
+          "line": 39,
+          "name": "StacIOTest test_read_item_collection_raises_exception",
+          "score": 12,
+          "body_matches": [
+            "collection",
+            "item",
+            "pystac"
+          ],
+          "name_matches": [
+            "collection",
+            "item",
+            "stac"
+          ]
+        },
+        {
+          "node": "tests/test_catalog.py::CatalogTest::test_full_copy_and_normalize_works_with_created_stac",
+          "path": "tests/test_catalog.py",
+          "line": 818,
+          "name": "CatalogTest test_full_copy_and_normalize_works_with_created_stac",
+          "score": 11,
+          "body_matches": [
+            "href",
+            "item",
+            "link",
+            "stac",
+            "target"
+          ],
+          "name_matches": [
+            "catalog",
+            "stac"
+          ]
+        }
+      ],
+      "positive_scored_nodes": 488,
+      "parse_errors": [],
+      "selection_seconds": 0.3347334999998566
+    }
+  ]
+}

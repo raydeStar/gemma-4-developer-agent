@@ -1,0 +1,163 @@
+{
+  "instance_id": "briefcase_1514",
+  "source_instance_id": "beeware__briefcase-1514",
+  "repo": "beeware/briefcase",
+  "base_commit": "a03d53aa2f799268be6f9fbda4c25457b1343e91",
+  "created_at": "2023-10-27 04:47:06",
+  "version": "0.3",
+  "environment": "briefcase",
+  "gold_files": [
+    "changes/1513.bugfix.rst",
+    "src/briefcase/integrations/flatpak.py",
+    "src/briefcase/platforms/linux/system.py"
+  ],
+  "changed_lines": 8,
+  "swe_rebench_filtered": true,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "briefcase_1514",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.140313392999815,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1562,
+      "targeted_test_files": [
+        "tests/integrations/flatpak/test_Flatpak__verify.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532494]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.0946,
+      "artifact": "validation/briefcase_1514/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "briefcase_1514",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.1649443419883028,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1783,
+      "targeted_test_files": [
+        "tests/integrations/flatpak/test_Flatpak__verify.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532416]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.9282,
+      "artifact": "validation/briefcase_1514/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "briefcase_1514",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.2798573299951386,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.2933,
+      "targeted_test_files": [
+        "tests/integrations/flatpak/test_Flatpak__verify.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532494]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.931,
+      "artifact": "validation/briefcase_1514/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "briefcase_1514",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.3311277909961063,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "beeware/briefcase",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.343,
+      "targeted_test_files": [
+        "tests/integrations/flatpak/test_Flatpak__verify.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532416]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.2331,
+      "artifact": "validation/briefcase_1514/empty-2"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 3510,
+  "snapshot_sha256": "bde9e8fd4f637de3076d3b806968c227a5b1394dcdd2579b6170b11ad0e380e2"
+}

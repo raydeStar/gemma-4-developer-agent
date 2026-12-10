@@ -1,0 +1,23 @@
+{
+  "run_id": "pystac_607--issue_nodes--b",
+  "task": "pystac_607",
+  "suite": "issue_nodes",
+  "version": "b",
+  "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/pystac_607/b",
+  "targets": [
+    "tests/test_link.py::LinkTest::test_resolve_stac_object_no_root_and_target_is_item",
+    "tests/test_link.py::LinkTest::test_get_target_str_no_href",
+    "tests/test_catalog.py::CatalogTest::test_generate_subcatalogs_does_not_change_item_count",
+    "tests/test_catalog.py::CatalogTest::test_normalize_hrefs_makes_absolute_href",
+    "tests/test_item_collection.py::TestItemCollection::test_identify_0_8_itemcollection_type",
+    "tests/test_item_collection.py::TestItemCollection::test_identify_0_9_itemcollection",
+    "tests/test_stac_io.py::StacIOTest::test_read_item_collection_raises_exception",
+    "tests/test_catalog.py::CatalogTest::test_full_copy_and_normalize_works_with_created_stac"
+  ],
+  "package": "pystac",
+  "changed_files": [
+    "pystac/link.py"
+  ],
+  "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/pystac_607--issue_nodes--b.json"
+}

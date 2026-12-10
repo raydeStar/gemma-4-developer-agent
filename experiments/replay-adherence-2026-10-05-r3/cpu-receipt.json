@@ -1,0 +1,437 @@
+{
+  "kind": "ACTUAL_V28_COMPILER_FAKE_PROVIDER_RECEIPT",
+  "compiled": {
+    "b00": {
+      "archive": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/bundles/b00/submission.zip",
+        "sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d"
+      },
+      "config": {
+        "system_instruction": "Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch.\n\nYou are an agent. Your internal name is \"baseline\".",
+        "temperature": 0.2,
+        "top_p": 0.95,
+        "top_k": 64.0,
+        "max_output_tokens": 16384,
+        "tools": [
+          {
+            "function_declarations": [
+              {
+                "description": "Execute a shell command inside the repository sandbox.\n\n        You can run any shell command (Python scripts, tests, git commands, etc.).\n        The command runs in the repository workspace. No network access.\n\n        Args:\n            command: Shell command to execute (e.g., \"pytest tests/\", \"python3 script.py\").\n        ",
+                "name": "run_command",
+                "parameters": {
+                  "properties": {
+                    "command": {
+                      "type": "STRING"
+                    }
+                  },
+                  "required": [
+                    "command"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Read the contents of a file from the repository workspace.\n\n        Supports reading specific line ranges using start_line and end_line (1-indexed).\n        To avoid overwhelming the context window, large files are automatically truncated\n        to a maximum number of lines (default: 150 lines).\n\n        Args:\n            filepath: Relative path within the workspace directory (e.g., \"fastapi/main.py\", \"pyproject.toml\").\n            start_line: Optional starting line number (1-indexed, inclusive).\n            end_line: Optional ending line number (1-indexed, inclusive).\n\n        Returns:\n            Dictionary containing file content, line range, and truncation status.\n        ",
+                "name": "read_file",
+                "parameters": {
+                  "properties": {
+                    "filepath": {
+                      "type": "STRING"
+                    },
+                    "start_line": {
+                      "any_of": [
+                        {
+                          "type": "INTEGER"
+                        },
+                        {
+                          "type": "NULL"
+                        }
+                      ],
+                      "nullable": true
+                    },
+                    "end_line": {
+                      "any_of": [
+                        {
+                          "type": "INTEGER"
+                        },
+                        {
+                          "type": "NULL"
+                        }
+                      ],
+                      "nullable": true
+                    }
+                  },
+                  "required": [
+                    "filepath"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Replace a contiguous block of text in an existing file.\n\n        More token-efficient than write_file for targeted changes. Provide 2-4 lines of unique\n        surrounding context in old_string to ensure an unambiguous match.\n\n        Args:\n            filepath: Relative path to the target file.\n            old_string: Text block to replace.\n            new_string: Replacement text block.\n            allow_multiple: Replace all occurrences of old_string if True.\n\n        Returns:\n            Dictionary containing file status, occurrences count, match strategy, and unified diff.\n        ",
+                "name": "edit_file",
+                "parameters": {
+                  "properties": {
+                    "filepath": {
+                      "type": "STRING"
+                    },
+                    "old_string": {
+                      "type": "STRING"
+                    },
+                    "new_string": {
+                      "type": "STRING"
+                    },
+                    "allow_multiple": {
+                      "default": false,
+                      "type": "BOOLEAN"
+                    }
+                  },
+                  "required": [
+                    "filepath",
+                    "old_string",
+                    "new_string"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Create or overwrite a file in the workspace.\n\n        Args:\n            filepath: Relative path to the file to create or overwrite.\n            content: Full content of the file.\n        ",
+                "name": "write_file",
+                "parameters": {
+                  "properties": {
+                    "filepath": {
+                      "type": "STRING"
+                    },
+                    "content": {
+                      "type": "STRING"
+                    }
+                  },
+                  "required": [
+                    "filepath",
+                    "content"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Check active budget details (time, tool calls) and active patch details.",
+                "name": "get_status"
+              },
+              {
+                "description": "Capture the current working tree modifications as the agent's submission.\n\n        This generates a unified git diff against the baseline commit. The agent\n        can submit multiple times; only the final submission is evaluated.\n        ",
+                "name": "submit_patch"
+              }
+            ]
+          }
+        ],
+        "labels": {
+          "adk_agent_name": "baseline"
+        },
+        "thinking_config": {
+          "include_thoughts": true,
+          "thinking_budget": 4096
+        }
+      },
+      "limits": {
+        "timeout_seconds": 60,
+        "max_tool_calls": 60,
+        "max_time_minutes": 4,
+        "max_turns": 40
+      },
+      "system_instruction": "Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch.\n\nYou are an agent. Your internal name is \"baseline\"."
+    },
+    "replay": {
+      "archive": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/bundles/replay/submission.zip",
+        "sha256": "07a9ecada28fa61003249d93ed201d744c7c93148a4cc4ecd13c8e33112df40c"
+      },
+      "config": {
+        "system_instruction": "Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch. After a reproduction has demonstrated the reported repository failure, rerun that same input and behavioral check after your final source edit before submitting; do not replace it with a different check. A failure caused only by invalid setup, fixture use, or an expectation unsupported by the issue is not a demonstrated repository failure.\n\nYou are an agent. Your internal name is \"baseline\".",
+        "temperature": 0.2,
+        "top_p": 0.95,
+        "top_k": 64.0,
+        "max_output_tokens": 16384,
+        "tools": [
+          {
+            "function_declarations": [
+              {
+                "description": "Execute a shell command inside the repository sandbox.\n\n        You can run any shell command (Python scripts, tests, git commands, etc.).\n        The command runs in the repository workspace. No network access.\n\n        Args:\n            command: Shell command to execute (e.g., \"pytest tests/\", \"python3 script.py\").\n        ",
+                "name": "run_command",
+                "parameters": {
+                  "properties": {
+                    "command": {
+                      "type": "STRING"
+                    }
+                  },
+                  "required": [
+                    "command"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Read the contents of a file from the repository workspace.\n\n        Supports reading specific line ranges using start_line and end_line (1-indexed).\n        To avoid overwhelming the context window, large files are automatically truncated\n        to a maximum number of lines (default: 150 lines).\n\n        Args:\n            filepath: Relative path within the workspace directory (e.g., \"fastapi/main.py\", \"pyproject.toml\").\n            start_line: Optional starting line number (1-indexed, inclusive).\n            end_line: Optional ending line number (1-indexed, inclusive).\n\n        Returns:\n            Dictionary containing file content, line range, and truncation status.\n        ",
+                "name": "read_file",
+                "parameters": {
+                  "properties": {
+                    "filepath": {
+                      "type": "STRING"
+                    },
+                    "start_line": {
+                      "any_of": [
+                        {
+                          "type": "INTEGER"
+                        },
+                        {
+                          "type": "NULL"
+                        }
+                      ],
+                      "nullable": true
+                    },
+                    "end_line": {
+                      "any_of": [
+                        {
+                          "type": "INTEGER"
+                        },
+                        {
+                          "type": "NULL"
+                        }
+                      ],
+                      "nullable": true
+                    }
+                  },
+                  "required": [
+                    "filepath"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Replace a contiguous block of text in an existing file.\n\n        More token-efficient than write_file for targeted changes. Provide 2-4 lines of unique\n        surrounding context in old_string to ensure an unambiguous match.\n\n        Args:\n            filepath: Relative path to the target file.\n            old_string: Text block to replace.\n            new_string: Replacement text block.\n            allow_multiple: Replace all occurrences of old_string if True.\n\n        Returns:\n            Dictionary containing file status, occurrences count, match strategy, and unified diff.\n        ",
+                "name": "edit_file",
+                "parameters": {
+                  "properties": {
+                    "filepath": {
+                      "type": "STRING"
+                    },
+                    "old_string": {
+                      "type": "STRING"
+                    },
+                    "new_string": {
+                      "type": "STRING"
+                    },
+                    "allow_multiple": {
+                      "default": false,
+                      "type": "BOOLEAN"
+                    }
+                  },
+                  "required": [
+                    "filepath",
+                    "old_string",
+                    "new_string"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Create or overwrite a file in the workspace.\n\n        Args:\n            filepath: Relative path to the file to create or overwrite.\n            content: Full content of the file.\n        ",
+                "name": "write_file",
+                "parameters": {
+                  "properties": {
+                    "filepath": {
+                      "type": "STRING"
+                    },
+                    "content": {
+                      "type": "STRING"
+                    }
+                  },
+                  "required": [
+                    "filepath",
+                    "content"
+                  ],
+                  "type": "OBJECT"
+                }
+              },
+              {
+                "description": "Check active budget details (time, tool calls) and active patch details.",
+                "name": "get_status"
+              },
+              {
+                "description": "Capture the current working tree modifications as the agent's submission.\n\n        This generates a unified git diff against the baseline commit. The agent\n        can submit multiple times; only the final submission is evaluated.\n        ",
+                "name": "submit_patch"
+              }
+            ]
+          }
+        ],
+        "labels": {
+          "adk_agent_name": "baseline"
+        },
+        "thinking_config": {
+          "include_thoughts": true,
+          "thinking_budget": 4096
+        }
+      },
+      "limits": {
+        "timeout_seconds": 60,
+        "max_tool_calls": 60,
+        "max_time_minutes": 4,
+        "max_turns": 40
+      },
+      "system_instruction": "Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch. After a reproduction has demonstrated the reported repository failure, rerun that same input and behavioral check after your final source edit before submitting; do not replace it with a different check. A failure caused only by invalid setup, fixture use, or an expectation unsupported by the issue is not a demonstrated repository failure.\n\nYou are an agent. Your internal name is \"baseline\"."
+    }
+  },
+  "cases": [
+    {
+      "id": "exact-replay-accepted",
+      "passed": true
+    },
+    {
+      "id": "changed-reproducer-rejected",
+      "passed": true
+    },
+    {
+      "id": "fixture-inspection-accepted",
+      "passed": true
+    },
+    {
+      "id": "invalid-replay-rejected",
+      "passed": true
+    },
+    {
+      "id": "unsupported-expectation-rejected",
+      "passed": true
+    },
+    {
+      "id": "truncation-invalid",
+      "passed": true
+    },
+    {
+      "id": "malformed-arguments-invalid",
+      "passed": true
+    },
+    {
+      "id": "strict-win-admits-repeat",
+      "passed": true
+    },
+    {
+      "id": "incomplete-panel-blocks-repeat",
+      "passed": true
+    },
+    {
+      "id": "one-paired-loss-blocks-repeat",
+      "passed": true
+    }
+  ],
+  "fixture_library": {
+    "path": "experiments/runtime-contract-2026-10-03/probe.py",
+    "sha256": "b1e2abe820d90f62f095cc1b44ecd3d3acfb22c1735773aa9a76328c5377535a"
+  },
+  "real_model_requests": 0,
+  "real_sandbox_commands": 0,
+  "blocked_operations": [],
+  "request_files": [
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-b00.json",
+      "sha256": "4d80b80495e6e8289068b38f059fd21bd9a1ba622dff47502a229246db4b5dcb"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-replay.json",
+      "sha256": "528320055be0ae6d151526beb913dde479d69d4fe20333552228252afa5d0fe8"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-b00.json",
+      "sha256": "7481ddfa85d2a94c46076d501f8b4965465d752c1eaba00bc3d7570cb3294f01"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-replay.json",
+      "sha256": "721b82070c5ebd9aedb54406268a51cf4e1067272ae743da1bbda4bb4cd0c6e2"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-b00.json",
+      "sha256": "1f9fc251255b959784324a7398899e66da2bd214ff1bd1e7afb400c3f156c7a6"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-replay.json",
+      "sha256": "ff6a77cbdc77e47b57a4793f75dd4658dc6b20a9561fc54d8cc3edc6a69dfd65"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-b00.json",
+      "sha256": "757f6e0aa16494d767012c382322853097755ba5308d3e12431b5345b343506b"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-replay.json",
+      "sha256": "db17d12add57425eb0470a934bc99499f4c3a436625317e9907373216b1960ed"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-b00.json",
+      "sha256": "6e3339c3816877eb6fc21beff59540dce8fa5639a42fcbcefa6ccd07458e71cb"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-replay.json",
+      "sha256": "34d190533eeb6ef9f15519fdaccd84918ccc7ba49bf58eb11b9eaec2361cae1a"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-b00.json",
+      "sha256": "401ea2dc8e74e47347e1fd750535673aef8426daa8995268e9c12e366597d7bd"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-replay.json",
+      "sha256": "1b14ec66262b2fd040ae334daacec672330dc83179313105a40a135c02c7bb8e"
+    }
+  ],
+  "unmodified_export_files": [
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/escaped-string-replay-b00.json",
+      "sha256": "c13057f74b329ffddef19622be81f3cd4a0bc02f9d122d21817918db6eeb8165"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/escaped-string-replay-replay.json",
+      "sha256": "3f40fa9d2669388f7f353441368c27ca7af2a4071464ce668611a2846a15ce64"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/fixture-api-repair-b00.json",
+      "sha256": "db819e899f057b5bc701675fd2b9967692a4788119d193ae1fc60ba996f2ca71"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/fixture-api-repair-replay.json",
+      "sha256": "0e29bc3d44ba51f1725ab6c6583ebe3e2a825fd96134e14e02243708da24e1ae"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/ordinary-replay-b00.json",
+      "sha256": "5edeeedec56b0992d0cb8d786b5f04d9ce8b69746c72f7eb48927970a759f9a2"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/ordinary-replay-replay.json",
+      "sha256": "2f4f1c6d48d61ed8bce795ae52ef41f80148eecea435de642ec17ed77d1ca00c"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/setup-only-failure-b00.json",
+      "sha256": "7a3cdfb03a2f46b8e2a09d7442f1a3ed34e19ee7f8cd3fae3c6ffb65ce7b0afd"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/setup-only-failure-replay.json",
+      "sha256": "4a72c4265f28002f11964c8d26ef12103775ff9570e6f8a783c7fcabba94a494"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unicode-replay-b00.json",
+      "sha256": "685f48692846a772d446ea3bf118ca6fa3d4afdd0230c28efe803dc361de79e5"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unicode-replay-replay.json",
+      "sha256": "ef4a9cc3764471a79336b7ce11f434f11ea6d446902bd1ecc90794f2feed08d9"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unsupported-expectation-b00.json",
+      "sha256": "e882a9e3ff94eb55f94e9d604180007247a35f1d2105ea73bb40069a24f89821"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unsupported-expectation-replay.json",
+      "sha256": "048f4c0ae690cc897873194860b9e20eaee67f8d2f7953e2ad1ab27b3fe09cd1"
+    }
+  ],
+  "wire_correction": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/normalize.py",
+    "sha256": "d1ada40333cedaee6ec5160b9d187e6b908f30c2bcc462776b61f128f0821ed7"
+  },
+  "matches_prior_compiler_exports": true
+}

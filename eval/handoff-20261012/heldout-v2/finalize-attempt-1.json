@@ -1,0 +1,7 @@
+{
+  "at_utc": "2026-10-12T13:15:18.442772+00:00",
+  "exit": 1,
+  "stage": "snapshot hash read before release writes",
+  "error": "OSError errno12 Cannot allocate memory",
+  "correction": "Use streaming hashlib.file_digest for large snapshot hashing in finalize/audit/metadata rebuild. No grader, candidate, acceptance criterion, or validation receipt changed."
+}

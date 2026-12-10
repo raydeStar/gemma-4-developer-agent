@@ -1,0 +1,140 @@
+{
+  "base_sites": [
+    "/content/py312/lib/python3.12/site-packages"
+  ],
+  "routes": 23,
+  "interpreters": 10,
+  "pytest11_seen": [
+    "anyio",
+    "hypothesispytest",
+    "pytest_cov",
+    "pytest_mock",
+    "timeout",
+    "xdist",
+    "xdist.looponfail"
+  ],
+  "failed": [],
+  "expected": {
+    "vllm": "0.19.1",
+    "torch": "2.10.0+cu128",
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4",
+    "transformers": "5.13.1"
+  },
+  "imports": [
+    "vllm",
+    "swegemma.evaluate",
+    "adk_submission",
+    "google.adk",
+    "litellm",
+    "torch",
+    "yaml",
+    "pytest"
+  ],
+  "forbidden": [
+    "/usr/local/lib/python3",
+    "/usr/lib/python3"
+  ],
+  "sample": [
+    {
+      "python": "/content/heldout-runtime/envs/marshmallow/bin/python",
+      "returncode": 0,
+      "stderr_tail": "",
+      "versions": {
+        "vllm": "0.19.1",
+        "torch": "2.10.0+cu128",
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "transformers": "5.13.1"
+      },
+      "sandbox_pip": true,
+      "collect": {
+        "returncode": 0,
+        "tail": "test_env_smoke.py::test_ok\n\n1 test collected in 0.00s\n"
+      },
+      "sandbox": {
+        "pytest11": [
+          [
+            "timeout",
+            "pytest-timeout",
+            "/content/py312/lib/python3.12/site-packages"
+          ],
+          [
+            "anyio",
+            "anyio",
+            "/content/py312/lib/python3.12/site-packages"
+          ]
+        ],
+        "sys_path": [
+          "",
+          "/tmp/env-smoke-t54409m9/workspace",
+          "/content/cpython/lib/python312.zip",
+          "/content/cpython/lib/python3.12",
+          "/content/cpython/lib/python3.12/lib-dynload",
+          "/tmp/env-smoke-t54409m9/venv/lib/python3.12/site-packages",
+          "/content/heldout-runtime/envs/marshmallow/lib/python3.12/site-packages",
+          "/content/py312/lib/python3.12/site-packages",
+          "/content/cpython/lib/python3.12/site-packages"
+        ]
+      },
+      "problems": []
+    },
+    {
+      "python": "/content/heldout-runtime/envs/pvlib/bin/python",
+      "returncode": 0,
+      "stderr_tail": "",
+      "versions": {
+        "vllm": "0.19.1",
+        "torch": "2.10.0+cu128",
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "transformers": "5.13.1"
+      },
+      "sandbox_pip": true,
+      "collect": {
+        "returncode": 0,
+        "tail": "test_env_smoke.py::test_ok\n\n1 test collected in 0.00s\n"
+      },
+      "sandbox": {
+        "pytest11": [
+          [
+            "pytest_mock",
+            "pytest-mock",
+            "/content/heldout-runtime/envs/pvlib/lib/python3.12/site-packages"
+          ],
+          [
+            "timeout",
+            "pytest-timeout",
+            "/content/py312/lib/python3.12/site-packages"
+          ],
+          [
+            "anyio",
+            "anyio",
+            "/content/py312/lib/python3.12/site-packages"
+          ]
+        ],
+        "sys_path": [
+          "",
+          "/tmp/env-smoke-cpu8j0bk/workspace",
+          "/content/cpython/lib/python312.zip",
+          "/content/cpython/lib/python3.12",
+          "/content/cpython/lib/python3.12/lib-dynload",
+          "/tmp/env-smoke-cpu8j0bk/venv/lib/python3.12/site-packages",
+          "/content/heldout-runtime/envs/pvlib/lib/python3.12/site-packages",
+          "/content/py312/lib/python3.12/site-packages",
+          "/content/cpython/lib/python3.12/site-packages"
+        ]
+      },
+      "problems": []
+    }
+  ]
+}

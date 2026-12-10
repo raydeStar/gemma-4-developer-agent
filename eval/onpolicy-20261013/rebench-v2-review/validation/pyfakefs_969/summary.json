@@ -1,0 +1,50 @@
+{
+  "instance_id": "pyfakefs_969",
+  "source_instance_id": "pytest-dev__pyfakefs-969",
+  "repo": "pytest-dev/pyfakefs",
+  "base_commit": "ebbaa7374dc225a32ab6c27cad9753104212c286",
+  "created_at": "2024-03-10 17:55:56",
+  "version": "unspecified",
+  "environment": "pyfakefs",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pyfakefs_969",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.9861551540000164,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": "Required test node did not pass: test_access",
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pytest-dev/pyfakefs",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.9941,
+      "targeted_test_files": [
+        "pyfakefs/tests/fake_os_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532250]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.9341,
+      "artifact": "validation/pyfakefs_969/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1192,
+  "snapshot_sha256": "b85d491a9abae84f9cca4018c7e7c36713c295795cd3cd85884300771501cc91"
+}

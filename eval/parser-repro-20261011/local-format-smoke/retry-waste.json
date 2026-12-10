@@ -1,0 +1,1462 @@
+{
+ "definition": {
+  "rejected": "JSON error field, error/failed/failure status, or missing-parameter invocation; nonzero status-ok command results are separate command failures.",
+  "spiral": "At least three identical consecutive failing tool calls. Argument object keys are canonicalized; text and values are not normalized.",
+  "wasted_retry_calls": "All calls after the first failed call in each spiral (length minus one). All failed spiral calls are also reported.",
+  "duplicates": "Identical full trace bytes are reported both as files and as unique artifacts; independent trial counts are not inferred.",
+  "unknown": "Missing or ambiguous observations break spirals and are counted; missing verdicts remain null."
+ },
+ "all_files": {
+  "trace_files": 23,
+  "distinct_tasks": 23,
+  "runs_with_spiral": 3,
+  "spiral_runs_resolved": 0,
+  "spiral_runs_verdict_unknown": 0,
+  "spiral_failed_calls": 91,
+  "wasted_retry_calls": 86,
+  "tools": {
+   "edit_file": {
+    "calls": 120,
+    "ok": 34,
+    "failed": 85,
+    "rejected": 85,
+    "tool_error": 3,
+    "unknown": 1,
+    "missing_parameter": 82,
+    "rejected_rate": 0.7083333333333334
+   },
+   "load_skill": {
+    "calls": 1,
+    "ok": 1,
+    "failed": 0,
+    "rejected": 0,
+    "rejected_rate": 0.0
+   },
+   "read_file": {
+    "calls": 244,
+    "ok": 238,
+    "failed": 5,
+    "rejected": 5,
+    "tool_error": 5,
+    "unknown": 1,
+    "rejected_rate": 0.020491803278688523
+   },
+   "run_command": {
+    "calls": 208,
+    "ok": 160,
+    "failed": 48,
+    "rejected": 48,
+    "tool_error": 48,
+    "rejected_rate": 0.23076923076923078
+   },
+   "run_skill_script": {
+    "calls": 20,
+    "ok": 20,
+    "failed": 0,
+    "rejected": 0,
+    "rejected_rate": 0.0
+   },
+   "submit_patch": {
+    "calls": 19,
+    "ok": 19,
+    "failed": 0,
+    "rejected": 0,
+    "rejected_rate": 0.0
+   },
+   "write_file": {
+    "calls": 73,
+    "ok": 61,
+    "failed": 12,
+    "rejected": 12,
+    "missing_parameter": 12,
+    "rejected_rate": 0.1643835616438356
+   }
+  }
+ },
+ "unique_trace_artifacts": {
+  "trace_files": 23,
+  "distinct_tasks": 23,
+  "runs_with_spiral": 3,
+  "spiral_runs_resolved": 0,
+  "spiral_runs_verdict_unknown": 0,
+  "spiral_failed_calls": 91,
+  "wasted_retry_calls": 86,
+  "tools": {
+   "edit_file": {
+    "calls": 120,
+    "ok": 34,
+    "failed": 85,
+    "rejected": 85,
+    "tool_error": 3,
+    "unknown": 1,
+    "missing_parameter": 82,
+    "rejected_rate": 0.7083333333333334
+   },
+   "load_skill": {
+    "calls": 1,
+    "ok": 1,
+    "failed": 0,
+    "rejected": 0,
+    "rejected_rate": 0.0
+   },
+   "read_file": {
+    "calls": 244,
+    "ok": 238,
+    "failed": 5,
+    "rejected": 5,
+    "tool_error": 5,
+    "unknown": 1,
+    "rejected_rate": 0.020491803278688523
+   },
+   "run_command": {
+    "calls": 208,
+    "ok": 160,
+    "failed": 48,
+    "rejected": 48,
+    "tool_error": 48,
+    "rejected_rate": 0.23076923076923078
+   },
+   "run_skill_script": {
+    "calls": 20,
+    "ok": 20,
+    "failed": 0,
+    "rejected": 0,
+    "rejected_rate": 0.0
+   },
+   "submit_patch": {
+    "calls": 19,
+    "ok": 19,
+    "failed": 0,
+    "rejected": 0,
+    "rejected_rate": 0.0
+   },
+   "write_file": {
+    "calls": 73,
+    "ok": 61,
+    "failed": 12,
+    "rejected": 12,
+    "missing_parameter": 12,
+    "rejected_rate": 0.1643835616438356
+   }
+  }
+ },
+ "by_bundle": {
+  "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2": {
+   "trace_files": 23,
+   "distinct_tasks": 23,
+   "runs_with_spiral": 3,
+   "spiral_runs_resolved": 0,
+   "spiral_runs_verdict_unknown": 0,
+   "spiral_failed_calls": 91,
+   "wasted_retry_calls": 86,
+   "tools": {
+    "edit_file": {
+     "calls": 120,
+     "ok": 34,
+     "failed": 85,
+     "rejected": 85,
+     "tool_error": 3,
+     "unknown": 1,
+     "missing_parameter": 82,
+     "rejected_rate": 0.7083333333333334
+    },
+    "load_skill": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0,
+     "rejected_rate": 0.0
+    },
+    "read_file": {
+     "calls": 244,
+     "ok": 238,
+     "failed": 5,
+     "rejected": 5,
+     "tool_error": 5,
+     "unknown": 1,
+     "rejected_rate": 0.020491803278688523
+    },
+    "run_command": {
+     "calls": 208,
+     "ok": 160,
+     "failed": 48,
+     "rejected": 48,
+     "tool_error": 48,
+     "rejected_rate": 0.23076923076923078
+    },
+    "run_skill_script": {
+     "calls": 20,
+     "ok": 20,
+     "failed": 0,
+     "rejected": 0,
+     "rejected_rate": 0.0
+    },
+    "submit_patch": {
+     "calls": 19,
+     "ok": 19,
+     "failed": 0,
+     "rejected": 0,
+     "rejected_rate": 0.0
+    },
+    "write_file": {
+     "calls": 73,
+     "ok": 61,
+     "failed": 12,
+     "rejected": 12,
+     "missing_parameter": 12,
+     "rejected_rate": 0.1643835616438356
+    }
+   }
+  }
+ },
+ "protected_unopened": [],
+ "rows": [
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "9f8739f9cae36569381725392c7d80c6eed958da3733206c7f3e663aa45a0f87",
+   "task": "fastapi_11194",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 32,
+   "tools": {
+    "run_command": {
+     "calls": 15,
+     "ok": 8,
+     "failed": 7,
+     "rejected": 7,
+     "tool_error": 7
+    },
+    "write_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "read_file": {
+     "calls": 11,
+     "ok": 11,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "029f4cf7779601de90eedf20cfd709faba3b4be9325555d47c30e770df02d58c",
+   "task": "fastapi_13207",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 48,
+   "tools": {
+    "run_command": {
+     "calls": 12,
+     "ok": 10,
+     "failed": 2,
+     "rejected": 2,
+     "tool_error": 2
+    },
+    "read_file": {
+     "calls": 22,
+     "ok": 20,
+     "failed": 2,
+     "rejected": 2,
+     "tool_error": 2
+    },
+    "write_file": {
+     "calls": 13,
+     "ok": 1,
+     "failed": 12,
+     "rejected": 12,
+     "missing_parameter": 12
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [
+    {
+     "first_call": 33,
+     "last_call": 41,
+     "first_step": 35,
+     "last_step": 43,
+     "tool": "write_file",
+     "failed_calls": 9,
+     "wasted_retry_calls": 8,
+     "call_sha256": "79b2f5ec5c185f828ffa8bb52b68a610fe06516d235fee8845a87244be9e5234",
+     "error_kinds": {
+      "missing_parameter": 9
+     }
+    }
+   ],
+   "has_spiral": true,
+   "spiral_failed_calls": 9,
+   "wasted_retry_calls": 8,
+   "duplicate_content_of": null,
+   "probe_cut_step": 30
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "7f5202ba3afda63e9786da2ee6427c64e5fb83b850ef42a1a1a570c04987a8b8",
+   "task": "fastapi_14077",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 29,
+   "tools": {
+    "read_file": {
+     "calls": 11,
+     "ok": 11,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_command": {
+     "calls": 5,
+     "ok": 5,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 8,
+     "ok": 7,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "3c052d5bb0efa09bd1d990ea99a6df176c041cd6a43a7f17874c2d68d92d05ba",
+   "task": "fastapi_14266",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 37,
+   "tools": {
+    "run_command": {
+     "calls": 10,
+     "ok": 7,
+     "failed": 3,
+     "rejected": 3,
+     "tool_error": 3
+    },
+    "read_file": {
+     "calls": 26,
+     "ok": 25,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "458cd3d10e59d7504cb8a20af6b2e3b0d168f681a846f13ca9cf1ce29fb1dd5b",
+   "task": "fastapi_14349",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 11,
+   "tools": {
+    "run_command": {
+     "calls": 3,
+     "tool_error": 1,
+     "failed": 1,
+     "rejected": 1,
+     "ok": 2
+    },
+    "read_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "29c8d4c993e072f9120e1077e6f32f83074f77550416a06f2dd0b9ad281a205d",
+   "task": "fastapi_14356",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 23,
+   "tools": {
+    "read_file": {
+     "calls": 7,
+     "ok": 7,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_command": {
+     "calls": 10,
+     "ok": 6,
+     "failed": 4,
+     "rejected": 4,
+     "tool_error": 4
+    },
+    "write_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "load_skill": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "2b714d8e54e0b374c5b61feef22179615fb23ca9b49dee13cc464dae575f8b53",
+   "task": "fastapi_14419",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 14,
+   "tools": {
+    "run_command": {
+     "calls": 4,
+     "ok": 2,
+     "failed": 2,
+     "rejected": 2,
+     "tool_error": 2
+    },
+    "read_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "94f7f1feb10be777f0d1a4948f7edacec8e339b0681ed9b725f6cddf025170c2",
+   "task": "fastapi_14459",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 17,
+   "tools": {
+    "run_command": {
+     "calls": 9,
+     "ok": 8,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "read_file": {
+     "calls": 7,
+     "ok": 7,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "2b035407ff820e7b506e6558000336234b0f527f15619cf67e3d9526c76865d5",
+   "task": "fastapi_14485",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 22,
+   "tools": {
+    "run_command": {
+     "calls": 9,
+     "ok": 7,
+     "failed": 2,
+     "rejected": 2,
+     "tool_error": 2
+    },
+    "read_file": {
+     "calls": 6,
+     "ok": 6,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 3,
+     "tool_error": 1,
+     "failed": 1,
+     "rejected": 1,
+     "ok": 2
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "c1e9f9b059432e3b60c7ff7ce9de0883d3e64aab667ecd6bf88807dd886224a1",
+   "task": "fastapi_14873",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 37,
+   "tools": {
+    "read_file": {
+     "calls": 26,
+     "ok": 26,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_command": {
+     "calls": 6,
+     "ok": 6,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "ea957fab02594de0cfc7857997b6c1a9c95132d17ada5b4d878df2e3a91d3f98",
+   "task": "fastapi_15589",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 46,
+   "tools": {
+    "run_command": {
+     "calls": 7,
+     "ok": 7,
+     "failed": 0,
+     "rejected": 0
+    },
+    "read_file": {
+     "calls": 14,
+     "ok": 13,
+     "failed": 0,
+     "rejected": 0,
+     "unknown": 1
+    },
+    "write_file": {
+     "calls": 4,
+     "ok": 4,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 21,
+     "unknown": 1,
+     "failed": 20,
+     "rejected": 20,
+     "missing_parameter": 20
+    }
+   },
+   "spirals": [
+    {
+     "first_call": 16,
+     "last_call": 30,
+     "first_step": 18,
+     "last_step": 32,
+     "tool": "edit_file",
+     "failed_calls": 15,
+     "wasted_retry_calls": 14,
+     "call_sha256": "f1f66ca2e66aaeadc0a8f1a637bc18719620dd7faab1f9edeae4dc22bd090a2e",
+     "error_kinds": {
+      "missing_parameter": 15
+     }
+    },
+    {
+     "first_call": 41,
+     "last_call": 45,
+     "first_step": 43,
+     "last_step": 47,
+     "tool": "edit_file",
+     "failed_calls": 5,
+     "wasted_retry_calls": 4,
+     "call_sha256": "7cd12febbdab47eae7582f69b336875f262abf81083ad5cb616168f099711aa0",
+     "error_kinds": {
+      "missing_parameter": 5
+     }
+    }
+   ],
+   "has_spiral": true,
+   "spiral_failed_calls": 20,
+   "wasted_retry_calls": 18,
+   "duplicate_content_of": null,
+   "probe_cut_step": 18
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "4794c89a0b5b78f85f8a47f391ea08d78dbca577c20ef1b358b4ea38952100a7",
+   "task": "fastapi_5624",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 80,
+   "tools": {
+    "run_command": {
+     "calls": 10,
+     "ok": 6,
+     "failed": 4,
+     "rejected": 4,
+     "tool_error": 4
+    },
+    "read_file": {
+     "calls": 5,
+     "ok": 5,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 62,
+     "missing_parameter": 62,
+     "failed": 62,
+     "rejected": 62
+    }
+   },
+   "spirals": [
+    {
+     "first_call": 12,
+     "last_call": 43,
+     "first_step": 14,
+     "last_step": 45,
+     "tool": "edit_file",
+     "failed_calls": 32,
+     "wasted_retry_calls": 31,
+     "call_sha256": "b69a67422dabc27472995a6c4eaa0e3cdd366ee9e17cd7d09443750f77029e80",
+     "error_kinds": {
+      "missing_parameter": 32
+     }
+    },
+    {
+     "first_call": 50,
+     "last_call": 79,
+     "first_step": 52,
+     "last_step": 81,
+     "tool": "edit_file",
+     "failed_calls": 30,
+     "wasted_retry_calls": 29,
+     "call_sha256": "b69a67422dabc27472995a6c4eaa0e3cdd366ee9e17cd7d09443750f77029e80",
+     "error_kinds": {
+      "missing_parameter": 30
+     }
+    }
+   ],
+   "has_spiral": true,
+   "spiral_failed_calls": 62,
+   "wasted_retry_calls": 60,
+   "duplicate_content_of": null,
+   "probe_cut_step": 14
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "ec73c344e83febd96e50bf8a96cf408f8209e9426b9780eb530fa1cbfb6492e6",
+   "task": "fastapi_9425",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 31,
+   "tools": {
+    "run_command": {
+     "calls": 18,
+     "ok": 14,
+     "failed": 4,
+     "rejected": 4,
+     "tool_error": 4
+    },
+    "read_file": {
+     "calls": 8,
+     "ok": 8,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "ab1425e2386b51708b1291d20f0d7c9f3e187085cf4ee6afd828d65e7370fb53",
+   "task": "fastapi_9753",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\fastapi\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 30,
+   "tools": {
+    "run_command": {
+     "calls": 12,
+     "ok": 10,
+     "failed": 2,
+     "rejected": 2,
+     "tool_error": 2
+    },
+    "read_file": {
+     "calls": 6,
+     "ok": 6,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 7,
+     "ok": 7,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "a4fc7a373189d2f98e7fef0d95c56e96092b65bf1077296edeb2eb596d912e41",
+   "task": "rich_2725",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 38,
+   "tools": {
+    "read_file": {
+     "calls": 19,
+     "ok": 19,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_command": {
+     "calls": 12,
+     "ok": 7,
+     "failed": 5,
+     "rejected": 5,
+     "tool_error": 5
+    },
+    "write_file": {
+     "calls": 4,
+     "ok": 4,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 2,
+     "ok": 1,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "7d4349e6710d012e8c74618ae1911839000a450eb0db6e5edcb86441968bacbd",
+   "task": "rich_3063",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 12,
+   "tools": {
+    "run_command": {
+     "calls": 5,
+     "ok": 5,
+     "failed": 0,
+     "rejected": 0
+    },
+    "read_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "e283a7b7959e405a67d8a665de4d591687e5630ee99200488566b643e62a4bd6",
+   "task": "rich_3067",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 39,
+   "tools": {
+    "run_command": {
+     "calls": 17,
+     "ok": 16,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "read_file": {
+     "calls": 10,
+     "ok": 9,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "write_file": {
+     "calls": 9,
+     "ok": 9,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "58d748829c611a5594fe24b5f18f30becf6908e6652846920b5c8fb9a9476b31",
+   "task": "rich_3676",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 15,
+   "tools": {
+    "read_file": {
+     "calls": 6,
+     "ok": 6,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 4,
+     "ok": 4,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "4323831eb3555fd362f49d8ad8e9f00f119e1c88e9f320e96bbc83d19c8361b4",
+   "task": "rich_3777",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 32,
+   "tools": {
+    "run_command": {
+     "calls": 11,
+     "ok": 8,
+     "failed": 3,
+     "rejected": 3,
+     "tool_error": 3
+    },
+    "read_file": {
+     "calls": 17,
+     "ok": 17,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "e7c9915b262869e6d096094526726f4023530ce9b27bc61b24ce1b88f9b16f87",
+   "task": "rich_3894",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 7,
+   "tools": {
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_command": {
+     "calls": 1,
+     "tool_error": 1,
+     "failed": 1,
+     "rejected": 1
+    },
+    "read_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "e86340b4c950d56a7365d7930f4a54d6c21b126d7e0cb073d7079ce129a38cb1",
+   "task": "rich_4075",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 37,
+   "tools": {
+    "run_command": {
+     "calls": 12,
+     "ok": 12,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "read_file": {
+     "calls": 19,
+     "ok": 19,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "dd3cf4d32def32128fc572594f8b58175cf2fc2e47dfd6666c746782909100e5",
+   "task": "rich_4077",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": true,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 13,
+   "tools": {
+    "run_command": {
+     "calls": 6,
+     "ok": 5,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "read_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "write_file": {
+     "calls": 3,
+     "ok": 3,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  },
+  {
+   "trace": "[removed: competition task data]",
+   "sha256": "2cbec795c490b8fc9f537f11a4503d6218eeeac4ca0a09b159a27efdbaf35be8",
+   "task": "rich_4079",
+   "bundle": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "resolved": false,
+   "summary": "eval\\dev-loop\\20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2\\standard\\task_results.jsonl",
+   "run": "20261011-2042-ts25-h0213-ot-v4nothoughts-panel-r2",
+   "calls": 35,
+   "tools": {
+    "run_command": {
+     "calls": 14,
+     "tool_error": 5,
+     "failed": 5,
+     "rejected": 5,
+     "ok": 9
+    },
+    "read_file": {
+     "calls": 15,
+     "ok": 14,
+     "failed": 1,
+     "rejected": 1,
+     "tool_error": 1
+    },
+    "write_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "edit_file": {
+     "calls": 2,
+     "ok": 2,
+     "failed": 0,
+     "rejected": 0
+    },
+    "run_skill_script": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    },
+    "submit_patch": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0,
+     "rejected": 0
+    }
+   },
+   "spirals": [],
+   "has_spiral": false,
+   "spiral_failed_calls": 0,
+   "wasted_retry_calls": 0,
+   "duplicate_content_of": null,
+   "probe_cut_step": null
+  }
+ ],
+ "model_calls": 0
+}

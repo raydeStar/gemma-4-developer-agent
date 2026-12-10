@@ -1,0 +1,130 @@
+{
+  "episodes": 485,
+  "arms": [
+    "ext-budgetaware-v2",
+    "v2-c32"
+  ],
+  "excluded_task_ids_dropped": 13,
+  "growth": {
+    "steps_fitted": 11799,
+    "tokens_per_char": {
+      "thought": 0.3051,
+      "arguments": 0.3458,
+      "tool_output": 0.3118
+    },
+    "per_step_constant": 35.1,
+    "share": {
+      "thought": 0.31,
+      "arguments": 0.066,
+      "tool_output": 0.572,
+      "constant": 0.052
+    }
+  },
+  "multi_call_steps": {
+    "0": 320,
+    "1": 12605
+  },
+  "tool_output_share": {
+    "read_file": 0.725,
+    "run_command:search": 0.104,
+    "run_command:python_inline": 0.05,
+    "edit_file": 0.036,
+    "run_command:read": 0.03,
+    "run_command:other": 0.021
+  },
+  "reads": {
+    "by_shape": {
+      "start and end": {
+        "calls": 3700,
+        "mean_chars": 1705,
+        "share_of_read_chars": 0.555
+      },
+      "neither": {
+        "calls": 823,
+        "mean_chars": 4737,
+        "share_of_read_chars": 0.343
+      },
+      "end only": {
+        "calls": 24,
+        "mean_chars": 3644,
+        "share_of_read_chars": 0.008
+      },
+      "start only": {
+        "calls": 208,
+        "mean_chars": 5196,
+        "share_of_read_chars": 0.095
+      }
+    },
+    "requested_span_lines": {
+      "p50": 31,
+      "p90": 81,
+      "share_over_60": 0.168
+    },
+    "v2_within_task_solve_rate_low_minus_high_read_chars": {
+      "difference": 0.092,
+      "tasks": 16,
+      "rule": "tasks with >= 4 v2 episodes, solved sometimes; split at the task median"
+    },
+    "per_episode": {
+      "ext-budgetaware-v2 resolved": {
+        "episodes": 112,
+        "reads": 8.08,
+        "read_chars": 19242.29,
+        "rereads": 5.78,
+        "compactions": 1.33
+      },
+      "ext-budgetaware-v2 unresolved": {
+        "episodes": 303,
+        "reads": 10.47,
+        "read_chars": 25313.31,
+        "rereads": 7.81,
+        "compactions": 1.3
+      },
+      "v2-c32 resolved": {
+        "episodes": 21,
+        "reads": 9.19,
+        "read_chars": 16931.38,
+        "rereads": 6.9,
+        "compactions": 1.1
+      },
+      "v2-c32 unresolved": {
+        "episodes": 49,
+        "reads": 9.88,
+        "read_chars": 24355.43,
+        "rereads": 7.22,
+        "compactions": 1.53
+      }
+    }
+  },
+  "compaction_replay": {
+    "method": "uncompacted growth path; threshold 14336; later compactions every 8336 tokens; tool output at 0.31 tokens per char; assumes full compliance and no extra calls",
+    "as run": {
+      "compactions_per_episode": 1.44,
+      "episodes_never_compacting": 16,
+      "first_compaction_at_share_of_steps": 0.51
+    },
+    "reads without end_line cut to 1,700 chars (the ranged-read mean)": {
+      "compactions_per_episode": 1.18,
+      "episodes_never_compacting": 34,
+      "first_compaction_at_share_of_steps": 0.61
+    },
+    "every read <= 60 lines (~3,300 chars)": {
+      "compactions_per_episode": 1.23,
+      "episodes_never_compacting": 26,
+      "first_compaction_at_share_of_steps": 0.58
+    },
+    "every read <= 40 lines (~2,200 chars)": {
+      "compactions_per_episode": 1.11,
+      "episodes_never_compacting": 31,
+      "first_compaction_at_share_of_steps": 0.63
+    }
+  },
+  "precheck_v2": {
+    "episodes": 415,
+    "mean_calls_before_first_edit": 1.7,
+    "share_with_1_or_more": 0.59,
+    "share_with_2_or_more": 0.33,
+    "within_task_solve_rate_with_minus_without": -0.144,
+    "tasks_in_within_task_comparison": 9
+  }
+}

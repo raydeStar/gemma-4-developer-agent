@@ -1,0 +1,2080 @@
+{
+  "schema_version": 1,
+  "phase": "gold-scored-selected-tasks-retired",
+  "created_at_utc": "2026-09-26T15:54:59.916401+00:00",
+  "predictions_path": "experiments\\e10-localization\\predictions.json",
+  "predictions_sha256": "4f97e6c11e5480fba82ffa3a7995469e96be835aa9a259e00670da8100735cc1",
+  "tasks_source_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "gold_fields_read": [
+    "patch"
+  ],
+  "test_patch_read": false,
+  "selected_tasks_retired_from_behavioral_qualification": [
+    "fastapi_14953",
+    "fastapi_15661",
+    "requests_6644",
+    "requests_6757",
+    "rich_3905",
+    "rich_4076"
+  ],
+  "summary": {
+    "tasks": 6,
+    "lexical_gold_hits_at_3": 3,
+    "nonempty_scaffolds": 6,
+    "eligible_gold_symbol_tasks": 6,
+    "control_gold_hits_at_1": 0,
+    "scaffold_gold_hits_at_12": 1,
+    "skeleton_upper_bound_gold_hits": 3,
+    "scaffold_wins": 1,
+    "scaffold_regressions": 0,
+    "sibling_added_gold_tasks": 1,
+    "mean_lexical_recall_at": {
+      "1": 0.25,
+      "3": 0.4167,
+      "5": 0.4167
+    },
+    "totals": {
+      "files_scanned": 2691,
+      "lexical_search_commands": 6,
+      "skeleton_commands": 18,
+      "candidate_targets": 72,
+      "targeted_reads_estimate": 24,
+      "prediction_seconds": 1.968
+    }
+  },
+  "pre_rubric_gates": {
+    "resource_and_artifact_hashes_match": true,
+    "predictions_frozen_before_gold": true,
+    "lexical_top3_hits_gold_at_least_4_of_6": false,
+    "nonempty_scaffold_at_least_5_of_6": true,
+    "eligible_gold_symbols_at_least_4": true,
+    "scaffold_hits_gold_at_least_3_eligible_tasks": false,
+    "scaffold_wins_at_least_2_eligible_tasks": false,
+    "scaffold_has_zero_eligible_regressions": true
+  },
+  "pre_rubric_gate_passed": false,
+  "rows": [
+    {
+      "instance_id": "fastapi_14953",
+      "gold_files": [
+        "docs_src/json_base64_bytes/tutorial001_py310.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/datastructures.py",
+        "scripts/playwright/json_base64_bytes/image01.py"
+      ],
+      "gold_symbols": [
+        {
+          "name": "DataInput",
+          "path": "docs_src/json_base64_bytes/tutorial001_py310.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "DataOutput",
+          "path": "docs_src/json_base64_bytes/tutorial001_py310.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "DataInputOutput",
+          "path": "docs_src/json_base64_bytes/tutorial001_py310.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "post_data",
+          "path": "docs_src/json_base64_bytes/tutorial001_py310.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "get_data",
+          "path": "docs_src/json_base64_bytes/tutorial001_py310.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "post_data_in_out",
+          "path": "docs_src/json_base64_bytes/tutorial001_py310.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "GenerateJsonSchema",
+          "path": "fastapi/_compat/v2.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "bytes_schema",
+          "path": "fastapi/_compat/v2.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "__get_pydantic_json_schema__",
+          "path": "fastapi/datastructures.py",
+          "source": "patch-context-definition"
+        },
+        {
+          "name": "__get_pydantic_core_schema__",
+          "path": "fastapi/datastructures.py",
+          "source": "patch-context-definition"
+        },
+        {
+          "name": "_validate",
+          "path": "fastapi/datastructures.py",
+          "source": "hunk-context"
+        },
+        {
+          "name": "run",
+          "path": "scripts/playwright/json_base64_bytes/image01.py",
+          "source": "changed-definition"
+        }
+      ],
+      "gold_patch_sha256": "ebb0f3c6dd0e979fb7e77f683306303a666970c7ae824f08702343c8223873c9",
+      "eligible_gold_symbol": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
+      "lexical_gold_hit_at_3": false,
+      "control_hits_at_1": [],
+      "scaffold_hits_at": {
+        "4": [],
+        "8": [],
+        "12": []
+      },
+      "skeleton_upper_bound_hits": [],
+      "control_hit": false,
+      "scaffold_hit_at_12": false,
+      "scaffold_win": false,
+      "scaffold_regression": false,
+      "sibling_added_gold": false,
+      "lexical_top5": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/openapi/models.py",
+        "tests/test_request_params/test_file/test_list.py",
+        "tests/test_request_params/test_file/test_optional.py"
+      ],
+      "control_symbol": {
+        "name": "Schema",
+        "qualname": "Schema",
+        "parent": null,
+        "line": 123,
+        "end_line": 204,
+        "kind": "class",
+        "path": "fastapi/openapi/models.py",
+        "module": "fastapi.openapi.models",
+        "file_rank": 3,
+        "score": 94.65,
+        "anchor_evidence": {
+          "name_overlap": 55.2,
+          "body_overlap": 27.45,
+          "contains_lexical_match": true,
+          "nearest_match_distance": 0
+        }
+      },
+      "scaffold_targets": [
+        {
+          "name": "Schema",
+          "qualname": "Schema",
+          "parent": null,
+          "line": 123,
+          "end_line": 204,
+          "kind": "class",
+          "path": "fastapi/openapi/models.py",
+          "module": "fastapi.openapi.models",
+          "file_rank": 3,
+          "score": 94.65,
+          "anchor_evidence": {
+            "name_overlap": 55.2,
+            "body_overlap": 27.45,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "ParameterInType",
+          "qualname": "ParameterInType",
+          "parent": null,
+          "line": 221,
+          "end_line": 225,
+          "kind": "class",
+          "path": "fastapi/openapi/models.py",
+          "module": "fastapi.openapi.models",
+          "file_rank": 3,
+          "score": 83.6,
+          "anchor_evidence": {
+            "name_overlap": 74.4,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 14
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "FastAPI",
+          "qualname": "FastAPI",
+          "parent": null,
+          "line": 45,
+          "end_line": 4666,
+          "kind": "class",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 49.45,
+          "anchor_evidence": {
+            "name_overlap": 7.2,
+            "body_overlap": 29.25,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "APIRouter",
+          "qualname": "APIRouter",
+          "parent": null,
+          "line": 708,
+          "end_line": 4626,
+          "kind": "class",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 43.25,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 29.25,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__init__",
+          "qualname": "APIRouter.__init__",
+          "parent": "APIRouter",
+          "line": 735,
+          "end_line": 994,
+          "kind": "function",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 34.25,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 20.25,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__init__",
+          "qualname": "FastAPI.__init__",
+          "parent": "FastAPI",
+          "line": 61,
+          "end_line": 995,
+          "kind": "function",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 33.25,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 20.25,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__init__",
+          "qualname": "APIRoute.__init__",
+          "parent": "APIRoute",
+          "line": 555,
+          "end_line": 682,
+          "kind": "function",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 23.45,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 9.45,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 153
+        },
+        {
+          "name": "build_middleware_stack",
+          "qualname": "FastAPI.build_middleware_stack",
+          "parent": "FastAPI",
+          "line": 997,
+          "end_line": 1043,
+          "kind": "function",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 18.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 5.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 936
+        },
+        {
+          "name": "openapi",
+          "qualname": "FastAPI.openapi",
+          "parent": "FastAPI",
+          "line": 1045,
+          "end_line": 1076,
+          "kind": "function",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 17.45,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 9.45,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 25
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 984
+        },
+        {
+          "name": "matches",
+          "qualname": "APIRoute.matches",
+          "parent": "APIRoute",
+          "line": 701,
+          "end_line": 705,
+          "kind": "function",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 12.0,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 10
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 7
+        },
+        {
+          "name": "get_route_handler",
+          "qualname": "APIRoute.get_route_handler",
+          "parent": "APIRoute",
+          "line": 684,
+          "end_line": 699,
+          "kind": "function",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 11.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 13
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 24
+        },
+        {
+          "name": "ExternalDocumentation",
+          "qualname": "ExternalDocumentation",
+          "parent": null,
+          "line": 112,
+          "end_line": 114,
+          "kind": "class",
+          "path": "fastapi/openapi/models.py",
+          "module": "fastapi.openapi.models",
+          "file_rank": 3,
+          "score": 11.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 3
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 11
+        }
+      ],
+      "cost": {
+        "lexical_search_commands": 1,
+        "skeleton_commands": 3,
+        "targeted_reads_estimate": 4,
+        "candidate_targets": 12,
+        "prediction_seconds": 0.546
+      }
+    },
+    {
+      "instance_id": "fastapi_15661",
+      "gold_files": [
+        "scripts/prepare_release.py"
+      ],
+      "gold_symbols": [
+        {
+          "name": "parse_version",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "get_current_version",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "bump_version",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "update_version_file",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "update_release_notes",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "get_release_notes_body",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "prepare",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "current_version",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        },
+        {
+          "name": "release_notes",
+          "path": "scripts/prepare_release.py",
+          "source": "changed-definition"
+        }
+      ],
+      "gold_patch_sha256": "86552ee6a99eca75d04707cf0fd4cea09272f25528c7d0fed1fd05a5278045fb",
+      "eligible_gold_symbol": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
+      "lexical_gold_hit_at_3": false,
+      "control_hits_at_1": [],
+      "scaffold_hits_at": {
+        "4": [],
+        "8": [],
+        "12": []
+      },
+      "skeleton_upper_bound_hits": [],
+      "control_hit": false,
+      "scaffold_hit_at_12": false,
+      "scaffold_win": false,
+      "scaffold_regression": false,
+      "sibling_added_gold": false,
+      "lexical_top5": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/openapi/models.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/param_functions.py"
+      ],
+      "control_symbol": {
+        "name": "FastAPI",
+        "qualname": "FastAPI",
+        "parent": null,
+        "line": 41,
+        "end_line": 4691,
+        "kind": "class",
+        "path": "fastapi/applications.py",
+        "module": "fastapi.applications",
+        "file_rank": 2,
+        "score": 41.8,
+        "anchor_evidence": {
+          "name_overlap": 0.0,
+          "body_overlap": 28.8,
+          "contains_lexical_match": true,
+          "nearest_match_distance": 0
+        }
+      },
+      "scaffold_targets": [
+        {
+          "name": "FastAPI",
+          "qualname": "FastAPI",
+          "parent": null,
+          "line": 41,
+          "end_line": 4691,
+          "kind": "class",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 41.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 28.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__init__",
+          "qualname": "FastAPI.__init__",
+          "parent": "FastAPI",
+          "line": 57,
+          "end_line": 1016,
+          "kind": "function",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 40.0,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 27.0,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "get_request_handler",
+          "qualname": "get_request_handler",
+          "parent": null,
+          "line": 351,
+          "end_line": 729,
+          "kind": "function",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 35.2,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 18.0,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "APIRouter",
+          "qualname": "APIRouter",
+          "parent": null,
+          "line": 1005,
+          "end_line": 4956,
+          "kind": "class",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 33.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 19.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "RequestBody",
+          "qualname": "RequestBody",
+          "parent": null,
+          "line": 267,
+          "end_line": 270,
+          "kind": "class",
+          "path": "fastapi/openapi/models.py",
+          "module": "fastapi.openapi.models",
+          "file_rank": 3,
+          "score": 18.8,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 3.6,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "OpenAPI",
+          "qualname": "OpenAPI",
+          "parent": null,
+          "line": 419,
+          "end_line": 430,
+          "kind": "class",
+          "path": "fastapi/openapi/models.py",
+          "module": "fastapi.openapi.models",
+          "file_rank": 3,
+          "score": 18.8,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 3.6,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__init__",
+          "qualname": "APIRouter.__init__",
+          "parent": "APIRouter",
+          "line": 1032,
+          "end_line": 1315,
+          "kind": "function",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 28.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 14.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 27
+        },
+        {
+          "name": "build_middleware_stack",
+          "qualname": "FastAPI.build_middleware_stack",
+          "parent": "FastAPI",
+          "line": 1018,
+          "end_line": 1066,
+          "kind": "function",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 20.2,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 7.2,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 961
+        },
+        {
+          "name": "openapi",
+          "qualname": "FastAPI.openapi",
+          "parent": "FastAPI",
+          "line": 1068,
+          "end_line": 1099,
+          "kind": "function",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 18.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 5.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 1011
+        },
+        {
+          "name": "_build_response_args",
+          "qualname": "_build_response_args",
+          "parent": null,
+          "line": 333,
+          "end_line": 348,
+          "kind": "function",
+          "path": "fastapi/routing.py",
+          "module": "fastapi.routing",
+          "file_rank": 1,
+          "score": 15.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 18
+        },
+        {
+          "name": "Link",
+          "qualname": "Link",
+          "parent": null,
+          "line": 273,
+          "end_line": 279,
+          "kind": "class",
+          "path": "fastapi/openapi/models.py",
+          "module": "fastapi.openapi.models",
+          "file_rank": 3,
+          "score": 15.6,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 3.6,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 6
+        },
+        {
+          "name": "setup",
+          "qualname": "FastAPI.setup",
+          "parent": "FastAPI",
+          "line": 1101,
+          "end_line": 1154,
+          "kind": "function",
+          "path": "fastapi/applications.py",
+          "module": "fastapi.applications",
+          "file_rank": 2,
+          "score": 14.2,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 3.6,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 12
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 1044
+        }
+      ],
+      "cost": {
+        "lexical_search_commands": 1,
+        "skeleton_commands": 3,
+        "targeted_reads_estimate": 4,
+        "candidate_targets": 12,
+        "prediction_seconds": 0.594
+      }
+    },
+    {
+      "instance_id": "requests_6757",
+      "gold_files": [
+        "src/requests/compat.py",
+        "src/requests/utils.py"
+      ],
+      "gold_symbols": [
+        {
+          "name": "super_len",
+          "path": "src/requests/utils.py",
+          "source": "hunk-context"
+        }
+      ],
+      "gold_patch_sha256": "23da009adc98b77cfd86fb90c650861a9b76a951fe87196932e24ffe14df4657",
+      "eligible_gold_symbol": true,
+      "lexical_recall_at": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 0.5
+      },
+      "lexical_gold_hit_at_3": true,
+      "control_hits_at_1": [],
+      "scaffold_hits_at": {
+        "4": [],
+        "8": [],
+        "12": []
+      },
+      "skeleton_upper_bound_hits": [
+        {
+          "path": "src/requests/utils.py",
+          "name": "super_len",
+          "target_role": "control",
+          "gold_source": "hunk-context"
+        }
+      ],
+      "control_hit": false,
+      "scaffold_hit_at_12": false,
+      "scaffold_win": false,
+      "scaffold_regression": false,
+      "sibling_added_gold": false,
+      "lexical_top5": [
+        "src/requests/utils.py",
+        "tests/test_requests.py",
+        "src/requests/models.py",
+        "src/requests/sessions.py",
+        "tests/test_utils.py"
+      ],
+      "control_symbol": {
+        "name": "TestRequests",
+        "qualname": "TestRequests",
+        "parent": null,
+        "line": 80,
+        "end_line": 2233,
+        "kind": "class",
+        "path": "tests/test_requests.py",
+        "module": "tests.test_requests",
+        "file_rank": 2,
+        "score": 42.2,
+        "anchor_evidence": {
+          "name_overlap": 11.2,
+          "body_overlap": 18.0,
+          "contains_lexical_match": true,
+          "nearest_match_distance": 0
+        }
+      },
+      "scaffold_targets": [
+        {
+          "name": "TestRequests",
+          "qualname": "TestRequests",
+          "parent": null,
+          "line": 80,
+          "end_line": 2233,
+          "kind": "class",
+          "path": "tests/test_requests.py",
+          "module": "tests.test_requests",
+          "file_rank": 2,
+          "score": 42.2,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 18.0,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "test_certificate_failure",
+          "qualname": "TestRequests.test_certificate_failure",
+          "parent": "TestRequests",
+          "line": 1019,
+          "end_line": 1026,
+          "kind": "function",
+          "path": "tests/test_requests.py",
+          "module": "tests.test_requests",
+          "file_rank": 2,
+          "score": 29.6,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 5.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "PreparedRequest",
+          "qualname": "PreparedRequest",
+          "parent": null,
+          "line": 313,
+          "end_line": 637,
+          "kind": "class",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 3,
+          "score": 24.6,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 12.6,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "Response",
+          "qualname": "Response",
+          "parent": null,
+          "line": 640,
+          "end_line": 1037,
+          "kind": "class",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 3,
+          "score": 21.0,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 9.0,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "address_in_network",
+          "qualname": "address_in_network",
+          "parent": null,
+          "line": 682,
+          "end_line": 694,
+          "kind": "function",
+          "path": "src/requests/utils.py",
+          "module": "requests.utils",
+          "file_rank": 1,
+          "score": 19.0,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "is_ipv4_address",
+          "qualname": "is_ipv4_address",
+          "parent": null,
+          "line": 708,
+          "end_line": 716,
+          "kind": "function",
+          "path": "src/requests/utils.py",
+          "module": "requests.utils",
+          "file_rank": 1,
+          "score": 19.0,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "test_entry_points",
+          "qualname": "TestRequests.test_entry_points",
+          "parent": "TestRequests",
+          "line": 83,
+          "end_line": 93,
+          "kind": "function",
+          "path": "tests/test_requests.py",
+          "module": "tests.test_requests",
+          "file_rank": 2,
+          "score": 27.8,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 3.6,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 3
+        },
+        {
+          "name": "test_urlencoded_get_query_multivalued_param",
+          "qualname": "TestRequests.test_urlencoded_get_query_multivalued_param",
+          "parent": "TestRequests",
+          "line": 1028,
+          "end_line": 1031,
+          "kind": "function",
+          "path": "tests/test_requests.py",
+          "module": "tests.test_requests",
+          "file_rank": 2,
+          "score": 24.6,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 7
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 9
+        },
+        {
+          "name": "test_form_encoded_post_query_multivalued_element",
+          "qualname": "TestRequests.test_form_encoded_post_query_multivalued_element",
+          "parent": "TestRequests",
+          "line": 1033,
+          "end_line": 1038,
+          "kind": "function",
+          "path": "tests/test_requests.py",
+          "module": "tests.test_requests",
+          "file_rank": 2,
+          "score": 23.6,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 12
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 14
+        },
+        {
+          "name": "requote_uri",
+          "qualname": "requote_uri",
+          "parent": null,
+          "line": 660,
+          "end_line": 679,
+          "kind": "function",
+          "path": "src/requests/utils.py",
+          "module": "requests.utils",
+          "file_rank": 1,
+          "score": 15.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 22
+        },
+        {
+          "name": "__init__",
+          "qualname": "Response.__init__",
+          "parent": "Response",
+          "line": 658,
+          "end_line": 703,
+          "kind": "function",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 3,
+          "score": 13.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 18
+        },
+        {
+          "name": "dotted_netmask",
+          "qualname": "dotted_netmask",
+          "parent": null,
+          "line": 697,
+          "end_line": 705,
+          "kind": "function",
+          "path": "src/requests/utils.py",
+          "module": "requests.utils",
+          "file_rank": 1,
+          "score": 13.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 3
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 11
+        }
+      ],
+      "cost": {
+        "lexical_search_commands": 1,
+        "skeleton_commands": 3,
+        "targeted_reads_estimate": 4,
+        "candidate_targets": 12,
+        "prediction_seconds": 0.172
+      }
+    },
+    {
+      "instance_id": "requests_6644",
+      "gold_files": [
+        "src/requests/adapters.py"
+      ],
+      "gold_symbols": [
+        {
+          "name": "request_url",
+          "path": "src/requests/adapters.py",
+          "source": "hunk-context"
+        }
+      ],
+      "gold_patch_sha256": "109ab95ac1e6603b8df3d347fd2059d43a7ba4d29ae5006ca88aa244888a4e1e",
+      "eligible_gold_symbol": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "lexical_gold_hit_at_3": true,
+      "control_hits_at_1": [],
+      "scaffold_hits_at": {
+        "4": [],
+        "8": [],
+        "12": []
+      },
+      "skeleton_upper_bound_hits": [
+        {
+          "path": "src/requests/adapters.py",
+          "name": "request_url",
+          "target_role": "control",
+          "gold_source": "hunk-context"
+        }
+      ],
+      "control_hit": false,
+      "scaffold_hit_at_12": false,
+      "scaffold_win": false,
+      "scaffold_regression": false,
+      "sibling_added_gold": false,
+      "lexical_top5": [
+        "src/requests/models.py",
+        "src/requests/adapters.py",
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/cookies.py"
+      ],
+      "control_symbol": {
+        "name": "path_url",
+        "qualname": "RequestEncodingMixin.path_url",
+        "parent": "RequestEncodingMixin",
+        "line": 86,
+        "end_line": 104,
+        "kind": "function",
+        "path": "src/requests/models.py",
+        "module": "requests.models",
+        "file_rank": 1,
+        "score": 59.8,
+        "anchor_evidence": {
+          "name_overlap": 44.0,
+          "body_overlap": 1.8,
+          "contains_lexical_match": true,
+          "nearest_match_distance": 0
+        }
+      },
+      "scaffold_targets": [
+        {
+          "name": "path_url",
+          "qualname": "RequestEncodingMixin.path_url",
+          "parent": "RequestEncodingMixin",
+          "line": 86,
+          "end_line": 104,
+          "kind": "function",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 1,
+          "score": 59.8,
+          "anchor_evidence": {
+            "name_overlap": 44.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "HTTPAdapter",
+          "qualname": "HTTPAdapter",
+          "parent": null,
+          "line": 100,
+          "end_line": 537,
+          "kind": "class",
+          "path": "src/requests/adapters.py",
+          "module": "requests.adapters",
+          "file_rank": 2,
+          "score": 36.85,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 23.85,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "PreparedRequest",
+          "qualname": "PreparedRequest",
+          "parent": null,
+          "line": 313,
+          "end_line": 637,
+          "kind": "class",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 1,
+          "score": 33.8,
+          "anchor_evidence": {
+            "name_overlap": 7.2,
+            "body_overlap": 12.6,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "get_connection",
+          "qualname": "HTTPAdapter.get_connection",
+          "parent": "HTTPAdapter",
+          "line": 330,
+          "end_line": 357,
+          "kind": "function",
+          "path": "src/requests/adapters.py",
+          "module": "requests.adapters",
+          "file_rank": 2,
+          "score": 27.85,
+          "anchor_evidence": {
+            "name_overlap": 7.2,
+            "body_overlap": 7.65,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "requote_uri",
+          "qualname": "requote_uri",
+          "parent": null,
+          "line": 655,
+          "end_line": 674,
+          "kind": "function",
+          "path": "src/requests/utils.py",
+          "module": "requests.utils",
+          "file_rank": 3,
+          "score": 24.6,
+          "anchor_evidence": {
+            "name_overlap": 7.2,
+            "body_overlap": 5.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "unquote_header_value",
+          "qualname": "unquote_header_value",
+          "parent": null,
+          "line": 437,
+          "end_line": 459,
+          "kind": "function",
+          "path": "src/requests/utils.py",
+          "module": "requests.utils",
+          "file_rank": 3,
+          "score": 21.0,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 9.0,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "RequestEncodingMixin",
+          "qualname": "RequestEncodingMixin",
+          "parent": null,
+          "line": 84,
+          "end_line": 203,
+          "kind": "class",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 1,
+          "score": 26.6,
+          "anchor_evidence": {
+            "name_overlap": 7.2,
+            "body_overlap": 5.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 2
+        },
+        {
+          "name": "_encode_params",
+          "qualname": "RequestEncodingMixin._encode_params",
+          "parent": "RequestEncodingMixin",
+          "line": 107,
+          "end_line": 134,
+          "kind": "function",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 1,
+          "score": 15.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 21
+        },
+        {
+          "name": "send",
+          "qualname": "BaseAdapter.send",
+          "parent": "BaseAdapter",
+          "line": 76,
+          "end_line": 93,
+          "kind": "function",
+          "path": "src/requests/adapters.py",
+          "module": "requests.adapters",
+          "file_rank": 2,
+          "score": 14.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 24
+        },
+        {
+          "name": "prepare",
+          "qualname": "Request.prepare",
+          "parent": "Request",
+          "line": 295,
+          "end_line": 310,
+          "kind": "function",
+          "path": "src/requests/models.py",
+          "module": "requests.models",
+          "file_rank": 1,
+          "score": 13.2,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 4
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 18
+        },
+        {
+          "name": "unquote_unreserved",
+          "qualname": "unquote_unreserved",
+          "parent": null,
+          "line": 631,
+          "end_line": 652,
+          "kind": "function",
+          "path": "src/requests/utils.py",
+          "module": "requests.utils",
+          "file_rank": 3,
+          "score": 12.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 7
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 24
+        },
+        {
+          "name": "close",
+          "qualname": "BaseAdapter.close",
+          "parent": "BaseAdapter",
+          "line": 95,
+          "end_line": 97,
+          "kind": "function",
+          "path": "src/requests/adapters.py",
+          "module": "requests.adapters",
+          "file_rank": 2,
+          "score": 11.6,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 7
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 5
+        }
+      ],
+      "cost": {
+        "lexical_search_commands": 1,
+        "skeleton_commands": 3,
+        "targeted_reads_estimate": 4,
+        "candidate_targets": 12,
+        "prediction_seconds": 0.109
+      }
+    },
+    {
+      "instance_id": "rich_4076",
+      "gold_files": [
+        "rich/ansi.py"
+      ],
+      "gold_symbols": [
+        {
+          "name": "decode_line",
+          "path": "rich/ansi.py",
+          "source": "patch-context-definition"
+        },
+        {
+          "name": "decode",
+          "path": "rich/ansi.py",
+          "source": "hunk-context"
+        }
+      ],
+      "gold_patch_sha256": "dd1e5fdc515929ef5af7aacc819ee8a3b1d5cdc2a0521c402b0b582aab863ae5",
+      "eligible_gold_symbol": true,
+      "lexical_recall_at": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
+      "lexical_gold_hit_at_3": false,
+      "control_hits_at_1": [],
+      "scaffold_hits_at": {
+        "4": [],
+        "8": [],
+        "12": []
+      },
+      "skeleton_upper_bound_hits": [],
+      "control_hit": false,
+      "scaffold_hit_at_12": false,
+      "scaffold_win": false,
+      "scaffold_regression": false,
+      "sibling_added_gold": false,
+      "lexical_top5": [
+        "rich/syntax.py",
+        "tests/test_text.py",
+        "rich/console.py",
+        "rich/segment.py",
+        "tests/test_markdown.py"
+      ],
+      "control_symbol": {
+        "name": "__rich_measure__",
+        "qualname": "Syntax.__rich_measure__",
+        "parent": "Syntax",
+        "line": 625,
+        "end_line": 641,
+        "kind": "function",
+        "path": "rich/syntax.py",
+        "module": "rich.syntax",
+        "file_rank": 1,
+        "score": 19.0,
+        "anchor_evidence": {
+          "name_overlap": 3.2,
+          "body_overlap": 1.8,
+          "contains_lexical_match": true,
+          "nearest_match_distance": 0
+        }
+      },
+      "scaffold_targets": [
+        {
+          "name": "__rich_measure__",
+          "qualname": "Syntax.__rich_measure__",
+          "parent": "Syntax",
+          "line": 625,
+          "end_line": 641,
+          "kind": "function",
+          "path": "rich/syntax.py",
+          "module": "rich.syntax",
+          "file_rank": 1,
+          "score": 19.0,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__rich_console__",
+          "qualname": "Syntax.__rich_console__",
+          "parent": "Syntax",
+          "line": 643,
+          "end_line": 650,
+          "kind": "function",
+          "path": "rich/syntax.py",
+          "module": "rich.syntax",
+          "file_rank": 1,
+          "score": 19.0,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "test_wrap_cjk_mixed",
+          "qualname": "test_wrap_cjk_mixed",
+          "parent": null,
+          "line": 505,
+          "end_line": 516,
+          "kind": "function",
+          "path": "tests/test_text.py",
+          "module": "tests.test_text",
+          "file_rank": 2,
+          "score": 18.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 5.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "test_wrap_long_words_2",
+          "qualname": "test_wrap_long_words_2",
+          "parent": null,
+          "line": 566,
+          "end_line": 574,
+          "kind": "function",
+          "path": "tests/test_text.py",
+          "module": "tests.test_text",
+          "file_rank": 2,
+          "score": 18.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 5.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "RichCast",
+          "qualname": "RichCast",
+          "parent": null,
+          "line": 247,
+          "end_line": 253,
+          "kind": "class",
+          "path": "rich/console.py",
+          "module": "rich.console",
+          "file_rank": 3,
+          "score": 17.0,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__rich__",
+          "qualname": "RichCast.__rich__",
+          "parent": "RichCast",
+          "line": 250,
+          "end_line": 253,
+          "kind": "function",
+          "path": "rich/console.py",
+          "module": "rich.console",
+          "file_rank": 3,
+          "score": 17.0,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "__rich_console__",
+          "qualname": "ConsoleRenderable.__rich_console__",
+          "parent": "ConsoleRenderable",
+          "line": 260,
+          "end_line": 263,
+          "kind": "function",
+          "path": "rich/console.py",
+          "module": "rich.console",
+          "file_rank": 3,
+          "score": 17.0,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 10
+        },
+        {
+          "name": "ConsoleRenderable",
+          "qualname": "ConsoleRenderable",
+          "parent": null,
+          "line": 257,
+          "end_line": 263,
+          "kind": "class",
+          "path": "rich/console.py",
+          "module": "rich.console",
+          "file_rank": 3,
+          "score": 13.8,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 1.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 7
+        },
+        {
+          "name": "_get_number_styles",
+          "qualname": "Syntax._get_number_styles",
+          "parent": "Syntax",
+          "line": 602,
+          "end_line": 623,
+          "kind": "function",
+          "path": "rich/syntax.py",
+          "module": "rich.syntax",
+          "file_rank": 1,
+          "score": 13.6,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 2
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 23
+        },
+        {
+          "name": "_get_syntax",
+          "qualname": "Syntax._get_syntax",
+          "parent": "Syntax",
+          "line": 652,
+          "end_line": 788,
+          "kind": "function",
+          "path": "rich/syntax.py",
+          "module": "rich.syntax",
+          "file_rank": 1,
+          "score": 12.2,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 9
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 9
+        },
+        {
+          "name": "test_wrap_cjk_width_mid_character",
+          "qualname": "test_wrap_cjk_width_mid_character",
+          "parent": null,
+          "line": 495,
+          "end_line": 502,
+          "kind": "function",
+          "path": "tests/test_text.py",
+          "module": "tests.test_text",
+          "file_rank": 2,
+          "score": 12.2,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 4
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 10
+        },
+        {
+          "name": "test_wrap_long_words",
+          "qualname": "test_wrap_long_words",
+          "parent": null,
+          "line": 554,
+          "end_line": 563,
+          "kind": "function",
+          "path": "tests/test_text.py",
+          "module": "tests.test_text",
+          "file_rank": 2,
+          "score": 12.2,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 0.0,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 4
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 12
+        }
+      ],
+      "cost": {
+        "lexical_search_commands": 1,
+        "skeleton_commands": 3,
+        "targeted_reads_estimate": 4,
+        "candidate_targets": 12,
+        "prediction_seconds": 0.25
+      }
+    },
+    {
+      "instance_id": "rich_3905",
+      "gold_files": [
+        "rich/progress.py"
+      ],
+      "gold_symbols": [
+        {
+          "name": "stop",
+          "path": "rich/progress.py",
+          "source": "patch-context-definition"
+        },
+        {
+          "name": "__enter__",
+          "path": "rich/progress.py",
+          "source": "patch-context-definition"
+        },
+        {
+          "name": "start",
+          "path": "rich/progress.py",
+          "source": "hunk-context"
+        }
+      ],
+      "gold_patch_sha256": "1ee7c13f1a1b8d67925206a701c8a19472526b653611387e127f1d350b0aae5c",
+      "eligible_gold_symbol": true,
+      "lexical_recall_at": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "lexical_gold_hit_at_3": true,
+      "control_hits_at_1": [],
+      "scaffold_hits_at": {
+        "4": [
+          {
+            "path": "rich/progress.py",
+            "name": "start",
+            "target_role": "anchor",
+            "gold_source": "hunk-context"
+          }
+        ],
+        "8": [
+          {
+            "path": "rich/progress.py",
+            "name": "start",
+            "target_role": "anchor",
+            "gold_source": "hunk-context"
+          },
+          {
+            "path": "rich/progress.py",
+            "name": "stop",
+            "target_role": "sibling",
+            "gold_source": "patch-context-definition"
+          }
+        ],
+        "12": [
+          {
+            "path": "rich/progress.py",
+            "name": "start",
+            "target_role": "anchor",
+            "gold_source": "hunk-context"
+          },
+          {
+            "path": "rich/progress.py",
+            "name": "stop",
+            "target_role": "sibling",
+            "gold_source": "patch-context-definition"
+          }
+        ]
+      },
+      "skeleton_upper_bound_hits": [
+        {
+          "path": "rich/progress.py",
+          "name": "__enter__",
+          "target_role": "control",
+          "gold_source": "patch-context-definition"
+        },
+        {
+          "path": "rich/progress.py",
+          "name": "start",
+          "target_role": "control",
+          "gold_source": "hunk-context"
+        },
+        {
+          "path": "rich/progress.py",
+          "name": "stop",
+          "target_role": "control",
+          "gold_source": "patch-context-definition"
+        }
+      ],
+      "control_hit": false,
+      "scaffold_hit_at_12": true,
+      "scaffold_win": true,
+      "scaffold_regression": false,
+      "sibling_added_gold": true,
+      "lexical_top5": [
+        "rich/progress.py",
+        "rich/console.py",
+        "rich/live.py",
+        "rich/traceback.py",
+        "rich/text.py"
+      ],
+      "control_symbol": {
+        "name": "Progress",
+        "qualname": "Progress",
+        "parent": null,
+        "line": 1061,
+        "end_line": 1650,
+        "kind": "class",
+        "path": "rich/progress.py",
+        "module": "rich.progress",
+        "file_rank": 1,
+        "score": 92.6,
+        "anchor_evidence": {
+          "name_overlap": 19.2,
+          "body_overlap": 59.4,
+          "contains_lexical_match": true,
+          "nearest_match_distance": 0
+        }
+      },
+      "scaffold_targets": [
+        {
+          "name": "Progress",
+          "qualname": "Progress",
+          "parent": null,
+          "line": 1061,
+          "end_line": 1650,
+          "kind": "class",
+          "path": "rich/progress.py",
+          "module": "rich.progress",
+          "file_rank": 1,
+          "score": 92.6,
+          "anchor_evidence": {
+            "name_overlap": 19.2,
+            "body_overlap": 59.4,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "Console",
+          "qualname": "Console",
+          "parent": null,
+          "line": 587,
+          "end_line": 2612,
+          "kind": "class",
+          "path": "rich/console.py",
+          "module": "rich.console",
+          "file_rank": 2,
+          "score": 69.7,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 56.7,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "start",
+          "qualname": "Progress.start",
+          "parent": "Progress",
+          "line": 1168,
+          "end_line": 1171,
+          "kind": "function",
+          "path": "rich/progress.py",
+          "module": "rich.progress",
+          "file_rank": 1,
+          "score": 67.5,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 42.3,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "Live",
+          "qualname": "Live",
+          "parent": null,
+          "line": 41,
+          "end_line": 297,
+          "kind": "class",
+          "path": "rich/live.py",
+          "module": "rich.live",
+          "file_rank": 3,
+          "score": 63.3,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 51.3,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "stop",
+          "qualname": "Live.stop",
+          "parent": "Live",
+          "line": 145,
+          "end_line": 181,
+          "kind": "function",
+          "path": "rich/live.py",
+          "module": "rich.live",
+          "file_rank": 3,
+          "score": 61.0,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 37.8,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "print",
+          "qualname": "Console.print",
+          "parent": "Console",
+          "line": 1648,
+          "end_line": 1745,
+          "kind": "function",
+          "path": "rich/console.py",
+          "module": "rich.console",
+          "file_rank": 2,
+          "score": 44.5,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 31.5,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "anchor",
+          "sibling_distance": 0
+        },
+        {
+          "name": "stop",
+          "qualname": "Progress.stop",
+          "parent": "Progress",
+          "line": 1173,
+          "end_line": 1177,
+          "kind": "function",
+          "path": "rich/progress.py",
+          "module": "rich.progress",
+          "file_rank": 1,
+          "score": 50.4,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 25.2,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 5
+        },
+        {
+          "name": "stop",
+          "qualname": "_RefreshThread.stop",
+          "parent": "_RefreshThread",
+          "line": 31,
+          "end_line": 32,
+          "kind": "function",
+          "path": "rich/live.py",
+          "module": "rich.live",
+          "file_rank": 3,
+          "score": 34.9,
+          "anchor_evidence": {
+            "name_overlap": 11.2,
+            "body_overlap": 11.7,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 10
+        },
+        {
+          "name": "__init__",
+          "qualname": "Live.__init__",
+          "parent": "Live",
+          "line": 57,
+          "end_line": 96,
+          "kind": "function",
+          "path": "rich/live.py",
+          "module": "rich.live",
+          "file_rank": 3,
+          "score": 34.5,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 22.5,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 16
+        },
+        {
+          "name": "finished",
+          "qualname": "Progress.finished",
+          "parent": "Progress",
+          "line": 1161,
+          "end_line": 1166,
+          "kind": "function",
+          "path": "rich/progress.py",
+          "module": "rich.progress",
+          "file_rank": 1,
+          "score": 29.4,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 16.2,
+            "contains_lexical_match": false,
+            "nearest_match_distance": 4
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 7
+        },
+        {
+          "name": "_reset",
+          "qualname": "Task._reset",
+          "parent": "Task",
+          "line": 1054,
+          "end_line": 1058,
+          "kind": "function",
+          "path": "rich/progress.py",
+          "module": "rich.progress",
+          "file_rank": 1,
+          "score": 27.5,
+          "anchor_evidence": {
+            "name_overlap": 0.0,
+            "body_overlap": 13.5,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 7
+        },
+        {
+          "name": "get_windows_console_features",
+          "qualname": "get_windows_console_features",
+          "parent": null,
+          "line": 572,
+          "end_line": 579,
+          "kind": "function",
+          "path": "rich/console.py",
+          "module": "rich.console",
+          "file_rank": 2,
+          "score": 23.4,
+          "anchor_evidence": {
+            "name_overlap": 3.2,
+            "body_overlap": 7.2,
+            "contains_lexical_match": true,
+            "nearest_match_distance": 0
+          },
+          "scaffold_role": "sibling",
+          "sibling_distance": 15
+        }
+      ],
+      "cost": {
+        "lexical_search_commands": 1,
+        "skeleton_commands": 3,
+        "targeted_reads_estimate": 4,
+        "candidate_targets": 12,
+        "prediction_seconds": 0.297
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-03T18:08:01.756074+00:00",
+  "decision": "BUDGET_HYPOTHESIS_CLOSED",
+  "goal_endpoint": "EXACT_CANDIDATES_REJECTED_CHEAPLY",
+  "time_decision": "REJECTED_TARGET_NO_STRICT_WIN",
+  "turn_decision": "REJECTED_CPU_CONTRACT_NEWLY_EXPOSED_TOOL_BUDGET_TERMINATION",
+  "distinct_real_tasks": 1,
+  "real_repositories": 1,
+  "real_task_runs": 2,
+  "paired_wins": 0,
+  "paired_losses": 0,
+  "paired_failure_ties": 1,
+  "repeats_run": 0,
+  "remaining_scheduled_rows_unrun": 14,
+  "real_physical_requests": 72,
+  "real_completion_tokens": 41615,
+  "unknown_token_requests": 0,
+  "totals": {
+    "agent_seconds": 539.7927961400001,
+    "model_startup_seconds": 13.746089900028892,
+    "setup_seconds": 7.724627380999948,
+    "verifier_seconds": 75.85453954800005,
+    "cleanup_seconds": 9.121605954928782,
+    "total_owner_seconds": 674.5592081000214,
+    "physical_requests": 72,
+    "completion_tokens": 41615,
+    "other_owner_seconds": 28.319549176063674,
+    "agent_minutes": 8.996546602333334,
+    "first_binding_to_final_receipt_seconds": 1198.063637,
+    "between_attempts_and_receipt_overhead_seconds": 523.5044288999786
+  },
+  "candidate_to_baseline_ratios": {
+    "agent_seconds": 1.6541422041126506,
+    "physical_requests": 1.3225806451612903,
+    "completion_tokens": 1.5316340187370727
+  },
+  "physical_request_kinds": {
+    "root": 67,
+    "summary": 5,
+    "child": 0
+  },
+  "runs": [
+    {
+      "id": "time-1-1",
+      "status": "FAIL",
+      "original_status": "UNVERIFIED",
+      "receipt": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/receipt.json",
+        "sha256": "e0aebc1a786bf1c4ec41bd50a5adc0848d05670076c91ba10bfa0290d45f0bb4"
+      },
+      "verifier": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/verifier.json",
+        "sha256": "6fdb6716f5f36f7f590cdf5010287176f289d7d7d7ebf3f61f269481e82cffc8"
+      },
+      "usage": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/usage.json",
+        "sha256": "9d51a92b1447f577a96339895e5edd755f6db26321cd787385cdca4cb945a5eb"
+      },
+      "event_audit": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/event-audit-r1.json",
+        "sha256": "bb2aeed665609de912a82b7086fe90e21eca89424976cae5e8f8e840be2ac0a6"
+      },
+      "returned_patch_sha256": "859290431575457affcf3d9c1518625edc6632883453f78ac9e0282d54b6ad9b",
+      "agent_seconds": 203.377496241,
+      "physical_requests": 31,
+      "completion_tokens": 16438
+    },
+    {
+      "id": "time-1-2",
+      "status": "FAIL",
+      "original_status": "FAIL",
+      "receipt": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/receipt.json",
+        "sha256": "a5080d6d7456114cc72a4905792abad7a0b7c5b6437f5aabea91584678549b69"
+      },
+      "verifier": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/verifier.json",
+        "sha256": "b3d1e9cab2b395ce50aca8331b25ec990baa71cee32018b270aebc775c7fde58"
+      },
+      "usage": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/usage.json",
+        "sha256": "b6d8cea1fd0ae63b1bbce804b040ead0c5543f28ec3dcadea78ff0a5e5098e28"
+      },
+      "event_audit": {
+        "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/event-audit-r1.json",
+        "sha256": "5a272598436b6ec5938ae0ea54273b70777e59db4170ea4c1a55889455fbe1dd"
+      },
+      "returned_patch_sha256": "b8608a9bba7b68de5069e474d48cfec7b7b0f048ec4111a9c80426722d67a063",
+      "agent_seconds": 336.41529989900005,
+      "physical_requests": 41,
+      "completion_tokens": 25177
+    }
+  ],
+  "b00_adjudication": {
+    "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/adjudication-r2.json",
+    "sha256": "2f003775cfe3b14f6e430d5c0da04f7435c3793f82700774c9f00c4ed4291534"
+  },
+  "final_conditional_schedule": {
+    "path": "experiments/score-first-discovery-2026-10-03/verification/final-discovery-r2.json",
+    "sha256": "49df976251db07a0d61726e13b0fc3f4036bc0c69bba876ffa274ea9876cf903"
+  },
+  "bookkeeping_cpu_receipt": {
+    "path": "experiments/score-first-discovery-2026-10-03/verification/bookkeeping-r2-receipt.json",
+    "sha256": "63816d87641cdbfe0a7a6ec801d0792a83ab9eee938d4fd3f1092778ebb2f1c1"
+  },
+  "continuation_lock": {
+    "path": "experiments/score-first-discovery-2026-10-03/continuation-lock-r2.json",
+    "sha256": "61238268ca4482197b97f0bb4902a2c6d4378604431f952d8cd70fbe3fb723e1"
+  },
+  "historical_consistency_review": {
+    "source": {
+      "path": "experiments/downstream-audit-2026-10-03/audit-r2.json",
+      "sha256": "36960a1f3e4688b6ba0f4750b956c0fbb4a225031f38489935fbdf3eadb15981"
+    },
+    "comparison_runs": 12,
+    "distinct_tasks": 9,
+    "passing_at_40_root_calls": [
+      "gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016",
+      "gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001",
+      "gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005"
+    ],
+    "selected_history": [
+      {
+        "run_id": "gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003",
+        "task_id": "fastapi_14786",
+        "status": "PASS",
+        "native_result": {
+          "instance_id": "fastapi_14786",
+          "resolved": true,
+          "error": null,
+          "test_exit_code": 0,
+          "duration_seconds": 96.37,
+          "tool_calls": 13,
+          "total_llm_calls": 18,
+          "agent_patch_size": 1673
+        },
+        "timeline_reference": "gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003:audit.timeline"
+      },
+      {
+        "run_id": "gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011",
+        "task_id": "rich_4006",
+        "status": "FAIL",
+        "native_result": {
+          "instance_id": "rich_4006",
+          "resolved": false,
+          "error": "Agent exceeded session timeout (4.0 min)",
+          "test_exit_code": 1,
+          "duration_seconds": 249.42,
+          "tool_calls": 12,
+          "total_llm_calls": 14,
+          "agent_patch_size": 1558
+        },
+        "timeline_reference": "gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011:audit.timeline"
+      },
+      {
+        "run_id": "gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019",
+        "task_id": "rich_3934",
+        "status": "FAIL",
+        "native_result": {
+          "instance_id": "rich_3934",
+          "resolved": false,
+          "error": "Agent exceeded turns budget (40 turns)",
+          "test_exit_code": 1,
+          "duration_seconds": 180.65,
+          "tool_calls": 39,
+          "total_llm_calls": 40,
+          "agent_patch_size": 2348
+        },
+        "timeline_reference": "gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019:audit.timeline"
+      },
+      {
+        "run_id": "gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002",
+        "task_id": "rich_4006",
+        "status": "FAIL",
+        "native_result": {
+          "instance_id": "rich_4006",
+          "resolved": false,
+          "error": "Agent exceeded session timeout (4.0 min)",
+          "test_exit_code": 124,
+          "duration_seconds": 309.46,
+          "tool_calls": 23,
+          "total_llm_calls": 23,
+          "agent_patch_size": 2569
+        },
+        "timeline_reference": "gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002:audit.timeline"
+      }
+    ]
+  },
+  "quality_false_rejection_rate": "UNKNOWN",
+  "process_improvement": "NOT_ESTABLISHED",
+  "reason": "One first target pair failed both arms; there is no fuller exact-candidate panel to assess a false rejection. Historical 12-run/9-task evidence motivates the probes but cannot provide the missing extra-budget counterfactual.",
+  "local_hosted_fidelity": "Qualified Q4_0 GGUF/MTP proxy is not hosted CT/vLLM timing, checkpoint or private-set parity.",
+  "retained_control": "B00_UNCHANGED",
+  "promotion_eligible": false,
+  "qualification_run": false,
+  "upload_authorized": false,
+  "next_research_question": "Can a narrowly specified issue-specific verification contract prevent successful-looking diagnostics followed by a failing returned patch? Research only; no new candidate or inference authorized by this closeout.",
+  "no_task_retry": true,
+  "candidate_archives_unchanged": true,
+  "private_verifier_logs_inspected": false,
+  "holdout_or_hidden_test_content_inspected": false,
+  "implementation_decision_wall_time_before_first_binding": "UNKNOWN_NOT_SEPARATELY_INSTRUMENTED"
+}

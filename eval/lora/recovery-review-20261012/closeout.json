@@ -1,0 +1,48 @@
+{
+  "at_utc": "2026-10-12T19:29:19.637415+00:00",
+  "state": "FROZEN_RECOVERY_REVIEW_COMPLETE_NO_WITHIN_CAP_RECOVERY_YIELD",
+  "totals": {
+    "examples": 9,
+    "contract_clean": 9,
+    "within_actual_token_cap": 1,
+    "both_historical_judge_rules_pass": 5,
+    "both_judge_saved_inputs_match": 7,
+    "retained_explicit_edit_recovery_examples": 4,
+    "within_cap_explicit_edit_recovery_examples": 0,
+    "within_cap_and_both_rating_rules": 1,
+    "within_cap_both_ratings_retained_recovery": 0
+  },
+  "source_command_provenance": {
+    "explicit_recognized_exit_footer": 194
+  },
+  "model_calls": 0,
+  "paid_calls": 0,
+  "training_release": false,
+  "next_action": "Research shorter complete recovery collection or separately specified causally complete segmentation; no automatic refill, truncation or training.",
+  "evidence": [
+    {
+      "path": "eval/lora/recovery-review-20261012/plan.json",
+      "sha256": "31194c931832c78f6663839828de2f68280c8c4caeb12a5ee3c2c7613ef97edd"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/selection-receipt.json",
+      "sha256": "48d5e9cc16e40c9aca165ea7bc897485c954ec3633eba0ff9ef78bdada1c57c7"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/candidates.jsonl",
+      "sha256": "a72d2e66c823bf90abee3006df2e8cc8618b97ce746c0b362a287e2db8fb2a92"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/review.json",
+      "sha256": "ec70f876107d66b389eb365db6b4c8c89dfb8fe4bc2bb7c48652ed07eb706e30"
+    },
+    {
+      "path": "dev/lora/prepare_recovery_pilot.py",
+      "sha256": "14b837bbade6a734c2073eb43836007fae3a9ff555608da635bb8de30f2a7c42"
+    },
+    {
+      "path": "dev/lora/review_recovery_pilot.py",
+      "sha256": "c88df4f610c98852d9a8758adb10b6a28290cd8abda44323ff96d853b149ba97"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "id": "E10-sibling-scaffold-r1",
+  "revision": 3,
+  "status": "rejected-after-cpu-localization-screen",
+  "lane": "root-agent-localization-policy",
+  "created_at_utc": "2026-09-26T15:50:44.5262366Z",
+  "hypothesis": "After lexical search identifies plausible files, a bounded same-file definition scaffold exposes the relevant sibling symbol more often than selecting only one salient symbol.",
+  "mechanism": "lexical-top-three-to-bounded-same-file-sibling-scaffold",
+  "non_goals": [
+    "AgentTool or any child agent",
+    "graph or embedding tools",
+    "custom runtime tools or callbacks",
+    "scratch cleanup or path sanitization",
+    "sampling, model, budget, evaluator, runtime, or compaction changes",
+    "GPU inference or Kaggle submission during the CPU screen"
+  ],
+  "repository": {
+    "baseline_sha": null,
+    "branch": "master",
+    "git_state": "unborn branch; artifact SHA-256 identities are authoritative",
+    "dirty_at_start": true
+  },
+  "model": {
+    "provider": "local-stand-in-not-invoked",
+    "id": "google/gemma-4-31B-it-qat-q4_0-gguf",
+    "quantization": "Q4_0",
+    "context_tokens": 32768,
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "top_k": 64,
+    "max_output_tokens": 16384,
+    "inference_authorized_by_this_manifest": false
+  },
+  "configuration": {
+    "baseline_agent_sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+    "candidate_agent_sha256": "23918bbcaaa2d8b7b53d37df9f944bea9f166ae1db8a716efde85683b757fffb",
+    "evaluation_sha256": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c",
+    "confidence_rubric_sha256": "7a9219d616884509440f47a70a0613fcff3de9b9a9f3ef1cb7c8bc425d2ce5ee",
+    "hardware_summary": "CPU-only exact-commit snapshot screen"
+  },
+  "evaluation": {
+    "development_slice": "e10-sibling-scaffold-six-task-screen",
+    "development_fingerprint": "8bce02e82d3a0057e823aba9b29d29aa04cebb6aa914aae450b3e44076054329",
+    "max_development_minutes": 10,
+    "controls": [
+      "single-highest-scoring-symbol-from-lexical-top-three",
+      "bounded-anchor-plus-nearest-sibling-scaffold-from-lexical-top-three"
+    ],
+    "primary_metric": "eligible tasks where scaffold Recall@12 hits a gold symbol and the single-symbol control misses",
+    "guardrails": {
+      "lexical_top3_gold_hit_min_tasks": 4,
+      "nonempty_scaffold_min_tasks": 5,
+      "eligible_gold_symbol_min_tasks": 4,
+      "scaffold_gold_hit_min_eligible_tasks": 3,
+      "scaffold_incremental_win_min_tasks": 2,
+      "scaffold_symbol_regressions_max": 0,
+      "confidence_score_min": 18,
+      "confidence_dimension_min": 3
+    },
+    "promotion_rule": "Admit only a separately frozen one-run B00-paired hot plan when every CPU gate passes and the unchanged-rubric score is at least 18/25 with every dimension at least 3.",
+    "rejection_rule": "Reject without inference when any CPU gate fails or the rubric score remains below admission.",
+    "exact_repeat_required_after_hot_pass": true,
+    "holdout": {
+      "id": "existing-unopened-holdout",
+      "consumed": false,
+      "expected_answers_exposed": false
+    },
+    "gold_policy": "Freeze and hash all six predictions before scoring; score only patch afterward; never read test_patch; retire all six tasks after scoring."
+  },
+  "frozen_sha256": {
+    "selection": "8bce02e82d3a0057e823aba9b29d29aa04cebb6aa914aae450b3e44076054329",
+    "plan": "c34e088ac9086d1d99186994e32d65f043117bf6e774dff129a6bc5a31e3ed8a",
+    "candidate": "23918bbcaaa2d8b7b53d37df9f944bea9f166ae1db8a716efde85683b757fffb",
+    "eval": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c",
+    "rubric": "7a9219d616884509440f47a70a0613fcff3de9b9a9f3ef1cb7c8bc425d2ce5ee",
+    "tasks": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+    "split": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559",
+    "script": "9f7bbc33fe5fd329a53d4c9f9d6c67164254d74d4ef4c1553bf0efb300489b96",
+    "candidate_verifier": "9351d09cee7784dfef2e123612059962327c2a4c11ce9085e21d345cf7e64c1c"
+  },
+  "predictions_sha256": "4f97e6c11e5480fba82ffa3a7995469e96be835aa9a259e00670da8100735cc1",
+  "measurement_revision": {
+    "initial_script_sha256": "ffd32867fc59f5afb72a3bd07ea8b8a22db3b9dc815986588db96962770c1f95",
+    "header_corrected_script_sha256": "3a16527a94e4b227c69964915ebd511662f042d9aea36024830de2ffb860d6cb",
+    "final_corrected_script_sha256": "9f7bbc33fe5fd329a53d4c9f9d6c67164254d74d4ef4c1553bf0efb300489b96",
+    "invalid_score_path": "experiments/e10-localization/score.json",
+    "invalid_score_sha256": "de62751b718482587564a60af5540a2b61bab694895fb36114064562af805ced",
+    "failure": "patch_sections accepted diff --git headers only; all six official patches used plain unified --- a/ and +++ b/ headers",
+    "scope": "parser-only fallback matching the established E08 patch-file convention; predictions, candidate, cohort, metrics, thresholds, and gates unchanged",
+    "header_corrected_score_path": "experiments/e10-localization/score-r2.json",
+    "header_corrected_score_sha256": "55a4075ca6b142ca74c3766c4ac56766d0c7038a04d185533c15bc41a38a4f3d",
+    "second_correction": "include unchanged def/class lines present inside a hunk so an edit to a sibling definition is not mislabeled solely by the hunk header context",
+    "final_score_path": "experiments/e10-localization/score-final.json",
+    "final_score_sha256": "22d970308a5b3dd1e8ad5dda004b8434cb4bbdb7e47f6c636f1e6b91fe51081b",
+    "post_gold_fix": true
+  },
+  "results": {
+    "candidate_compile": {
+      "qualified": true,
+      "receipt": "experiments/e10-localization/candidate-compile-receipt.json",
+      "receipt_sha256": "b692f0533aabfb7a70673bb4d2db9a534ebe0d5ae2896dfa6198fe6e3c2a3202",
+      "compiled_tool_count": 6,
+      "inference_performed": false
+    },
+    "predictions": {
+      "path": "experiments/e10-localization/predictions.json",
+      "sha256": "4f97e6c11e5480fba82ffa3a7995469e96be835aa9a259e00670da8100735cc1",
+      "task_count": 6,
+      "gold_patch_read": false,
+      "test_patch_read": false,
+      "elapsed_seconds": 1.968
+    },
+    "gold_score": {
+      "path": "experiments/e10-localization/score-final.json",
+      "sha256": "22d970308a5b3dd1e8ad5dda004b8434cb4bbdb7e47f6c636f1e6b91fe51081b",
+      "lexical_gold_hits_at_3": 3,
+      "eligible_gold_symbol_tasks": 6,
+      "control_gold_hits_at_1": 0,
+      "scaffold_gold_hits_at_12": 1,
+      "skeleton_upper_bound_gold_hits": 3,
+      "scaffold_wins": 1,
+      "scaffold_regressions": 0,
+      "sibling_added_gold_tasks": 1,
+      "pre_rubric_gate_passed": false,
+      "selected_tasks_retired": true
+    },
+    "rubric": {
+      "direct_evidence": 1,
+      "independent_corroboration": 3,
+      "shippability_parity": 5,
+      "risk_adjusted_value": 1,
+      "generalization": 4,
+      "total": 14,
+      "threshold": 18,
+      "all_dimensions_at_least_3": false
+    },
+    "hot_run": null
+  },
+  "verdict": {
+    "decision": "rejected",
+    "reason": "The bounded scaffold found a gold symbol on only one of six eligible tasks and produced only one incremental win; lexical top-three file localization also missed its four-task gate.",
+    "generalized_evidence": "Six pre-gold-frozen tasks across FastAPI, Requests, and Rich; 2,691 Python files scanned; 18 bounded file skeletons; 72 candidate targets.",
+    "positive_observation": "On rich_3905, the scaffold surfaced Progress.stop as a same-file sibling even though the single-symbol control chose Progress.",
+    "limiting_factor": "Gold files appeared in the lexical top three on only three tasks, and even a full definition skeleton over those files contained a gold symbol on only three tasks.",
+    "measurement_caveat": "Two parser-only post-gold corrections were required. The original and intermediate invalid/superseded receipts are preserved; predictions, cohort, metrics, thresholds, and gates were unchanged.",
+    "rollback": "Retain B00; archive E10 evidence; perform no hot run, repeat, package, or upload.",
+    "permitted_next_action": "Stop autonomous candidate iteration. Research a shippable issue-to-file retrieval mechanism or obtain direct localization evidence before proposing another GPU experiment."
+  }
+}

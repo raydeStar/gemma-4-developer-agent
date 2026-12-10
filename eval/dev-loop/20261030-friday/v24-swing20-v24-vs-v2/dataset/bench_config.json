@@ -1,0 +1,42 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 0.61,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "pydicom_1000",
+    "sqlfluff_2419",
+    "marshmallow_1702",
+    "pvlib_1154",
+    "marshmallow_1810",
+    "pydicom_1050",
+    "sqlfluff_2573",
+    "pvlib_1165",
+    "pvlib_1193",
+    "sqlfluff_2998",
+    "pydicom_800",
+    "pvlib_1224",
+    "pvlib_1349",
+    "pvlib_1589",
+    "pvlib_1606",
+    "sqlfluff_4151",
+    "pvlib_1707",
+    "sqlfluff_4753",
+    "pydicom_965",
+    "sqlfluff_4834"
+  ],
+  "bundles": [
+    "ext-budgetaware-v2",
+    "ext-idris-v24"
+  ],
+  "max_bench_minutes": 490,
+  "note": "Screen (pydicom_1000,sqlfluff_2419,marshmallow_1702,pvlib_1154,marshmallow_1810,pydicom_1050,sqlfluff_2573,pvlib_1165,pvlib_1193,sqlfluff_2998,pydicom_800,pvlib_1224,pvlib_1349,pvlib_1589,pvlib_1606,sqlfluff_4151,pvlib_1707,sqlfluff_4753,pydicom_965,sqlfluff_4834, 20 tasks): ext-idris-v24 vs ext-budgetaware-v2; 2 arms concurrent per task, task_parallel=1, time_scale {'40GB': 0.61, '80GB': 0.549} (0.61 hosted-cap emulation x N-arm latency correction 1.000, estimate). No promotion.",
+  "time_scale_by_gpu": {
+    "40GB": 0.61,
+    "80GB": 0.549
+  }
+}

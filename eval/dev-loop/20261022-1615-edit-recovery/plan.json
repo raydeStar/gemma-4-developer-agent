@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-10-22T22:13:19.506614+00:00",
+  "question": "Can unchanged v2 recover a rejected edit with exact source retained versus a summary-only source observation?",
+  "intervention": "Two scripted real tools charged normally; redact only the first read result in summary arm. This simulates source loss, not actual ADK compaction.",
+  "schedule": [
+    "retained",
+    "summary"
+  ],
+  "distinct_synthetic_tasks": 1,
+  "bundle": "submissions/ext-budgetaware-v2",
+  "bundle_members": {
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf"
+  },
+  "parked_candidate_members": {
+    "ACTIVATION_CHANGE.txt": "571879a27c2e14d78fd9fd8ff3d857f544b0374e4a59d95b0d3c1f87cdb164c8",
+    "agent.yaml": "4fe30fdb7bbc18103ad03abca4b5282a1722656b09de0579cc2ac95f01523617",
+    "BASE_SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7a4ebffbfca9e10d91c41e40dcd2ec6106306e710b13af8a8e3fa91a0805ce72",
+    "skills/g4-locate/scripts/install.py": "3117f53d74650c91801556963d19581e55cefc4b962ad091a89b25b3d721f2a4",
+    "skills/g4-locate/SKILL.md": "31e7aff1340d31d12959bf2ee56a185830cc9fbb84ce064e56b4bfcf236fef10",
+    "SOURCE.md": "823b121b471aae565235f56ff691e74b7a4eb00fca483c21c6b275a577463592"
+  },
+  "fixture_members": {
+    "source.txt": "de6d2dafa29cfc89795dafd0e457bed05e0ffb392161fbaa6235f693106d4606",
+    "task.json": "ec3230bda844dce136d3f8f9810d5f9eb5a15aab57f6a8830c3ad61330a25a91",
+    "toy.tgz": "2be408da393c7b5987c3d8d2f3714a322b1ae03146f2311ce737fe068c0acb1a"
+  },
+  "max_model_requests_per_episode": 8,
+  "scripted_tools_per_episode": 2,
+  "max_tool_calls_including_setup": 28,
+  "max_agent_seconds": 480,
+  "concurrency": 1,
+  "inference_retries": 0,
+  "allocation_seconds": 1500,
+  "prior_gpu_seconds_today": 2268.2086691856384,
+  "daily_gpu_limit_seconds": 14400,
+  "no_inference_after_utc": "2026-10-23T03:30:00+00:00",
+  "vertex_usd": 0,
+  "api_usd": 0,
+  "acceptance": "Each arm: valid seeded rejection, nonempty source-only patch, independent 4-test PASS, successful agent-side targeted check after edit, <=8 physical requests, no transport or protocol failures.",
+  "interpretation": "One synthetic task, two controlled context states, no repeat or broad performance claim. No changes after outcomes; stop on infrastructure error.",
+  "full_panel_parked": true,
+  "automatic_repeat": false,
+  "prior_receipt_sha256": "7a2c783445ddb06be83965134916cd94311a72b882e93e18c6609c8aee98f636"
+}

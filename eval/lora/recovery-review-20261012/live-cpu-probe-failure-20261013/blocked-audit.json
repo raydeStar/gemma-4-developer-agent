@@ -1,0 +1,27 @@
+{
+  "at_utc": "2026-10-13T02:45:44.5553820Z",
+  "state": "BLOCKED_THRESHOLD_REACHED_AWAITING_OWNER_DECISION",
+  "previous_goal_turn": "NO_PROGRESS",
+  "current_goal_turn": "NO_PROGRESS",
+  "verified_live_wait": false,
+  "same_blocking_condition": "Explicit approval required for the corrected real Docker probe; original one-attempt grant consumed and no new owner reply received",
+  "consecutive_turns_with_this_blocker": [
+    "Owner-approved first probe failed, correction completed, separate follow-up decision requested",
+    "First automatic continuation revalidated the pending decision and stopped state",
+    "Second automatic continuation revalidated unchanged sources, absent follow-up run and no remaining probe containers"
+  ],
+  "source_rule": "AGENTS.md: No automatic retries",
+  "gpu_hold_active": true,
+  "full_goal_complete": false,
+  "next_action_after_owner_grant": "Execute the exact corrected v2 plan once after fresh preflight",
+  "plan_sha256": "4073fb31c05bf4a529a93dc3d0b02d2d4d24d232ac8ae60ff465a087d2dea8ae",
+  "review": "research/LORA_LIVE_CPU_PROBE_V2_2026-10-13.txt",
+  "no_additional_experiment_started": true,
+  "remaining": [
+    "Live synthetic capture, restore and independent verification",
+    "Real model/provider fidelity and measured storage capacity",
+    "Five unresolved environments and remote collection lifecycle",
+    "New recovery data admission and LoRA validation",
+    "Original 12B comparison remains prepared and unrun"
+  ]
+}

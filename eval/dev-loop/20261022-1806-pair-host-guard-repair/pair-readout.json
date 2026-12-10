@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "task": "synthetic_compaction_delivery_20261022",
+      "arm": "compacted",
+      "state": "FAIL",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 49.916231540999995,
+      "agent_error": null,
+      "patch_sha256": "c42bffb367d9615e5a2ac9ce1bf6820bc89e561800f87841ce86834b11535841",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": false,
+        "test_exit_code": 1,
+        "has_error": false,
+        "summary_counts": [
+          "4 failed",
+          "2 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "bc1455e63620f6a57b497e46f49c7d2516941f5ad9b42425c099c1c33bbb3009"
+      },
+      "seconds": 51.577739953,
+      "first_edit_call": 28,
+      "edit_events": [
+        {
+          "call": 28,
+          "kind": "python.writelines",
+          "executed_without_reported_error": true,
+          "error_type": null,
+          "exit_code": 0
+        }
+      ],
+      "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+      "physical_model_calls": 11,
+      "compaction_requests": 1,
+      "output_tokens": 3691,
+      "input_tokens": 92850,
+      "transport_errors": 0,
+      "synthetic_setup_calls": 20,
+      "max_scripted_prompt_tokens": 14367,
+      "source_tool_ids_in_first_agent_request": [],
+      "literal_source_in_first_agent_request": false,
+      "source_tool_ids_lost": true,
+      "summary_contains_literal_source": false,
+      "summary_input_contains_literal_source": false,
+      "rejected_edits": [],
+      "budget_denials": [],
+      "successful_agent_checks": [],
+      "source_only_patch": true,
+      "protocol_errors": 0,
+      "recovery_pass": false,
+      "failure_chain_reproduced": false
+    },
+    {
+      "task": "synthetic_compaction_delivery_20261022",
+      "arm": "retained",
+      "state": "PASS",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 41.011757207,
+      "agent_error": null,
+      "patch_sha256": "bfc9c327cbb3e2d1eff1f362201a27a4cfc520d7cce442b5964236b5d3e8b8a2",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "6 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "4d7a412b51a3aa142b71920554a23975aed0be98d00a532b2b100fcf4a55dd8a"
+      },
+      "seconds": 42.495047674000006,
+      "first_edit_call": 22,
+      "edit_events": [
+        {
+          "call": 22,
+          "kind": "edit_file",
+          "executed_without_reported_error": true,
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 23,
+          "kind": "edit_file",
+          "executed_without_reported_error": true,
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 25,
+          "kind": "edit_file",
+          "executed_without_reported_error": true,
+          "error_type": null,
+          "exit_code": null
+        },
+        {
+          "call": 26,
+          "kind": "edit_file",
+          "executed_without_reported_error": true,
+          "error_type": null,
+          "exit_code": null
+        }
+      ],
+      "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+      "physical_model_calls": 9,
+      "compaction_requests": 0,
+      "output_tokens": 2384,
+      "input_tokens": 186481,
+      "transport_errors": 0,
+      "synthetic_setup_calls": 20,
+      "max_scripted_prompt_tokens": 16042,
+      "source_tool_ids_in_first_agent_request": [
+        "setup-2",
+        "setup-3"
+      ],
+      "literal_source_in_first_agent_request": true,
+      "source_tool_ids_lost": false,
+      "summary_contains_literal_source": false,
+      "summary_input_contains_literal_source": false,
+      "rejected_edits": [],
+      "budget_denials": [],
+      "successful_agent_checks": [
+        24,
+        27
+      ],
+      "source_only_patch": true,
+      "protocol_errors": 0,
+      "recovery_pass": true,
+      "failure_chain_reproduced": false
+    }
+  ],
+  "scheduled": 2,
+  "attempted": 2,
+  "retries": 0,
+  "stop": null,
+  "complete": true,
+  "full_panel_parked": true
+}

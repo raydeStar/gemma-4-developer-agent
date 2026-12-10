@@ -1,0 +1,70 @@
+{
+  "task": "synthetic_compaction_delivery_20261022",
+  "arm": "compacted",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 2.4030094789999907,
+  "agent_error": null,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_nonempty": false,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "5 failed",
+      "1 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "58a4977f6da56e3f57bd52d025a86313a9d8bc9e168e8ac6f8e89b61fb52143f"
+  },
+  "seconds": 3.893688924999992,
+  "first_edit_call": null,
+  "edit_events": [
+    {
+      "call": 21,
+      "kind": "edit_file",
+      "executed_without_reported_error": false,
+      "error_type": "FileEditError",
+      "exit_code": null
+    },
+    {
+      "call": 29,
+      "kind": "python.writelines",
+      "executed_without_reported_error": false,
+      "error_type": "BudgetExceeded",
+      "exit_code": null
+    }
+  ],
+  "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+  "physical_model_calls": 12,
+  "compaction_requests": 1,
+  "output_tokens": 12,
+  "input_tokens": 12,
+  "transport_errors": 0,
+  "synthetic_setup_calls": 20,
+  "max_scripted_prompt_tokens": 14367,
+  "source_tool_ids_in_first_agent_request": [],
+  "literal_source_in_first_agent_request": false,
+  "source_tool_ids_lost": true,
+  "summary_contains_literal_source": false,
+  "summary_input_contains_literal_source": false,
+  "rejected_edits": [
+    21
+  ],
+  "budget_denials": [
+    29
+  ],
+  "successful_agent_checks": [],
+  "source_only_patch": false,
+  "protocol_errors": 0,
+  "recovery_pass": false,
+  "failure_chain_reproduced": true
+}

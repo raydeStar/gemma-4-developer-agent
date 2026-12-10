@@ -1,0 +1,31 @@
+{
+  "instance_id": "sqlfluff_5206",
+  "source_instance_id": "sqlfluff__sqlfluff-5206",
+  "repo": "sqlfluff/sqlfluff",
+  "base_commit": "895e668a0047bd31fb87865fcab50d846bfb88ce",
+  "version": "2.2",
+  "gold_files": [
+    "src/sqlfluff/core/parser/segments/base.py",
+    "src/sqlfluff/core/rules/base.py"
+  ],
+  "changed_lines": 59,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "resolved": false,
+      "test_exit_code": -1,
+      "error_message": "grader process exited 1",
+      "wall_seconds": 29.463707260001684,
+      "process_wall_seconds": 29.4637,
+      "artifact": "validation/sqlfluff_5206/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 5332,
+  "snapshot_sha256": "ca5995aca71efddb467ed0de5bc851721b81ae5031c1caad62c346f3e87f6ba3"
+}

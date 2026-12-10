@@ -1,0 +1,109 @@
+{
+ "inputs": [
+  "eval/lora/own_clean_v8.jsonl",
+  "eval/lora/nebius_clean_v8.jsonl",
+  "eval/lora/oswe_clean_v8.jsonl",
+  "eval/lora/scale_clean_v8.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl",
+  "eval/lora/judgments_public.jsonl"
+ ],
+ "include_unjudged": false,
+ "public_unjudged_ok": false,
+ "public_per_repo": 1,
+ "public_max": 300,
+ "max_per_task": 3,
+ "train": {
+  "examples": 303,
+  "tasks": 283,
+  "repos": 264,
+  "by_source": {
+   "own": 41,
+   "oswe": 77,
+   "scale": 182,
+   "nebius": 3
+  },
+  "by_engine": {
+   "local": 30,
+   "kaggle": 11,
+   "public": 262
+  },
+  "est_tokens": 522339
+ },
+ "val": {
+  "examples": 43,
+  "tasks": 41,
+  "repos": 40,
+  "by_source": {
+   "own": 5,
+   "oswe": 13,
+   "scale": 24,
+   "nebius": 1
+  },
+  "by_engine": {
+   "local": 5,
+   "public": 38
+  },
+  "est_tokens": 71833
+ },
+ "excluded": {
+  "second judge: no verdict": 10,
+  "judge overall 2": 93,
+  "second judge: rejected": 59,
+  "judge overall 1": 2,
+  "unjudged": 2283,
+  "public: too many steps without reasoning": 68,
+  "judge: missing context": 9,
+  "over per-task cap": 0,
+  "over public cap": 74
+ },
+ "val_tasks_own": [
+  "fastapi_14873",
+  "fastapi_9425",
+  "rich_3777"
+ ],
+ "val_repos_public": [
+  "PennyLaneAI/pennylane",
+  "akarneliuk/pygnmi",
+  "awslabs/amazon-kinesis-client-python",
+  "betodealmeida/python-rison",
+  "cackharot/suds-py3",
+  "celery/py-amqp",
+  "codesankalp/dsalgo",
+  "dandi/dandischema",
+  "dbcli/pgspecial",
+  "doloopwhile/pyjq",
+  "durandtibo/iden",
+  "espdev/csaps",
+  "fnl/segtok",
+  "fugue-project/triad",
+  "google-deepmind/chex",
+  "googlefonts/ufo2ft",
+  "hamdanal/rich-argparse",
+  "hplt-project/sacremoses",
+  "influxdb/influxdb-python",
+  "jameslyons/python_speech_features",
+  "jongracecox/anybadge",
+  "kellyjonbrazil/jc",
+  "lukecyca/pyzabbix",
+  "mattijn/topojson",
+  "miguelgrinberg/flask-httpauth",
+  "mvantellingen/python-zeep",
+  "numpy/numpy-financial",
+  "optimizely/python-sdk",
+  "petl-developers/petl",
+  "prompt-toolkit/python-prompt-toolkit",
+  "pycasbin/sqlalchemy-adapter",
+  "pysal/spaghetti",
+  "python-hyper/priority",
+  "realpython/codetiming",
+  "scikit-build/scikit-build",
+  "singingwolfboy/flask-dance",
+  "trailofbits/fickling",
+  "your-tools/python-cli-ui"
+ ],
+ "unjudged_kept": []
+}

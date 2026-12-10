@@ -1,0 +1,24 @@
+374:                 and torchao_version_at_least("0.15.0")
+375:             ):
+376:                 self.load_config.safetensors_load_strategy = "torchao"
+377: 
+378:         self._init_ep_weight_filter(model_config)
+379: 
+380:         weights_to_load = {name for name, _ in model.named_parameters()}
+381:         loaded_weights = model.load_weights(self.get_all_weights(model_config, model))
+382: 
+383:         self.counter_after_loading_weights = time.perf_counter()
+384:         logger.info_once(
+385:             "Loading weights took %.2f seconds",
+386:             self.counter_after_loading_weights - self.counter_before_loading_weights,
+387:             scope="local",
+388:         )
+389:         # We only enable strict check for non-quantized models
+390:         # that have loaded weights tracking currently.
+391:         if model_config.quantization is None and loaded_weights is not None:
+392:             weights_not_loaded = weights_to_load - loaded_weights
+393:             if weights_not_loaded:
+394:                 raise ValueError(
+395:                     "Following weights were not initialized from "
+396:                     f"checkpoint: {weights_not_loaded}"
+397:                 )

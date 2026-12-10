@@ -1,0 +1,1230 @@
+{
+ "started": 1791592657.2058084,
+ "adapters": {
+  "as_shipped": {
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.lora_A.weight": {
+    "shape": [
+     4,
+     8192
+    ],
+    "abs_mean": 0.00797964446246624
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.lora_B.weight": {
+    "shape": [
+     5376,
+     4
+    ],
+    "abs_mean": 0.0
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_A.weight": {
+    "shape": [
+     4,
+     5376
+    ],
+    "abs_mean": 0.007985359989106655
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_B.weight": {
+    "shape": [
+     8192,
+     4
+    ],
+    "abs_mean": 0.0
+   }
+  },
+  "bnoise005": {
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.lora_A.weight": {
+    "shape": [
+     4,
+     8192
+    ],
+    "abs_mean": 0.00797964446246624
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.lora_B.weight": {
+    "shape": [
+     5376,
+     4
+    ],
+    "abs_mean": 0.03992617875337601
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_A.weight": {
+    "shape": [
+     4,
+     5376
+    ],
+    "abs_mean": 0.007985359989106655
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_B.weight": {
+    "shape": [
+     8192,
+     4
+    ],
+    "abs_mean": 0.03989758715033531
+   }
+  },
+  "bnoise1": {
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.lora_A.weight": {
+    "shape": [
+     4,
+     8192
+    ],
+    "abs_mean": 0.00797964446246624
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.lora_B.weight": {
+    "shape": [
+     5376,
+     4
+    ],
+    "abs_mean": 0.7993766069412231
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_A.weight": {
+    "shape": [
+     4,
+     5376
+    ],
+    "abs_mean": 0.007985359989106655
+   },
+   "base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_B.weight": {
+    "shape": [
+     8192,
+     4
+    ],
+    "abs_mean": 0.7995620965957642
+   }
+  }
+ },
+ "requests": [
+  {
+   "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+   "prompt": "Write a Python function that returns the nth Fibonacci number.",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Depending",
+     -0.0908
+    ],
+    [
+     " on",
+     -0.0012
+    ],
+    [
+     " your",
+     -0.0001
+    ],
+    [
+     " needs",
+     -0.0034
+    ],
+    [
+     ",",
+     -0.2813
+    ],
+    [
+     " there",
+     -0.0
+    ],
+    [
+     " are",
+     -0.0
+    ],
+    [
+     " several",
+     -0.5676
+    ],
+    [
+     " ways",
+     -0.0
+    ],
+    [
+     " to",
+     -0.0
+    ],
+    [
+     " implement",
+     -0.0081
+    ],
+    [
+     " this",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0001
+    ],
+    [
+     " Below",
+     -0.1004
+    ],
+    [
+     " are",
+     -0.1002
+    ],
+    [
+     " the",
+     -0.0
+    ],
+    [
+     " three",
+     -0.0013
+    ],
+    [
+     " most",
+     -0.0
+    ],
+    [
+     " common",
+     -0.0
+    ],
+    [
+     " methods",
+     -0.4294
+    ],
+    [
+     ":",
+     -0.0001
+    ],
+    [
+     " **",
+     -0.3147
+    ],
+    [
+     "Iter",
+     -0.0066
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     "**",
+     -0.2255
+    ],
+    [
+     " (",
+     -0.0
+    ],
+    [
+     "most",
+     -0.4161
+    ],
+    [
+     " efficient",
+     -0.0001
+    ],
+    [
+     " for",
+     -0.0338
+    ],
+    [
+     " general",
+     -0.0888
+    ],
+    [
+     " use",
+     -0.0
+    ],
+    [
+     "),",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+   "prompt": "In one sentence, what does `git rebase` do?",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "`",
+     -0.0
+    ],
+    [
+     "git",
+     -0.0
+    ],
+    [
+     " re",
+     -0.0
+    ],
+    [
+     "base",
+     0.0
+    ],
+    [
+     "`",
+     -0.0
+    ],
+    [
+     " moves",
+     -0.1068
+    ],
+    [
+     " or",
+     -0.0161
+    ],
+    [
+     " combines",
+     -0.0001
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " sequence",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " commits",
+     -0.0
+    ],
+    [
+     " from",
+     -0.2823
+    ],
+    [
+     " one",
+     -0.0008
+    ],
+    [
+     " branch",
+     -0.0
+    ],
+    [
+     " onto",
+     -0.0019
+    ],
+    [
+     " a",
+     -0.0493
+    ],
+    [
+     " new",
+     -0.0003
+    ],
+    [
+     " base",
+     -0.0
+    ],
+    [
+     " commit",
+     -0.0
+    ],
+    [
+     ",",
+     -0.0002
+    ],
+    [
+     " effectively",
+     -0.0004
+    ],
+    [
+     " rewriting",
+     -0.0002
+    ],
+    [
+     " the",
+     -0.3508
+    ],
+    [
+     " project",
+     -0.0001
+    ],
+    [
+     " history",
+     -0.0001
+    ],
+    [
+     " to",
+     -0.0006
+    ],
+    [
+     " create",
+     -0.0002
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " linear",
+     -0.0477
+    ],
+    [
+     " line",
+     -0.193
+    ],
+    [
+     " of",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "as_shipped",
+   "prompt": "Write a Python function that returns the nth Fibonacci number.",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Depending",
+     -0.0908
+    ],
+    [
+     " on",
+     -0.0012
+    ],
+    [
+     " your",
+     -0.0001
+    ],
+    [
+     " needs",
+     -0.0034
+    ],
+    [
+     ",",
+     -0.2813
+    ],
+    [
+     " there",
+     -0.0
+    ],
+    [
+     " are",
+     -0.0
+    ],
+    [
+     " several",
+     -0.5676
+    ],
+    [
+     " ways",
+     -0.0
+    ],
+    [
+     " to",
+     -0.0
+    ],
+    [
+     " implement",
+     -0.0081
+    ],
+    [
+     " this",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0001
+    ],
+    [
+     " Below",
+     -0.1004
+    ],
+    [
+     " are",
+     -0.1002
+    ],
+    [
+     " the",
+     -0.0
+    ],
+    [
+     " three",
+     -0.0013
+    ],
+    [
+     " most",
+     -0.0
+    ],
+    [
+     " common",
+     -0.0
+    ],
+    [
+     " methods",
+     -0.4294
+    ],
+    [
+     ":",
+     -0.0001
+    ],
+    [
+     " **",
+     -0.3147
+    ],
+    [
+     "Iter",
+     -0.0066
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     "**",
+     -0.2255
+    ],
+    [
+     " (",
+     -0.0
+    ],
+    [
+     "most",
+     -0.4161
+    ],
+    [
+     " efficient",
+     -0.0001
+    ],
+    [
+     " for",
+     -0.0338
+    ],
+    [
+     " general",
+     -0.0888
+    ],
+    [
+     " use",
+     -0.0
+    ],
+    [
+     "),",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "as_shipped",
+   "prompt": "In one sentence, what does `git rebase` do?",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "`",
+     -0.0
+    ],
+    [
+     "git",
+     -0.0
+    ],
+    [
+     " re",
+     -0.0
+    ],
+    [
+     "base",
+     0.0
+    ],
+    [
+     "`",
+     -0.0
+    ],
+    [
+     " moves",
+     -0.1068
+    ],
+    [
+     " or",
+     -0.0161
+    ],
+    [
+     " combines",
+     -0.0001
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " sequence",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " commits",
+     -0.0
+    ],
+    [
+     " from",
+     -0.2823
+    ],
+    [
+     " one",
+     -0.0008
+    ],
+    [
+     " branch",
+     -0.0
+    ],
+    [
+     " onto",
+     -0.0019
+    ],
+    [
+     " a",
+     -0.0493
+    ],
+    [
+     " new",
+     -0.0003
+    ],
+    [
+     " base",
+     -0.0
+    ],
+    [
+     " commit",
+     -0.0
+    ],
+    [
+     ",",
+     -0.0002
+    ],
+    [
+     " effectively",
+     -0.0004
+    ],
+    [
+     " rewriting",
+     -0.0002
+    ],
+    [
+     " the",
+     -0.3508
+    ],
+    [
+     " project",
+     -0.0001
+    ],
+    [
+     " history",
+     -0.0001
+    ],
+    [
+     " to",
+     -0.0006
+    ],
+    [
+     " create",
+     -0.0002
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " linear",
+     -0.0477
+    ],
+    [
+     " line",
+     -0.193
+    ],
+    [
+     " of",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "bnoise005",
+   "prompt": "Write a Python function that returns the nth Fibonacci number.",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Depending",
+     -0.091
+    ],
+    [
+     " on",
+     -0.0013
+    ],
+    [
+     " your",
+     -0.0001
+    ],
+    [
+     " needs",
+     -0.0032
+    ],
+    [
+     ",",
+     -0.2813
+    ],
+    [
+     " there",
+     -0.0
+    ],
+    [
+     " are",
+     -0.0
+    ],
+    [
+     " several",
+     -0.568
+    ],
+    [
+     " ways",
+     -0.0
+    ],
+    [
+     " to",
+     -0.0
+    ],
+    [
+     " implement",
+     -0.0082
+    ],
+    [
+     " this",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0001
+    ],
+    [
+     " Below",
+     -0.0962
+    ],
+    [
+     " are",
+     -0.1002
+    ],
+    [
+     " the",
+     -0.0
+    ],
+    [
+     " three",
+     -0.0013
+    ],
+    [
+     " most",
+     -0.0
+    ],
+    [
+     " common",
+     -0.0
+    ],
+    [
+     " methods",
+     -0.3875
+    ],
+    [
+     ":",
+     -0.0001
+    ],
+    [
+     " **",
+     -0.3147
+    ],
+    [
+     "Iter",
+     -0.0074
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     "**",
+     -0.2255
+    ],
+    [
+     " (",
+     -0.0
+    ],
+    [
+     "most",
+     -0.4147
+    ],
+    [
+     " efficient",
+     -0.0001
+    ],
+    [
+     " for",
+     -0.0382
+    ],
+    [
+     " general",
+     -0.0788
+    ],
+    [
+     " use",
+     -0.0
+    ],
+    [
+     "),",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "bnoise005",
+   "prompt": "In one sentence, what does `git rebase` do?",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "`",
+     -0.0
+    ],
+    [
+     "git",
+     -0.0
+    ],
+    [
+     " re",
+     -0.0
+    ],
+    [
+     "base",
+     0.0
+    ],
+    [
+     "`",
+     -0.0
+    ],
+    [
+     " moves",
+     -0.1131
+    ],
+    [
+     " or",
+     -0.0142
+    ],
+    [
+     " combines",
+     -0.0001
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " sequence",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " commits",
+     -0.0
+    ],
+    [
+     " from",
+     -0.1808
+    ],
+    [
+     " one",
+     -0.0007
+    ],
+    [
+     " branch",
+     -0.0
+    ],
+    [
+     " onto",
+     -0.0019
+    ],
+    [
+     " a",
+     -0.0387
+    ],
+    [
+     " new",
+     -0.0002
+    ],
+    [
+     " base",
+     -0.0
+    ],
+    [
+     " commit",
+     -0.0
+    ],
+    [
+     ",",
+     -0.0002
+    ],
+    [
+     " effectively",
+     -0.0005
+    ],
+    [
+     " rewriting",
+     -0.0002
+    ],
+    [
+     " the",
+     -0.3344
+    ],
+    [
+     " project",
+     -0.0001
+    ],
+    [
+     " history",
+     -0.0001
+    ],
+    [
+     " to",
+     -0.0006
+    ],
+    [
+     " create",
+     -0.0002
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " linear",
+     -0.0434
+    ],
+    [
+     " line",
+     -0.2035
+    ],
+    [
+     " of",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "bnoise1",
+   "prompt": "Write a Python function that returns the nth Fibonacci number.",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Depending",
+     -0.0907
+    ],
+    [
+     " on",
+     -0.001
+    ],
+    [
+     " your",
+     -0.0001
+    ],
+    [
+     " needs",
+     -0.0033
+    ],
+    [
+     ",",
+     -0.3486
+    ],
+    [
+     " there",
+     -0.0
+    ],
+    [
+     " are",
+     -0.0
+    ],
+    [
+     " several",
+     -0.5357
+    ],
+    [
+     " ways",
+     -0.0
+    ],
+    [
+     " to",
+     -0.0
+    ],
+    [
+     " implement",
+     -0.0089
+    ],
+    [
+     " this",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0001
+    ],
+    [
+     " Below",
+     -0.0877
+    ],
+    [
+     " are",
+     -0.1002
+    ],
+    [
+     " the",
+     -0.0
+    ],
+    [
+     " three",
+     -0.0014
+    ],
+    [
+     " most",
+     -0.0
+    ],
+    [
+     " common",
+     -0.0
+    ],
+    [
+     " methods",
+     -0.4294
+    ],
+    [
+     ":",
+     -0.0001
+    ],
+    [
+     " **",
+     -0.3147
+    ],
+    [
+     "Iter",
+     -0.0063
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     "**",
+     -0.2015
+    ],
+    [
+     " (",
+     -0.0
+    ],
+    [
+     "most",
+     -0.4142
+    ],
+    [
+     " efficient",
+     -0.0001
+    ],
+    [
+     " for",
+     -0.0338
+    ],
+    [
+     " general",
+     -0.0899
+    ],
+    [
+     " use",
+     -0.0
+    ],
+    [
+     "),",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "bnoise1",
+   "prompt": "In one sentence, what does `git rebase` do?",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "`",
+     -0.0
+    ],
+    [
+     "git",
+     -0.0
+    ],
+    [
+     " re",
+     -0.0
+    ],
+    [
+     "base",
+     0.0
+    ],
+    [
+     "`",
+     -0.0
+    ],
+    [
+     " moves",
+     -0.1009
+    ],
+    [
+     " or",
+     -0.0161
+    ],
+    [
+     " combines",
+     -0.0001
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " sequence",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " commits",
+     -0.0
+    ],
+    [
+     " from",
+     -0.3142
+    ],
+    [
+     " one",
+     -0.0008
+    ],
+    [
+     " branch",
+     -0.0
+    ],
+    [
+     " onto",
+     -0.0016
+    ],
+    [
+     " a",
+     -0.0494
+    ],
+    [
+     " new",
+     -0.0003
+    ],
+    [
+     " base",
+     -0.0
+    ],
+    [
+     " commit",
+     -0.0
+    ],
+    [
+     ",",
+     -0.0002
+    ],
+    [
+     " effectively",
+     -0.0005
+    ],
+    [
+     " rewriting",
+     -0.0002
+    ],
+    [
+     " the",
+     -0.3509
+    ],
+    [
+     " project",
+     -0.0001
+    ],
+    [
+     " history",
+     -0.0001
+    ],
+    [
+     " to",
+     -0.0005
+    ],
+    [
+     " create",
+     -0.0002
+    ],
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " linear",
+     -0.0477
+    ],
+    [
+     " line",
+     -0.1827
+    ],
+    [
+     " of",
+     -0.0
+    ]
+   ]
+  }
+ ],
+ "sample_adapter": "/kaggle/input/competitions/gemma-4-developer-agent/sample_submission/adapters/main_lora",
+ "startup_seconds": 643.4,
+ "served_models": [
+  "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "as_shipped",
+  "bnoise005",
+  "bnoise1"
+ ],
+ "verdict": {
+  "as_shipped": [
+   {
+    "prompt": "Write a Python function that returns the nth Fibonacci number.",
+    "same_text": true,
+    "first_divergent_token": null,
+    "max_logprob_diff_before_divergence": 0.0
+   },
+   {
+    "prompt": "In one sentence, what does `git rebase` do?",
+    "same_text": true,
+    "first_divergent_token": null,
+    "max_logprob_diff_before_divergence": 0.0
+   }
+  ],
+  "bnoise005": [
+   {
+    "prompt": "Write a Python function that returns the nth Fibonacci number.",
+    "same_text": true,
+    "first_divergent_token": null,
+    "max_logprob_diff_before_divergence": 0.0419
+   },
+   {
+    "prompt": "In one sentence, what does `git rebase` do?",
+    "same_text": true,
+    "first_divergent_token": null,
+    "max_logprob_diff_before_divergence": 0.1015
+   }
+  ],
+  "bnoise1": [
+   {
+    "prompt": "Write a Python function that returns the nth Fibonacci number.",
+    "same_text": true,
+    "first_divergent_token": null,
+    "max_logprob_diff_before_divergence": 0.0673
+   },
+   {
+    "prompt": "In one sentence, what does `git rebase` do?",
+    "same_text": true,
+    "first_divergent_token": null,
+    "max_logprob_diff_before_divergence": 0.0319
+   }
+  ]
+ },
+ "finished": 1791593312.6876166
+}

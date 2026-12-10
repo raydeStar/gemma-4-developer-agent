@@ -1,0 +1,47 @@
+{
+  "decision": "DO_NOT_ADOPT_OR_AUTOMATICALLY_REPEAT",
+  "all_rows_preserved": 108,
+  "reported_results": {
+    "control": "10/54",
+    "tidy": "9/54",
+    "wins": 3,
+    "losses": 4,
+    "ties": 47,
+    "mean_wall_reduction_percent": 5.083
+  },
+  "exposure_sensitivity": {
+    "excluded_task": "marshmallow_1524",
+    "control": "10/53",
+    "tidy": "8/53",
+    "wins": 2,
+    "losses": 4,
+    "ties": 47
+  },
+  "flag_adjudications": [
+    {
+      "task": "pydicom_901",
+      "tidy_exit": 2,
+      "state": "CAUSE_UNRESOLVED_AGENT_REGRESSION_POSSIBLE",
+      "agent_only_observations": [
+        "Deleted debug() and debugging API from config; changed filereader.",
+        "Ran pytest against tests/filereader.py; agent-visible result was file/directory not found (exit4).",
+        "Found actual test path later but exhausted the tool budget before valid verification; submitted 2467-byte two-file patch."
+      ],
+      "limit": "These observations do not prove the cause of evaluator exit2."
+    },
+    {
+      "task": "sqlfluff_4778",
+      "tidy_exit": 4,
+      "state": "CAUSE_UNRESOLVED",
+      "agent_only_observations": [
+        "Late source edit to reindent.py followed by submit_patch; no agent test verification.",
+        "Control attempted its edit only after the 28-call budget was exhausted."
+      ],
+      "limit": "No agent-visible evidence establishes the cause of evaluator exit4."
+    }
+  ],
+  "runtime_identity_receipt": "tidy-source-receipts.json",
+  "speed_attribution": "UNRESOLVED: aggregate improvement is not causally attributable to denied-call suppression from the inspected four traces. Do not extrapolate to complete hosted run margin.",
+  "protected_material_opened": false,
+  "new_inference": 0
+}

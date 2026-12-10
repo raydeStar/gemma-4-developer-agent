@@ -1,0 +1,15 @@
+{
+  "r19.py": "5a5ac8ca5fece08ec632e776cd82abbc777fb491d9caf72e57d8db3d17a49c38",
+  "launch_r19.py": "d89d5b33eddd4faeedf66e2758b1a5a28c1122773f43494e3ff28f2323a9de76",
+  "bundle-r19/agent.yaml": "6ad913b0c0cb67d669116a4074d7b520b3a69c8d5aa960b6abe51f9850b45227",
+  "bundle-r19/prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+  "bundle-r19/configs/sampling.yaml": "dd064e5a4b4fddca7523e535522debb180581a094ae8fd4e44359ba8eaa63815",
+  "bundle-r19/eval_config.yaml": "df05b2d259f199fc126fdf3012b80fb498dd62b00d96b2e000d54f88248f1c07",
+  "build/packets.json": "4d81740af4f70ad2fd5bbfbeec55ebd330f2cba86943c71eee1cb02fa263cf86",
+  "build/admission.json": "e38e821f6a9dd8b06290b1b1bb74fd03774bfa12fcf5e65a00188c0eb4becf5a",
+  "build/freeze.json": "f57bc7c0527a018cf32453b620c680c8f44295e97e3a4d4a8b69f5e7e8747328",
+  "admitted": true,
+  "replays": 12,
+  "deviation": "max_turns 3 instead of 2: in swegemma the tool call made on the last allowed turn is refused (BudgetExceeded \"Turn budget exhausted\"), so 2 turns = 1 executable action. 3 turns = 2 executable actions + 1 refused call; generation ceiling 24 instead of 16. Found by cpu_dry_turn2.py (run-cpu-dry-143821).",
+  "launch_fix": "ROOT depth corrected (parents[2]); failed first attempt started nothing"
+}

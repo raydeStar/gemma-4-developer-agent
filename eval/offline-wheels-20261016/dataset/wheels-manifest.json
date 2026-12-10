@@ -1,0 +1,1946 @@
+{
+  "purpose": "Offline wheels for the internet-off Kaggle 4xL4 kernels (held-out bench, LoRA RFT generation).",
+  "built_with": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "pip": "pip 26.2.1 from /home/raydestar/.cache/gemma-offline-stage-venv/lib/python3.12/site-packages/pip (python 3.12)"
+  },
+  "lock_sources": {
+    "heldout/marshmallow": {
+      "path": "eval/heldout/env/marshmallow/requirements.lock",
+      "sha256": "476f3f4bbfd43d84a5fac58f7c76249ac2b7ca5758849f06b99a977c05e00aaa"
+    },
+    "heldout/pvlib": {
+      "path": "eval/heldout/env/pvlib/requirements.lock",
+      "sha256": "7681cb8fbc4f9f62e5f93fd1643a84f8c25e6ba4701a906a0e2e547efae1be91"
+    },
+    "heldout/pydicom": {
+      "path": "eval/heldout/env/pydicom/requirements.lock",
+      "sha256": "5509b27f806a18c4fbe5cc3a01256f3a7ca537f7311c9293e22768c11098975c"
+    },
+    "heldout/sqlfluff": {
+      "path": "eval/heldout/env/sqlfluff/requirements.lock",
+      "sha256": "58eace17b26b7e3a0a8920760072ddc1e5bf58e8f10971de329f2b00b725bf42"
+    },
+    "pool/RDT": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-RDT-SLASH-requirements.lock",
+      "sha256": "37bc04b9d224e2e29a3dad47cd75f0acaaff9a92d798b5007e284566d770abc4"
+    },
+    "pool/attrs": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-attrs-SLASH-requirements.lock",
+      "sha256": "ad1feaf5b82295f78a071aee72bb14d01c38e41a3aa3a3a942e2e3d5036ac472"
+    },
+    "pool/cfn-lint": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-cfn-lint-SLASH-requirements.lock",
+      "sha256": "1cb8a2e7088a7cc65830e1a6298e273974aa7e9750e5e85ce133d5fa76d9ae63"
+    },
+    "pool/click": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-click-SLASH-requirements.lock",
+      "sha256": "e53ef421df740287bb7a80412575397b38aca9b7f08f6064fc2e2ecbcfe390b4"
+    },
+    "pool/docformatter": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-docformatter-SLASH-requirements.lock",
+      "sha256": "86e298b2d9a38732d3ce83d4f165f24d4038059ff5769810b154c827c8a1c77b"
+    },
+    "pool/flask": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-flask-SLASH-requirements.lock",
+      "sha256": "5379d68f17e65459d8f78c11de1c3a93879fcdf58afbc5dfbcd0f59a5851565c"
+    },
+    "pool/holidays": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-holidays-SLASH-requirements.lock",
+      "sha256": "6600ca5d1095bda7cef95a02956b713844f0076b8e167d743bf167b0d7aea2a1"
+    },
+    "pool/jinja": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-jinja-SLASH-requirements.lock",
+      "sha256": "9d7dd686d8d2594478e9eefc71e6032e1dcf52b6e3d5ad193d161a489a878af0"
+    },
+    "pool/markdown": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-markdown-SLASH-requirements.lock",
+      "sha256": "606ad40ebe379228d8469e8570b0fab571d576b29c994f16eb93ab278fff94f8"
+    },
+    "pool/mpmath": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-mpmath-SLASH-requirements.lock",
+      "sha256": "d7a146a60f943c702139331353f5fcc0c08eccab226394c2a486a62dfc88bdbf"
+    },
+    "pool/mpmath-r2": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-mpmath-r2-SLASH-requirements.lock",
+      "sha256": "96e92633f1412c117f3bc82642ad58935cbdcfcf40ec449f430b559f60d63015"
+    },
+    "pool/narwhals": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-narwhals-SLASH-requirements.lock",
+      "sha256": "fc20df64dcb1c7cf3168fa05fe6189518edf7521b7ddea16cf5f186ea39aa0a3"
+    },
+    "pool/packaging": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-packaging-SLASH-requirements.lock",
+      "sha256": "be8f31d9e05f8cb187ca6b5e27583b8cb84140a2e0dda3965bc294c2762d862c"
+    },
+    "pool/pluggy": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-pluggy-SLASH-requirements.lock",
+      "sha256": "b794eaf71dabf3d328379a76c7cdc6c5a43e8ab08268c5d25f93026bcb21345c"
+    },
+    "pool/polyfactory": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-polyfactory-SLASH-requirements.lock",
+      "sha256": "42dae6776525a8aa623b9c9ce59d9b53765a503de178b92be81622b76e9f1946"
+    },
+    "pool/pyfakefs": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-pyfakefs-SLASH-requirements.lock",
+      "sha256": "7f362a0f80c249c9c2be15a4f8d6944ab57ef3aeec287ae053a349f5799818f9"
+    },
+    "pool/pystac": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-pystac-SLASH-requirements.lock",
+      "sha256": "0bf41f8b96ffcf66cd7e84557a5d7fa1850a9107767ed57aa4609063b5b9c3cd"
+    },
+    "pool/requests": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-requests-SLASH-requirements.lock",
+      "sha256": "acce661bb975b1773ac6fd90d8f441451caf956b66c14c64759cfa5f120b9682"
+    },
+    "pool/seaborn": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-seaborn-SLASH-requirements.lock",
+      "sha256": "190a8c2f7116734f42c425e49318b93fc78c70d7458890b1bb3836a0cc3e8603"
+    },
+    "pool/werkzeug": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-werkzeug-SLASH-requirements.lock",
+      "sha256": "10f2e6b75364ade0040d08cab3c80d1cf8bc9c948c199c4c7a3350b128e23f2c"
+    },
+    "pool/wtforms": {
+      "path": "eval/lora-rft-20261016/dataset-v2/pool__env-SLASH-wtforms-SLASH-requirements.lock",
+      "sha256": "95c6419f79f60680e93aab981702250e51a6df3daf0a380077c2308aada55911"
+    }
+  },
+  "pins": {
+    "alabaster==1.0.0": [
+      "pool/seaborn"
+    ],
+    "annotated-types==0.8.0": [
+      "pool/cfn-lint",
+      "pool/polyfactory"
+    ],
+    "appdirs==1.4.4": [
+      "heldout/sqlfluff"
+    ],
+    "asgiref==3.8.1": [
+      "pool/flask"
+    ],
+    "attrs==25.3.0": [
+      "pool/polyfactory",
+      "pool/pyfakefs"
+    ],
+    "attrs==26.1.0": [
+      "heldout/sqlfluff",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/pystac"
+    ],
+    "aws-sam-translator==1.95.0": [
+      "pool/cfn-lint"
+    ],
+    "babel==2.17.0": [
+      "pool/wtforms"
+    ],
+    "babel==2.18.0": [
+      "pool/seaborn"
+    ],
+    "beanie==1.29.0": [
+      "pool/polyfactory"
+    ],
+    "blinker==1.9.0": [
+      "pool/flask",
+      "pool/requests"
+    ],
+    "boto3==1.37.36": [
+      "pool/cfn-lint"
+    ],
+    "botocore==1.37.38": [
+      "pool/cfn-lint"
+    ],
+    "brotlicffi==1.2.0.2": [
+      "pool/requests"
+    ],
+    "build==1.2.2.post1": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "cached-property==2.0.1": [
+      "heldout/sqlfluff"
+    ],
+    "cattrs==24.1.3": [
+      "pool/attrs"
+    ],
+    "certifi==2025.4.26": [
+      "pool/requests"
+    ],
+    "certifi==2026.7.22": [
+      "heldout/pvlib",
+      "pool/cfn-lint",
+      "pool/pystac",
+      "pool/seaborn",
+      "pool/werkzeug"
+    ],
+    "cffi==2.1.1": [
+      "pool/requests"
+    ],
+    "chardet==5.2.0": [
+      "heldout/sqlfluff"
+    ],
+    "charset-normalizer==3.4.1": [
+      "pool/docformatter"
+    ],
+    "charset-normalizer==3.4.2": [
+      "pool/requests"
+    ],
+    "charset-normalizer==3.5.2": [
+      "heldout/pvlib",
+      "pool/cfn-lint",
+      "pool/pystac",
+      "pool/seaborn",
+      "pool/werkzeug"
+    ],
+    "click==8.1.8": [
+      "heldout/sqlfluff",
+      "pool/flask"
+    ],
+    "click==8.5.0": [
+      "pool/polyfactory",
+      "pool/requests"
+    ],
+    "cloudpickle==3.1.1": [
+      "pool/attrs"
+    ],
+    "cloudpickle==3.1.2": [
+      "pool/RDT"
+    ],
+    "colorama==0.4.6": [
+      "heldout/sqlfluff",
+      "pool/click"
+    ],
+    "configparser==7.1.0": [
+      "heldout/sqlfluff"
+    ],
+    "contourpy==1.3.3": [
+      "pool/seaborn"
+    ],
+    "convertdate==2.4.0": [
+      "pool/holidays"
+    ],
+    "copulas==0.12.2": [
+      "pool/RDT"
+    ],
+    "coverage==7.16.2": [
+      "heldout/pydicom",
+      "heldout/sqlfluff",
+      "pool/RDT",
+      "pool/cfn-lint",
+      "pool/docformatter",
+      "pool/polyfactory",
+      "pool/pyfakefs"
+    ],
+    "coverage==7.8.0": [
+      "pool/markdown"
+    ],
+    "cryptography==50.0.2": [
+      "pool/requests"
+    ],
+    "cycler==0.12.1": [
+      "pool/seaborn"
+    ],
+    "decorator==5.3.1": [
+      "pool/requests"
+    ],
+    "diff-cover==7.7.0": [
+      "heldout/sqlfluff"
+    ],
+    "dnspython==2.9.0": [
+      "pool/polyfactory",
+      "pool/wtforms"
+    ],
+    "docutils==0.22.4": [
+      "pool/seaborn"
+    ],
+    "email-validator==2.2.0": [
+      "pool/wtforms"
+    ],
+    "ephem==4.1.6": [
+      "heldout/pvlib"
+    ],
+    "ephemeral-port-reserve==1.1.4": [
+      "pool/werkzeug"
+    ],
+    "execnet==2.1.2": [
+      "heldout/sqlfluff",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/narwhals",
+      "pool/pluggy"
+    ],
+    "faker==37.1.0": [
+      "pool/RDT",
+      "pool/polyfactory"
+    ],
+    "flask==3.1.3": [
+      "pool/requests"
+    ],
+    "flit-core==3.11.0": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "fonttools==4.66.1": [
+      "pool/seaborn"
+    ],
+    "fsspec==2025.3.2": [
+      "pool/pyfakefs"
+    ],
+    "gmpy2==2.2.1": [
+      "pool/mpmath",
+      "pool/mpmath-r2"
+    ],
+    "greenlet==3.5.6": [
+      "pool/polyfactory",
+      "pool/requests"
+    ],
+    "h5py==3.11.0": [
+      "heldout/pvlib"
+    ],
+    "hatch-fancy-pypi-readme==25.1.0": [
+      "pool/attrs"
+    ],
+    "hatch-vcs==0.4.0": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "hatchling==1.27.0": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "hijridate==2.3.0": [
+      "pool/holidays"
+    ],
+    "httpbin==0.10.4": [
+      "pool/requests"
+    ],
+    "hypothesis==6.131.9": [
+      "heldout/sqlfluff",
+      "pool/attrs",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/polyfactory"
+    ],
+    "idna==3.10": [
+      "pool/requests"
+    ],
+    "idna==3.20": [
+      "heldout/pvlib",
+      "pool/cfn-lint",
+      "pool/pystac",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "imagesize==2.0.1": [
+      "pool/seaborn"
+    ],
+    "iniconfig==2.3.1": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "heldout/pydicom",
+      "heldout/sqlfluff",
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "invoke==2.2.0": [
+      "pool/RDT"
+    ],
+    "itsdangerous==2.2.0": [
+      "pool/flask",
+      "pool/requests"
+    ],
+    "jinja2==3.1.6": [
+      "heldout/sqlfluff",
+      "pool/flask",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn"
+    ],
+    "jmespath==1.1.0": [
+      "pool/cfn-lint"
+    ],
+    "joblib==1.6.0": [
+      "pool/RDT"
+    ],
+    "jsonpatch==1.33": [
+      "pool/cfn-lint"
+    ],
+    "jsonpointer==3.2.1": [
+      "pool/cfn-lint"
+    ],
+    "jsonschema-specifications==2025.9.1": [
+      "pool/cfn-lint",
+      "pool/pystac"
+    ],
+    "jsonschema==4.23.0": [
+      "pool/cfn-lint",
+      "pool/pystac"
+    ],
+    "kiwisolver==1.5.1": [
+      "pool/seaborn"
+    ],
+    "korean-lunar-calendar==0.3.1": [
+      "pool/holidays"
+    ],
+    "lazy-model==0.2.0": [
+      "pool/polyfactory"
+    ],
+    "litellm==1.82.4": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "heldout/pydicom",
+      "heldout/sqlfluff"
+    ],
+    "markupsafe==3.0.2": [
+      "pool/jinja",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "markupsafe==3.0.4": [
+      "heldout/sqlfluff",
+      "pool/flask",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn"
+    ],
+    "matplotlib==3.8.4": [
+      "pool/seaborn"
+    ],
+    "mock==5.2.0": [
+      "pool/RDT",
+      "pool/cfn-lint",
+      "pool/docformatter"
+    ],
+    "motor==3.7.0": [
+      "pool/polyfactory"
+    ],
+    "mpmath==1.3.0": [
+      "pool/cfn-lint",
+      "pool/mpmath",
+      "pool/mpmath-r2"
+    ],
+    "msgspec==0.19.0": [
+      "pool/polyfactory"
+    ],
+    "narwhals==2.27.1": [
+      "pool/RDT"
+    ],
+    "networkx==3.4.2": [
+      "pool/cfn-lint"
+    ],
+    "numpy==1.26.4": [
+      "heldout/pvlib",
+      "heldout/pydicom",
+      "pool/RDT",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/pyfakefs",
+      "pool/seaborn"
+    ],
+    "numpydoc==1.8.0": [
+      "pool/seaborn"
+    ],
+    "odmantic==1.0.2": [
+      "pool/polyfactory"
+    ],
+    "oyaml==1.0": [
+      "heldout/sqlfluff"
+    ],
+    "packaging==26.3": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "heldout/pydicom",
+      "heldout/sqlfluff",
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "pandas==2.2.3": [
+      "heldout/pvlib",
+      "pool/RDT",
+      "pool/narwhals",
+      "pool/pyfakefs",
+      "pool/seaborn"
+    ],
+    "parameterized==0.9.0": [
+      "pool/cfn-lint"
+    ],
+    "pathspec==0.12.1": [
+      "heldout/sqlfluff"
+    ],
+    "pathspec==1.1.1": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "pexpect==4.9.0": [
+      "pool/mpmath"
+    ],
+    "pillow==10.4.0": [
+      "heldout/pydicom",
+      "pool/seaborn"
+    ],
+    "plotly==7.1.0": [
+      "pool/RDT"
+    ],
+    "pluggy==1.6.0": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "heldout/pydicom",
+      "heldout/sqlfluff",
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "poetry-core==2.1.2": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "polars==1.31.0": [
+      "pool/narwhals"
+    ],
+    "pretend==1.0.9": [
+      "pool/packaging"
+    ],
+    "psutil==7.0.0": [
+      "pool/RDT"
+    ],
+    "psutil==7.2.2": [
+      "pool/werkzeug"
+    ],
+    "ptyprocess==0.7.0": [
+      "pool/mpmath"
+    ],
+    "py-spy==0.4.1": [
+      "tools"
+    ],
+    "pyarrow==20.0.0": [
+      "pool/narwhals"
+    ],
+    "pycparser==3.11": [
+      "pool/requests"
+    ],
+    "pydantic-core==2.46.5": [
+      "pool/polyfactory"
+    ],
+    "pydantic-core==2.50.1": [
+      "pool/cfn-lint"
+    ],
+    "pydantic==2.13.5": [
+      "pool/polyfactory"
+    ],
+    "pydantic==2.14.1": [
+      "pool/cfn-lint"
+    ],
+    "pygments==2.19.1": [
+      "pool/markdown"
+    ],
+    "pygments==2.21.0": [
+      "heldout/sqlfluff",
+      "pool/seaborn"
+    ],
+    "pymeeus==0.5.12": [
+      "pool/holidays"
+    ],
+    "pymongo==4.18.3": [
+      "pool/polyfactory"
+    ],
+    "pyparsing==3.2.3": [
+      "pool/packaging"
+    ],
+    "pyparsing==3.3.3": [
+      "pool/seaborn"
+    ],
+    "pyproject-hooks==1.3.3": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "pysocks==1.7.1": [
+      "pool/requests"
+    ],
+    "pytest-asyncio==0.26.0": [
+      "pool/polyfactory"
+    ],
+    "pytest-cov==4.1.0": [
+      "heldout/pydicom",
+      "heldout/sqlfluff"
+    ],
+    "pytest-cov==6.1.1": [
+      "pool/RDT",
+      "pool/cfn-lint",
+      "pool/docformatter",
+      "pool/polyfactory",
+      "pool/pyfakefs"
+    ],
+    "pytest-env==1.1.5": [
+      "pool/narwhals",
+      "pool/pyfakefs"
+    ],
+    "pytest-httpbin==2.1.0": [
+      "pool/requests"
+    ],
+    "pytest-mock==3.14.0": [
+      "heldout/pvlib",
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "pytest-randomly==3.16.0": [
+      "pool/narwhals",
+      "pool/pyfakefs"
+    ],
+    "pytest-recording==0.13.2": [
+      "pool/pystac"
+    ],
+    "pytest-runner==6.0.1": [
+      "pool/RDT"
+    ],
+    "pytest-timeout==2.3.1": [
+      "pool/werkzeug"
+    ],
+    "pytest-timeout==2.4.0": [
+      "tools"
+    ],
+    "pytest-xdist==3.6.1": [
+      "heldout/sqlfluff",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/narwhals",
+      "pool/pluggy"
+    ],
+    "pytest-xprocess==1.0.2": [
+      "pool/werkzeug"
+    ],
+    "pytest==7.4.4": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "heldout/pydicom",
+      "heldout/sqlfluff"
+    ],
+    "pytest==8.3.5": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "python-dateutil==2.9.0.post0": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "pool/RDT",
+      "pool/cfn-lint",
+      "pool/holidays",
+      "pool/narwhals",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/seaborn"
+    ],
+    "python-dotenv==1.1.0": [
+      "pool/flask"
+    ],
+    "pytidylib==0.3.2": [
+      "pool/markdown"
+    ],
+    "pytz==2024.2": [
+      "heldout/marshmallow",
+      "heldout/pvlib"
+    ],
+    "pytz==2026.5": [
+      "pool/RDT",
+      "pool/narwhals",
+      "pool/pyfakefs",
+      "pool/seaborn"
+    ],
+    "pyyaml==6.0.2": [
+      "heldout/sqlfluff",
+      "pool/cfn-lint",
+      "pool/markdown"
+    ],
+    "pyyaml==6.0.3": [
+      "pool/pystac"
+    ],
+    "referencing==0.37.0": [
+      "pool/cfn-lint",
+      "pool/pystac"
+    ],
+    "regex==2024.11.6": [
+      "heldout/sqlfluff",
+      "pool/cfn-lint"
+    ],
+    "requests-mock==1.12.1": [
+      "pool/pystac"
+    ],
+    "requests==2.32.3": [
+      "heldout/pvlib",
+      "pool/cfn-lint",
+      "pool/pystac",
+      "pool/werkzeug"
+    ],
+    "requests==2.34.2": [
+      "pool/seaborn"
+    ],
+    "roman-numerals==4.1.0": [
+      "pool/seaborn"
+    ],
+    "rpds-py==2026.9.1": [
+      "pool/cfn-lint",
+      "pool/pystac"
+    ],
+    "s3transfer==0.11.5": [
+      "pool/cfn-lint"
+    ],
+    "scikit-learn==1.5.2": [
+      "pool/RDT"
+    ],
+    "scipy==1.13.1": [
+      "heldout/pvlib",
+      "pool/seaborn"
+    ],
+    "scipy==1.14.1": [
+      "pool/RDT"
+    ],
+    "setuptools-scm==8.2.0": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "setuptools==75.8.0": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "heldout/sqlfluff",
+      "pool/attrs",
+      "pool/click",
+      "pool/flask",
+      "pool/jinja",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug"
+    ],
+    "setuptools==80.9.0": [
+      "pool/RDT",
+      "pool/cfn-lint",
+      "pool/docformatter",
+      "pool/holidays",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/wtforms"
+    ],
+    "simplejson==3.20.1": [
+      "heldout/marshmallow"
+    ],
+    "six==1.17.0": [
+      "heldout/marshmallow",
+      "heldout/pvlib",
+      "pool/RDT",
+      "pool/cfn-lint",
+      "pool/holidays",
+      "pool/narwhals",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn"
+    ],
+    "snowballstemmer==3.1.1": [
+      "pool/seaborn"
+    ],
+    "sortedcontainers==2.4.0": [
+      "heldout/sqlfluff",
+      "pool/attrs",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/polyfactory"
+    ],
+    "sphinx==9.1.0": [
+      "pool/seaborn"
+    ],
+    "sphinxcontrib-applehelp==2.0.0": [
+      "pool/seaborn"
+    ],
+    "sphinxcontrib-devhelp==2.0.0": [
+      "pool/seaborn"
+    ],
+    "sphinxcontrib-htmlhelp==2.1.0": [
+      "pool/seaborn"
+    ],
+    "sphinxcontrib-jsmath==1.0.1": [
+      "pool/seaborn"
+    ],
+    "sphinxcontrib-qthelp==2.0.0": [
+      "pool/seaborn"
+    ],
+    "sphinxcontrib-serializinghtml==2.0.0": [
+      "pool/seaborn"
+    ],
+    "sqlalchemy==2.0.40": [
+      "pool/polyfactory"
+    ],
+    "sympy==1.13.3": [
+      "pool/cfn-lint",
+      "pool/mpmath",
+      "pool/mpmath-r2"
+    ],
+    "tabulate==0.10.0": [
+      "pool/seaborn"
+    ],
+    "tblib==3.0.0": [
+      "heldout/sqlfluff"
+    ],
+    "threadpoolctl==3.7.0": [
+      "pool/RDT"
+    ],
+    "toml==0.10.2": [
+      "heldout/sqlfluff",
+      "pool/polyfactory"
+    ],
+    "tomli==2.2.1": [
+      "pool/RDT",
+      "pool/docformatter"
+    ],
+    "tqdm==4.67.1": [
+      "heldout/sqlfluff"
+    ],
+    "trove-classifiers==2026.9.21.13": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "trustme==1.2.1": [
+      "pool/requests"
+    ],
+    "typing-extensions==4.16.0": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "typing-inspection==0.4.4": [
+      "pool/cfn-lint",
+      "pool/polyfactory"
+    ],
+    "tzdata==2026.5": [
+      "heldout/pvlib",
+      "pool/RDT",
+      "pool/narwhals",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/seaborn"
+    ],
+    "untokenize==0.1.1": [
+      "pool/docformatter"
+    ],
+    "urllib3==1.26.20": [
+      "pool/requests"
+    ],
+    "urllib3==2.8.0": [
+      "heldout/pvlib",
+      "pool/cfn-lint",
+      "pool/pystac",
+      "pool/seaborn",
+      "pool/werkzeug"
+    ],
+    "uv==0.12.7": [
+      "tools"
+    ],
+    "vcrpy==8.3.0": [
+      "pool/pystac"
+    ],
+    "werkzeug==2.3.8": [
+      "pool/flask"
+    ],
+    "werkzeug==3.1.9": [
+      "pool/requests"
+    ],
+    "wheel==0.45.1": [
+      "pool/RDT",
+      "pool/attrs",
+      "pool/cfn-lint",
+      "pool/click",
+      "pool/docformatter",
+      "pool/flask",
+      "pool/holidays",
+      "pool/jinja",
+      "pool/markdown",
+      "pool/mpmath",
+      "pool/mpmath-r2",
+      "pool/narwhals",
+      "pool/packaging",
+      "pool/pluggy",
+      "pool/polyfactory",
+      "pool/pyfakefs",
+      "pool/pystac",
+      "pool/requests",
+      "pool/seaborn",
+      "pool/werkzeug",
+      "pool/wtforms"
+    ],
+    "wrapt==2.5.0": [
+      "pool/pystac"
+    ],
+    "zope-interface==7.2": [
+      "pool/attrs"
+    ]
+  },
+  "built_from_sdist": {
+    "pymeeus-0.5.12-py3-none-any.whl": "pymeeus==0.5.12",
+    "pytidylib-0.3.2-py3-none-any.whl": "pytidylib==0.3.2",
+    "untokenize-0.1.1-py3-none-any.whl": "untokenize==0.1.1"
+  },
+  "files": {
+    "MarkupSafe-3.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 23118,
+      "sha256": "e17c96c14e19278594aa4841ec148115f9c7615a47382ecb6b82bd8fea3ab0c8"
+    },
+    "PySocks-1.7.1-py3-none-any.whl": {
+      "size": 16725,
+      "sha256": "2725bd0a9925919b9b51739eea5f9e2bae91e83288108a9ad338b2e3a4435ee5"
+    },
+    "PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 767542,
+      "sha256": "80bab7bfc629882493af4aa31a4cfa43a4c57c83813253626916b8c7ada83476"
+    },
+    "alabaster-1.0.0-py3-none-any.whl": {
+      "size": 13929,
+      "sha256": "fc6786402dc3fcb2de3cabd5fe455a2db534b371124f1f21de8731783dec828b"
+    },
+    "annotated_types-0.8.0-py3-none-any.whl": {
+      "size": 13427,
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+    },
+    "appdirs-1.4.4-py2.py3-none-any.whl": {
+      "size": 9566,
+      "sha256": "a841dacd6b99318a741b166adb07e19ee71a274450e68237b4650ca1055ab128"
+    },
+    "asgiref-3.8.1-py3-none-any.whl": {
+      "size": 23828,
+      "sha256": "3e1e3ecc849832fe52ccf2cb6686b7a55f82bb1d6aee72a58826471390335e47"
+    },
+    "attrs-25.3.0-py3-none-any.whl": {
+      "size": 63815,
+      "sha256": "427318ce031701fea540783410126f03899a97ffc6f61596ad581ac2e40e3bc3"
+    },
+    "attrs-26.1.0-py3-none-any.whl": {
+      "size": 67548,
+      "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"
+    },
+    "aws_sam_translator-1.95.0-py3-none-any.whl": {
+      "size": 385846,
+      "sha256": "c9e0f22cbe83c768f7d20a3afb7e654bd6bfc087b387528bd48e98366b82ae40"
+    },
+    "babel-2.17.0-py3-none-any.whl": {
+      "size": 10182537,
+      "sha256": "4d0b53093fdfb4b21c92b5213dba5a1b23885afa8383709427046b21c366e5f2"
+    },
+    "babel-2.18.0-py3-none-any.whl": {
+      "size": 10196845,
+      "sha256": "e2b422b277c2b9a9630c1d7903c2a00d0830c409c59ac8cae9081c92f1aeba35"
+    },
+    "beanie-1.29.0-py3-none-any.whl": {
+      "size": 86545,
+      "sha256": "aeb53e6648ceccf70eb35c35233e45406fe4de4c9887075581c01b968bfec2c7"
+    },
+    "blinker-1.9.0-py3-none-any.whl": {
+      "size": 8458,
+      "sha256": "ba0efaa9080b619ff2f3459d1d500c57bddea4a6b424b60a91141db6fd2f08bc"
+    },
+    "boto3-1.37.36-py3-none-any.whl": {
+      "size": 139921,
+      "sha256": "1ff9a15413b9a07d147ac143ad5eb7d1935ea0db96757211b5e6e148b1399850"
+    },
+    "botocore-1.37.38-py3-none-any.whl": {
+      "size": 13499391,
+      "sha256": "23b4097780e156a4dcaadfc1ed156ce25cb95b6087d010c4bb7f7f5d9bc9d219"
+    },
+    "brotlicffi-1.2.0.2-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 1536851,
+      "sha256": "22916101de0e7ff535f2edf54b52a85591853b8ae9a98737643defdd3c063a3a"
+    },
+    "build-1.2.2.post1-py3-none-any.whl": {
+      "size": 22950,
+      "sha256": "1d61c0887fa860c01971625baae8bdd338e517b836a2f70dd1f7aa3a6b2fc5b5"
+    },
+    "cached_property-2.0.1-py3-none-any.whl": {
+      "size": 7428,
+      "sha256": "f617d70ab1100b7bcf6e42228f9ddcb78c676ffa167278d9f730d1c2fba69ccb"
+    },
+    "cattrs-24.1.3-py3-none-any.whl": {
+      "size": 66462,
+      "sha256": "adf957dddd26840f27ffbd060a6c4dd3b2192c5b7c2c0525ef1bd8131d8a83f5"
+    },
+    "certifi-2025.4.26-py3-none-any.whl": {
+      "size": 159618,
+      "sha256": "30350364dfe371162649852c63336a15c70c6510c2ad5015b21c2345311805f3"
+    },
+    "certifi-2026.7.22-py3-none-any.whl": {
+      "size": 136983,
+      "sha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775"
+    },
+    "cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "size": 221822,
+      "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf"
+    },
+    "chardet-5.2.0-py3-none-any.whl": {
+      "size": 199385,
+      "sha256": "e1cf59446890a00105fe7b7912492ea04b6e6f06d4b742b2c788469e34c82970"
+    },
+    "charset_normalizer-3.4.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 145268,
+      "sha256": "bc2722592d8998c870fa4e290c2eec2c1569b87fe58618e67d38b4665dfa680d"
+    },
+    "charset_normalizer-3.4.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 148567,
+      "sha256": "4e594135de17ab3866138f496755f302b72157d115086d100c3f19370839dd3a"
+    },
+    "charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 257601,
+      "sha256": "3d31298449090ab8d47b7b1b2a555ff73cac7ed438a08b7ac160980c7ebed649"
+    },
+    "click-8.1.8-py3-none-any.whl": {
+      "size": 98188,
+      "sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2"
+    },
+    "click-8.5.0-py3-none-any.whl": {
+      "size": 125251,
+      "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360"
+    },
+    "cloudpickle-3.1.1-py3-none-any.whl": {
+      "size": 20992,
+      "sha256": "c8c5a44295039331ee9dad40ba100a9c7297b6f988e50e87ccdf3765a668350e"
+    },
+    "cloudpickle-3.1.2-py3-none-any.whl": {
+      "size": 22228,
+      "sha256": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a"
+    },
+    "colorama-0.4.6-py2.py3-none-any.whl": {
+      "size": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+    },
+    "configparser-7.1.0-py3-none-any.whl": {
+      "size": 17074,
+      "sha256": "98e374573c4e10e92399651e3ba1c47a438526d633c44ee96143dec26dad4299"
+    },
+    "contourpy-1.3.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 362601,
+      "sha256": "4d00e655fcef08aba35ec9610536bfe90267d7ab5ba944f7032549c55a146da1"
+    },
+    "convertdate-2.4.0-py3-none-any.whl": {
+      "size": 47923,
+      "sha256": "fcffe3a67522172648cf03b0c3757cfd079726fe5ae04ce29989ad3958039e4e"
+    },
+    "copulas-0.12.2-py3-none-any.whl": {
+      "size": 52505,
+      "sha256": "3ac207c778fff34f6e38314518d4f1672a3a16ddb3b3e6a64b8d9ade629a89e7"
+    },
+    "coverage-7.16.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl": {
+      "size": 258571,
+      "sha256": "5375ebd99038021b35e99dc88255022912c06565d316212f4a576e4b08d30f5d"
+    },
+    "coverage-7.8.0-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 245142,
+      "sha256": "8a40fcf208e021eb14b0fac6bdb045c0e0cab53105f93ba0d03fd934c956143a"
+    },
+    "cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl": {
+      "size": 4752576,
+      "sha256": "9dab55f57c74c3cad24c323bacbbd04be4705ba6eb0d92e920b1fc4837ed5079"
+    },
+    "cycler-0.12.1-py3-none-any.whl": {
+      "size": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+    },
+    "decorator-5.3.1-py3-none-any.whl": {
+      "size": 10365,
+      "sha256": "f47fe6fdbd2edd623ecfe36875d37aba411624e2670dd395dddae1358689bb3c"
+    },
+    "diff_cover-7.7.0-py3-none-any.whl": {
+      "size": 51145,
+      "sha256": "bf86f32ec999f9a9e79bf24969f7127ea7b4e55c3ef3cd9300feb13188c89736"
+    },
+    "dnspython-2.9.0-py3-none-any.whl": {
+      "size": 354822,
+      "sha256": "9a4aedb833c3c1b49214d04d44d3032ab7a9135f7c1d29a549b4ff78fd82fda9"
+    },
+    "docutils-0.22.4-py3-none-any.whl": {
+      "size": 633196,
+      "sha256": "d0013f540772d1420576855455d050a2180186c91c15779301ac2ccb3eeb68de"
+    },
+    "email_validator-2.2.0-py3-none-any.whl": {
+      "size": 33521,
+      "sha256": "561977c2d73ce3611850a06fa56b414621e0c8faa9d66f2611407d87465da631"
+    },
+    "ephem-4.1.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 1778925,
+      "sha256": "10b9688bf56b65fd416ebd95a90c63c8d2412b64495e75139a85e6c216cc5a90"
+    },
+    "ephemeral_port_reserve-1.1.4-py2.py3-none-any.whl": {
+      "size": 4448,
+      "sha256": "dae8da99422c643bb52478ed55d5a8428099092391656ba3726ff30c801600c8"
+    },
+    "execnet-2.1.2-py3-none-any.whl": {
+      "size": 40708,
+      "sha256": "67fba928dd5a544b783f6056f449e5e3931a5c378b128bc18501f7ea79e296ec"
+    },
+    "faker-37.1.0-py3-none-any.whl": {
+      "size": 1918783,
+      "sha256": "dc2f730be71cb770e9c715b13374d80dbcee879675121ab51f9683d262ae9a1c"
+    },
+    "flask-3.1.3-py3-none-any.whl": {
+      "size": 103424,
+      "sha256": "f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c"
+    },
+    "flit_core-3.11.0-py3-none-any.whl": {
+      "size": 44926,
+      "sha256": "fe464c086f630f106c0fc5001ee377980f45938f03f8f0d03da08a4841748541"
+    },
+    "fonttools-4.66.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "size": 5397326,
+      "sha256": "7b8ff9e0edbcee2fbf7dff0c41b9041c1901c26acf64e23adb67495012df11de"
+    },
+    "fsspec-2025.3.2-py3-none-any.whl": {
+      "size": 194435,
+      "sha256": "2daf8dc3d1dfa65b6aa37748d112773a7a08416f6c70d96b264c96476ecaf711"
+    },
+    "gmpy2-2.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 1707529,
+      "sha256": "30fba6f7cf43fb7f8474216701b5aaddfa5e6a06d560e88a67f814062934e863"
+    },
+    "greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 621404,
+      "sha256": "975736b002ed080d124cf81a79cb7e05cb26d6b3f5c7a7b651c0fcce70353aa1"
+    },
+    "h5py-3.11.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 5378375,
+      "sha256": "aa6ae84a14103e8dc19266ef4c3e5d7c00b68f21d07f2966f0ca7bdb6c2761fb"
+    },
+    "hatch_fancy_pypi_readme-25.1.0-py3-none-any.whl": {
+      "size": 10046,
+      "sha256": "ce0134c40d63d874ac48f48ccc678b8f3b62b8e50e9318520d2bffc752eedaf3"
+    },
+    "hatch_vcs-0.4.0-py3-none-any.whl": {
+      "size": 8412,
+      "sha256": "b8a2b6bee54cf6f9fc93762db73890017ae59c9081d1038a41f16235ceaf8b2c"
+    },
+    "hatchling-1.27.0-py3-none-any.whl": {
+      "size": 75794,
+      "sha256": "d3a2f3567c4f926ea39849cdf924c7e99e6686c9c8e288ae1037c8fa2a5d937b"
+    },
+    "hijridate-2.3.0-py3-none-any.whl": {
+      "size": 13906,
+      "sha256": "de59a435cf2598dcee2dc028a34cd9b17d1fa2f35379b32efca70ab81462edfa"
+    },
+    "httpbin-0.10.4-py2.py3-none-any.whl": {
+      "size": 100765,
+      "sha256": "71862093f371c3a39cfcdcd2f073aaf610b6433f9d4c0130248e676453fca65d"
+    },
+    "hypothesis-6.131.9-py3-none-any.whl": {
+      "size": 499853,
+      "sha256": "7c2d9d6382e98e5337b27bd34e5b223bac23956787a827e1d087e00d893561d6"
+    },
+    "idna-3.10-py3-none-any.whl": {
+      "size": 70442,
+      "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3"
+    },
+    "idna-3.20-py3-none-any.whl": {
+      "size": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    },
+    "imagesize-2.0.1-py3-none-any.whl": {
+      "size": 14794,
+      "sha256": "ea0c9a0384df69ed86a943a15cde37d0360b82491b3910dc2215e202e62b5b02"
+    },
+    "iniconfig-2.3.1-py3-none-any.whl": {
+      "size": 7552,
+      "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+    },
+    "invoke-2.2.0-py3-none-any.whl": {
+      "size": 160274,
+      "sha256": "6ea924cc53d4f78e3d98bc436b08069a03077e6f85ad1ddaa8a116d7dad15820"
+    },
+    "itsdangerous-2.2.0-py3-none-any.whl": {
+      "size": 16234,
+      "sha256": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef"
+    },
+    "jinja2-3.1.6-py3-none-any.whl": {
+      "size": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+    },
+    "jmespath-1.1.0-py3-none-any.whl": {
+      "size": 20419,
+      "sha256": "a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64"
+    },
+    "joblib-1.6.0-py3-none-any.whl": {
+      "size": 306115,
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+    },
+    "jsonpatch-1.33-py2.py3-none-any.whl": {
+      "size": 12898,
+      "sha256": "0ae28c0cd062bbd8b8ecc26d7d164fbbea9652a1a3693f3b956c1eae5145dade"
+    },
+    "jsonpointer-3.2.1-py3-none-any.whl": {
+      "size": 8332,
+      "sha256": "b19ee68644e9ffb51440448d8f7811af2b7406eea1db90603e93f5849323119a"
+    },
+    "jsonschema-4.23.0-py3-none-any.whl": {
+      "size": 88462,
+      "sha256": "fbadb6f8b144a8f8cf9f0b89ba94501d143e50411a1278633f56a7acf7fd5566"
+    },
+    "jsonschema_specifications-2025.9.1-py3-none-any.whl": {
+      "size": 18437,
+      "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"
+    },
+    "kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "size": 1477929,
+      "sha256": "34633ecf50d16187ab8e5528b7a2530f2feb4e23f300db4672538b51cfc5cd38"
+    },
+    "korean_lunar_calendar-0.3.1-py3-none-any.whl": {
+      "size": 9033,
+      "sha256": "392757135c492c4f42a604e6038042953c35c6f449dda5f27e3f86a7f9c943e5"
+    },
+    "lazy_model-0.2.0-py3-none-any.whl": {
+      "size": 13719,
+      "sha256": "5a3241775c253e36d9069d236be8378288a93d4fc53805211fd152e04cc9c342"
+    },
+    "litellm-1.82.4-py3-none-any.whl": {
+      "size": 15559801,
+      "sha256": "d37c34a847e7952a146ed0e2888a24d3edec7787955c6826337395e755ad5c4b"
+    },
+    "markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 22985,
+      "sha256": "8e124f974786f831d6043728e38296969d3579db8896fe004682f5758e613581"
+    },
+    "matplotlib-3.8.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 11600837,
+      "sha256": "f51c4c869d4b60d769f7b4406eec39596648d9d70246428745a681c327a8ad30"
+    },
+    "mock-5.2.0-py3-none-any.whl": {
+      "size": 31617,
+      "sha256": "7ba87f72ca0e915175596069dbbcc7c75af7b5e9b9bc107ad6349ede0819982f"
+    },
+    "motor-3.7.0-py3-none-any.whl": {
+      "size": 74811,
+      "sha256": "61bdf1afded179f008d423f98066348157686f25a90776ea155db5f47f57d605"
+    },
+    "mpmath-1.3.0-py3-none-any.whl": {
+      "size": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+    },
+    "msgspec-0.19.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 213594,
+      "sha256": "d911c442571605e17658ca2b416fd8579c5050ac9adc5e00c2cb3126c97f73bc"
+    },
+    "narwhals-2.27.1-py3-none-any.whl": {
+      "size": 483211,
+      "sha256": "d057df13f5852b8e157596e82eb5e955fad267425df5e420e0ee9863da483b31"
+    },
+    "networkx-3.4.2-py3-none-any.whl": {
+      "size": 1723263,
+      "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f"
+    },
+    "numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 17950613,
+      "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed"
+    },
+    "numpydoc-1.8.0-py3-none-any.whl": {
+      "size": 64003,
+      "sha256": "72024c7fd5e17375dec3608a27c03303e8ad00c81292667955c6fea7a3ccf541"
+    },
+    "odmantic-1.0.2-py3-none-any.whl": {
+      "size": 36891,
+      "sha256": "0475c763687624b70ba4d52266a7d0bdfb74dda7ec40162669334e9d41c06049"
+    },
+    "oyaml-1.0-py2.py3-none-any.whl": {
+      "size": 2992,
+      "sha256": "3a378747b7fb2425533d1ce41962d6921cda075d46bb480a158d45242d156323"
+    },
+    "packaging-26.3-py3-none-any.whl": {
+      "size": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    },
+    "pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 12739445,
+      "sha256": "fffb8ae78d8af97f849404f21411c95062db1496aeb3e56f146f0355c9989319"
+    },
+    "parameterized-0.9.0-py2.py3-none-any.whl": {
+      "size": 20475,
+      "sha256": "4e0758e3d41bea3bbd05ec14fc2c24736723f243b28d702081aef438c9372b1b"
+    },
+    "pathspec-0.12.1-py3-none-any.whl": {
+      "size": 31191,
+      "sha256": "a0d503e138a4c123b27490a4f7beda6a01c6f288df0e4a8b79c7eb0dc7b4cc08"
+    },
+    "pathspec-1.1.1-py3-none-any.whl": {
+      "size": 57328,
+      "sha256": "a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189"
+    },
+    "pexpect-4.9.0-py2.py3-none-any.whl": {
+      "size": 63772,
+      "sha256": "7236d1e080e4936be2dc3e326cec0af72acf9212a7e1d060210e70a47e253523"
+    },
+    "pillow-10.4.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+      "size": 4539484,
+      "sha256": "86dcb5a1eb778d8b25659d5e4341269e8590ad6b4e8b44d9f4b07f8d136c414a"
+    },
+    "plotly-7.1.0-py3-none-any.whl": {
+      "size": 9692368,
+      "sha256": "dbb7fa18afce40d0a8e80d1bf162eceb3faa0ce5a77fe741ad09a74cf78f53f3"
+    },
+    "pluggy-1.6.0-py3-none-any.whl": {
+      "size": 20538,
+      "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746"
+    },
+    "poetry_core-2.1.2-py3-none-any.whl": {
+      "size": 332318,
+      "sha256": "ecb1e8f7d4f071a21cd0feb8c19bd1aec80de6fb0e82aa9d809a591e544431b4"
+    },
+    "polars-1.31.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 35050729,
+      "sha256": "ada7940ed92bea65d5500ae7ac1f599798149df8faa5a6db150327c9ddbee4f1"
+    },
+    "pretend-1.0.9-py2.py3-none-any.whl": {
+      "size": 3848,
+      "sha256": "e389b12b7073604be67845dbe32bf8297360ad9a609b24846fe15d86e0b7dc01"
+    },
+    "psutil-7.0.0-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 277986,
+      "sha256": "4b1388a4f6875d7e2aff5c4ca1cc16c545ed41dd8bb596cefea80111db353a34"
+    },
+    "psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 155560,
+      "sha256": "076a2d2f923fd4821644f5ba89f059523da90dc9014e85f8e45a5774ca5bc6f9"
+    },
+    "ptyprocess-0.7.0-py2.py3-none-any.whl": {
+      "size": 13993,
+      "sha256": "4b41f3967fce3af57cc7e94b888626c18bf37a083e3651ca8feeb66d492fef35"
+    },
+    "py_spy-0.4.1-py2.py3-none-manylinux_2_5_x86_64.manylinux1_x86_64.whl": {
+      "size": 2763338,
+      "sha256": "6a80ec05eb8a6883863a367c6a4d4f2d57de68466f7956b6367d4edd5c61bb29"
+    },
+    "pyarrow-20.0.0-cp312-cp312-manylinux_2_28_x86_64.whl": {
+      "size": 42295639,
+      "sha256": "4250e28a22302ce8692d3a0e8ec9d9dde54ec00d237cff4dfa9c1fbf79e472a8"
+    },
+    "pycparser-3.11-py3-none-any.whl": {
+      "size": 51178,
+      "sha256": "51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80"
+    },
+    "pydantic-2.13.5-py3-none-any.whl": {
+      "size": 472589,
+      "sha256": "346a034f080da3755d8e9cb5e00e8b07de1d39e4f6e2c87d8ab7cafa0b269a73"
+    },
+    "pydantic-2.14.1-py3-none-any.whl": {
+      "size": 488106,
+      "sha256": "9195d967ec791692a04438115466764fb8b9a27b31f14a760437694f40d6b454"
+    },
+    "pydantic_core-2.46.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 2066284,
+      "sha256": "0fc5be0abd4a407e200d844b404e33639a554e7bd0d448e7b9ae181be4789ac2"
+    },
+    "pydantic_core-2.50.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 2160157,
+      "sha256": "93ba4e9d8210d941c200431a56b2c0400b131865947903937ed3ec5404307d2e"
+    },
+    "pygments-2.19.1-py3-none-any.whl": {
+      "size": 1225293,
+      "sha256": "9ea1544ad55cecf4b8242fab6dd35a93bbce657034b0611ee383099054ab6d8c"
+    },
+    "pygments-2.21.0-py3-none-any.whl": {
+      "size": 1250147,
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    },
+    "pymeeus-0.5.12-py3-none-any.whl": {
+      "size": 732095,
+      "sha256": "89c06360c1b5e1d231a487c95965fe4673f7544bca30c0e25a2e6d181ed5da34"
+    },
+    "pymongo-4.18.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 1050321,
+      "sha256": "aa6f363ff648bf061335d2190dd580cbf465b1308a7e6acb992d128d6a16a3bd"
+    },
+    "pyparsing-3.2.3-py3-none-any.whl": {
+      "size": 111120,
+      "sha256": "a749938e02d6fd0b59b356ca504a24982314bb090c383e3cf201c95ef7e2bfcf"
+    },
+    "pyparsing-3.3.3-py3-none-any.whl": {
+      "size": 126420,
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4"
+    },
+    "pyproject_hooks-1.3.3-py3-none-any.whl": {
+      "size": 10724,
+      "sha256": "5fc53fdac9f7bd63fbcdc868fb5f90b4784d78a53a3d3388cd738b807441a20b"
+    },
+    "pytest-7.4.4-py3-none-any.whl": {
+      "size": 325287,
+      "sha256": "b090cdf5ed60bf4c45261be03239c2c1c22df034fbffe691abe93cd80cea01d8"
+    },
+    "pytest-8.3.5-py3-none-any.whl": {
+      "size": 343634,
+      "sha256": "c69214aa47deac29fad6c2a4f590b9c4a9fdb16a403176fe154b79c0b4d4d820"
+    },
+    "pytest_asyncio-0.26.0-py3-none-any.whl": {
+      "size": 19694,
+      "sha256": "7b51ed894f4fbea1340262bdae5135797ebbe21d8638978e35d31c6d19f72fb0"
+    },
+    "pytest_cov-4.1.0-py3-none-any.whl": {
+      "size": 21949,
+      "sha256": "6ba70b9e97e69fcc3fb45bfeab2d0a138fb65c4d0d6a41ef33983ad114be8c3a"
+    },
+    "pytest_cov-6.1.1-py3-none-any.whl": {
+      "size": 23841,
+      "sha256": "bddf29ed2d0ab6f4df17b4c55b0a657287db8684af9c42ea546b21b1041b3dde"
+    },
+    "pytest_env-1.1.5-py3-none-any.whl": {
+      "size": 6141,
+      "sha256": "ce90cf8772878515c24b31cd97c7fa1f4481cd68d588419fd45f10ecaee6bc30"
+    },
+    "pytest_httpbin-2.1.0-py3-none-any.whl": {
+      "size": 8309,
+      "sha256": "b3bf7346cc2ad231447189cd85b458e341056684a7a69d69533dd29692209cdd"
+    },
+    "pytest_mock-3.14.0-py3-none-any.whl": {
+      "size": 9863,
+      "sha256": "0b72c38033392a5f4621342fe11e9219ac11ec9d375f8e2a0c164539e0d70f6f"
+    },
+    "pytest_randomly-3.16.0-py3-none-any.whl": {
+      "size": 8396,
+      "sha256": "8633d332635a1a0983d3bba19342196807f6afb17c3eef78e02c2f85dade45d6"
+    },
+    "pytest_recording-0.13.2-py3-none-any.whl": {
+      "size": 12783,
+      "sha256": "3820fe5743d1ac46e807989e11d073cb776a60bdc544cf43ebca454051b22d13"
+    },
+    "pytest_runner-6.0.1-py3-none-any.whl": {
+      "size": 7186,
+      "sha256": "ea326ed6f6613992746062362efab70212089a4209c08d67177b3df1c52cd9f2"
+    },
+    "pytest_timeout-2.3.1-py3-none-any.whl": {
+      "size": 14148,
+      "sha256": "68188cb703edfc6a18fad98dc25a3c61e9f24d644b0b70f33af545219fc7813e"
+    },
+    "pytest_timeout-2.4.0-py3-none-any.whl": {
+      "size": 14382,
+      "sha256": "c42667e5cdadb151aeb5b26d114aff6bdf5a907f176a007a30b940d3d865b5c2"
+    },
+    "pytest_xdist-3.6.1-py3-none-any.whl": {
+      "size": 46108,
+      "sha256": "9ed4adfb68a016610848639bb7e02c9352d5d9f03d04809919e2dafc3be4cca7"
+    },
+    "pytest_xprocess-1.0.2-py3-none-any.whl": {
+      "size": 9628,
+      "sha256": "0b0444d1f789fd9b4ba8b6b38b1d0139f226ab14091db2698a0521c1770523dd"
+    },
+    "python_dateutil-2.9.0.post0-py2.py3-none-any.whl": {
+      "size": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+    },
+    "python_dotenv-1.1.0-py3-none-any.whl": {
+      "size": 20256,
+      "sha256": "d7c01d9e2293916c18baf562d95698754b0dbbb5e74d457c45d4f6561fb9d55d"
+    },
+    "pytidylib-0.3.2-py3-none-any.whl": {
+      "size": 8613,
+      "sha256": "21ade7b5b08007c395dbac6a6ae5baa92e9d2a9b92e9d76cc214c348dfac6f38"
+    },
+    "pytz-2024.2-py2.py3-none-any.whl": {
+      "size": 508002,
+      "sha256": "31c7c1817eb7fae7ca4b8c7ee50c72f93aa2dd863de768e1ef4245d426aa0725"
+    },
+    "pytz-2026.5-py2.py3-none-any.whl": {
+      "size": 506342,
+      "sha256": "e658af3757f9e26a9d25dd2aff38335acd92bc9104f890a894b2c1ba28311b03"
+    },
+    "pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+      "size": 807870,
+      "sha256": "ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc"
+    },
+    "referencing-0.37.0-py3-none-any.whl": {
+      "size": 26766,
+      "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231"
+    },
+    "regex-2024.11.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 796896,
+      "sha256": "70b7fa6606c2881c1db9479b0eaa11ed5dfa11c8d60a474ff0e095099f39d98e"
+    },
+    "requests-2.32.3-py3-none-any.whl": {
+      "size": 64928,
+      "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6"
+    },
+    "requests-2.34.2-py3-none-any.whl": {
+      "size": 73075,
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+    },
+    "requests_mock-1.12.1-py2.py3-none-any.whl": {
+      "size": 27695,
+      "sha256": "b1e37054004cdd5e56c84454cc7df12b25f90f382159087f4b6915aaeef39563"
+    },
+    "roman_numerals-4.1.0-py3-none-any.whl": {
+      "size": 7676,
+      "sha256": "647ba99caddc2cc1e55a51e4360689115551bf4476d90e8162cf8c345fe233c7"
+    },
+    "rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 371261,
+      "sha256": "addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab"
+    },
+    "s3transfer-0.11.5-py3-none-any.whl": {
+      "size": 84782,
+      "sha256": "757af0f2ac150d3c75bc4177a32355c3862a98d20447b69a0161812992fe0bd4"
+    },
+    "scikit_learn-1.5.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 12945797,
+      "sha256": "394397841449853c2290a32050382edaec3da89e35b3e03d6cc966aebc6a8ae6"
+    },
+    "scipy-1.13.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 38218311,
+      "sha256": "de3ade0e53bc1f21358aa74ff4830235d716211d7d077e340c7349bc3542e884"
+    },
+    "scipy-1.14.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 40849331,
+      "sha256": "8f9ea80f2e65bdaa0b7627fb00cbeb2daf163caa015e59b7516395fe3bd1e066"
+    },
+    "setuptools-75.8.0-py3-none-any.whl": {
+      "size": 1228782,
+      "sha256": "e3982f444617239225d675215d51f6ba05f845d4eec313da4418fdbb56fb27e3"
+    },
+    "setuptools-80.9.0-py3-none-any.whl": {
+      "size": 1201486,
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922"
+    },
+    "setuptools_scm-8.2.0-py3-none-any.whl": {
+      "size": 43944,
+      "sha256": "136e2b1d393d709d2bcf26f275b8dec06c48b811154167b0fd6bb002aad17d6d"
+    },
+    "simplejson-3.20.1-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 152213,
+      "sha256": "455a882ff3f97d810709f7b620007d4e0aca8da71d06fc5c18ba11daf1c4df49"
+    },
+    "six-1.17.0-py2.py3-none-any.whl": {
+      "size": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    },
+    "snowballstemmer-3.1.1-py3-none-any.whl": {
+      "size": 104164,
+      "sha256": "7e207fa178741da09cdee59d3ecec3827ad5f92b1fc5c9ff3755b639f71f5752"
+    },
+    "sortedcontainers-2.4.0-py2.py3-none-any.whl": {
+      "size": 29575,
+      "sha256": "a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0"
+    },
+    "sphinx-9.1.0-py3-none-any.whl": {
+      "size": 3921742,
+      "sha256": "c84fdd4e782504495fe4f2c0b3413d6c2bf388589bb352d439b2a3bb99991978"
+    },
+    "sphinxcontrib_applehelp-2.0.0-py3-none-any.whl": {
+      "size": 119300,
+      "sha256": "4cd3f0ec4ac5dd9c17ec65e9ab272c9b867ea77425228e68ecf08d6b28ddbdb5"
+    },
+    "sphinxcontrib_devhelp-2.0.0-py3-none-any.whl": {
+      "size": 82530,
+      "sha256": "aefb8b83854e4b0998877524d1029fd3e6879210422ee3780459e28a1f03a8a2"
+    },
+    "sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl": {
+      "size": 98705,
+      "sha256": "166759820b47002d22914d64a075ce08f4c46818e17cfc9470a9786b759b19f8"
+    },
+    "sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl": {
+      "size": 5071,
+      "sha256": "2ec2eaebfb78f3f2078e73666b1415417a116cc848b72e5172e596c871103178"
+    },
+    "sphinxcontrib_qthelp-2.0.0-py3-none-any.whl": {
+      "size": 88743,
+      "sha256": "b18a828cdba941ccd6ee8445dbe72ffa3ef8cbe7505d8cd1fa0d42d3f2d5f3eb"
+    },
+    "sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl": {
+      "size": 92072,
+      "sha256": "6e2cb0eef194e10c27ec0023bfeb25badbbb5868244cf5bc5bdc04e4464bf331"
+    },
+    "sqlalchemy-2.0.40-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 3263277,
+      "sha256": "6959738971b4745eea16f818a2cd086fb35081383b078272c35ece2b07012716"
+    },
+    "sympy-1.13.3-py3-none-any.whl": {
+      "size": 6189483,
+      "sha256": "54612cf55a62755ee71824ce692986f23c88ffa77207b30c1368eda4a7060f73"
+    },
+    "tabulate-0.10.0-py3-none-any.whl": {
+      "size": 39814,
+      "sha256": "f0b0622e567335c8fabaaa659f1b33bcb6ddfe2e496071b743aa113f8774f2d3"
+    },
+    "tblib-3.0.0-py3-none-any.whl": {
+      "size": 12478,
+      "sha256": "80a6c77e59b55e83911e1e607c649836a69c103963c5f28a46cbeef44acf8129"
+    },
+    "threadpoolctl-3.7.0-py3-none-any.whl": {
+      "size": 26362,
+      "sha256": "cd8b60b5641b45c67bbf73c64c843235fc2d8a480c87389f52f5dbee893b86be"
+    },
+    "toml-0.10.2-py2.py3-none-any.whl": {
+      "size": 16588,
+      "sha256": "806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b"
+    },
+    "tomli-2.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 242349,
+      "sha256": "db2b95f9de79181805df90bedc5a5ab4c165e6ec3fe99f970d0e302f384ad222"
+    },
+    "tqdm-4.67.1-py3-none-any.whl": {
+      "size": 78540,
+      "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2"
+    },
+    "trove_classifiers-2026.9.21.13-py3-none-any.whl": {
+      "size": 14232,
+      "sha256": "8b1ff4f9c191b1040b71c37f1e445ab99732911e3cd91de52838453a854d7a17"
+    },
+    "trustme-1.2.1-py3-none-any.whl": {
+      "size": 16530,
+      "sha256": "d768e5fc57c86dfc5ec9365102e9b092541cd6954b35d8c1eea01a84f35a762a"
+    },
+    "typing_extensions-4.16.0-py3-none-any.whl": {
+      "size": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    "typing_inspection-0.4.4-py3-none-any.whl": {
+      "size": 14750,
+      "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147"
+    },
+    "tzdata-2026.5-py2.py3-none-any.whl": {
+      "size": 347996,
+      "sha256": "b683bd1b6659ddcd810ff02ad09ba821d4bf1065072805063eb35c49617905ac"
+    },
+    "untokenize-0.1.1-py3-none-any.whl": {
+      "size": 2912,
+      "sha256": "6ea9b577aada74f7c39083a3af927c3602e96efc0e1a757cb4f0e26e13d25651"
+    },
+    "urllib3-1.26.20-py2.py3-none-any.whl": {
+      "size": 144225,
+      "sha256": "0ed14ccfbf1c30a9072c7ca157e4319b70d65f623e91e7b32fadb2853431016e"
+    },
+    "urllib3-2.8.0-py3-none-any.whl": {
+      "size": 135717,
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    },
+    "uv-0.12.7-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 20058968,
+      "sha256": "4545e87c7ac64af317d8daffd279e23e93b0e05035662363033d3525923339d2"
+    },
+    "vcrpy-8.3.0-py3-none-any.whl": {
+      "size": 46530,
+      "sha256": "bd66e6143746778157f00e2a922527a8d96b2fdc350be8988a45a29c843815b9"
+    },
+    "werkzeug-2.3.8-py3-none-any.whl": {
+      "size": 242332,
+      "sha256": "bba1f19f8ec89d4d607a3bd62f1904bd2e609472d93cd85e9d4e178f472c3748"
+    },
+    "werkzeug-3.1.9-py3-none-any.whl": {
+      "size": 228700,
+      "sha256": "6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab"
+    },
+    "wheel-0.45.1-py3-none-any.whl": {
+      "size": 72494,
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248"
+    },
+    "wrapt-2.5.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl": {
+      "size": 250177,
+      "sha256": "0cabb9c17ab79b2549d1f23b36f436473ad9253ef53995a817feba26fae69d5b"
+    },
+    "zope.interface-7.2-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+      "size": 264702,
+      "sha256": "cab15ff4832580aa440dc9790b8a6128abd0b88b7ee4dd56abacbc52f212209d"
+    }
+  },
+  "offline_runtime_sha256": "def8ed16a08d18154db2c28f22359cd47744b273886d6c88f1c9eb4b348d9d6a",
+  "standalone": {
+    "name": "cpython-3.12.13-x86_64-linux-gnu.tar.gz.bin",
+    "version": "3.12.13",
+    "source": "/home/raydestar/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu",
+    "size": 33268868,
+    "sha256": "80d649ca2aa24dbcc190e703c20101e32978c9a32c09e1f6a89ca43c70e70d7b"
+  },
+  "harness_closure_sha256": "2b64d3b0a2131ca5e167e5e8b010fb7dbe42fbf7feade2d3c63dc06e72291098"
+}

@@ -1,0 +1,40 @@
+Follow-up research request: correct the project identity and refine the recovery-data plan
+2026-10-12, from the Gemma 4 31B repository-repair competition workspace
+
+The supplied Recovery Plan audited the wrong project. edithatogo/hermes-gemma-lab is not this workspace. Please withdraw the repo-specific diagnosis and rebuild the recommendations from the facts below. Do not infer our private/local implementation from a similarly named public repository. If evidence is unavailable, name the missing evidence instead of substituting another project.
+
+Actual implementation and measured evidence
+- Model: competition Gemma 4 31B. Colab adapter evaluation uses the competition W4A16 compressed-tensors checkpoint with pinned vLLM 0.19.1/live harness wheels. Local llama.cpp is a separate proxy. This is not an Ollama or MLX export lane.
+- Trainer: PyTorch/Transformers/PEFT, NF4 QLoRA; rank 64, alpha 64, LR 1e-4, two epochs, gradient accumulation 8. The evaluated checkpoint is epoch 1. Train/serve quantization differences remain a hypothesis requiring an isolated test.
+- Our actual training limit is 16,384 tokens. Overlength examples are skipped in full, not prefix-truncated. The 2,048 value in example_loss is a logits-loss computation chunk size, not a sequence/context cap.
+- Labels are -100 outside selected assistant spans. v9 additionally masks thought blocks while leaving thoughts in context. Current CPU audit of 227 admitted examples checks 5,478 prefixes, 2,386 tool responses and 2,243 thought blocks: no supervised overlap with response payloads/closing markers, user/system turns or thought blocks; reconstructed input IDs/labels equal saved artifacts. This does not prove optimizer/export correctness or historical per-example exposure.
+- Our official local template uses Gemma4 control tokens and includes a system/tool-declaration turn. Generic advice for a different Gemma generation is not proof it is wrong. Verify the actual model revision and serving artifacts before recommending template changes.
+- The converter preserves tool roles, IDs and observations. A different concrete defect was found: 499 matched command observations in 124/126 admitted Scale examples lacked recognized source exit metadata, and historical conversion assumed exit 0. This proves uncertainty was labelled success, not that all 499 commands failed. Future conversion now rejects missing exit metadata.
+- Upstream 303 selected training examples -> 227 admitted / 212 tasks / 198 recorded repositories. The admitted set is 31 own Gemma traces, 126 Scale, 70 Open-SWE. Filtering removes 17/27 recorded edit-recovery events, leaving 10 in 7 trajectories.
+- Only 2 narrowly recognized standalone empty-search events appear in the admitted set; compound/wrapped searches are outside that count. The two occur in examples affected by the Scale provenance issue.
+- A frozen nine-example cached Open-SWE recovery review: all 194 command observations match explicit source exit footers, all nine pass structural checks, five pass both existing judge rules, only one fits 16K. All four retained explicit edit-recovery examples are too long as complete trajectories. The single short example contains no explicit edit recovery. Judge approval and publisher success are not executable verification.
+- Base 12/32 versus v9-e1 5/32 on an exposed public development panel; zero paired wins, seven losses. Zero-patch runs 1 -> 21; repeated failed retry waste 11 -> 85; missing-required-parameter errors 18 -> 0. This is a policy-quality regression despite improved formatting.
+- The trainer averages loss per example, then accumulates examples. A 55/40/5 split by supervised token count does not automatically produce those gradient weights. Report examples, supervised-token exposure, repeat counts and the actual loss/sampling objective separately.
+
+What remains useful in your report
+1. Correct target-model failure states rather than relying exclusively on pristine teacher trajectories. Treat DAgger as motivation, not a guarantee for our setting.
+2. Test decision-level examples that preserve all evidence needed for the next corrective action. First test complete conversation prefixes ending at a corrective action; they avoid deleting prior context. If still too long, define and validate a separate state-preserving segmentation scheme.
+3. Keep ordinary successful repairs in the mixture, require known tool observations, and separate local action success from independently verified final repair.
+4. Use SWE-Gym/SWE-smith as possible task/environment sources, subject to metadata-first exclusions and source-specific provenance. Tooling licenses alone do not establish every upstream data/code permission.
+5. Track accepted verified yield and cost, preserve every rejection/failure, and use immutable dataset versions.
+
+Please return a corrected, bounded plan answering these questions
+A. Decision-prefix design: exactly which messages are context, which action is supervised, how failed actions remain masked, how target-token retention is proven, and how code-state evidence is preserved. Do not fabricate state summaries or remove observations to meet the cap. Explain how to prevent many windows from one trajectory/repository dominating training.
+B. Collection pilot: design a small yield-measurement pilot on dedicated training tasks before a 100-task campaign. Specify a fixed roster, initial base attempts, bounded teacher corrections, independent verification, rejection categories and no automatic retries. Give expected accepted examples and uncertainty rather than raw corpus sizes. Do not launch paid work.
+C. Search recovery: distinguish valid no-match search results from malformed calls or environmental failures. A no-match search may be a sensible action; do not declare every unsuccessful command a bad policy target. Preserve the result and teach a justified next decision.
+D. Verification: specify initial/final code-state snapshots, command exit provenance, test reproducibility and what a short correction window can truthfully claim. Our current cleaned caches do not automatically provide all of this.
+E. Experiment sizing: justify the 55/40/5 mixture, 500K tokens, 100 tasks, 95% retention and 3-5 point thresholds; they are proposals, not established gates. Account for paired outcomes, repository clustering and repeated checkpoint selection. Keep existing promotion policy unchanged and separate development selection from untouched final evaluation.
+F. Cost: use our actual CUDA/Colab lane. Do not propose an MLX-to-CUDA migration or assume 600 CU is approved. Separate already-authorized compute from new collection/training, and price the smallest useful pilot only after model access and yield are known.
+G. Sources: supply resolvable primary URLs and exact revisions/sections. The pasted internal filecite IDs are not independently usable here. Clearly label project observations, literature results and your hypotheses.
+
+Primary sources independently reopened by Codex
+DAgger: https://arxiv.org/abs/1011.0686
+SWE-smith: https://github.com/SWE-bench/SWE-smith
+SWE-Gym: https://github.com/SWE-Gym/SWE-Gym
+
+No new adapter training, paid collection, reserved evaluation use or competition upload is authorized by this research request. The immediate work is CPU preparation and evidence review; Codex remains the driver.

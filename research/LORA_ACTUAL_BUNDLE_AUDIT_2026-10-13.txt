@@ -1,0 +1,57 @@
+Actual bundle compatibility audit
+2026-10-13 00:06 UTC
+
+The five owner-approved environment checks remain complete and successful.
+Eleven of the frozen sixteen tasks have passing initial controls across seven
+repositories. This audit runs no additional task controls or retries.
+
+The current bf-tools36 directory matches all five members of the frozen v9
+experiment archive. The real installed compiler accepts it with the official
+nine-tool registry. Our prepared runtime supplies six tools, and the same
+compiler rejects it with ToolNotFoundError at get_code_neighbors. The other
+missing tools are search_similar_code and get_code_subgraph. The six shared
+OpenAI-format tool schemas match exactly.
+
+One HTTPX mock response was passed through the actual compiled ADK agent and
+the recovery provider wrapper. No model, container or tool was executed.
+The serialized request preserves all nine tool declarations, temperature 0.2,
+top_p 0.95, maximum completion tokens 8192, enable_thinking true and
+thinking_token_budget 4096. Its return_token_ids flag is set. Scripted token
+IDs are not evidence about a live tokenizer or serving engine.
+
+Budget settings remain distinct: 80 model turns, 36 tool calls, eight minutes
+and a 240-second command timeout in the bundle. The planned independent final
+verification timeout is 300 seconds. The earlier draft's 36-model-call
+description remains superseded by the integration correction.
+
+Simply adding the three graph factories would fix compilation but would not
+establish recovery fidelity. Installed graph tools read host-side graph JSON
+and embedding NPZ files, resolve among snapshot and fallback filenames, and
+use process-local caches. The current Docker capsule does not bind that state.
+Its restoration checks cannot establish equivalent graph responses. The
+bundle's instruction discouraging graph use does not remove its declared
+tools, nor guarantee that a target or teacher will never call them.
+
+The older export_tool_schemas.py helper also imports
+swegemma.models.registry, which is absent in the pinned 0213live environment.
+The new audit uses the installed ModelRegistry and compiler directly. The
+older helper, archived bundle and installed packages were left unchanged.
+
+First audit execution passed its assertions, while retaining the expected
+prepared-registry compilation failure as a negative result. It reverified
+144 prior workspace bindings and nine installed module identities.
+
+Next work: add the actual graph factories together with bound host-asset
+capture/restore (including absent lookup candidates and cache behavior), then
+test the unchanged bundle through the restored loop. Independent final patch
+verification, live Docker/engine fidelity, the teacher and all-in cost bound,
+and decisions for the five unresolved environments still precede collection.
+No training example or collection launch is admitted by this audit.
+
+The owner's 4090 hold remains active. This work needs no GPU, paid call,
+additional repository task, or new owner decision yet.
+
+Evidence:
+eval/lora/recovery-review-20261012/actual-bundle-audit-20261013/receipt.json
+eval/lora/recovery-review-20261012/actual-bundle-first-check-20261013.log
+dev/lora/audit_recovery_bundle.py

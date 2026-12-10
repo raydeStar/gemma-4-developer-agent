@@ -1,0 +1,104 @@
+{
+  "at_utc": "2026-10-12T22:18:36.445177+00:00",
+  "state": "OPAQUE_COLLECTION_DIAGNOSTICS_RECORDED",
+  "rows": [
+    {
+      "instance_id": "dbt-labs_dbt-common_pr314",
+      "diagnosis": "PATCH_HEADER_FRAMING_NOT_SUPPORTED",
+      "malformed_header_metadata": [
+        {
+          "section_index": 1,
+          "header_bytes": 126,
+          "shlex_fields": 8,
+          "starts_git_header": true,
+          "prefix_is_whitespace": true
+        }
+      ]
+    },
+    {
+      "instance_id": "dbt-labs_dbt-common_pr323",
+      "diagnosis": "PATCH_HEADER_FRAMING_NOT_SUPPORTED",
+      "malformed_header_metadata": [
+        {
+          "section_index": 1,
+          "header_bytes": 126,
+          "shlex_fields": 8,
+          "starts_git_header": true,
+          "prefix_is_whitespace": true
+        }
+      ]
+    },
+    {
+      "instance_id": "more-itertools_more-itertools_pr1095",
+      "diagnosis": "REPEATED_OR_UNEXPECTED_PHASE_NOT_ADMITTED",
+      "report_sha256": "5b2609150aa19b1cff8eb479b3ef10b5b768e41c37184e74e88571abe597e873",
+      "collected_count": 605,
+      "event_count": 21461,
+      "duplicate_node_phase_groups": 38,
+      "duplicate_phase_histogram": {
+        "call": 38
+      },
+      "duplicate_group_sizes": {
+        "6": 7,
+        "4": 4,
+        "3": 4,
+        "5": 4,
+        "126": 1,
+        "17": 1,
+        "8": 6,
+        "36": 1,
+        "9593": 1,
+        "1801": 1,
+        "7": 2,
+        "9": 2,
+        "28": 1,
+        "31": 1,
+        "7777": 1,
+        "105": 1
+      },
+      "outcome_histogram": {
+        "passed": 21460,
+        "failed": 1
+      },
+      "unknown_node_events": 0,
+      "pytest_exit_code": 1,
+      "cause_not_proven": "Collector does not preserve pytest report class or subtest metadata. Cannot distinguish subtest reports from duplicate runs from this receipt alone."
+    },
+    {
+      "instance_id": "more-itertools_more-itertools_pr503",
+      "diagnosis": "REPEATED_OR_UNEXPECTED_PHASE_NOT_ADMITTED",
+      "report_sha256": "d762540cb85c9b0a87037d658cf3c2bdcf2b5edb327c57cb62e096e2f5ded8f4",
+      "collected_count": 409,
+      "event_count": 3273,
+      "duplicate_node_phase_groups": 18,
+      "duplicate_phase_histogram": {
+        "call": 18
+      },
+      "duplicate_group_sizes": {
+        "17": 1,
+        "6": 3,
+        "4": 2,
+        "3": 3,
+        "8": 2,
+        "5": 2,
+        "7": 1,
+        "126": 1,
+        "16": 1,
+        "36": 1,
+        "1801": 1
+      },
+      "outcome_histogram": {
+        "passed": 3271,
+        "failed": 2
+      },
+      "unknown_node_events": 0,
+      "pytest_exit_code": 1,
+      "cause_not_proven": "Collector does not preserve pytest report class or subtest metadata. Cannot distinguish subtest reports from duplicate runs from this receipt alone."
+    }
+  ],
+  "task_retries": 0,
+  "task_bodies_displayed": 0,
+  "patches_changed": 0,
+  "labels_admitted": 0,
+  "inference_calls": 0
+}

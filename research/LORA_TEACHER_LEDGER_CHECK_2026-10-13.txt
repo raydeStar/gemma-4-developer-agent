@@ -1,0 +1,85 @@
+Recovery collection: attempt ledger and one-action teacher
+2026-10-13 UTC
+
+26 distinct CPU tests pass:10 ledger tests and16 teacher tests. The first runs
+passed10 and14 respectively; a final review added teacher-input and existing-
+directory checks, and the final runs passed10 and16. Logs are retained.
+
+The campaign ledger now makes an exclusive task claim before work starts and
+requires the frozen task order. A completed or interrupted attempt cannot be
+claimed again. Teacher reservations and dispatch markers are separate immutable
+records. SQLite transactions use FULL synchronization. Two competing connections
+produced exactly one claimant; a separate process deliberately exited after
+dispatch reservation, and reopening could neither reclaim the task nor resend.
+This demonstrates application/process-crash behavior, not every power-loss case.
+
+Teacher calls reserve their maximum token charge before dispatch. An uncertain
+network result or missing billing retains that reservation. A known reported
+charge can reconcile it once; a reported overcharge is retained and closes
+further teacher dispatch. Cancelled calls persist their state and propagate
+cancellation. Failure to save evidence leaves a pending reservation, not a retry.
+The caller must retain one canonical ledger and separately establish eligibility
+and authorization; an admission hash is not proof of human approval.
+
+The teacher request includes the COMPLETE original captured request as quoted
+JSON data plus the original tool schemas. It does not summarize or truncate
+history, drop previous reasoning, invent observations or include evaluator data.
+Both local tokenizers run before spending. The target prefix must leave room
+below16K; the complete teacher request, including instructions and tools, must
+fit65,536 teacher tokens. The returned correction is rendered again against
+the16K target limit; only the corrective action is labeled.
+
+The Qwen tokenizer is pinned to publisher revision
+9d90cf8fca1bf7b7acca42d3fc9ae694a2194069. Its three downloaded configuration/tokenizer
+files total about7MB, match publisher Git blobs and have local SHA256 bindings.
+No model weights were downloaded. These files establish local counting, not the
+remote provider's exact template. A provider-reported prompt count mismatch
+rejects the example after its one call; no automatic prompt rewrite or retry.
+
+One HTTP client dispatch uses a90second total request deadline, zero transport
+retries, no redirects and bounded response bytes. It requests only the specified
+DeepInfra turbo endpoint, required parameter support, FP4, no fallback and the
+quoted rate ceilings. It also requests OpenRouter's documented
+enforce_distillable_text filter. These routing fields have not been accepted
+by a live inference endpoint in this study.
+https://openrouter.ai/docs/guides/routing/provider-selection
+
+A successful HTTP status is insufficient. Missing/invalid cost, wrong provider
+or model, unknown generation identity, token-count drift, multiple actions,
+malformed arguments, or an overlong target render cannot produce a validated
+teacher response. Raw responses remain evidence. Credentials and HTTP headers
+are excluded from saved artifacts. Existing evidence directories are preserved.
+
+The integrated fixture passes one mock teacher response through this client,
+the existing action/schema validator, target rendering and the actual restored
+edit tool. The restored toy file changes to the expected content; the original
+tree does not change. Original model calls remain4. The local edit is verified,
+but no final repair or training admission is claimed by this step.
+
+Important limits
+
+All provider responses and Docker APIs were mocked. SQLite, filesystem/Git,
+tokenization, source binding and restored tool execution were real CPU work.
+The test does not expose provider-internal retries, prove teacher quality or
+immutable serving weights, or guarantee a provider never overcharges. The cost
+reserve relies on the requested rate/input/output envelope; a reported violation
+halts further calls but cannot reverse money already charged.
+
+The ledger and client are reusable primitives with no launch CLI. The full
+collector still needs ordinary-success handling and orchestration, live source/
+token/state checks, authenticated remote transport and shutdown, storage sizing,
+and decisions on the five unresolved environments. No live campaign ledger was
+created; fixture ledgers lived only in owned temporary directories.
+
+194 previous workspace bindings and16 installed runtime identities, plus graph
+dependencies, were reverified. Historical modules/receipts remain unchanged.
+Environment readiness is still11/16 across7 repositories. No real task tests,
+Docker containers, paid/model/GPU calls or new training admissions occurred.
+The owner GPU hold remains active; next work can remain CPU-only.
+
+Evidence:
+eval/lora/recovery-review-20261012/teacher-ledger-check-20261013.json
+dev/lora/recovery_attempts.py
+dev/lora/recovery_teacher.py
+
+The ledger now remembers a crash. Alas, remembering is cheaper than learning.

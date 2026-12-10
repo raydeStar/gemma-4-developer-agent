@@ -1,0 +1,54 @@
+{
+  "instance_id": "pvlib_1426",
+  "source_instance_id": "pvlib__pvlib-python-1426",
+  "repo": "pvlib/pvlib-python",
+  "base_commit": "1893b20a7b755004f561037161c242db24e2870c",
+  "version": "0.8",
+  "gold_files": [
+    "pvlib/forecast.py"
+  ],
+  "changed_lines": 15,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pvlib_1426",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.581088673992781,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": "No passing tests recorded in JUnit XML (total=14, passed=0, skipped=14)",
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pvlib/pvlib-python",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.6011,
+      "targeted_test_files": [
+        "pvlib/tests/test_forecast.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532490]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.0786,
+      "artifact": "validation/pvlib_1426/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1385,
+  "snapshot_sha256": "38c545761fdeec6a06ff1c67ffbf18d6a98db194f16ed9945153ed46ebcc351c"
+}

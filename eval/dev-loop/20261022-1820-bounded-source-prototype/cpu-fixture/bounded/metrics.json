@@ -1,0 +1,61 @@
+{
+  "task": "synthetic_compaction_delivery_20261022",
+  "arm": "compacted",
+  "state": "PASS",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 2.6170937039999984,
+  "agent_error": null,
+  "patch_sha256": "a44904f29e6ea00694013a8f0510d9c34dd9d063140f2dc1e1097fe435d57a16",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "6 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "92de53b36ad0a808fefe44b19d84746799e351da38e6d1ec3aeb8c85882718f1"
+  },
+  "seconds": 4.127832343999998,
+  "condition": "bounded",
+  "scripted_backend_requests": 6,
+  "actual_compaction_requests": 1,
+  "setup_calls": 20,
+  "source_tool_ids_in_first_request": [],
+  "visible_source_paths": [
+    "packets.py",
+    "channels.py",
+    "advisory.py",
+    "tests/test_delivery.py",
+    "notes/compat_10.txt",
+    "notes/compat_11.txt",
+    "notes/compat_12.txt",
+    "notes/compat_13.txt",
+    "notes/compat_14.txt"
+  ],
+  "first_carry_paths": [
+    "packets.py",
+    "channels.py",
+    "advisory.py",
+    "tests/test_delivery.py"
+  ],
+  "max_carry_chars": 3451,
+  "max_blocks_per_request": 1,
+  "stale_carry_absent_after_mutation": true,
+  "transport_errors": 0,
+  "fake_errors": [],
+  "inference_calls": 0,
+  "gpu_minutes": 0,
+  "api_usd": 0,
+  "vertex_usd": 0,
+  "process_exit_code": 0,
+  "all_carried_text_exact": true
+}

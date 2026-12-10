@@ -1,0 +1,144 @@
+{
+  "run_root": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\dev-loop\\20261124-envfix\\run\\out-v1\\kaggle-l4-v2-reads60-vs-v2-reads60-envfix\\working\\full54",
+  "time_scale": 0.75,
+  "complete": true,
+  "missing_rows": [],
+  "infrastructure_rows": [],
+  "flagged_tasks": [],
+  "sources": [
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/summary.json",
+      "sha256": "08bdf66c3420f800b03b7a73fb52960d11791736360b33588e336a882cf3c025"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/marshmallow/summary.json",
+      "sha256": "ed73d84a08939d92bd6c6f53c97f94e2856b1b2ebc920c233ad83ccd3f562a00"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/pvlib/summary.json",
+      "sha256": "f8c0a4a7682e53f2e400e41200f4a7ca7ffed49cb2cb4d38ac19bb3848293308"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/pydicom/summary.json",
+      "sha256": "314234281f2bee2f72e39f33614e5ffd05e2f919275486c5c7b46f410b5f59dd"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/sqlfluff_2419/summary.json",
+      "sha256": "552546de05e573d1c2448745d577c149a0a108b92463420ca8824457ca14bc8a"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/sqlfluff_2573/summary.json",
+      "sha256": "845f4ffe3c99f9d1eb7afc033c003df35d014c7bac8f0eec90cb50a6217c4f78"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/sqlfluff_2998/summary.json",
+      "sha256": "cf6581441e9203c1ed27d9fe9947b612983f688a837267ff46f4692fe7a5a2f3"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/sqlfluff_4151/summary.json",
+      "sha256": "f4c5d54aa2f246cb4183899f9b650dc4961c0e03f307415e0c2a87436c01580d"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/sqlfluff_4753/summary.json",
+      "sha256": "1b957cfc783e69e49419f2b0f57fc0de34cfcf2046ff80468caaca6aaa251e50"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/sqlfluff_4834/summary.json",
+      "sha256": "52c25052f27ecbedab0f0173a466c8f11893e31ba03b86d023bfebbd91594024"
+    },
+    {
+      "path": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54/groups/sqlfluff_5206/summary.json",
+      "sha256": "7e750ef74e8029d24a1e6f7838226801b1af3338b9df0278749fd8099ebf9e44"
+    }
+  ],
+  "all": {
+    "tasks": 20,
+    "v2-reads60": {
+      "solved": 12,
+      "time_capped": 5,
+      "call_capped": 0
+    },
+    "v2-reads60-envfix": {
+      "solved": 9,
+      "time_capped": 6,
+      "call_capped": 0
+    },
+    "net": -3,
+    "wins": [
+      "pydicom_1000",
+      "pydicom_800"
+    ],
+    "losses": [
+      "marshmallow_1810",
+      "pvlib_1349",
+      "pvlib_1606",
+      "sqlfluff_4834",
+      "sqlfluff_2573"
+    ],
+    "agent_time_missing": [],
+    "agent_seconds": {
+      "v2-reads60": 5292.9,
+      "v2-reads60-envfix": 5443.7
+    },
+    "agent_time_change_pct": 2.85,
+    "duration_change_pct": 0.6
+  },
+  "sensitivity_without_flagged": {
+    "tasks": 20,
+    "v2-reads60": {
+      "solved": 12,
+      "time_capped": 5,
+      "call_capped": 0
+    },
+    "v2-reads60-envfix": {
+      "solved": 9,
+      "time_capped": 6,
+      "call_capped": 0
+    },
+    "net": -3,
+    "wins": [
+      "pydicom_1000",
+      "pydicom_800"
+    ],
+    "losses": [
+      "marshmallow_1810",
+      "pvlib_1349",
+      "pvlib_1606",
+      "sqlfluff_4834",
+      "sqlfluff_2573"
+    ],
+    "agent_time_missing": [],
+    "agent_seconds": {
+      "v2-reads60": 5292.9,
+      "v2-reads60-envfix": 5443.7
+    },
+    "agent_time_change_pct": 2.85,
+    "duration_change_pct": 0.6
+  },
+  "stable_task_losses": [
+    "sqlfluff_2573"
+  ],
+  "late_edit_tasks": {
+    "marshmallow_1810": {
+      "v2-reads60": true,
+      "v2-reads60-envfix": false
+    },
+    "pvlib_1154": {
+      "v2-reads60": true,
+      "v2-reads60-envfix": true
+    },
+    "pvlib_1193": {
+      "v2-reads60": true,
+      "v2-reads60-envfix": true
+    },
+    "pydicom_965": {
+      "v2-reads60": false,
+      "v2-reads60-envfix": false
+    },
+    "sqlfluff_4834": {
+      "v2-reads60": true,
+      "v2-reads60-envfix": false
+    }
+  },
+  "verdict": "PARK"
+}

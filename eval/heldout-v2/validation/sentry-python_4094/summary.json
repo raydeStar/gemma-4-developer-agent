@@ -1,0 +1,163 @@
+{
+  "instance_id": "sentry-python_4094",
+  "source_instance_id": "getsentry__sentry-python-4094",
+  "repo": "getsentry/sentry-python",
+  "base_commit": "eb93c1f754a5070f262b5f6f5beb82753dab1d4b",
+  "created_at": "2025-02-24 15:33:26",
+  "version": "2.22",
+  "environment": "sentry-python",
+  "gold_files": [
+    "sentry_sdk/integrations/opentelemetry/span_processor.py",
+    "sentry_sdk/tracing.py",
+    "sentry_sdk/utils.py"
+  ],
+  "changed_lines": 7,
+  "swe_rebench_filtered": false,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sentry-python_4094",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 3.702561487996718,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "getsentry/sentry-python",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.7163,
+      "targeted_test_files": [
+        "tests/tracing/test_integration_tests.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532418]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.3307,
+      "artifact": "validation/sentry-python_4094/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "sentry-python_4094",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.7785227939893957,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "getsentry/sentry-python",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.794,
+      "targeted_test_files": [
+        "tests/tracing/test_integration_tests.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532416]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.4764,
+      "artifact": "validation/sentry-python_4094/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "sentry-python_4094",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 3.7443073900067247,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "getsentry/sentry-python",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.7571,
+      "targeted_test_files": [
+        "tests/tracing/test_integration_tests.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532510]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.479,
+      "artifact": "validation/sentry-python_4094/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "sentry-python_4094",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.6878875969850924,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "getsentry/sentry-python",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.7013,
+      "targeted_test_files": [
+        "tests/tracing/test_integration_tests.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532416]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.3285,
+      "artifact": "validation/sentry-python_4094/empty-2"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 3138,
+  "snapshot_sha256": "fe5b5364771fa70118b813e305c9987a66addac5646e27a02eebbe7d7725788e"
+}

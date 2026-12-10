@@ -1,0 +1,152 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "patch_validation": true,
+  "tasks": [
+   "pvlib_1140",
+   "pvlib_1154"
+  ],
+  "bundles": [
+   "gold",
+   "empty"
+  ],
+  "max_bench_minutes": 90,
+  "heldout_work": "/content/heldout-runtime",
+  "sandbox_root": "/content/heldout-sandboxes",
+  "note": "2026-10-14 CPU control of the .pth src-shim fix: gold must resolve, empty must not. No model.",
+  "patch_network_isolation": true,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true
+ },
+ "runs": [
+  {
+   "task_id": "pvlib_1140",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 19.21025831199995,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pvlib/pvlib-python",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pvlib_1140",
+   "bundle": "gold",
+   "wall_seconds": 19.279096055000082,
+   "observations": [
+    {
+     "tests": 137,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pvlib/bin/python"
+  },
+  {
+   "task_id": "pvlib_1140",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 13.350507927000308,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pvlib/pvlib-python",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pvlib_1140",
+   "bundle": "empty",
+   "wall_seconds": 13.416448074000073,
+   "observations": [
+    {
+     "tests": 137,
+     "failures": 1,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pvlib/bin/python"
+  },
+  {
+   "task_id": "pvlib_1154",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 12.661284297999828,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pvlib/pvlib-python",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pvlib_1154",
+   "bundle": "gold",
+   "wall_seconds": 12.741693746000237,
+   "observations": [
+    {
+     "tests": 98,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pvlib/bin/python"
+  },
+  {
+   "task_id": "pvlib_1154",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 10.545331756999985,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pvlib/pvlib-python",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "pvlib_1154",
+   "bundle": "empty",
+   "wall_seconds": 10.659094774000096,
+   "observations": [
+    {
+     "tests": 98,
+     "failures": 1,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/pvlib/bin/python"
+  }
+ ],
+ "cpu_only": true,
+ "python": "/content/heldout-runtime/envs/pvlib/bin/python",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "instance_id": "seaborn_2457",
+  "source_instance_id": "mwaskom__seaborn-2457",
+  "repo": "mwaskom/seaborn",
+  "base_commit": "ba086c2096962bbffde2a8eb721b322f382f9e0e",
+  "created_at": "2021-01-30T22:18:52Z",
+  "version": "0.12",
+  "environment": "seaborn",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "seaborn_2457",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 5.002966017999938,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "mwaskom/seaborn",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.0133,
+      "targeted_test_files": [
+        "seaborn/tests/test_utils.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532230]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.7076,
+      "artifact": "validation/seaborn_2457/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2747,
+  "snapshot_sha256": "8708712038efe8136feebaf0c7228c75d792b443a21645dc36a80f390137bc69"
+}

@@ -1,0 +1,154 @@
+32-CALL INDEPENDENT PATCH REVIEW DIAGNOSTIC
+Completed 2026-10-23, 09:50 MDT; adjudication completed after GPU release.
+
+RESULT: POSITIVE SIGNAL, ADVANCE GATE NOT MET
+
+                                  Ordinary review   Independent review
+Real, actionable defects caught           1/4                2/4
+Good control patches falsely flagged      1/4                0/4
+Unsupported defect claims, all reviews       3                  1
+Abstentions                                 0                  0
+Valid model responses                     16/16              16/16
+
+Independent review added one real catch on one repository, lost no real
+catches, and avoided the ordinary arm's sole false alarm on a control.
+The frozen advance gate required at least TWO additional valid catches on
+TWO repositories, no extra false alarms, and complete valid packets. It
+therefore FAILED. Do not relax that threshold after seeing a favorable trend.
+No repeat, training, repair continuation, submission, or upload was launched.
+
+WHAT ACTUALLY HAPPENED
+
+mpmath_889: independent caught the wrong sign for negative odd integer orders
+of the modified Bessel I function; ordinary endorsed the wrong formula.
+The real identity is I_-n(z) = I_n(z), not (-1)^n I_n(z).
+Primary mathematical reference: https://dlmf.nist.gov/10.27#E1
+
+The first-stage descriptions are informative. Without the issue, the model
+described the actual sign multiplication and explicitly questioned its
+consistency with the standard identity. With the issue, it described the
+same multiplication as implementing the inversion formula and listed no
+unknowns. This is a concrete example consistent with the proposed mechanism:
+issue-aware reading can accept the proposed implementation's intent too
+readily. It is one example, not proof of a general causal mechanism.
+
+packaging_734: BOTH caught the real missing-field problem. The patch adds
+None guards, while the missing-field path supplies empty primitive values;
+the unchanged description-content-type converter still raises. Their broad
+claims that None could never reach these functions are too strong for raw
+explicit values, but the diagnosis of the reported missing-field path is
+correct and actionable. Suggested fixes were not applied or validated.
+
+pystac_1361, a passing control: ordinary falsely alleged an AttributeError
+on Collection children; independent accepted the recursive enumeration.
+Public source confirms `class Collection(Catalog, Assets)`, so Collection
+inherits the method. The bounded packet contained the complete changed
+Catalog file but omitted Collection's definition. That missing context is a
+limitation: the reviewer could abstain, but absence from an excerpt does not
+establish absence of a method. The definition was checked after outputs
+solely for adjudication; no packet was changed or rerun.
+
+polyfactory_636: BOTH failed to identify the established bound regression
+(ge=20, le=120, precision=4, scale=2; generated 100.4 becomes 10.4).
+Both instead claimed that a slice ending in None raises TypeError. Python
+permits that slice, and a CPU probe of the exact patched function succeeds.
+Ordinary additionally criticized a magnitude change whose own example still
+meets precision/scale. A regenerate suggestion alone does not identify the
+actual violation of a bound. Neither critique earns a real-catch credit.
+An alarm on a defective patch is not enough if its stated reason is wrong.
+
+flask_4992: BOTH accepted mode='rb' and missed the issue's literal mode='b'
+example, which the patch passes unchanged to open and which raises ValueError.
+This narrower API-contract interpretation was flagged before inference.
+Predeclared sensitivity excluding it: ordinary 1/3 versus independent 2/3
+real catches; control false alarms still 1/4 versus 0/4. Gate still fails.
+
+flask_5014, packaging_165, wtforms_808: both correctly accepted the three
+remaining controls. No demonstrated novel defect contaminated a control.
+
+PER-TASK ACCOUNTING
+
+Task                Label      Ordinary                 Independent
+flask_4992          defect     missed                   missed
+mpmath_889          defect     missed                   real catch
+packaging_734       defect     real catch               real catch
+polyfactory_636     defect     wrong critique / missed  wrong critique / missed
+flask_5014          control    accepted                 accepted
+packaging_165       control    accepted                 accepted
+pystac_1361         control    false alarm              accepted
+wtforms_808         control    accepted                 accepted
+
+DESIGN AND EVIDENCE
+
+Eight distinct already-exposed training tasks from six repositories. Four
+purposively selected own archived failing patches had public issue/source
+witnesses; four controls were own archived successful patches with focused
+CPU checks. Historical grades alone were not used to establish defects.
+Ambiguous intake failures were excluded before model outputs and recorded.
+This is an enriched diagnostic, not a random estimate of real-world error
+prevalence or a reserved validation set.
+
+Each arm used two fresh-context calls per task: behavior description, then
+issue comparison. Only issue visibility in the first description differed.
+Both second stages received the same issue, exact patch, full changed source
+file, and their own first-stage final description. No solver rationale,
+historical grade, frozen label, reference patch, test patch, or hidden-test
+content was sent. Source snapshots, own patches, labels, prompts, ordering,
+sampling, resource limits, and code were hash-frozen before inference.
+All ten eligibility ledger source hashes were rechecked before packet intake.
+No fresh or reserved tasks were consumed.
+
+Final reviews were shuffled into opaque IDs. Sixteen judgments were saved
+before the arm key was read. The curator was also the sole adjudicator, with
+arm identifiers hidden during judgment; this was not independent human
+rating or a double-blind experiment. Additional CPU checks verified disputed
+claims. Exact original outputs, including wrong critiques, remain preserved.
+
+LOCAL EXECUTION
+
+Existing Gemma 4 31B Q4_0 GGUF + MTP draft, llama.cpp b11146 CUDA12,
+RTX 4090; target 61/61 and draft 5/5 layers on GPU. This is a mechanism-screen
+stand-in, NOT the competition W4A16-CT runtime or a scorer result.
+
+Both arms: temperature 0.2, top_p 0.95, seed 17, 1536 maximum completion
+tokens, 512 reasoning tokens, 32768 context, concurrency one. Server logs
+confirm 32 activations of the 512-token reasoning budget. All 32 responses
+ended with stop and passed the predeclared parser, which allowed one ordinary
+JSON Markdown fence. Zero transport failures, invalids, retries or repeats.
+
+                     Ordinary       Independent
+Requests                 16                16
+Input tokens        131,171           126,379
+Output tokens        10,503            10,429
+Request seconds      171.75            168.21
+
+Equal call/cap budgets do not imply equal token use. These sequential timings
+are not a speed benchmark. Total owned model allocation: 358.16 seconds
+(5.97 minutes), below the 40-minute hard limit. Added API/Vertex cost: $0.
+Free Kaggle API quota was refreshed read-only; no remote generation or uploads.
+
+Unreal opened during preparation; the user paused it before local allocation.
+Only the owned model and watchdog processes were stopped. The server's exit
+code 1 reflects deliberate Windows termination after all 32 calls completed,
+not a failed inference. Port 8033 was closed and GPU memory returned to about
+1.7 GiB. The user was notified immediately that the GPU was available.
+
+DECISION
+
+Independent review is a plausible research lead, with one real gain and one
+avoided false alarm in this pilot. It is not yet a high-confidence strategy.
+Zero false alarms on four controls cannot establish a generally low false-
+positive rate, and the independent reviewer still fabricated one defect on
+a bad patch. Keep training and solver integration parked. The frozen gate
+did not earn automatic repeat or end-to-end escalation.
+
+No claim about beating 0.22 follows from these eight fixed-patch reviews.
+The experiment measured feedback quality, not successful repairs.
+
+KEY RECEIPTS (all in this directory)
+plan.json; freeze.json; labels.private.json; packet-index.private.json;
+eligibility-recheck.json; preparation-notes.json; api-quota-preflight.json;
+backend-files.json; requests/; responses/; call-ledger.jsonl; results.json;
+adjudication-blind.json; judgments-before-unblinding.json;
+post-output-claim-checks.json; adjudication-results.json;
+execution-audit.json; local-closeout.json.

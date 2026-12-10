@@ -1,0 +1,16 @@
+{
+ "checks": {
+  "e4b-v2r-c28: v2-reads60 with only the model line (and the call cap) changed": true,
+  "e4b-v2r-c28: packaged archive == bundle == bundles.json; parser-safe": true,
+  "e4b-v2r-c60: v2-reads60 with only the model line (and the call cap) changed": true,
+  "e4b-v2r-c60: packaged archive == bundle == bundles.json; parser-safe": true,
+  "run: both arms in the dataset are byte-identical to their packaged archives": true,
+  "run: the 23 tasks of the finished v2-reads60 screen, in order; none excluded or flagged": true,
+  "run: two concurrent arms; other config as the reviewed screen; cap 160/165; bench_config == queue config": true,
+  "run: model_handle is the E4B handle, one the bench accepts, and matches what the bundles declare": true,
+  "run: members.json hashes every dataset file": true,
+  "run: other dataset files equal the reviewed screen; launch.py differs only in a label and evidence slug no other run uses": true,
+  "run: kernel is the reviewed screen kernel but for line 1 and MODEL_HANDLE; metadata but for id, title, code file, model source": true
+ },
+ "result": null
+}

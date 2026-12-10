@@ -1,0 +1,34 @@
+{
+  "command_sources": {
+    "CODEX_COMMAND_2026-10-13.md": "1fce75f96feef534b98df1e5e5c402ad84db8829065f8bd49dd4baa051e93541",
+    "PLAN_2026-10-13.md": "bd8fe3e37f8ed85a7c864f205e2e5fb1469cc23b4a5c6a20a000cc35fad860b2",
+    "AGENTS.md": "4ef219a9621ded48fa47b2ce058da04b6d71a9576c803ec47cc4cca0776f3c6b",
+    "DEV_LOOP.md": "bb929d65957721942cbb30eb9592309faa16827e4b9233288feea42351e024b3",
+    "PROMOTION_POLICY.md": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf",
+    "experiments/process-v1/policy.json": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+  },
+  "stage": "A",
+  "calibration_run": "eval/dev-loop/20261013-1342-ts25-heldout-budgetfit-calibration-20261013",
+  "candidate_archive_sha256": "4bc23efe926cb7568811c902505957af5d598d084a885b10ee6505e272136156",
+  "colab_label": "locate-guard-heldout-20261013",
+  "gates": {
+    "relative_timing_max_ratio": 0.9,
+    "projection_tasks": 129,
+    "overhead_minutes": 1,
+    "fallback_caps_minutes": [
+      7,
+      6,
+      5
+    ],
+    "local_candidate_min_resolved": 13,
+    "local_scheduled_tasks": 54,
+    "colab_scheduled_pairs": 54,
+    "require_no_stall_or_freeze": true,
+    "colab_candidate_resolved_at_least_control": true
+  },
+  "next": "Monitor existing calibration and Colab setup; do not relaunch. Coordinator starts candidate once after complete calibration. Read paired results and timing gates before requesting exploratory upload approval, then B deletion inventory and exact owner confirmation, C on-policy CPU prep, D conditional 12B.",
+  "no_competition_upload_or_deletion_authorized": true,
+  "morning_research": "morning-research-check.json",
+  "earlier_cpu_compile_error": "Windows-style relative path failed under WSL before compilation; compile_a.py normalizes separators and the subsequent offline compile passed.",
+  "earlier_dataset_publish_error": "Kaggle CLI relative staging path failed before first file upload; corrected by using staging cwd and -p .; private dataset now ready and downloaded launch hash matches."
+}

@@ -1,0 +1,242 @@
+{
+ "schema_version": 1,
+ "kind": "research_decision_not_promotion_gate_evidence",
+ "date": "2026-10-03",
+ "objective": "Find a narrow, cheap-to-reject verification mechanism with a plausible path to final Kaggle leaderboard improvement.",
+ "decision": "RESEARCH_ONLY_NO_TASK_RUN_ADMITTED",
+ "retained_control": "B00 unchanged",
+ "evidence_file": "experiments/verification-research-2026-10-03/evidence.json",
+ "scope": {
+  "historical_comparison_runs": 12,
+  "historical_distinct_tasks": 9,
+  "historical_pass_runs": 7,
+  "historical_fail_runs": 5,
+  "additional_recent_runs": 2,
+  "additional_recent_task": "rich_4006",
+  "additional_recent_outcomes": [
+   "FAIL",
+   "FAIL"
+  ],
+  "distinct_tasks_across_both_studies": 9,
+  "distinct_failed_tasks": 4,
+  "all_failed_tasks_repository": "Rich",
+  "infrastructure_and_calibration": "Retained separately; excluded from comparison counts.",
+  "fresh_local_tasks_opened": 0,
+  "inference_started": false,
+  "docker_or_model_service_started": false,
+  "upload_or_promotion": false
+ },
+ "findings": [
+  {
+   "id": "input_drift",
+   "strength": "Direct event evidence, one task; causal benefit unknown.",
+   "observation": "[removed: competition task data]",
+   "event_chain": [
+    "time-1-1 request 4 write_file",
+    "request 5 timeout exit 124",
+    "request 19 write_file replacement",
+    "request 20 exit 0",
+    "returned patch verifier exit 124, append-only FAIL adjudication"
+   ],
+   "uncertainty": "The final patch was not re-executed. Whether replaying that exact first input would still fail, alter repair behavior or improve the verifier outcome is unknown. The error is in agent-authored diagnostic input; it does not demonstrate bridge serialization corruption."
+  },
+  {
+   "id": "zero_exit_is_not_an_oracle",
+   "strength": "Six commands across four passing runs on three tasks, including a repeat.",
+   "observation": "[removed: competition task data]",
+   "counterexample": "All four affected historical runs passed final verification. Treating any such event as an automatic task rejection would discard known successes. The six-command count is a lexical screen; an intentionally caught exception need not be a defective test.",
+   "implication": "Track diagnostic meaning and the agent's response; do not substitute process exit status for issue correctness or impose a new automatic rejection rule."
+  },
+  {
+   "id": "legitimate_test_repairs",
+   "strength": "Passing and failing counterexamples in allowed historical traces.",
+   "observation": "[removed: competition task data]",
+   "implication": "Freezing every initial test or attributing Rich 3935's failure solely to its temporary predicate removal is unsupported. A usable original reproducer must first reach the target behavior and have an issue-supported expectation."
+  },
+  {
+   "id": "checks_without_assertions",
+   "observation": "[removed: competition task data]",
+   "implication": "Do not mandate a full test suite or count assertion nodes as correctness evidence."
+  },
+  {
+   "id": "previous_prompt_is_not_a_new_win",
+   "observation": "[removed: competition task data]",
+   "implication": "This is not proof that every verification intervention regresses, but copying or renaming that exact instruction is unjustified. Original-input replay addresses a different behavior and still needs its own evidence.",
+   "source": "experiments/process-v1/candidate-status.json"
+  }
+ ],
+ "external_sources": [
+  {
+   "url": "https://github.com/AMonFer/Gemma4-Developer-Agent-Competition/blob/main/EXPERIMENTS.md",
+   "checked": "2026-10-03",
+   "claim": "The author's TDD v1 entry now reports 0.12. The semantic-scout v2 score cell also says 0.12 but its conclusion still says grading pending. The October 3 graph-inspector v3 entry remains pending.",
+   "weight": "Self-reported experiment log with no individually verified archive-to-score linkage. No demonstrated advantage over retained B00."
+  },
+  {
+   "url": "https://arxiv.org/html/2607.00990v1",
+   "title": "SWE-Doctor",
+   "checked": "2026-10-03",
+   "claim": "On a 100-task GPT-5.4 preliminary panel, stronger reproduction generators solved 71, 71 and 73 tasks versus 74 for the original agent. The complete runtime-diagnosis workflow averaged 75.7% versus 73.7% on Verified and 59.4% versus 50.5% on Pro across five non-Gemma backends. Verified dollar cost rose from $0.23 to $0.43 per issue.",
+   "weight": "Independent support for runtime-grounded diagnosis, not validation of a compact replay prompt. Wrong expectations and incomplete coverage remain risks. Dollar costs do not establish our wall-time cost. Its gold-dependent retrospective classifications must not enter our runtime."
+  },
+  {
+   "url": "https://arxiv.org/abs/2608.08950",
+   "title": "RETRACE",
+   "checked": "2026-10-03",
+   "claim": "Independent patch-verification research reports gains using forward/backward reasoning. The inspected abstract does not establish Gemma transfer or equal-budget shippability here.",
+   "weight": "Deferred broader approach; not evidence for the selected single mechanism."
+  }
+ ],
+ "research_coverage_limits": [
+  "No disclosed method tied to the leading score was verified in the inspected sources.",
+  "Black Cat and Budget-Aware notebook current source/score could not be refreshed reliably; prior dated score observations were not treated as current proof.",
+  "The TFD-Agent discussion could not be retrieved; search snippets did not qualify as competitive evidence. Raw benchmark trajectories were not downloaded.",
+  "No benchmark issue links, hidden tests, reference patches, holdout content or quarantine were opened to repair missing issue context.",
+  "The public SWE-Doctor narrative exposed django__django-13512; it is recorded as external design exposure and cannot later be called untouched validation."
+ ],
+ "rubric": {
+  "path": "CONFIDENCE_RUBRIC.md",
+  "dimension_order": [
+   "direct_evidence",
+   "independent_corroboration",
+   "shippability_and_parity",
+   "risk_adjusted_value",
+   "generalization"
+  ],
+  "admission_total": 18,
+  "minimum_dimension": 3,
+  "thresholds_changed": false,
+  "assessments": [
+   {
+    "mechanism": "Replay the original demonstrated failure unchanged after the repair.",
+    "scores": [
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "total": 14,
+    "status": "PRIMARY_RESEARCH_LEAD_NOT_ADMITTED",
+    "rationale": [
+     "One direct failed-task example; no controlled intervention on Gemma and no measured counterfactual.",
+     "Synthetic input semantics plus independent runtime-diagnosis literature support the premise, not the exact prompt's solve benefit.",
+     "Representable as a single instruction using B00's existing tools; no exact candidate archive, compile receipt or adherence qualification exists.",
+     "At most one replay command within unchanged total limits; it can still consume repair time and enforce an incorrect original expectation.",
+     "Input/expectation drift is a recognizable failure class; observed benefit across tasks is absent."
+    ],
+    "expected_change": "When a chosen reproducer has already demonstrated the issue behavior, reuse that same input and behavioral check after editing instead of replacing it with an easier check.",
+    "cost_assumption": "No new tools, child agents or budget increase. A future specification must bound replay and count it inside the same four minutes and existing tool/turn limits.",
+    "refutations": [
+     "The target model does not preserve the original input/check or spends extra calls reconstructing it.",
+     "The first check failed only because of setup, dependencies or an unsupported expectation.",
+     "Replay already passes while the final patch remains wrong, showing insufficient coverage.",
+     "A paired screen shows no strict repeated task win, any regression, or unacceptable cost."
+    ]
+   },
+   {
+    "mechanism": "Make agent-authored diagnostic failures propagate as nonzero exits.",
+    "scores": [
+     1,
+     3,
+     3,
+     3,
+     3
+    ],
+    "total": 13,
+    "status": "NOT_ADMITTED",
+    "reason": "Python semantics are established, but historical observed examples are passing runs. A solve-relevant failure opportunity and controlled gain are missing; errors may already be understood from stdout."
+   },
+   {
+    "mechanism": "Adopt full multi-facet test generation, debugger diagnosis and completeness checking.",
+    "scores": [
+     2,
+     4,
+     3,
+     2,
+     3
+    ],
+    "total": 14,
+    "status": "NOT_ADMITTED",
+    "hard_disqualifiers_for_this_block": [
+     "Multiple changed mechanisms if copied as one candidate"
+    ],
+    "reason": "Stronger outside evidence, but Gemma behavior, runtime cost and a legal complete configuration are unqualified."
+   },
+   {
+    "mechanism": "Enforce a mandatory passing formal test suite before submission.",
+    "scores": [
+     1,
+     2,
+     3,
+     1,
+     3
+    ],
+    "total": 10,
+    "status": "REJECT_RESEARCH_DIRECTION",
+    "reason": "Known passes lack this evidence, and a recorded test pass coexists with a Rich 4006 failure. Broad cost and false-rejection risk lack support."
+   },
+   {
+    "mechanism": "Use a configured before-tool callback as an automatic verification guard.",
+    "scores": [
+     2,
+     2,
+     0,
+     2,
+     3
+    ],
+    "total": 9,
+    "status": "NON_SHIPPABLE_AS_PROPOSED",
+    "hard_disqualifiers": [
+     "Unregistered private runtime enforcement"
+    ],
+    "reason": "Existing actual v28 checks found callbacks ignored without a registry and rejected with an empty registry. Schema acceptance does not install a functioning callback.",
+    "source": "experiments/downstream-audit-2026-10-03/callback-controls.json"
+   }
+  ]
+ },
+ "next_measurement_proposal": {
+  "status": "PROPOSAL_ONLY_NOT_PREPARED_OR_AUTHORIZED",
+  "question": "Can the actual Gemma profile preserve a demonstrated reproducer while recognizing invalid fixtures, at bounded cost?",
+  "scope": "Hand-authored synthetic continuations only, with correct-answer keys designed alongside the toy fixtures. No competition task content.",
+  "design": "Six fixtures: ordinary replay, Unicode input drift, escaped-string input drift, setup-only failure, unsupported expected value, and legitimate fixture repair. Compare frozen B00 versus one replay-instruction candidate, with three B00-first and three candidate-first pairs. Repeat all six pairs unchanged only after a strict improvement and zero losses.",
+  "ceiling": {
+   "first_pass_requests": 12,
+   "conditional_repeat_requests": 12,
+   "completion_tokens_per_request": 384,
+   "maximum_completion_tokens": 9216,
+   "aggregate_request_wall_seconds": 480,
+   "setup_seconds": 120,
+   "automatic_retries": 0
+  },
+  "capture": [
+   "exact input and output",
+   "first proposed action",
+   "fixture-key verdict",
+   "physical requests",
+   "completion tokens",
+   "elapsed time",
+   "parse errors and truncation"
+  ],
+  "cheap_rejection": "Stop after the first panel if there is no strict adherence improvement, any regression, malformed action, truncated result, or resource overrun. Keep all attempts.",
+  "limits": "This tests one-step adherence, not agent repair success, final score or false-rejection rate. Synthetic output caps intentionally differ from full agent limits; never present this as a task-quality comparison.",
+  "before_any_launch": [
+   "Prepare exact candidate/control identities, six complete fixtures, answer keys and counterbalanced order before outcomes.",
+   "Compile the exact archive against pinned v28 and use the qualified profile with its local/hosted limitations.",
+   "Obtain a separately bounded discovery decision: this lead scores 14/25, and the existing exception covered only the completed budget probes."
+  ],
+  "after_a_survivor": "Reassess the unchanged rubric. Only then propose a separately authorized equal-limit paired development screen, exact repeat, disjoint validation and full-run timing assessment. Synthetic success cannot fill those gates."
+ },
+ "verification": {
+  "synthetic_controls_passed": 7,
+  "protected_files_hashes_unchanged": 91,
+  "prior_artifact_hashes_unchanged": 137,
+  "current_metadata_source_hashes_matched": 14,
+  "current_ledger_set_unchanged": true,
+  "fresh_validation_holdout_attestation_available": false,
+  "measured_solve_gain": null,
+  "measured_false_rejection_rate": null,
+  "measured_process_improvement": null,
+  "normal_promotion_gate_and_uploader_changed": false
+ }
+}

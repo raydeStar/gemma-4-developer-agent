@@ -1,0 +1,85 @@
+{
+  "at_utc": "2026-10-12T21:04:23.468014+00:00",
+  "state": "CPU_COMPONENTS_AND_PINNED_ADK_FIXTURE_VERIFIED",
+  "checks": [
+    {
+      "script": "dev/lora/test_recovery_capsule.py",
+      "tests_passed": 8,
+      "exit_code": 0,
+      "kind": "POSIX temporary filesystem fixtures"
+    },
+    {
+      "script": "dev/lora/test_recovery_boundary.py",
+      "tests_passed": 9,
+      "exit_code": 0,
+      "kind": "Installed ADK with scripted BaseLlm, actual harness replacement errors, retry and error plugins"
+    }
+  ],
+  "proved": [
+    "Snapshot/restore preserves supported contents, dotfiles, ignored/untracked files, relative symlinks, internal hardlinks, mode and mtime_ns.",
+    "Corrupted artifacts and changed manifest are rejected before restoration; existing destination is never overwritten.",
+    "Concurrent file changes and unsupported FIFO/external links reject capture and retain failed attempt.",
+    "A failure observation is in the next ADK request before capture; no second scripted generation occurs after nomination.",
+    "Two identical explicit no-match searches nominate the second result, not the first.",
+    "Malformed missing-parameter action never executes the tool; multicall is rejected before tool execution.",
+    "Capture failure/insufficient budget stop without resuming the scripted model.",
+    "Combined callback-to-capsule-to-restored-workspace integration passes."
+  ],
+  "not_proved": [
+    "No production swegemma collector entrypoint wired; official agent runner hardcodes App plugins.",
+    "ADK request/response objects are not provider wire bytes or raw generated token IDs.",
+    "Live tool-process quiescence, dependencies outside workspace, ownership/ACL/xattrs and full runtime restoration remain unverified.",
+    "Live budget counters, context compaction and shared continuation clock are not yet integrated.",
+    "Roster/provider/rate/hard cost cap/teacher execution/mask admission remain unbound."
+  ],
+  "runtime": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "google-adk": "1.36.1",
+    "adk-eval-core": "0.1.0"
+  },
+  "workspace_source_sha256": {
+    "dev/lora/recovery_capsule.py": "e93f389a03f7e5ba3b8b1a606c39559262150486d0b9db249890402c0ec52607",
+    "dev/lora/test_recovery_capsule.py": "6a3a4b294534abd11ae874aa2af291c20615d46324e4bc5c9702194c8d3f32ee",
+    "dev/lora/recovery_boundary.py": "1a05f059b66c6bbb787e6f2ff3595a2808db6259e3409a041491fd769c51d2af",
+    "dev/lora/test_recovery_boundary.py": "61d6bce10a78d7a4222c9fdee3be1bac6aaeec87db2549c2fbfd9d042d90be9e",
+    "dev/kaggle-bench/dataset/bench_main_gemma.py": "5abbe199925400715ee9187d633473e37cb43d9d92f21c4a0ceb4d9c83703607"
+  },
+  "installed_source_sha256": {
+    "swegemma/harness/agent_runner.py": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+    "swegemma/tools/workspace.py": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6",
+    "swegemma/edit.py": "d34acdff4530ed211325117395cf7fa9d085f7ee84250d02acf9c8533657a956",
+    "google/adk/plugins/base_plugin.py": "cacf567a95db497b26537588e5d797ac7e4f766ac0c2f9de6dd8e8e143ca77f5",
+    "google/adk/flows/llm_flows/functions.py": "551bf06d5e6bc0f257eef899deb431493d0b6c45e415f7731f5ed7bac4e95e06"
+  },
+  "published_task_metadata_inventory": {
+    "source_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+    "eligible_by_repo": {
+      "fastapi/fastapi": 51,
+      "psf/requests": 5,
+      "Textualize/rich": 33
+    },
+    "excluded_counts": {
+      "competition_reserved": 37,
+      "fixed_lora_validation": 3
+    },
+    "eligible_tasks": 89,
+    "method": "Regex for instance_id/repo only, no task payload JSON decode; current policy, heldout aliases and fixed LoRA validation metadata applied.",
+    "roster_frozen": false,
+    "eight_repository_requirement_satisfied": false
+  },
+  "metadata_input_sha256": {
+    "experiments/process-v1/policy.json": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+    "official/competition/experiment-split-v1.json": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559",
+    "eval/heldout/training-exclusions.json": "80407d6583f51811666fd9df02fa9bba55ead3c0263afdbd426d2d2ad1c31efc",
+    "eval/heldout-v2/training-exclusions.json": "f4c87230ac15aa5041a8ea4b2b94904a728e65ce6831a00026d3ecb0e9e87900",
+    "eval/lora/sft_v8b_val.jsonl": "9a829bf5bff8cb07085c5b667d02bbb2b7c46e87850696d415f0d1ac79364386"
+  },
+  "new_inference_calls": 0,
+  "scripted_model_only": true,
+  "paid_calls": 0,
+  "docker_started": false,
+  "training": false,
+  "campaign_launchable": false,
+  "training_admission": false
+}

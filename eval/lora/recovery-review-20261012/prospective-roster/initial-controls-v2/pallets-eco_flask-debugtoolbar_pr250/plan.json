@@ -1,0 +1,76 @@
+{
+  "at_utc": "2026-10-12T22:13:53.631643+00:00",
+  "state": "FROZEN_CPU_INITIAL_CONTROL_PLAN",
+  "instance_id": "pallets-eco_flask-debugtoolbar_pr250",
+  "repository": "pallets-eco/flask-debugtoolbar",
+  "base_commit": "48de4e4a3c5f14ea72c0cab3cda8fbd5531e3ef3",
+  "workdir": "/workspace/flask-debugtoolbar",
+  "image": "aweaiteam/scaleswe@sha256:4e1941e6e13c6cc6b26a4bcefc1813b65d33fbcbd181f154cd25e729d6631146",
+  "config_digest": "sha256:111c48039eafd4c343830a8ddd89e771f26018b64bd87d189a610118a3774799",
+  "source_hashes": {
+    "dev/lora/collection_environment_control_v2.py": "b2bbfb36bc02f5580face8f9680e490c2bec3577664f0255bd3a6f4553951ce1",
+    "dev/lora/recovery_verification.py": "b24c3dc055e490795334989bca0be4fb67a11cf173dc789060d4335db876197b",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/pallets-eco_flask-debugtoolbar_pr250.receipt.json": "4eefcdaff84302b36723873e662a1be7e9dc119f1071f2b5c3011712c4f41907",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/pallets-eco_flask-debugtoolbar_pr250.manifest.json": "4e1941e6e13c6cc6b26a4bcefc1813b65d33fbcbd181f154cd25e729d6631146",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/pallets-eco_flask-debugtoolbar_pr250.json": "fc5fa71759dd7eb553131b87414dab33d98e3aa73c0444307d5a031dd91ab9f3"
+  },
+  "opaque_inputs": {
+    "evaluator-only.json": {
+      "sha256": "76ef48926ca195e441c182afd0ff55fc6a4eb605b5b52ee8371ab2462817296a",
+      "bytes": 8986
+    },
+    "setup.json": {
+      "sha256": "d9e36187bb4b3de4afc48a8e1a144485a31d683f5413b059f5b1fc4a13dceeba",
+      "bytes": 874
+    },
+    "source.json": {
+      "sha256": "e6e5eecf1a07e02869dad694068ed707f3fc90e806d8b1e65283bb48e18d9380",
+      "bytes": 10987
+    },
+    "agent-input.json": {
+      "sha256": "ca0be3245ead1e0fcd49c406adbd4dddd45e74f8bf0eb37bd584f33106100618",
+      "bytes": 1317
+    }
+  },
+  "opaque_directory": "/home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012/pallets-eco_flask-debugtoolbar_pr250/initial-controls-v2",
+  "reference_filter": {
+    "reference_sections": 3,
+    "excluded_test_sections": 0,
+    "retained_reference_sections": 3,
+    "protected_paths_count": 3
+  },
+  "reference_source_only_sha256": "18b3e77c1571dd8fd78bdfb43083dfe3eca456f9bd1b9c7bac44f73aa73e2ef3",
+  "f2p_count": 4,
+  "p2p_count": 24,
+  "schedule": [
+    "empty",
+    "reference"
+  ],
+  "reference_condition": "Run only if empty has all declared F2P failed and all P2P passed, without infrastructure errors.",
+  "cpu_cores": 1,
+  "memory_bytes": 4294967296,
+  "pids_limit": 512,
+  "network": "none",
+  "gpu_devices": 0,
+  "container_runtime": "runc",
+  "setup_timeout_seconds": 300,
+  "verification_timeout_seconds": 300,
+  "max_containers": 2,
+  "minimum_free_disk_before_pull": 32212254720,
+  "maximum_reported_image_bytes": 8589934592,
+  "automatic_retry": false,
+  "model_calls": 0,
+  "runner_version": 2,
+  "image_identity_policy": "Require frozen registry digest, manifest/config relation, platform, workdir and rootfs; Docker Id may be the bound manifest or configuration digest.",
+  "test_identity_policy": "Exact node IDs and all phases; no summary or marker fallback.",
+  "setup_policy": "Reviewed source setup only in a newly owned no-mount task container. Every failure stops the attempt.",
+  "output_policy": "Raw patch/test/output data stays outside workspace. User-facing receipts contain counts and hashes only."
+}

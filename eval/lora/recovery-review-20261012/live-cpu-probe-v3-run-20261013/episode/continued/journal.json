@@ -1,0 +1,38 @@
+[
+  {
+    "command": "cd /workspace/gemma-recovery-probe && git add -N .",
+    "exit_code": 0,
+    "origin": "agent-runtime",
+    "state": "EXECUTED",
+    "stderr": {
+      "bytes": 0,
+      "file": "command-0000-stderr.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 0,
+      "file": "command-0000-stdout.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "timeout_seconds": 240,
+    "workdir": "/workspace/gemma-recovery-probe"
+  },
+  {
+    "command": "cd /workspace/gemma-recovery-probe && git diff --binary 9f907d0ddf3171801520f1fbeb784d34d641f13d",
+    "exit_code": 0,
+    "origin": "agent-runtime",
+    "state": "EXECUTED",
+    "stderr": {
+      "bytes": 0,
+      "file": "command-0001-stderr.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 143,
+      "file": "command-0001-stdout.bin",
+      "sha256": "82e2cc593bf2e564bb98ca2db953ea02d721ea0de78336a70dbca207dee09ba7"
+    },
+    "timeout_seconds": 240,
+    "workdir": "/workspace/gemma-recovery-probe"
+  }
+]

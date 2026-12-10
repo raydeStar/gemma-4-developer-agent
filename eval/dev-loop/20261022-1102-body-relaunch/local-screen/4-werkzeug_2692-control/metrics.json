@@ -1,0 +1,40 @@
+{
+  "task": "werkzeug_2692",
+  "arm": "control",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 101.031705848,
+  "agent_error": null,
+  "patch_sha256": "7329c4ee56831ace6ebd20f217f17219a15b9637013ceef12346f51f92fd5663",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "1 failed",
+      "71 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "c5279256767117e914e6a46f319ae3a09e6bdb33555e24e679b03c6ea2ab8dab"
+  },
+  "seconds": 102.989738456,
+  "physical_model_calls": 32,
+  "output_tokens": 6680,
+  "input_tokens": 262341,
+  "cost_usd": 0.0,
+  "transport_errors": 0,
+  "protocol_errors": 0,
+  "tool_calls": 30,
+  "first_edit_call": 23,
+  "locator_call": null,
+  "locator_before_edit": false,
+  "transport_failure": null
+}

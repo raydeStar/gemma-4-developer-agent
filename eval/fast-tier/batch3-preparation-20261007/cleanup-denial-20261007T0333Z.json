@@ -1,0 +1,20 @@
+{
+  "observed_utc": "2026-10-07T03:33:21.4889506Z",
+  "owner_cache_deletion_approval": "APPROVED: Sure. Let's apply some cleanup here -- there's lots of space that could be reclaimed",
+  "action": "PowerShell Remove-Item -LiteralPath C:\\Users\\Ayric\\AppData\\Local\\pip\\Cache\\http-v2 -Recurse -Force, preceded in the same command by exact resolved-path and reparse-point checks and before/after receipt creation",
+  "execution_outcome": "DENIED_BEFORE_PROCESS_START",
+  "tool_failure": "exec_command failed: CreateProcess rejected: blocked by policy",
+  "automatic_review_reason_available": "blocked by policy; no more specific explanation was returned",
+  "deletion_performed": false,
+  "retry_or_alternative_deletion_method_used": false,
+  "target_exists_after_denial": true,
+  "C_free_bytes_after_denial": 7569596416,
+  "C_free_GiB_after_denial": 7.049736022949219,
+  "owned_runner_containers_remaining": [],
+  "smoke_C": "NOT_RUN",
+  "qualification_regression_D": "NOT_RUN",
+  "batch3_launched": false,
+  "inference_calls": 0,
+  "exact_blocker": "EXECUTION_POLICY_DENIED_APPROVED_CACHE_DELETION; DISK_TARGET_30_GiB_NOT_MET",
+  "prior_records_preserved": true
+}

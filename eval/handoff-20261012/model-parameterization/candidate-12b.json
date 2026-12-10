@@ -1,0 +1,17 @@
+{
+  "candidate": "submissions/v4-12b",
+  "control": "submissions/bf-verifyskill4",
+  "change": "Only agent.yaml model declaration 31B -> 12B",
+  "files": {
+    "agent.yaml": "4fc9162e42d06829b2e7c59ceec3d30af7411635446f570c820e6e08f167a692",
+    "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "prompts/system.md": "90af9fc7a8cd215a1b2a170847d06f6fcde373fd5d67f098d79c1a32b777986e",
+    "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+    "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+  },
+  "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "status": "CPU preparation; no inference or upload",
+  "scope": "Separate model study, no changes to the frozen guard or locate candidates"
+}

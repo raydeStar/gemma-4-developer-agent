@@ -1,0 +1,81 @@
+{
+  "at_utc": "2026-10-12T22:22:51.053812+00:00",
+  "state": "INITIAL_CPU_ENVIRONMENT_SCREEN_CLOSED_NOT_COLLECTION_READY",
+  "previous_goal_turn": "PROGRESS: metadata identity correction and frozen preflight failure preserved.",
+  "scheduled_roster_tasks": 16,
+  "initial_controls_passed": 6,
+  "passing_repositories": [
+    "dbader/schedule",
+    "h5io/h5io",
+    "livekit/python-sdks",
+    "pallets-eco/flask-debugtoolbar"
+  ],
+  "passing_task_ids": [
+    "dbader_schedule_pr15",
+    "livekit_python-sdks_pr194",
+    "pallets-eco_flask-debugtoolbar_pr242",
+    "pallets-eco_flask-debugtoolbar_pr250",
+    "h5io_h5io_pr79",
+    "h5io_h5io_pr69"
+  ],
+  "task_test_invocations": 15,
+  "containers_created_and_removed": 16,
+  "distinct_tasks_with_test_invocations": 9,
+  "remaining_owned_containers": [],
+  "batch_session_id": 79742,
+  "batch_worker_exited": true,
+  "batch_scheduled_slots": 9,
+  "batch_started_workers": 7,
+  "batch_preparation_failures": 2,
+  "batch_unstarted": [],
+  "source_bindings_verified": 141,
+  "frozen_plans_verified": 12,
+  "repeat_stability_verified": false,
+  "training_release": false,
+  "campaign_launchable": false,
+  "limitations": {
+    "missing_image_tasks": 3,
+    "reference_syntax_rejections": 3,
+    "unsupported_patch_header_tasks": 2,
+    "unclassified_repeated_phase_tasks": 2,
+    "original_image_preflight_code_errors": 1,
+    "categories_overlap": "schedule_pr64 has both missing image and malformed reference patch."
+  },
+  "cpu_validation": {
+    "unit_tests_passed_this_turn": 14,
+    "upstream_partial_patch_probe": 1,
+    "synthetic_git_path_probes": 3,
+    "first_patch_audit": "32 exit129 tool-usage errors from unsupported --allow-empty; preserved and corrected in r2, not patch failures.",
+    "batch_preparation": "First stopped at unsupported patch header; seven prepared plans reused unchanged, failed slot retained, final untouched slot attempted once and failed the same format admission."
+  },
+  "free_c_drive_bytes": 81193840640,
+  "inference_calls": 0,
+  "gpu_calls": 0,
+  "paid_calls": 0,
+  "owner_gpu_hold": "Active. No local model job or automatic GPU restart authorized.",
+  "next": [
+    "Implement and synthetically verify Git path handling and pytest subtest/report provenance without changing frozen attempts.",
+    "Bind full container environment capture/restore rather than only repository files.",
+    "Prepare exact CPU remediation plans for failed/unavailable environments; no automatic retries or roster replacements.",
+    "Resolve collection engine, teacher/provider and hard cost bounds before generation or training."
+  ],
+  "evidence_sha256": {
+    "eval/lora/recovery-review-20261012/collection-environment-checkpoint-20261012T222106.json": "c7f6f732d408aef5f89ed130d1fbd744c74af1668c88ca8d5282c142f5409826",
+    "eval/lora/recovery-review-20261012/prospective-roster/remaining-environment-batch-20261012-r2/result.json": "356c6bcb07de07ba3e59911ee58e12fce1516a68eb0a60aa70e41a61846d2506",
+    "eval/lora/recovery-review-20261012/prospective-roster/patch-framing-audit-20261012-r2/result.json": "60c9c25ae7fbc3562784d01602bfa147d2476f50537295d6329a7878c6ebb6ee",
+    "eval/lora/recovery-review-20261012/prospective-roster/opaque-diagnostics-20261012.json": "1e35d8601419f990bb5957b522df67184297f4842b0ac275382dc06ed0fbfefc",
+    "eval/lora/recovery-review-20261012/prospective-roster/source-environment-docs/patch-application-audit-20261012.json": "0fc6fd72280f323f8eefacc6aac1fe80ef767741e3d459f5905141bbb6f4dfbd",
+    "eval/lora/recovery-review-20261012/git-patch-path-probe-20261012.json": "088bf2760eb3ea78be5ee74a73d7543c79be09a35878385c7af5bdd6d1906b58",
+    "dev/lora/close_collection_environment_controls.py": "03d8fb8f0bb905c2dfceef348db0c14d0e771dad35e99687572f11f0810e7a49",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/failure.json": "37b6eea3850b8a0373a6a5368b7a9fcbe8b2a203bb3cfe94cd5de340c540ecbc",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/frictionlessdata_frictionless-py_pr806/result.json": "0bf3ec09675ea0fa11f09b8efc189be85a3434a2590b651c345c79ac0ab1c7c4",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/dbader_schedule_pr15/result.json": "66e5a2114a029c4155d44d22bbf2b86d0a4edfc54e2dd24715e4467db8305b80",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr1095/result.json": "6059bb18043b0a650d74fe42479c35680561fc18c1e2031df92597dc2a4a4e89",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr503/result.json": "62a2bbaa464eeb8c45b329def5f1e8f3b50b8a96442657089feca29e3c8022ab",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/livekit_python-sdks_pr194/result.json": "e4d32da4a1ecc0e600ec9755e330b002929ef07c034e906d4c25270893b58554",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/pallets-eco_flask-debugtoolbar_pr242/result.json": "d200124cc25498569a10933628be3b777d553bd2c106b01ad2ada0e40ff77c2d",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/pallets-eco_flask-debugtoolbar_pr250/result.json": "f9a0eff86b68e0fdb4aa88d20117492e84ea7e44efbc29c8910b2d65b1648651",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/h5io_h5io_pr79/result.json": "3ec5480af5bbc1e3309f902a676d77ee2a39baa2edf90abaeff3ceb359494b3e",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/h5io_h5io_pr69/result.json": "12df41767dbff3ca133487cd3135cabeb95b5105f049875eb26dc0533ddc8201"
+  }
+}

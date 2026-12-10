@@ -1,0 +1,25 @@
+The corrected text-only attempt passed its CPU and installed-source admission checks, but automatic approval review rejected the single GPU launch before supervisor process creation. No model load, inference, prefix observation or viability call ran. No retry or alternate route was attempted. The new isolated Linux overlay was removed; checkpoints, wheels, prior records and all current checks are retained.
+
+The reviewer rejected the action because the original trusted user instruction prohibited GPU/model calls and the later relayed approval was treated as untrusted context that could not override it. This is an authorization blocker, not a runtime/model result. See launch-denial-receipt.json. No supervisor terminal receipt exists because the supervisor never started.
+
+The corrected runner places all startup, model construction, evaluation and exception handling inside main(), called through the main-entry guard. The synthetic CPU import/spawn check observed no import output/file-tree changes, no Torch/vLLM import, one synthetic constructor call in the parent, a separate __mp_main__ child and no child startup/receipt writes. Spawn was retained. The final runner SHA256 is e55d50576671f6d830b5655362c88c2c28eecb5b393671118d3e4a4d15f23655. Parent-only supervisor receipts use PID binding and atomic replacement; the final terminal file would be written once. The old worker-written A1_FAILED remains unchanged and is annotated as non-authoritative in prior-bootstrap-annotation.json.
+
+All 41 retained V25 wheel hashes were freshly checked. Required imports actually resolved vLLM0.19.1, Transformers5.13.1, compressed-tensors0.15.0.1 and xgrammar0.2.5.post1 from the new overlay. Seven installed source files were byte-equal to their exact V25 wheel members; file SHA256 and original line anchors are in source-admission.json and source-evidence/. The branch evidence is:
+
+- EngineArgs forwards limit_mm_per_prompt (arg_utils.py:1429); ModelConfig maps it to limit_per_prompt (config/model.py:628).
+- The actual CPU MultiModalConfig returned zero image/video limits. Gemma4 supports those modalities; this checkpoint has audio_config=null, so an unsupported audio limit was not supplied.
+- Gemma4's vision tower and projection share the marked tower context (gemma4_mm.py:931-935).
+- All-zero modality limits select no_init_weights and StageMissingLayer (interfaces.py:260-261,280-285).
+- AutoWeightsLoader returns without loading StageMissingLayer; no_init_weights prevents device allocation (utils.py:267-268,575-576).
+
+These establish the installed source/control path. Actual runtime tower omission, text/embedding/head weight inspection and absence of multimodal profiling remain UNMEASURED because the launch was denied. The unexecuted runner requires all of them to pass before a harmless readiness request and the 17 observations. Missing text/meta weights, non-normalizing raw scores or unexpected nonzero multimodal profiling would stop the attempt.
+
+The planned context17408 was explicitly admitted and differs from prior11993. It fits a completely CT-formatted16384-token harmless input plus1024 output tokens. The unexecuted viability code preserves the full template, ignores EOS and requires exactly1024 output tokens. No maximum-context or16k/1k throughput claim is made. The 17 existing prefixes remain bound and NOT_EXECUTED in unexecuted-results-17.json.
+
+Checkpoint provenance remains eight full SHA256/size matches between official Kaggle V2 and bound HF revision ca9d5250d08695be35f2d632b434938b6d4aecfe. Seven small files were freshly rehashed; weights size was rechecked and its prior full streamed SHA256 retained. No model download, authentication change or agreement acceptance occurred in this attempt.
+
+Two CPU preparation failures are preserved: bytecode creation initially failed the import file-tree test, corrected by disabling bytecode before import; a source-search needle initially used the wrong forwarding field, corrected against the actual two source branches. They were resolved before the denied GPU launch, without model changes.
+
+This is CT-PROXY: RTX4090/TP1 and read-only local base rather than established Kaggle base parity, eager execution, raw one-token observations rather than the starter served/harness path, and context17408 rather than32768. The critical V25 pins pass; pip check remains nonclean, including xgrammar's Transformers<5 metadata constraint and unused harness dependencies. Parser and numerical equivalence remain unmeasured. No A2 ladder, BF16 GGUF, MTP, grader, task episode, agent dispatch, candidate repair, fingerprint execution or submission occurred.
+
+The separately authorized ledger began21:24:33UTC, evaluation cutoff21:39:33UTC, inclusive cap21:49:33UTC. Prior90-minute records were not reset or erased. cumulative-cost-ledger.json records measured wall time and zero new GPU time. Cleanup finished21:34:03.946UTC; the removed owned tree contained3007088745logical bytes. Shared bases and checkpoint files were untouched. Further GPU work is blocked until approval review accepts authorization; no further launch is planned in this task.

@@ -1,0 +1,40 @@
+{
+  "at_utc": "2026-10-12T13:51:31.356931+00:00",
+  "goal": "ACTIVE; original handoff not finished",
+  "local_guard": {
+    "session_id": 37755,
+    "run": "eval/dev-loop/20261012-1156-ts25-heldout-editguard-r1",
+    "last_recorded_rows": 44,
+    "state": "running"
+  },
+  "local_controller": {
+    "session_id": 74237,
+    "script": "eval/handoff-20261012/continue_local_sequence.py",
+    "state": "waiting for guard; then records guard readout and starts one frozen locate run",
+    "journal": "eval/handoff-20261012/local-sequence-events.jsonl",
+    "no_manual_duplicate_launch": true
+  },
+  "colab": {
+    "notebook": "https://colab.research.google.com/drive/1Mp_FzGC_t4-0LhJDOUIvqlEMx4vPwTpl",
+    "tab_id": "1286687916",
+    "browser_id": "3",
+    "cell_id": "2ePm3-nTPTFs",
+    "state": "blocking fresh A100 setup; competition, wheelhouse and adapter downloads finished; model31B downloading as of13:48UTC; install and admission pending",
+    "start_utc_approx": "2026-10-12T13:14:00Z",
+    "cleanup_target_utc": "2026-10-12T16:55:00Z",
+    "revised_study_estimate_units": [
+      15,
+      20
+    ],
+    "prior_probe_units_estimate": 6.7
+  },
+  "heldout_v2": "READY:82 tasks13repos; no inference/upload; release-readiness-20261012.json",
+  "research": "Latest Claude hypothesis CPU check complete: grounded18 vsB0033 write/edit calls,3 vs17 missing-parameter failures,2 vs14 wasted identical retries in original two-task/two-trial-per-arm panel. JSON quoting parser sensitivity confirmed by reconstructed inputs; historical raw quoting unknown. Report grounded-parser-check.json. No additional paid study scheduled.",
+  "next": [
+    "Monitor local controller for guard readout/locate launch; do not launch duplicate.",
+    "Monitor Colab setup; runtime admission must pass before64 task runs.",
+    "Recover v9 result files, compare pairs and error/timeout outcomes, delete runtime promptly.",
+    "Read locate final result and decide whether its prepared conditional follow-up clears and fits remaining daily budget.",
+    "Final report and goal completion only after required runs are closed."
+  ]
+}

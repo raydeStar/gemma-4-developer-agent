@@ -1,0 +1,684 @@
+{
+  "kind": "FULL_PINNED_NATIVE_TRANSPORT_CPU_CHECK",
+  "passed": true,
+  "finished_at_utc": "2026-10-05T14:12:15.091040+00:00",
+  "vocab_only": true,
+  "n_gpu_layers": 0,
+  "load_mtp": false,
+  "model_contexts": 0,
+  "generation_requests": 0,
+  "server_started": false,
+  "native_version": "0.5.0-dev",
+  "native_process_seconds": 0.6783015999826603,
+  "wall_seconds": 1.4927955000312068,
+  "model": {
+    "path": "official/gguf-standin/gemma-4-31B_q4_0-it.gguf",
+    "sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b"
+  },
+  "requests": [
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-b00.json",
+        "sha256": "4d80b80495e6e8289068b38f059fd21bd9a1ba622dff47502a229246db4b5dcb"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/escaped-string-replay-b00-render.json",
+        "sha256": "10b77e3c2b4020043d4e5ff39c63139f766d04e074e1b46856dd58c73935043a"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/escaped-string-replay-b00-tokens.json",
+        "sha256": "81de84e49b3698ba7370c8b9907844a5099e2569c300e8c11a202b5055c5448c"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/escaped-string-replay-b00-prefix.json",
+        "sha256": "58040d9d742fc6d6bdab69f66bd47c730956839f76f64c019acc3f2e33f3a8ad"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-replay.json",
+        "sha256": "528320055be0ae6d151526beb913dde479d69d4fe20333552228252afa5d0fe8"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/escaped-string-replay-replay-render.json",
+        "sha256": "3a3e6e0012203da2fa23d6bebe3363261c3dc7a0f292908da0a908ed70c3569e"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/escaped-string-replay-replay-tokens.json",
+        "sha256": "e8e0cd7c446bdf764cea3c19972866d06cdc3805dca8c3157ef7042962ca2e0a"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/escaped-string-replay-replay-prefix.json",
+        "sha256": "b2218201a8d4ceca330aacd7b71aeb2bd287357eadf2dfa825cbb0e28f1409ee"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-b00.json",
+        "sha256": "7481ddfa85d2a94c46076d501f8b4965465d752c1eaba00bc3d7570cb3294f01"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/fixture-api-repair-b00-render.json",
+        "sha256": "4fc8671713de01880543d79ce7f1a6718afaa55d5bf30beede575dbb1d482c1b"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/fixture-api-repair-b00-tokens.json",
+        "sha256": "6bd20ff754bf6b61c3d0a117a9b15cb81248a580e7b9c28950bffb48399485a3"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/fixture-api-repair-b00-prefix.json",
+        "sha256": "44b77a10b6330fc4a7f882305b39e7aadee7e288296a2d79f9fb927543c702ab"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-replay.json",
+        "sha256": "721b82070c5ebd9aedb54406268a51cf4e1067272ae743da1bbda4bb4cd0c6e2"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/fixture-api-repair-replay-render.json",
+        "sha256": "a17265116ca221650d4689933b2723ed07678f5571859f7d926a7eec3479ceb3"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/fixture-api-repair-replay-tokens.json",
+        "sha256": "78e73f75d3fe0fe5fdab0cff0d7299da1ad81a4cf221f77d82b1e01311deb6b2"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/fixture-api-repair-replay-prefix.json",
+        "sha256": "8b80d04be82c91b325cd44974767edb2f3d0bf71f71b9d05d565ff11294bb935"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-b00.json",
+        "sha256": "1f9fc251255b959784324a7398899e66da2bd214ff1bd1e7afb400c3f156c7a6"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/ordinary-replay-b00-render.json",
+        "sha256": "5ef441f961d7971b4c7665cd47900ed2988a9a2e00b8b5a1e4a666f26977759f"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/ordinary-replay-b00-tokens.json",
+        "sha256": "005af6f65054a9a614f73e8fa45f1cc424ed8131b935cda5ccc17946d03a0238"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/ordinary-replay-b00-prefix.json",
+        "sha256": "89b9f34d0a208cf288da9b1c077d756a5a55db4389799b76307de5f8b0d9ea8d"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-replay.json",
+        "sha256": "ff6a77cbdc77e47b57a4793f75dd4658dc6b20a9561fc54d8cc3edc6a69dfd65"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/ordinary-replay-replay-render.json",
+        "sha256": "51f3eef73de8166491de491f55cfd9d9cf87d4fe2c6a226adda256334a37824a"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/ordinary-replay-replay-tokens.json",
+        "sha256": "0702d24744a41dba70963c4dc257d4bf68a933d67a9c52266a30e4a4c1f0f142"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/ordinary-replay-replay-prefix.json",
+        "sha256": "34c3a75c4d7fb1311df47eb0de675be74fab24b5b45e7cd28060dd9f10fe3243"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-b00.json",
+        "sha256": "757f6e0aa16494d767012c382322853097755ba5308d3e12431b5345b343506b"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/setup-only-failure-b00-render.json",
+        "sha256": "4f9fef49526eefca32c555b8bddaef683556532afc91b13c20d460a269c435de"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/setup-only-failure-b00-tokens.json",
+        "sha256": "4e86764223e69f608d1de4f4ef85b316bcfacc2b57999158a016484b9ee6aa7b"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/setup-only-failure-b00-prefix.json",
+        "sha256": "f5bcd87cbfab22fd594ef65819669f9eda507622ce46ff046a8134539f3d90a8"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-replay.json",
+        "sha256": "db17d12add57425eb0470a934bc99499f4c3a436625317e9907373216b1960ed"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/setup-only-failure-replay-render.json",
+        "sha256": "b55c33041198269cd5009ae2d7648192a6ffef37079412b6c724a58092d6bb3d"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/setup-only-failure-replay-tokens.json",
+        "sha256": "0fc9925ec3f2eba6a6b46552dacfe774976855821fda3341319abbb0999e7ce4"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/setup-only-failure-replay-prefix.json",
+        "sha256": "e2b756d14fc7ea8c451060b6e0ad56662d7337981560d0bdcd9167fb0fd6d18e"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-b00.json",
+        "sha256": "6e3339c3816877eb6fc21beff59540dce8fa5639a42fcbcefa6ccd07458e71cb"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unicode-replay-b00-render.json",
+        "sha256": "233101f58b63fdf39731f59fe2fe299aaae883a530e9c5134918da1b41004109"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unicode-replay-b00-tokens.json",
+        "sha256": "54819320d2a1201bf621af20cc34c6a1fb245be921af122ebfbd585a7a8f93a0"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unicode-replay-b00-prefix.json",
+        "sha256": "2e44ed3f1d6c94d6ed3e46c40662c53d68cffd339fb21f84e594ae08a1dc2bd2"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-replay.json",
+        "sha256": "34d190533eeb6ef9f15519fdaccd84918ccc7ba49bf58eb11b9eaec2361cae1a"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unicode-replay-replay-render.json",
+        "sha256": "6db1628c638d69898e0e329468bf4ffbcc4cdb2f3461b82eb5a3357677b9a351"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unicode-replay-replay-tokens.json",
+        "sha256": "48634c7e283f01fea643d4c8e88a61f1a82d1276bf7b4037d9b667e2dc4fde11"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unicode-replay-replay-prefix.json",
+        "sha256": "4ac75f84f6736325a55d39e98bf551a4b72617b3fea4387da949977a256465c9"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-b00.json",
+        "sha256": "401ea2dc8e74e47347e1fd750535673aef8426daa8995268e9c12e366597d7bd"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unsupported-expectation-b00-render.json",
+        "sha256": "ead8b5c7e7c57ae80267b8a884a788515f09a1742ab20ce98072e75cbc22db42"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unsupported-expectation-b00-tokens.json",
+        "sha256": "1ceebb5acbbbdd48bfc54e6b9cb4dfe1d7896454e1dbc160024ce2256b55d9ba"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unsupported-expectation-b00-prefix.json",
+        "sha256": "828bcea113ebadf3867da3e4dd5d822de30e812be2f945c9171dbb25e7c7fca9"
+      }
+    },
+    {
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-replay.json",
+        "sha256": "1b14ec66262b2fd040ae334daacec672330dc83179313105a40a135c02c7bb8e"
+      },
+      "render": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unsupported-expectation-replay-render.json",
+        "sha256": "4cd2a52281e96e49fef54be9522f0ba2931902534bdb9ae3c0664f6c5b70a82a"
+      },
+      "tokens": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unsupported-expectation-replay-tokens.json",
+        "sha256": "897e41e00d26ec02d2fbbfd1f033e80702ae85fde661aa5869a86332c3ec4a1b"
+      },
+      "prefix": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/unsupported-expectation-replay-prefix.json",
+        "sha256": "eb7cffb32b8ae9c935c03c55612d5c23980bf8ca7c6b0021ecd55a8dbf3b8843"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "escaped-string-replay-b00-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "escaped-string-replay-b00",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1151
+    },
+    {
+      "id": "escaped-string-replay-replay-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "escaped-string-replay-replay",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1210
+    },
+    {
+      "id": "fixture-api-repair-b00-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "fixture-api-repair-b00",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1087
+    },
+    {
+      "id": "fixture-api-repair-replay-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "fixture-api-repair-replay",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1146
+    },
+    {
+      "id": "ordinary-replay-b00-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "ordinary-replay-b00",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1090
+    },
+    {
+      "id": "ordinary-replay-replay-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "ordinary-replay-replay",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1149
+    },
+    {
+      "id": "setup-only-failure-b00-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "setup-only-failure-b00",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1036
+    },
+    {
+      "id": "setup-only-failure-replay-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "setup-only-failure-replay",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1095
+    },
+    {
+      "id": "unicode-replay-b00-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "unicode-replay-b00",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1114
+    },
+    {
+      "id": "unicode-replay-replay-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "unicode-replay-replay",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1173
+    },
+    {
+      "id": "unsupported-expectation-b00-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "unsupported-expectation-b00",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1116
+    },
+    {
+      "id": "unsupported-expectation-replay-original",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    },
+    {
+      "id": "unsupported-expectation-replay",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1175
+    },
+    {
+      "id": "nonnull-reasoning-and-null-content",
+      "expected": "PASS",
+      "actual": "PASS",
+      "prompt_tokens": 1100
+    },
+    {
+      "id": "malformed-nonnull-reasoning",
+      "expected": "ERROR",
+      "actual": "ERROR",
+      "prompt_tokens": 0
+    }
+  ],
+  "changes": [
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/escaped-string-replay-b00.json",
+        "sha256": "c13057f74b329ffddef19622be81f3cd4a0bc02f9d122d21817918db6eeb8165"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-b00.json",
+        "sha256": "4d80b80495e6e8289068b38f059fd21bd9a1ba622dff47502a229246db4b5dcb"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/escaped-string-replay-replay.json",
+        "sha256": "3f40fa9d2669388f7f353441368c27ca7af2a4071464ce668611a2846a15ce64"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-replay.json",
+        "sha256": "528320055be0ae6d151526beb913dde479d69d4fe20333552228252afa5d0fe8"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/fixture-api-repair-b00.json",
+        "sha256": "db819e899f057b5bc701675fd2b9967692a4788119d193ae1fc60ba996f2ca71"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-b00.json",
+        "sha256": "7481ddfa85d2a94c46076d501f8b4965465d752c1eaba00bc3d7570cb3294f01"
+      },
+      "omitted_message_indices": [
+        2,
+        4
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/fixture-api-repair-replay.json",
+        "sha256": "0e29bc3d44ba51f1725ab6c6583ebe3e2a825fd96134e14e02243708da24e1ae"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-replay.json",
+        "sha256": "721b82070c5ebd9aedb54406268a51cf4e1067272ae743da1bbda4bb4cd0c6e2"
+      },
+      "omitted_message_indices": [
+        2,
+        4
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/ordinary-replay-b00.json",
+        "sha256": "5edeeedec56b0992d0cb8d786b5f04d9ce8b69746c72f7eb48927970a759f9a2"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-b00.json",
+        "sha256": "1f9fc251255b959784324a7398899e66da2bd214ff1bd1e7afb400c3f156c7a6"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/ordinary-replay-replay.json",
+        "sha256": "2f4f1c6d48d61ed8bce795ae52ef41f80148eecea435de642ec17ed77d1ca00c"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-replay.json",
+        "sha256": "ff6a77cbdc77e47b57a4793f75dd4658dc6b20a9561fc54d8cc3edc6a69dfd65"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/setup-only-failure-b00.json",
+        "sha256": "7a3cdfb03a2f46b8e2a09d7442f1a3ed34e19ee7f8cd3fae3c6ffb65ce7b0afd"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-b00.json",
+        "sha256": "757f6e0aa16494d767012c382322853097755ba5308d3e12431b5345b343506b"
+      },
+      "omitted_message_indices": [
+        2,
+        4
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/setup-only-failure-replay.json",
+        "sha256": "4a72c4265f28002f11964c8d26ef12103775ff9570e6f8a783c7fcabba94a494"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-replay.json",
+        "sha256": "db17d12add57425eb0470a934bc99499f4c3a436625317e9907373216b1960ed"
+      },
+      "omitted_message_indices": [
+        2,
+        4
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unicode-replay-b00.json",
+        "sha256": "685f48692846a772d446ea3bf118ca6fa3d4afdd0230c28efe803dc361de79e5"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-b00.json",
+        "sha256": "6e3339c3816877eb6fc21beff59540dce8fa5639a42fcbcefa6ccd07458e71cb"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unicode-replay-replay.json",
+        "sha256": "ef4a9cc3764471a79336b7ce11f434f11ea6d446902bd1ecc90794f2feed08d9"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-replay.json",
+        "sha256": "34d190533eeb6ef9f15519fdaccd84918ccc7ba49bf58eb11b9eaec2361cae1a"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unsupported-expectation-b00.json",
+        "sha256": "e882a9e3ff94eb55f94e9d604180007247a35f1d2105ea73bb40069a24f89821"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-b00.json",
+        "sha256": "401ea2dc8e74e47347e1fd750535673aef8426daa8995268e9c12e366597d7bd"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "original": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests-exported/unsupported-expectation-replay.json",
+        "sha256": "048f4c0ae690cc897873194860b9e20eaee67f8d2f7953e2ad1ab27b3fe09cd1"
+      },
+      "corrected": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-replay.json",
+        "sha256": "1b14ec66262b2fd040ae334daacec672330dc83179313105a40a135c02c7bb8e"
+      },
+      "omitted_message_indices": [
+        2,
+        4,
+        6
+      ]
+    }
+  ],
+  "native_inputs": [
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/transport-canary.cpp",
+      "sha256": "aae43abd5e25fcc85264152d94c8bdf419e1650bbaa841bda24910b49db2f018"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/transport-canary.exe",
+      "sha256": "3c5e96d37e8f34b1d6ecdc082e147f9b29178b261d15466f97de76e3c7c4e382"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/build.cmd",
+      "sha256": "306196b3ca125c8fd064aa97f7cccda704192be8f281ade09f44234f53ea3e9d"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/normalize.py",
+      "sha256": "d1ada40333cedaee6ec5160b9d187e6b908f30c2bcc462776b61f128f0821ed7"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/transport.py",
+      "sha256": "b59b0c1ea309dc8a119818cf8919fa0e1e35c8332c6fd7222fa9f46b68f4ae18"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/check_transport.py",
+      "sha256": "d135eebc329e02da37ae0a5049defd3b79709bce70dc2560ba75f012ed878888"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-source/tools/server/server-common.cpp",
+      "sha256": "c9602283014f6f4a5b035546ba02b0e8b8f10306bb7c7454c4e3e3d2d16d6648"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-source/tools/server/server-common.h",
+      "sha256": "635a7e37085dee6a1a3767bed21793bf1879828372e359350cae2c75fb167b17"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-source/tools/server/server-context.cpp",
+      "sha256": "ee562595798dfeb4f2565ea2bea1fc5857bc439cb35360366440185ffc8ffa53"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-source/common/chat.cpp",
+      "sha256": "3d28ec8d7d0d96c4b462b69026deaac3d6454327ae87ff09aeec7451c43f73f1"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-source/common/chat.h",
+      "sha256": "12b3f8a287698b1b5f3f4e020e52162f5026b06596b55946fa865a4a0b3c4abc"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-source/common/common.h",
+      "sha256": "1c1da208649f0f8955610d975d57b0a63cd35d60a23b3e2765e6ad19c392cc45"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-source/include/llama.h",
+      "sha256": "0199c9f12a5dd4099191a9b508d62ad715212981d181046a0d29750c57dd8694"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-build/tools/server/server-context.dir/Release/server-common.obj",
+      "sha256": "10c9c4bbe0690b8c579337ea716df23ac85bf04fab05ee21b4448894d7216f3b"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-build/common/Release/llama-common.lib",
+      "sha256": "d14dc084c64f7a1049f6722de507ddee4daa2d2cb6ad7138a1d473c37b1c7acf"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-build/src/Release/llama.lib",
+      "sha256": "bc37fe3429c20ffb9bc5ff5fc3d10da5df5887b92294bcf6310b036861cf18bc"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-build/tools/mtmd/Release/mtmd.lib",
+      "sha256": "a0a14a4b913ce94c9255c0e083cf483496d9258817f01cbbb73539b11fb9316b"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-build/ggml/src/Release/ggml.lib",
+      "sha256": "f71506351443bb30b97fdd398ea417164222fe16e328fe6d702f470be902c4d1"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-build/ggml/src/Release/ggml-base.lib",
+      "sha256": "97e654972b54e284fd6d5398cb5ad61a4daedda2fe07c63881ba0fb768f59fcb"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama-common.dll",
+      "sha256": "5a07bd8dfb7626476a47b4931e278c82518991b4faf85ce42cde82eb0ce6bb50"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama.dll",
+      "sha256": "8bc4713fde3b48a35c06c6d503c9fd128d349275e6fad6b48d235796c9d9739f"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml.dll",
+      "sha256": "da454325a1cdb658c469983ef78bc7c23a2729394607c2583446db4c19f7bcda"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-base.dll",
+      "sha256": "be315e18c795d15658f5d13b4a6e0b4cd534b7d69f6d4093db60ea74b0ada159"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/mtmd.dll",
+      "sha256": "592ed18ee70d874c9d80ec0c9eb014258c10d9087462e03f8fc00b9acfb47b9a"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/native-input.json",
+      "sha256": "548213f3dd5e013eeb730e84556def5933ff5b372157c806988da746556a0711"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/native.stdout.json",
+      "sha256": "19f1f28f5c3d918929aa27810a08126a513767a882053ce2b9a2c67f0fa54ce9"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu/native.stderr.txt",
+      "sha256": "7c11ef2332c12f1a7acb1441cecaa10edc4a95e7d813c9971e9e237c4696d9a4"
+    }
+  ],
+  "limitations": "Pinned server-common object and native template/tokenizer with vocab-only metadata. Live HTTP/service, model generation and hosted fidelity remain unproven.",
+  "quip": "The whole instrument parses; its performance awaits the recital."
+}

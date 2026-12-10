@@ -1,0 +1,27 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "sqlfluff_2641"
+  ],
+  "bundles": [
+    "ext-budgetfit-v5",
+    "v5l-bflimits"
+  ],
+  "max_bench_minutes": 490,
+  "note": "Paired full54: v5l-bflimits vs ext-budgetfit-v5. task_parallel=1, time_scale=1. No promotion.",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1792270448.6104226,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+  }
+}

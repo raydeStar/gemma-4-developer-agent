@@ -1,0 +1,93 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-20261016",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+   "packaging_690"
+  ],
+  "patch_validation": true,
+  "bundles": [
+   "gold",
+   "empty"
+  ],
+  "group_parallel": 2,
+  "max_bench_minutes": 360,
+  "sandbox_root": "/content/heldout-sandboxes",
+  "patch_network_isolation": true,
+  "note": "LoRA pool CPU control: gold must resolve and empty must not. No model.",
+  "_heldout_worker": true
+ },
+ "runs": [
+  {
+   "task_id": "packaging_690",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 3.6259537589999127,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pypa/packaging",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "packaging_690",
+   "bundle": "gold",
+   "wall_seconds": 3.661317858000075,
+   "observations": [
+    {
+     "tests": 166,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/packaging_690/bin/python"
+  },
+  {
+   "task_id": "packaging_690",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 3.6516875080001228,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "pypa/packaging",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "packaging_690",
+   "bundle": "empty",
+   "wall_seconds": 3.6734411870002077,
+   "observations": [
+    {
+     "tests": 166,
+     "failures": 4,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/packaging_690/bin/python"
+  }
+ ],
+ "cpu_only": true,
+ "python": "/content/heldout-runtime/envs/packaging_690/bin/python",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ }
+}

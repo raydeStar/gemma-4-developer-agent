@@ -1,0 +1,111 @@
+{
+ "inputs": [
+  "eval/lora/own_clean_v3.jsonl",
+  "eval/lora/nebius_clean_v3.jsonl",
+  "eval/lora/oswe_clean.jsonl",
+  "eval/lora/scale_clean.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl",
+  "eval/lora/judgments_public.jsonl"
+ ],
+ "include_unjudged": false,
+ "public_unjudged_ok": false,
+ "public_per_repo": 1,
+ "public_max": 300,
+ "max_per_task": 3,
+ "train": {
+  "examples": 316,
+  "tasks": 286,
+  "repos": 264,
+  "by_source": {
+   "own": 54,
+   "oswe": 76,
+   "scale": 182,
+   "nebius": 4
+  },
+  "by_engine": {
+   "local": 39,
+   "kaggle": 15,
+   "public": 262
+  },
+  "est_tokens": 751387
+ },
+ "val": {
+  "examples": 48,
+  "tasks": 44,
+  "repos": 40,
+  "by_source": {
+   "own": 10,
+   "oswe": 14,
+   "scale": 24
+  },
+  "by_engine": {
+   "local": 10,
+   "public": 38
+  },
+  "est_tokens": 149603
+ },
+ "excluded": {
+  "second judge: rejected": 68,
+  "second judge: no verdict": 12,
+  "judge overall 1": 3,
+  "judge overall 2": 106,
+  "unjudged": 2373,
+  "public: too many steps without reasoning": 71,
+  "judge: missing context": 9,
+  "over per-task cap": 0,
+  "over public cap": 81
+ },
+ "val_tasks_own": [
+  "fastapi_14419",
+  "fastapi_14873",
+  "fastapi_5624",
+  "fastapi_9425",
+  "rich_3052",
+  "rich_3777"
+ ],
+ "val_repos_public": [
+  "PennyLaneAI/pennylane",
+  "akarneliuk/pygnmi",
+  "astropy/specutils",
+  "benhoyt/graphyte",
+  "bufbuild/protovalidate-python",
+  "catcombo/jira2markdown",
+  "cloudtools/troposphere",
+  "corenting/immutabledict",
+  "davisking/dlib",
+  "django/channels",
+  "durandtibo/grizz",
+  "ekalinin/nodeenv",
+  "firebase/firebase-admin-python",
+  "fsspec/filesystem_spec",
+  "godaddy/tartufo",
+  "googleapis/python-db-dtypes-pandas",
+  "h5netcdf/h5netcdf",
+  "houfu/redlines",
+  "inveniosoftware-contrib/intbitset",
+  "jaraco/path",
+  "jupyter-server/pytest-jupyter",
+  "kontron/python-ipmi",
+  "mahmoudimus/nose-timer",
+  "mattupstate/flask-principal",
+  "miguelgrinberg/flask-httpauth",
+  "mvantellingen/python-zeep",
+  "numpy/numpy-financial",
+  "optimizely/python-sdk",
+  "petl-developers/petl",
+  "prompt-toolkit/python-prompt-toolkit",
+  "pycasbin/sqlalchemy-adapter",
+  "pysal/spaghetti",
+  "python-hyper/priority",
+  "realpython/codetiming",
+  "scikit-build/scikit-build",
+  "singingwolfboy/flask-dance",
+  "trailofbits/fickling",
+  "your-tools/python-cli-ui"
+ ],
+ "unjudged_kept": []
+}

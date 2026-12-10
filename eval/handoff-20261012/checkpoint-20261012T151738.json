@@ -1,0 +1,92 @@
+{
+  "at_utc": "2026-10-12T15:17:38.847205+00:00",
+  "goal": "ACTIVE for CPU/remote work; local GPU stopped at owner request",
+  "local_guard": {
+    "state": "complete",
+    "run": "eval/dev-loop/20261012-1156-ts25-heldout-editguard-r1",
+    "readout": "eval/handoff-20261012/editguard-readout.json",
+    "all_returned": 54,
+    "resolved": 13,
+    "matched_returned": 53,
+    "matched_resolved": 12,
+    "baseline_matched_resolved": 11,
+    "timeouts": 9,
+    "baseline_timeouts": 7,
+    "prepared_rule": false,
+    "selection_note": "Meets newer owner brief rule. Older no-timeout-increase criterion is reported but does not control the revised brief."
+  },
+  "local_controller": {
+    "session_id": 95175,
+    "script": "eval/handoff-20261012/continue_corrected_priority_sequence.py",
+    "journal": "eval/handoff-20261012/corrected-priority-sequence-events.jsonl",
+    "state": "STOPPED; no automatic launch of timing or locate; await owner GPU availability",
+    "stopped_session": 35081,
+    "exit_code": 1
+  },
+  "local_timing": {
+    "run": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+    "bundle": "submissions\\v4-guard-fit5",
+    "started_utc": "2026-10-12T14:38:51.012104+00:00",
+    "scheduled_tasks": 54,
+    "returned_so_far": 8,
+    "settings_and_21_runtime_identities_verified": true,
+    "plan": "eval/handoff-20261012/timeout-fit-owner-corrected-plan.json",
+    "selection": "eval/handoff-20261012/timeout-fit-owner-corrected-selection.json",
+    "review_command": "python eval/handoff-20261012/review_timeout_fit.py --run eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+    "state": "INTERRUPTED_FOR_OWNER_GPU_USE; not valid complete timing evidence",
+    "interrupted_task_ids": [
+      "pvlib_1213"
+    ],
+    "not_started": 45,
+    "stop_receipt": "eval/handoff-20261012/owner-gpu-release-20261012.json"
+  },
+  "colab": {
+    "notebook": "https://colab.research.google.com/drive/1Mp_FzGC_t4-0LhJDOUIvqlEMx4vPwTpl",
+    "tab_id": "1286687916",
+    "browser_id": "4",
+    "cell_id": "kOnBKOHFezjL",
+    "state": "Same running study advanced to46/64 at15:14. UI offered Reconnect A100; clicked only that existing-runtime control, now Connecting/Resuming. Do not restart inference or any launch cell. Existing benchTab handle/tab1286687916, browser4.",
+    "benchmark_pid": 18132,
+    "vllm_pid": 18211,
+    "engine_pid": 18403,
+    "start_utc_approx": "2026-10-12T13:14:00Z",
+    "benchmark_start_utc_approx": "2026-10-12T14:19:00Z",
+    "cleanup_target_utc": "2026-10-12T16:55:00Z",
+    "revised_study_estimate_units": [
+      20,
+      25.1
+    ],
+    "prior_probe_units_estimate": 6.7,
+    "recovery_receipt": "eval/handoff-20261012/exact-engine-preparation/launch-recovery-20261012T1420.json",
+    "last_output_utc": "2026-10-12T15:14:00Z",
+    "last_output_completed_rows": 46,
+    "kaggle_recovery_auth": "Bare CLI did not use cached OAuth. Capture subprocess kaggle auth print-access-token without logging its stdout, then set KAGGLE_API_TOKEN only in child process environment for CLI calls. Confirmed listing succeeds; current dataset still contains probe2 outputs. Never expose or write the token."
+  },
+  "heldout_v2": "READY82/13, no inference/upload",
+  "next": [
+    "Keep local4090 and all local inference/controller launches stopped until owner says available. No automatic20minute restart.",
+    "Continue remote v9 observation and recover outputs; delete own A100 on completion/by16:55UTC; no inference retry.",
+    "After private output upload, download label lora-v9-20261012 once and safely inspect archive paths/members, then use read_v9_comparison.py on exact summary/runtime artifacts. Preserve all rows/errors; readout descriptive only.",
+    "CPU preparation may continue; preserve all eight returned rows and owner interruption. Do not project full timing from partial cohort.",
+    "Plan a separately identified continuation only after owner GPU readiness; no automatic retry of pvlib_1213 and do not rerun old controller or label.",
+    "Original locate remains unstarted; timing completion and upload gates unresolved."
+  ],
+  "upload_authorized": false,
+  "mistaken_timing_attempt": "20261012-1423-ts25-heldout-timefit5-r1 interrupted after5returned rows; preserve all files, never resume or use as completed timing evidence. timeout-selection-correction.json.",
+  "graph_variant": "Considered and deferred: similarity top5 misses exact qualified target in4/4 existing queries; subgraph confirms target exists. ranking-adjudication-20261012.json; no new inference.",
+  "package": {
+    "path": "eval/handoff-20261012/guard-fit5-package/submission.zip",
+    "sha256": "6ba0d25fb96610d6529ff08c76bf854909ae195d21c2b589b6e876491ca42cac",
+    "state": "PROVISIONAL; timing incomplete; no upload authorization"
+  },
+  "previous_goal_turn": "PROGRESS: safely released4090, preserved eight returned rows and one interrupted attempt, disabled owned queue, verified GPU memory/power and process exit.",
+  "this_goal_turn": "PROGRESS: built and checked CPU v9 paired readout; six evidence tests pass; inspected trace emitter to correct default-call-count trap; froze unlaunched timing continuation draft; verified38 original files unchanged.",
+  "v9_readout": {
+    "script": "eval/handoff-20261012/read_v9_comparison.py",
+    "cpu_receipt": "eval/handoff-20261012/v9-readout-cpu-check.json",
+    "tests": 6,
+    "state": "ready, not run on current outcomes yet",
+    "usage_caveat": "ATIF llm_call_count defaults to1 even on final steps. Metric-bearing record lengths are per-generation proxies only with reported count/sum/merge checks. No shared-window attribution."
+  },
+  "local_continuation_draft": "eval/handoff-20261012/timeout-continuation-draft-20261012.json; no launch authorization, separate interrupted-task retry decision required, keepGPUoff"
+}

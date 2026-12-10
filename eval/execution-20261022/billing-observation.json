@@ -1,0 +1,55 @@
+{
+  "observed_date_local": "2026-10-22",
+  "recorded_at_utc": "2026-10-22T14:30:35.861883+00:00",
+  "sources": {
+    "billing_report": "https://console.cloud.google.com/billing/01926D-8985D7-664785/reports?project=<gcp-project>",
+    "credits": "Google Cloud Billing > Credits, authenticated read-only browser observation",
+    "vertex": "Authenticated submit_job.py costs and current job list"
+  },
+  "report": {
+    "period": "2026-10-01 through 2026-10-22",
+    "compute_engine_usage_usd": 80.24,
+    "vertex_ai_usage_usd": 25.56,
+    "total_usage_usd": 105.8,
+    "total_savings_usd": 105.8,
+    "net_cost_usd": 0.0
+  },
+  "active_credits": [
+    {
+      "name": "Free Trial",
+      "remaining_usd": 175.99,
+      "original_usd": 300.0,
+      "expiry": "2027-01-15"
+    },
+    {
+      "name": "Google Developer Program premium monthly benefit",
+      "remaining_usd": 40.0,
+      "original_usd": 40.0,
+      "expiry": "2027-10-16"
+    }
+  ],
+  "active_credit_total_usd": 215.99,
+  "expired_credits_excluded": true,
+  "experiment_ledger": {
+    "jobs": 11,
+    "active": 0,
+    "hours": 44.984,
+    "estimate_low_usd": 122.56,
+    "estimate_high_usd": 136.59,
+    "working_cap_usd": 175.0,
+    "conservative_remaining_usd": 38.41,
+    "same_size_six_hour_job_worst_estimate_usd": 18.22,
+    "remaining_after_that_job_usd": 20.19
+  },
+  "other_live_checks": {
+    "compute_instances": 0,
+    "compute_disks": 0,
+    "bigquery_datasets_visible": 0
+  },
+  "limits": [
+    "Billing usage, credit balances and job estimates are separate reporting views with different accounting and possible lag. No exact reconciliation is asserted.",
+    "Cloud credit availability does not increase the owner-authorized $175 experiment cap.",
+    "Empty Compute Engine inventory does not enumerate every billable Google Cloud service.",
+    "No new paid job or Kaggle competition submission was launched during this audit."
+  ]
+}

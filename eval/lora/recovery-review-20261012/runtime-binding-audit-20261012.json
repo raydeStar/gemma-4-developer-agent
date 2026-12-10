@@ -1,0 +1,99 @@
+{
+  "at_utc": "2026-10-12T22:44:43.416632+00:00",
+  "state": "STATIC_RUNTIME_BINDING_GAPS_RECORDED_NOT_EXECUTED",
+  "modules": {
+    "swegemma.harness.agent_runner": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/harness/agent_runner.py",
+      "sha256": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+      "code_locations": {
+        "setup_container_wheels": [
+          39,
+          554
+        ],
+        "extract_snapshot": [
+          35,
+          560
+        ],
+        "install_editable_package": [
+          36,
+          572
+        ],
+        "install_test_dependencies": [
+          37,
+          576
+        ],
+        "setup_workspace_test_config": [
+          41,
+          581
+        ],
+        "setup_baseline_commit": [
+          38,
+          585
+        ],
+        "cd /workspace": [
+          1057,
+          1061
+        ]
+      }
+    },
+    "swegemma.sandbox.docker": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/sandbox/docker.py",
+      "sha256": "cc10c287acf7c9326f622e91b98207bb9cdcf4fadf5d4aa5f5658e854051d09d",
+      "code_locations": {
+        "exit_code is not None": [
+          741
+        ],
+        "/workspace": [
+          90,
+          232,
+          443,
+          555,
+          556,
+          606,
+          607,
+          781,
+          783,
+          859
+        ],
+        "containers.run": [
+          671
+        ]
+      }
+    },
+    "swegemma.tools.workspace": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/tools/workspace.py",
+      "sha256": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6",
+      "code_locations": {
+        "_resolve_workspace_path": [
+          22,
+          113,
+          190,
+          239
+        ],
+        "/workspace": [
+          24,
+          32,
+          34,
+          35,
+          36
+        ]
+      }
+    }
+  },
+  "findings": [
+    "The installed agent runner performs wheel installation, snapshot extraction, editable/dependency setup and baseline Git setup before the agent loop.",
+    "The installed workspace tools default to /workspace; frozen source images keep repositories in /workspace/<project>. Existing integration cannot silently claim path equivalence.",
+    "The Docker command adapter substitutes zero when an exec result has no exit code. This is a code-path risk, not evidence of a historical occurrence.",
+    "The current repository capsule does not preserve outside-workspace dependencies or kernel/process state."
+  ],
+  "required_next_binding": [
+    "A separately versioned prepared-environment adapter must preserve validated dependencies and the true repository root without changing B00 or installed modules.",
+    "Bind strict command exit-status handling, tool paths, initial tree and final patch extraction together.",
+    "Define and test supported quiescence and full filesystem/config capture. OCI filesystem capture alone is not process checkpointing.",
+    "Use synthetic CPU tests first; no real collection launch is authorized by this audit."
+  ],
+  "new_containers": 0,
+  "model_calls": 0,
+  "gpu_calls": 0,
+  "training_admission": false
+}

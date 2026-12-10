@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-10-12T12:17:33.048293+00:00",
+  "repositories": [
+    "anyio",
+    "apispec",
+    "mashumaro",
+    "mkdocs",
+    "rdflib",
+    "setuptools_scm",
+    "sphinx",
+    "sympy",
+    "towncrier"
+  ],
+  "max_kept_per_repository": 16,
+  "max_new_attempts_per_repository": 30,
+  "existing_receipts": "Skip every earlier kept/dropped attempt; no retries",
+  "deferred_repositories": {
+    "textual": "All 66 tests skipped in initial gold; no passing tests",
+    "xarray": "Gold failures from incompatible TBB library",
+    "zarr-python": "Generated zarr._version module absent from source snapshot"
+  },
+  "selection": "Existing frozen metadata order, newest first, no task-content hand selection",
+  "release_gate": "80-120 tasks, at least 8 repositories, no repository above 20%; unchanged"
+}

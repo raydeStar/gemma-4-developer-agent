@@ -1,0 +1,64 @@
+{
+ "inputs": [
+  "eval/lora/own_clean_v3.jsonl",
+  "eval/lora/nebius_clean_v3.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl"
+ ],
+ "include_unjudged": false,
+ "max_per_task": 3,
+ "train": {
+  "examples": 85,
+  "tasks": 45,
+  "repos": 20,
+  "by_source": {
+   "own": 62,
+   "nebius": 23
+  },
+  "by_engine": {
+   "local": 44,
+   "kaggle": 18,
+   "public": 23
+  },
+  "est_tokens": 847069
+ },
+ "val": {
+  "examples": 21,
+  "tasks": 10,
+  "repos": 5,
+  "by_source": {
+   "own": 17,
+   "nebius": 4
+  },
+  "by_engine": {
+   "local": 16,
+   "kaggle": 1,
+   "public": 4
+  },
+  "est_tokens": 284787
+ },
+ "excluded": {
+  "judge overall 1": 3,
+  "judge overall 2": 44,
+  "unjudged": 3,
+  "over per-task cap": 11
+ },
+ "val_tasks_own": [
+  "fastapi_14419",
+  "fastapi_14873",
+  "fastapi_5624",
+  "fastapi_9425",
+  "rich_3052",
+  "rich_3468",
+  "rich_3777"
+ ],
+ "val_repos_public": [
+  "BrandwatchLtd/api_sdk",
+  "jaraco/zipp",
+  "sktime/sktime"
+ ],
+ "unjudged_kept": []
+}

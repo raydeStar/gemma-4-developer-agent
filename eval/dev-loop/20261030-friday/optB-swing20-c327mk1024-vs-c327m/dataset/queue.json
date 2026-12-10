@@ -1,0 +1,76 @@
+{
+  "phases": [
+    "full54"
+  ],
+  "configs": {
+    "full54": {
+      "mode": "bench",
+      "task_source": "heldout",
+      "bench_dataset": "raydestar/gemma-day-20261014",
+      "heldout_work": "/content/heldout-runtime",
+      "concurrency": 2,
+      "task_parallel": 1,
+      "time_scale": 0.61,
+      "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+      "tasks": [
+        "pydicom_1000",
+        "sqlfluff_2419",
+        "marshmallow_1702",
+        "pvlib_1154",
+        "marshmallow_1810",
+        "pydicom_1050",
+        "sqlfluff_2573",
+        "pvlib_1165",
+        "pvlib_1193",
+        "sqlfluff_2998",
+        "pydicom_800",
+        "pvlib_1224",
+        "pvlib_1349",
+        "pvlib_1589",
+        "pvlib_1606",
+        "sqlfluff_4151",
+        "pvlib_1707",
+        "sqlfluff_4753",
+        "pydicom_965",
+        "sqlfluff_4834"
+      ],
+      "bundles": [
+        "v2-c32-7m",
+        "v2-c32-7m-k1024"
+      ],
+      "max_bench_minutes": 490,
+      "note": "Screen (pydicom_1000,marshmallow_1702,pvlib_1154,marshmallow_1810,pydicom_1050,pvlib_1165,pvlib_1193,sqlfluff_2998,pydicom_800,pvlib_1349,pvlib_1606,sqlfluff_4151,pvlib_1707,pydicom_965,sqlfluff_4834,pvlib_1224,pvlib_1589,sqlfluff_2419,sqlfluff_2573,sqlfluff_4753, 20 tasks): v2-c32-7m-k1024 vs v2-c32-7m; 2 arms concurrent per task, task_parallel=1, time_scale {'40GB': 0.61, '80GB': 0.549} (0.61 hosted-cap emulation x N-arm latency correction 1.000, estimate). No promotion.",
+      "time_scale_by_gpu": {
+        "40GB": 0.61,
+        "80GB": 0.549
+      }
+    }
+  },
+  "full54_tasks": [
+    "pydicom_1000",
+    "sqlfluff_2419",
+    "marshmallow_1702",
+    "pvlib_1154",
+    "marshmallow_1810",
+    "pydicom_1050",
+    "sqlfluff_2573",
+    "pvlib_1165",
+    "pvlib_1193",
+    "sqlfluff_2998",
+    "pydicom_800",
+    "pvlib_1224",
+    "pvlib_1349",
+    "pvlib_1589",
+    "pvlib_1606",
+    "sqlfluff_4151",
+    "pvlib_1707",
+    "sqlfluff_4753",
+    "pydicom_965",
+    "sqlfluff_4834"
+  ],
+  "execution_cap_minutes": 145,
+  "hard_cap_minutes": 150,
+  "max_rate_cu_h": 6.8,
+  "purpose": "Screen (pydicom_1000,marshmallow_1702,pvlib_1154,marshmallow_1810,pydicom_1050,pvlib_1165,pvlib_1193,sqlfluff_2998,pydicom_800,pvlib_1349,pvlib_1606,sqlfluff_4151,pvlib_1707,pydicom_965,sqlfluff_4834,pvlib_1224,pvlib_1589,sqlfluff_2419,sqlfluff_2573,sqlfluff_4753, 20 tasks): v2-c32-7m-k1024 vs v2-c32-7m; 2 arms concurrent per task, task_parallel=1, time_scale {'40GB': 0.61, '80GB': 0.549} (0.61 hosted-cap emulation x N-arm latency correction 1.000, estimate). No promotion.",
+  "cap_note": "Staged 2026-10-26 for the Fri 30 Oct quota reset; cap 145 min of session (~2.0 quota-h per 4xL4 session-hour)."
+}

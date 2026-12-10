@@ -1,0 +1,233 @@
+{
+  "scope": "CPU scripted protocol research; no model, GPU, Docker, or network service",
+  "checks_passed": 4,
+  "cases": [
+    {
+      "case": "default_isolated",
+      "include_contents": "default",
+      "passed": true,
+      "scripted_requests": 3,
+      "reader_requests": 1,
+      "reader_received_parent_history": false,
+      "reader_received_issue": false,
+      "reader_tools": 0,
+      "max_output_tokens_configured": 384,
+      "request": {
+        "model": "cpu-scripted-no-inference",
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "def synthetic_increment(x): return x + 2"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "config": {
+          "system_instruction": "CPU_PATCH_READER. Describe the code provided in the request.\n\nYou are an agent. Your internal name is \"patch_reader\".",
+          "max_output_tokens": 384,
+          "labels": {
+            "adk_agent_name": "patch_reader"
+          },
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        },
+        "live_connect_config": {
+          "input_audio_transcription": {},
+          "output_audio_transcription": {}
+        }
+      },
+      "compiled_config": {
+        "name": "patch_reader",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "instruction": "CPU_PATCH_READER. Describe the code provided in the request.",
+        "tools": [],
+        "include_contents": "default",
+        "disallow_transfer_to_parent": true,
+        "disallow_transfer_to_peers": true,
+        "generate_content_config": {
+          "max_output_tokens": 384,
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "none_isolated",
+      "include_contents": "none",
+      "passed": true,
+      "scripted_requests": 3,
+      "reader_requests": 1,
+      "reader_received_parent_history": false,
+      "reader_received_issue": false,
+      "reader_tools": 0,
+      "max_output_tokens_configured": 384,
+      "request": {
+        "model": "cpu-scripted-no-inference",
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "def synthetic_increment(x): return x + 2"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "config": {
+          "system_instruction": "CPU_PATCH_READER. Describe the code provided in the request.\n\nYou are an agent. Your internal name is \"patch_reader\".",
+          "max_output_tokens": 384,
+          "labels": {
+            "adk_agent_name": "patch_reader"
+          },
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        },
+        "live_connect_config": {
+          "input_audio_transcription": {},
+          "output_audio_transcription": {}
+        }
+      },
+      "compiled_config": {
+        "name": "patch_reader",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "instruction": "CPU_PATCH_READER. Describe the code provided in the request.",
+        "tools": [],
+        "include_contents": "none",
+        "disallow_transfer_to_parent": true,
+        "disallow_transfer_to_peers": true,
+        "generate_content_config": {
+          "max_output_tokens": 384,
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "payload_leak_negative_control",
+      "include_contents": "none",
+      "passed": true,
+      "scripted_requests": 3,
+      "reader_requests": 1,
+      "reader_received_parent_history": false,
+      "reader_received_issue": true,
+      "reader_tools": 0,
+      "max_output_tokens_configured": 384,
+      "request": {
+        "model": "cpu-scripted-no-inference",
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "def synthetic_increment(x): return x + 2\nPRIVATE_ISSUE_SENTINEL_73"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "config": {
+          "system_instruction": "CPU_PATCH_READER. Describe the code provided in the request.\n\nYou are an agent. Your internal name is \"patch_reader\".",
+          "max_output_tokens": 384,
+          "labels": {
+            "adk_agent_name": "patch_reader"
+          },
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        },
+        "live_connect_config": {
+          "input_audio_transcription": {},
+          "output_audio_transcription": {}
+        }
+      },
+      "compiled_config": {
+        "name": "patch_reader",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "instruction": "CPU_PATCH_READER. Describe the code provided in the request.",
+        "tools": [],
+        "include_contents": "none",
+        "disallow_transfer_to_parent": true,
+        "disallow_transfer_to_peers": true,
+        "generate_content_config": {
+          "max_output_tokens": 384,
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "state_template_leak_negative_control",
+      "include_contents": "none",
+      "passed": true,
+      "scripted_requests": 3,
+      "reader_requests": 1,
+      "reader_received_parent_history": false,
+      "reader_received_issue": true,
+      "reader_tools": 0,
+      "max_output_tokens_configured": 384,
+      "request": {
+        "model": "cpu-scripted-no-inference",
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "def synthetic_increment(x): return x + 2"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "config": {
+          "system_instruction": "CPU_PATCH_READER. Describe the code provided in the request. PRIVATE_ISSUE_SENTINEL_73\n\nYou are an agent. Your internal name is \"patch_reader\".",
+          "max_output_tokens": 384,
+          "labels": {
+            "adk_agent_name": "patch_reader"
+          },
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        },
+        "live_connect_config": {
+          "input_audio_transcription": {},
+          "output_audio_transcription": {}
+        }
+      },
+      "compiled_config": {
+        "name": "patch_reader",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "instruction": "CPU_PATCH_READER. Describe the code provided in the request. {problem_description}",
+        "tools": [],
+        "include_contents": "none",
+        "disallow_transfer_to_parent": true,
+        "disallow_transfer_to_peers": true,
+        "generate_content_config": {
+          "max_output_tokens": 384,
+          "thinking_config": {
+            "thinking_budget": 0
+          }
+        }
+      }
+    }
+  ],
+  "inference_calls": 0,
+  "packages": {
+    "adk-submission": "0.2.13",
+    "google-adk": "1.36.1",
+    "swegemma": "0.2.11"
+  },
+  "agent_tool_source": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/tools/agent_tool.py",
+  "agent_tool_sha256": "ffa8905d8a73e9edd837ff362ad71b3e4a965760ccb8e9bc469baf4ffb23d915",
+  "limits": [
+    "No Gemma activation, diagnosis quality, token enforcement, or timing measured.",
+    "Parent can call again, omit evidence, or leak issue/rationale into request.",
+    "Configured cap is per reviewer request, not an enforced single-use budget.",
+    "State is copied into child; templates can expose it.",
+    "Pinned released runtime, not a hosted scorer execution."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "cfn-lint_3965--issue_nodes--a",
+  "task": "cfn-lint_3965",
+  "suite": "issue_nodes",
+  "version": "a",
+  "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a",
+  "targets": [
+    "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_configured",
+    "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules",
+    "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_suppressed",
+    "test/unit/module/custom_rules/test_custom_rules.py::TestCustomRuleParsing::test_invalid_resource_type",
+    "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+    "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+    "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+    "test/unit/module/template/test_template.py::TestTemplate::test_is_cdk_bad_resource_props"
+  ],
+  "package": "cfnlint",
+  "changed_files": [
+    "src/cfnlint/rules/functions/RefFormat.py"
+  ],
+  "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/cfn-lint_3965--issue_nodes--a.json"
+}

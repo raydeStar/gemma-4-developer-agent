@@ -1,0 +1,90 @@
+Exact V25 wheel: vllm-0.19.1-cp38-abi3-manylinux_2_31_x86_64.whl
+Member: vllm/model_executor/models/gemma4_mm.py
+
+901:         ],
+902:     }
+903: 
+904:     # Maps checkpoint prefixes to vLLM module paths.
+905:     hf_to_vllm_mapper = WeightsMapper(
+906:         orig_to_new_prefix={
+907:             "model.embed_audio.": "embed_audio.",
+908:             "model.embed_vision.": "embed_vision.",
+909:             "model.language_model.": "language_model.model.",
+910:             "model.vision_tower.": "vision_tower.",
+911:             "model.audio_tower.": "audio_tower.",
+912:             "lm_head.": "language_model.lm_head.",
+913:             "model": "language_model.model",
+914:         },
+915:         orig_to_new_substr={
+916:             ".moe.experts.gate_up_proj": ".moe.gate_up_proj",
+917:             ".moe.experts.down_proj": ".moe.down_proj",
+918:         },
+1122:             per_image_features.append(vt_output.last_hidden_state)
+1123: 
+1124:         # Project each image's features into LM embedding space.
+1125:         # Per-image loop is required because images have variable
+1126:         # token counts after padding removal.
+1127:         # Cast to match the projection layer's dtype (model may be
+1128:         # bf16 while the vision tower outputs fp32).
+1129:         target_dtype = self.embed_vision.embedding_projection.weight.dtype
+1130:         return [
+1131:             self.embed_vision(inputs_embeds=img.unsqueeze(0).to(target_dtype)).squeeze(
+1132:                 0
+1133:             )
+1134:             for img in per_image_features
+1135:         ]
+1136: 
+1137:     # ------------------------------------------------------------------ #
+1155:         """
+1156:         pixel_values = video_input["pixel_values_videos"]
+1157:         pixel_position_ids = video_input["pixel_position_ids_videos"]
+1158:         frame_counts = video_input["video_frame_counts"]
+1159: 
+1160:         vt = self.vision_tower
+1161:         pooling_k2 = self.config.vision_config.pooling_kernel_size**2
+1162:         target_dtype = self.embed_vision.embedding_projection.weight.dtype
+1163: 
+1164:         # Split flat tensors into per-video chunks
+1165:         if isinstance(frame_counts, torch.Tensor):
+1166:             fc_list = frame_counts.tolist()
+1167:         else:
+1168:             fc_list = list(frame_counts)
+1169: 
+1170:         pv_per_video = torch.split(pixel_values, fc_list, dim=0)
+1335:         return self.language_model.compute_logits(hidden_states)
+1336: 
+1337:     # ------------------------------------------------------------------ #
+1338:     # Weight loading
+1339:     # ------------------------------------------------------------------ #
+1340: 
+1341:     def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+1342:         # Some checkpoints have vestigial embed_vision.embedding and
+1343:         # embed_audio.embedding weights from the Gemma3n architecture
+1344:         # that are not used by Gemma4's MultimodalEmbedder (which only
+1345:         # has embedding_projection + embedding_post_projection_norm).
+1346:         ignore_prefixes = [
+1347:             "embed_vision.embedding.",
+1348:             "embed_audio.embedding.",
+1349:         ]
+1350:         # Models without audio tower should skip
+1351:         # audio weights entirely.
+1352:         if self.audio_tower is None:
+1353:             ignore_prefixes.extend(
+1354:                 [
+1355:                     "audio_tower.",
+1365:     # ------------------------------------------------------------------ #
+1366:     # LoRA / multimodal mapping
+1367:     # ------------------------------------------------------------------ #
+1368: 
+1369:     def get_expert_mapping(self) -> list[tuple[str, str, int, str]]:
+1370:         return self.language_model.get_expert_mapping()
+1371: 
+1372:     def get_mm_mapping(self) -> MultiModelKeys:
+1373:         """Get the module prefix mapping for multimodal models."""
+1374:         connectors = ["embed_vision"]
+1375:         tower_models = ["vision_tower"]
+1376:         if self.audio_tower is not None:
+1377:             connectors.append("embed_audio")
+1378:             tower_models.append("audio_tower")
+1379:         return MultiModelKeys.from_string_field(
+1380:             language_model="language_model",

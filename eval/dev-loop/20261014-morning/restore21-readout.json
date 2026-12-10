@@ -1,0 +1,455 @@
+{
+  "phase": "restore21",
+  "arms": {
+    "v4-editguard": {
+      "scheduled": 21,
+      "returned": 21,
+      "scoreable": 21,
+      "resolved": 7,
+      "timeouts": 0,
+      "outcomes": {
+        "PASS": 7,
+        "FAIL": 13,
+        "FAIL_AGENT_PATCH": 1
+      },
+      "complete_scoreable": true,
+      "timing_complete": true,
+      "total_wall_seconds": 5948.0,
+      "trace_coverage": 21,
+      "schema_invalid_calls": 1,
+      "identical_repeated_calls": 92,
+      "evaluator_conftest_import_failures": 0,
+      "agent_patch_syntax_failures": 1,
+      "rows": [
+        {
+          "task": "marshmallow_1524",
+          "repo": "marshmallow",
+          "outcome": "PASS",
+          "resolved": true,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 0,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 124.6,
+          "trace": {
+            "trace_calls": 20,
+            "identical_repeated_calls": 3,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "marshmallow_1702",
+          "repo": "marshmallow",
+          "outcome": "PASS",
+          "resolved": true,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 0,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 252.8,
+          "trace": {
+            "trace_calls": 22,
+            "identical_repeated_calls": 1,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "marshmallow_1810",
+          "repo": "marshmallow",
+          "outcome": "PASS",
+          "resolved": true,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 0,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 223.5,
+          "trace": {
+            "trace_calls": 29,
+            "identical_repeated_calls": 4,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_2419",
+          "repo": "sqlfluff",
+          "outcome": "PASS",
+          "resolved": true,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 0,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 196.4,
+          "trace": {
+            "trace_calls": 25,
+            "identical_repeated_calls": 3,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_2509",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 398.2,
+          "trace": {
+            "trace_calls": 39,
+            "identical_repeated_calls": 9,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_2573",
+          "repo": "sqlfluff",
+          "outcome": "PASS",
+          "resolved": true,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 0,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 339.7,
+          "trace": {
+            "trace_calls": 19,
+            "identical_repeated_calls": 1,
+            "schema_invalid_calls": 1,
+            "invalid_reasons": {
+              "argument_schema": 1
+            }
+          }
+        },
+        {
+          "task": "sqlfluff_2625",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 459.5,
+          "trace": {
+            "trace_calls": 38,
+            "identical_repeated_calls": 4,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_2641",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 246.0,
+          "trace": {
+            "trace_calls": 38,
+            "identical_repeated_calls": 8,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_2998",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 212.7,
+          "trace": {
+            "trace_calls": 39,
+            "identical_repeated_calls": 5,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_3354",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 321.1,
+          "trace": {
+            "trace_calls": 41,
+            "identical_repeated_calls": 14,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_3411",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 203.3,
+          "trace": {
+            "trace_calls": 37,
+            "identical_repeated_calls": 7,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_3435",
+          "repo": "sqlfluff",
+          "outcome": "FAIL_AGENT_PATCH",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": true,
+          "raw_test_exit_code": 4,
+          "agent_patch_failure_proof": {
+            "cause": "agent_patch_leading_indentation",
+            "source_path": "src/sqlfluff/rules/L027.py",
+            "line": 1
+          },
+          "wall_seconds": 307.0,
+          "trace": {
+            "trace_calls": 37,
+            "identical_repeated_calls": 6,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_4041",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 326.0,
+          "trace": {
+            "trace_calls": 38,
+            "identical_repeated_calls": 5,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_4051",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 267.0,
+          "trace": {
+            "trace_calls": 20,
+            "identical_repeated_calls": 0,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_4151",
+          "repo": "sqlfluff",
+          "outcome": "PASS",
+          "resolved": true,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 0,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 367.6,
+          "trace": {
+            "trace_calls": 27,
+            "identical_repeated_calls": 2,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_4753",
+          "repo": "sqlfluff",
+          "outcome": "PASS",
+          "resolved": true,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 0,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 106.4,
+          "trace": {
+            "trace_calls": 19,
+            "identical_repeated_calls": 3,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_4778",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 201.4,
+          "trace": {
+            "trace_calls": 39,
+            "identical_repeated_calls": 6,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_4834",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 385.9,
+          "trace": {
+            "trace_calls": 38,
+            "identical_repeated_calls": 3,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_4997",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 256.5,
+          "trace": {
+            "trace_calls": 30,
+            "identical_repeated_calls": 2,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_5074",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 314.4,
+          "trace": {
+            "trace_calls": 39,
+            "identical_repeated_calls": 1,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        },
+        {
+          "task": "sqlfluff_5206",
+          "repo": "sqlfluff",
+          "outcome": "FAIL",
+          "resolved": false,
+          "timeout": false,
+          "evaluator_conftest_import_failure": false,
+          "collection_failure": false,
+          "raw_verifier_import_failure": false,
+          "raw_test_exit_code": 1,
+          "agent_patch_failure_proof": null,
+          "wall_seconds": 438.0,
+          "trace": {
+            "trace_calls": 38,
+            "identical_repeated_calls": 5,
+            "schema_invalid_calls": 0,
+            "invalid_reasons": {}
+          }
+        }
+      ],
+      "runtime_projection": {
+        "observed_tasks": 21,
+        "duration_field": "wall_seconds",
+        "scale": 1,
+        "mean_minutes": 4.720634920634921,
+        "median_minutes": 4.45,
+        "max_minutes": 7.658333333333333,
+        "resolved": 7,
+        "startup_minutes": 8,
+        "limit_minutes": 250,
+        "cap_minutes": null,
+        "scenarios": [
+          {
+            "tasks": 50,
+            "overhead_minutes": 0,
+            "projected_minutes": 244.03174603174602,
+            "within_limit": true
+          }
+        ],
+        "passes": true
+      }
+    }
+  },
+  "development_only": true,
+  "upload_authorized": false
+}

@@ -1,0 +1,132 @@
+{
+  "instance_id": "pydicom__pydicom-1033",
+  "repo": "pydicom/pydicom",
+  "base_commit": "701c1062bf66de2b29df68fa5540be6009943885",
+  "version": "1.4",
+  "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1033:latest",
+  "validation_eligible": false,
+  "exclusion_reason": null,
+  "qualification": "CONTROL_ERROR",
+  "preparation_error": null,
+  "conditions": {
+    "gold": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pydicom__pydicom-1033",
+      "condition": "gold",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T01:52:27.975159+00:00",
+      "image_id": "sha256:6a3fb18be35636a1d1db264aada14e79b48e734f51afe8182c9e5e96710e90c2",
+      "root_causes": [
+        "NO_TEST_COMMAND_RECEIPT",
+        "NO_JUNIT_CASES",
+        "MISSING_REQUIRED_TEST_IDENTITIES_UNDERLYING_CAUSE_UNRESOLVED"
+      ],
+      "resolved": null,
+      "test_exit_code": 1,
+      "executed_cases": 0,
+      "missing_required_count": 21,
+      "required_f2p_statuses": [
+        null,
+        null,
+        null
+      ],
+      "required_p2p_statuses": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "error_sha256": "b1ab60e9c5b38ad1c546987e9fd7fcc6a410547bd93ba6f07248889384d224cd",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "framework_formatter_sha256": "d37f635e80d83ad5dff096a66daebdf737b0c2e7bf09839526fa90d1afe1c119",
+      "failure_details": {
+        "test_exit_code": 1,
+        "pytest_events": [],
+        "junit_present": false,
+        "missing_required": 21
+      },
+      "verifier_sha256": "5602f33acb49062de8e99073199745679d86445297be9dd075ccec60c41b60dd",
+      "cleanup_verified": true
+    },
+    "empty": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pydicom__pydicom-1033",
+      "condition": "empty",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T01:52:47.961625+00:00",
+      "image_id": "sha256:6a3fb18be35636a1d1db264aada14e79b48e734f51afe8182c9e5e96710e90c2",
+      "root_causes": [
+        "NO_TEST_COMMAND_RECEIPT",
+        "NO_JUNIT_CASES",
+        "MISSING_REQUIRED_TEST_IDENTITIES_UNDERLYING_CAUSE_UNRESOLVED"
+      ],
+      "resolved": null,
+      "test_exit_code": -1,
+      "executed_cases": 0,
+      "missing_required_count": 21,
+      "required_f2p_statuses": [
+        null,
+        null,
+        null
+      ],
+      "required_p2p_statuses": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "error_sha256": "9447e3c52c858e49e76f602d1f021043207823d25d4fa6fa474ddff42aa877a3",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "framework_formatter_sha256": "d37f635e80d83ad5dff096a66daebdf737b0c2e7bf09839526fa90d1afe1c119",
+      "failure_details": {
+        "test_exit_code": -1,
+        "pytest_events": [],
+        "junit_present": false,
+        "missing_required": 21
+      },
+      "verifier_sha256": "5602f33acb49062de8e99073199745679d86445297be9dd075ccec60c41b60dd",
+      "cleanup_verified": true
+    }
+  },
+  "binding": {
+    "image_id": "sha256:6a3fb18be35636a1d1db264aada14e79b48e734f51afe8182c9e5e96710e90c2",
+    "registry_digests": [
+      "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1033@sha256:6a3fb18be35636a1d1db264aada14e79b48e734f51afe8182c9e5e96710e90c2"
+    ],
+    "source_sha256": "75be93af479e5ad1f97ba8db0754e7d5635dfbb503e2b28f33f982b0e888762d",
+    "control_sha256": "e3572ea2d7c5fa5c23db0713d97c4bfc483e29a87c197dff746a16da49983217",
+    "source_tree": "59c8e5b0259478039485b98826eb922f696c792c",
+    "error_code": null,
+    "error_type": null
+  }
+}

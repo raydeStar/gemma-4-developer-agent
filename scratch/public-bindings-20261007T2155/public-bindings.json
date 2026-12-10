@@ -1,0 +1,214 @@
+{
+  "created_utc": "2026-10-07T21:56:52.095543+00:00",
+  "status": "PUBLIC_INPUT_RECOVERY_COMPLETE",
+  "inventory": {
+    "path": "experiments/b00-localization-audit/inventory.json",
+    "sha256": "246cdec7a718644be96894e6cb0d563c5ae3ee2d968ea9668a35b7e904d130e6"
+  },
+  "paired_plan": {
+    "path": "scratch/v25-compile-20261007T2136-r3/paired-screen-compiled.json",
+    "sha256": "751cd863bd44ccc8ee0e8e2bcf692f90e18fb42e8bc7ce634b1b8da977b5b428"
+  },
+  "task_count": 2,
+  "repository_count": 2,
+  "rows": [
+    {
+      "task_id": "fastapi_14786",
+      "repository": "fastapi/fastapi",
+      "prior_exposure": "CONSUMED_DESIGN_EXPOSED_DEVELOPMENT_ONLY",
+      "fresh_validation": false,
+      "archived_holdout_flag": false,
+      "current_opaque_exclusion_attestation": null,
+      "source_snapshot": {
+        "path": "official/competition/snapshots/fastapi_14786.tgz",
+        "sha256": "f61245555280454c043454f59f852e6fb10d5390bc7ddade0e8136684cf360d5",
+        "bytes": 248914133,
+        "inspection": "OPAQUE_BYTES_ONLY_NO_EXTRACTION",
+        "historical_control_snapshot_sha256": null
+      },
+      "archived_prompt": {
+        "path": "scratch/public-bindings-20261007T2155/public-inputs/fastapi_14786/archived-agent-prompt.txt",
+        "sha256": "1b4415c94cc0b39d873812beac360f8dfbb0d80d85d6f3981e0eaaa8a8fb8b22",
+        "characters": 8343,
+        "trace_step": 2
+      },
+      "archived_statement": {
+        "path": "scratch/public-bindings-20261007T2155/public-inputs/fastapi_14786/archived-statement.txt",
+        "sha256": "6df978503e68962de32f771a6372cfe970611b0e287609955484a043001f4b80",
+        "characters": 2303
+      },
+      "known_public_task_fields": {
+        "instance_id": "fastapi_14786",
+        "repo": "fastapi/fastapi"
+      },
+      "missing_public_task_fields": [
+        "base_commit",
+        "version",
+        "hints_text"
+      ],
+      "completed_trace": {
+        "path": "trajectories/successful/gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003/trace.json",
+        "sha256": "668145220a6cc936a79684385824b4ac40233487dd35211c9758012f13fcde8d"
+      },
+      "completed_metadata": {
+        "path": "trajectories/successful/gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003/metadata.json",
+        "sha256": "1dfc59500f11dc5d3e9ca3fd1bba10e81f6cdb353373a22dd9ca288b38cbd79b"
+      },
+      "completed_run_manifest": {
+        "path": "runs/gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003/manifest.json",
+        "sha256": "460744b27c3b7e502ecfd07b19d0c88f80dcef319121c4d9154fd4066ac40f16"
+      },
+      "historical_verifier_control_receipt": {
+        "path": "runs/dev-verifier-fastapi_14786-20260925T194641469981Z/receipt.json",
+        "sha256": "3a51a4a681796d48a64cc3f4e32458c392a6790ac1963f16b1dd01d735c8e2e9"
+      },
+      "historical_verifier_manifest": {
+        "path": "runs/dev-verifier-fastapi_14786-20260925T194641469981Z/manifest.json",
+        "sha256": "067c2366dd5da02f7a6815b40268fa4d92b91578e76f86290d13c8e055b43ce2"
+      },
+      "historical_control_outcomes": {
+        "unchanged": {
+          "resolved": false,
+          "test_exit_code": 1,
+          "duration_seconds": 22.491299691002496
+        },
+        "reference": {
+          "resolved": true,
+          "test_exit_code": 0,
+          "duration_seconds": 21.386288827998214
+        }
+      },
+      "historical_evaluator_profile": {
+        "sandbox_profile": "fastapi-curated-v1",
+        "image_id": "sha256:b0d4e08e372757ee1d90749392d5baceea373dcb1282a90c3da9d05451a3ed8d",
+        "wheel_source": "official/local-compat-bundle/wheels (local curated overlay)",
+        "tasks_sha256_from_saved_record": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+        "cache_directory": "/tmp/gemma4-compat-v1-20260925",
+        "current_qualification": "UNVERIFIED"
+      },
+      "historical_model": {
+        "profile": "google-qat-q4_0-llamacpp-b11146-cuda12-32k-f16kv-host-sampling-qat-mtp3",
+        "actual_model_repo": "google/gemma-4-31B-it-qat-q4_0-gguf",
+        "artifact_sha256_from_saved_record": {
+          "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b",
+          "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf": "53c6d04fd0d2add103ec63c4122a98e0be57fbf1995038689236481805b4a970",
+          "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\llama-b11146-cuda12\\llama-server.exe": "7b886298b688509ced3e92b420edd57dd3d665da72c1fc207d7a537be5870352"
+        },
+        "current_runtime_binding": null,
+        "hosted_parity": "NOT_ESTABLISHED"
+      },
+      "remaining_input_blockers": [
+        "base_commit",
+        "version",
+        "hints_text",
+        "historical_snapshot_identity_unrecorded",
+        "current_verifier_profile_qualification_unverified",
+        "current_exclusion_attestation_absent"
+      ]
+    },
+    {
+      "task_id": "rich_4006",
+      "repository": "Textualize/rich",
+      "prior_exposure": "CONSUMED_DESIGN_EXPOSED_DEVELOPMENT_ONLY",
+      "fresh_validation": false,
+      "archived_holdout_flag": false,
+      "current_opaque_exclusion_attestation": null,
+      "source_snapshot": {
+        "path": "official/competition/snapshots/rich_4006.tgz",
+        "sha256": "37bd5fef0e5b21a62dfecc64daf4e732dfbf10233467ed5d0f781eed2e493bc4",
+        "bytes": 96611558,
+        "inspection": "OPAQUE_BYTES_ONLY_NO_EXTRACTION",
+        "historical_control_snapshot_sha256": null
+      },
+      "archived_prompt": {
+        "path": "scratch/public-bindings-20261007T2155/public-inputs/rich_4006/archived-agent-prompt.txt",
+        "sha256": "fbd648965fc6d42e4ee2bae84b072ce0f6e71c57517fe3a8ce1a727ff9d044c8",
+        "characters": 5248,
+        "trace_step": 2
+      },
+      "archived_statement": {
+        "path": "scratch/public-bindings-20261007T2155/public-inputs/rich_4006/archived-statement.txt",
+        "sha256": "28fae6196b2c67989d1ad751a3376902c8f4cc40de5731bf588a9cd21ad42357",
+        "characters": 96
+      },
+      "known_public_task_fields": {
+        "instance_id": "rich_4006",
+        "repo": "Textualize/rich"
+      },
+      "missing_public_task_fields": [
+        "base_commit",
+        "version",
+        "hints_text"
+      ],
+      "completed_trace": {
+        "path": "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json",
+        "sha256": "b4c60867b56513bb992145fce227437b0618e16aca0d9ef05ca7c9d685aa0ddc"
+      },
+      "completed_metadata": {
+        "path": "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/metadata.json",
+        "sha256": "a12ce27224b1584a7d75019eafb6c3e88f66186499b66475ad55ab018dbfd1d9"
+      },
+      "completed_run_manifest": {
+        "path": "runs/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/manifest.json",
+        "sha256": "3dc0ac7898220c9109b39945abebe4a4e95a7ec3b2c84d172682b8f3ad307da4"
+      },
+      "historical_verifier_control_receipt": {
+        "path": "runs/dev-verifier-rich_4006-20260925T195119977267Z/receipt.json",
+        "sha256": "884a0cdea74b735208ddec096c079bb2996f7a489d39adb4f196548365d8a52a"
+      },
+      "historical_verifier_manifest": {
+        "path": "runs/dev-verifier-rich_4006-20260925T195119977267Z/manifest.json",
+        "sha256": "8e2bcd8f75ca345b309d9630d7384d87d331978bbc3dcf605bd973f22a262073"
+      },
+      "historical_control_outcomes": {
+        "unchanged": {
+          "resolved": false,
+          "test_exit_code": 124,
+          "duration_seconds": 64.32639199299956
+        },
+        "reference": {
+          "resolved": true,
+          "test_exit_code": 0,
+          "duration_seconds": 4.3462888579997525
+        }
+      },
+      "historical_evaluator_profile": {
+        "sandbox_profile": "standard-v1",
+        "image_id": "sha256:b0d4e08e372757ee1d90749392d5baceea373dcb1282a90c3da9d05451a3ed8d",
+        "wheel_source": "official/competition/wheels (unaltered)",
+        "tasks_sha256_from_saved_record": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+        "cache_directory": "/tmp/gemma4-standard-v1-20260925",
+        "current_qualification": "UNVERIFIED"
+      },
+      "historical_model": {
+        "profile": "google-qat-q4_0-llamacpp-b11146-cuda12-32k-f16kv-host-sampling-qat-mtp3",
+        "actual_model_repo": "google/gemma-4-31B-it-qat-q4_0-gguf",
+        "artifact_sha256_from_saved_record": {
+          "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b",
+          "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf": "53c6d04fd0d2add103ec63c4122a98e0be57fbf1995038689236481805b4a970",
+          "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\llama-b11146-cuda12\\llama-server.exe": "7b886298b688509ced3e92b420edd57dd3d665da72c1fc207d7a537be5870352"
+        },
+        "current_runtime_binding": null,
+        "hosted_parity": "NOT_ESTABLISHED"
+      },
+      "remaining_input_blockers": [
+        "base_commit",
+        "version",
+        "hints_text",
+        "historical_snapshot_identity_unrecorded",
+        "current_verifier_profile_qualification_unverified",
+        "current_exclusion_attestation_absent"
+      ]
+    }
+  ],
+  "meaning": "Exact consumed public prompts and current opaque snapshot identities recovered. Historical controls are preserved; current admission/qualification is not inferred.",
+  "elapsed_seconds": 0.7659999999887077,
+  "CPU_workers": 1,
+  "model_requests": 0,
+  "graders": 0,
+  "containers": 0,
+  "installs": 0,
+  "uploads": 0,
+  "Kaggle_status_calls": 0,
+  "restricted_content_read": false
+}

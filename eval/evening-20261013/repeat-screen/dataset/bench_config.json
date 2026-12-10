@@ -1,0 +1,30 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261013",
+  "tasks": [
+    "marshmallow_1524",
+    "pvlib_1140",
+    "pydicom_1000",
+    "sqlfluff_2419",
+    "marshmallow_1702",
+    "pvlib_1154",
+    "pydicom_1033",
+    "sqlfluff_2509",
+    "marshmallow_1810",
+    "pvlib_1160",
+    "pydicom_1050",
+    "sqlfluff_2573"
+  ],
+  "bundles": [
+    "v4-editguard",
+    "v4-repeatguard"
+  ],
+  "max_bench_minutes": 60,
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "note": "Owner evening step 3: one 12-task/four-repository paired repeatguard development screen. Both arms contemporaneous. No automatic retry, upload or promotion."
+}

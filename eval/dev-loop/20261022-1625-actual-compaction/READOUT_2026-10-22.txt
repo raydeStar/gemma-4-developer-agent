@@ -1,0 +1,69 @@
+Actual compaction diagnostic — October 22, 2026
+
+Decision: INCONCLUSIVE_TRIGGER_OR_INFRASTRUCTURE
+The exact reproduction rule requires actual compaction/source loss, a model-chosen
+failed exact replacement, no successful edit before budget exhaustion, an empty
+patch and independent FAIL. A token/request-limit or transport error is not a
+reproduction. A differential additionally requires retained control recovery.
+
+Design and boundaries
+One wholly synthetic delivery-code task; no competition repository content.
+Twenty identical scripted read/search tools are charged against the normal 28.
+Their usage metadata uses CPU counts from the frozen Gemma tokenizer/template.
+These are synthetic estimates, not generated model usage. No thresholds were
+lowered: compacted uses 14336 tokens, retention 5, interval 5, overlap 2. Retained
+disables compaction as the sole runtime difference. No proxy erases messages.
+Actual summaries and all decisions after the prelude come from local Gemma.
+At most 12 physical requests per episode including summaries; eight minutes,
+concurrency one, retries disabled; one independent 25-minute release guard.
+The unchanged v2 bundle and parked locator candidate remain hash-identical.
+
+CPU validation
+Five unit checks pass. Fixture baseline is 5 failed / 1 passed; a source-only
+repair passes all six while preserving unrelated diagnostic behavior and tests.
+Installed LlmEventSummarizer formatting demonstrably omits tool-result bodies.
+Three CPU harness rehearsals passed their declared gates: actual compaction with
+recovery, retained-source recovery, and deliberately scripted failure capture.
+The first rehearsal exposed an adapter bug (counting tokenizer mapping keys,
+not input IDs); its no-compaction receipts are preserved. Fixed before inference.
+A Windows/WSL manifest path mismatch was also corrected before GPU allocation;
+the previous freeze and repair receipt are retained. No model retries occurred.
+
+Live results
+compacted: grade=AGENT_INFRASTRUCTURE_ERROR, recovery=False, compactions=2, model requests=12/12, rejected edits=[], budget denials=[], first executed edit=None, verified checks=[], tokens=9433, agent seconds=255.97
+
+Interpretation
+Actual compaction and source loss observed: True.
+Both conditions completed and passed the paired trigger check: False.
+Exact live failure chain reproduced: False.
+Retained control recovery: None.
+Model behavior is separate from the deliberately scripted CPU failure.
+The live compacted episode reread packets.py at tool 22 and channels.py at 23.
+Exact source was available again, with five charged actions still remaining.
+It then listed files, reread the advisory helper and tests, ran failing tests,
+and searched again. Every tool result warned of the decreasing remaining budget.
+At tool 29, get_status confirmed 28/28 used, zero patch bytes, and approximately
+428 seconds still available. Tool 30 submitted an empty patch. No edit was tried.
+The independent grader saw 5 failed / 1 passed. This is a late reading-loop
+failure, not the required fabricated-old_string rejection sequence.
+
+The 191-second late generation eventually completed; there was NO request
+timeout or upstream HTTP failure. After empty submission a second real summary
+used physical request 12. The proxy refused request 13 before sending it, as
+planned. The harness recorded AGENT_INFRASTRUCTURE_ERROR for that local guard
+denial. The empty submission predates this denial; the guard did not cause the
+no-edit outcome. The retained condition was not launched under the stop rule.
+Therefore the paired comparison is incomplete and causal attribution unresolved.
+
+One artificial reading-heavy task and a fixed-order pair do not establish broad
+compaction causality or locator lift. Read the saved mechanism evidence for the
+actual summaries, source visibility, edit arguments, and alternative failures.
+No post-result changes or repeat inference have been made. Full panel stays PARK.
+
+Resources
+12 local requests, 9433 output tokens.
+GPU allocation 4.58 minutes; today 43.52/240;
+remaining 196.48 minutes. API $0, Vertex $0, no cloud allocation.
+Owned server released and port closed. Saved traces, patches, grading summaries,
+transport records, source/version hashes, original failures and restart evidence.
+The librarian's testimony is filed; no competition paper has been reopened.

@@ -1,0 +1,1916 @@
+{
+ "parser": {
+  "wheel": "official\\wheelhouse\\vllm-0.19.1-cp38-abi3-manylinux_2_31_x86_64.whl",
+  "wheel_sha256": "73153384a59d385c53860abb85f9875da35980a12f6b6613ed78d79a7b039bea",
+  "member": "vllm/tool_parsers/gemma4_tool_parser.py",
+  "member_sha256": "682b2152b76c031df9c58c3ffbb5b243945be5d8957ebdce00faef1b9de6b889",
+  "functions": {
+   "_parse_gemma4_value": "945bfcb104e2b3db074e4c02c81ca1d0905ea3803740c1739ecfad8761f32ea8",
+   "_parse_gemma4_args": "b1018c1c482f3843c32bd34c6234cf0ca09e056b7a5165623fc24bd5d311a175",
+   "_parse_gemma4_array": "0b2278184051a948b177a49d55f8195f444335ca592e8f8ad8f2b3dfefeca2d4"
+  },
+  "extracted_sha256": "67ef03d700f66bf4561bec3a7da4c5f13b9a17af2bec252829fced74eb55a9c9",
+  "scope": "Exact local wheelhouse artifact; no claim that a future same-version wheel has these bytes."
+ },
+ "cases": [
+  {
+   "id": "plain/gemma-delimiters/old_string",
+   "pattern": "plain",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,old_string:<|\"|>return value<|\"|>,new_string:<|\"|>return value # changed<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return value",
+    "new_string": "return value # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "return value",
+    "new_string": "return value # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "plain/json-values/old_string",
+   "pattern": "plain",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"return value\",new_string:\"return value # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return value",
+    "new_string": "return value # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"return value\"",
+    "new_string": "\"return value # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "plain/json-object/old_string",
+   "pattern": "plain",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"return value\", \"new_string\": \"return value # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return value",
+    "new_string": "return value # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"return value\"",
+    "\"new_string\"": "\"return value # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "plain/gemma-delimiters/new_string",
+   "pattern": "plain",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,new_string:<|\"|>return value # changed<|\"|>,old_string:<|\"|>return value<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return value",
+    "new_string": "return value # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "return value # changed",
+    "old_string": "return value"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "plain/json-values/new_string",
+   "pattern": "plain",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"return value # changed\",old_string:\"return value\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return value",
+    "new_string": "return value # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"return value # changed\"",
+    "old_string": "\"return value\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "plain/json-object/new_string",
+   "pattern": "plain",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"return value # changed\", \"old_string\": \"return value\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return value",
+    "new_string": "return value # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"return value # changed\"",
+    "\"old_string\"": "\"return value\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "colon/gemma-delimiters/old_string",
+   "pattern": "colon",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,old_string:<|\"|>value: int = 1<|\"|>,new_string:<|\"|>value: int = 1 # changed<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "value: int = 1",
+    "new_string": "value: int = 1 # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "value: int = 1",
+    "new_string": "value: int = 1 # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "colon/json-values/old_string",
+   "pattern": "colon",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"value: int = 1\",new_string:\"value: int = 1 # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "value: int = 1",
+    "new_string": "value: int = 1 # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"value: int = 1\"",
+    "new_string": "\"value: int = 1 # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "colon/json-object/old_string",
+   "pattern": "colon",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"value: int = 1\", \"new_string\": \"value: int = 1 # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "value: int = 1",
+    "new_string": "value: int = 1 # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"value: int = 1\"",
+    "\"new_string\"": "\"value: int = 1 # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "colon/gemma-delimiters/new_string",
+   "pattern": "colon",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,new_string:<|\"|>value: int = 1 # changed<|\"|>,old_string:<|\"|>value: int = 1<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "value: int = 1",
+    "new_string": "value: int = 1 # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "value: int = 1 # changed",
+    "old_string": "value: int = 1"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "colon/json-values/new_string",
+   "pattern": "colon",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"value: int = 1 # changed\",old_string:\"value: int = 1\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "value: int = 1",
+    "new_string": "value: int = 1 # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"value: int = 1 # changed\"",
+    "old_string": "\"value: int = 1\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "colon/json-object/new_string",
+   "pattern": "colon",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"value: int = 1 # changed\", \"old_string\": \"value: int = 1\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "value: int = 1",
+    "new_string": "value: int = 1 # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"value: int = 1 # changed\"",
+    "\"old_string\"": "\"value: int = 1\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "comma/gemma-delimiters/old_string",
+   "pattern": "comma",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,old_string:<|\"|>call(a, b)<|\"|>,new_string:<|\"|>call(a, b) # changed<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "call(a, b)",
+    "new_string": "call(a, b) # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "call(a, b)",
+    "new_string": "call(a, b) # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "comma/json-values/old_string",
+   "pattern": "comma",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"call(a, b)\",new_string:\"call(a, b) # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "call(a, b)",
+    "new_string": "call(a, b) # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"call(a",
+    "b)\",new_string": "\"call(a"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "new_string"
+   ]
+  },
+  {
+   "id": "comma/json-object/old_string",
+   "pattern": "comma",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"call(a, b)\", \"new_string\": \"call(a, b) # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "call(a, b)",
+    "new_string": "call(a, b) # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"call(a",
+    "b)\", \"new_string\"": "\"call(a"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "comma/gemma-delimiters/new_string",
+   "pattern": "comma",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,new_string:<|\"|>call(a, b) # changed<|\"|>,old_string:<|\"|>call(a, b)<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "call(a, b)",
+    "new_string": "call(a, b) # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "call(a, b) # changed",
+    "old_string": "call(a, b)"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "comma/json-values/new_string",
+   "pattern": "comma",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"call(a, b) # changed\",old_string:\"call(a, b)\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "call(a, b)",
+    "new_string": "call(a, b) # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"call(a",
+    "b) # changed\",old_string": "\"call(a"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "old_string"
+   ]
+  },
+  {
+   "id": "comma/json-object/new_string",
+   "pattern": "comma",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"call(a, b) # changed\", \"old_string\": \"call(a, b)\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "call(a, b)",
+    "new_string": "call(a, b) # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"call(a",
+    "b) # changed\", \"old_string\"": "\"call(a"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "opening-brace/gemma-delimiters/old_string",
+   "pattern": "opening-brace",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,old_string:<|\"|>mapping = {<|\"|>,new_string:<|\"|>mapping = { # changed<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {",
+    "new_string": "mapping = { # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {",
+    "new_string": "mapping = { # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "opening-brace/json-values/old_string",
+   "pattern": "opening-brace",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"mapping = {\",new_string:\"mapping = { # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {",
+    "new_string": "mapping = { # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"mapping = {\"",
+    "new_string": "\"mapping = { # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "opening-brace/json-object/old_string",
+   "pattern": "opening-brace",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"mapping = {\", \"new_string\": \"mapping = { # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {",
+    "new_string": "mapping = { # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"mapping = {\"",
+    "\"new_string\"": "\"mapping = { # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "opening-brace/gemma-delimiters/new_string",
+   "pattern": "opening-brace",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,new_string:<|\"|>mapping = { # changed<|\"|>,old_string:<|\"|>mapping = {<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {",
+    "new_string": "mapping = { # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "mapping = { # changed",
+    "old_string": "mapping = {"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "opening-brace/json-values/new_string",
+   "pattern": "opening-brace",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"mapping = { # changed\",old_string:\"mapping = {\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {",
+    "new_string": "mapping = { # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"mapping = { # changed\"",
+    "old_string": "\"mapping = {\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "opening-brace/json-object/new_string",
+   "pattern": "opening-brace",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"mapping = { # changed\", \"old_string\": \"mapping = {\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {",
+    "new_string": "mapping = { # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"mapping = { # changed\"",
+    "\"old_string\"": "\"mapping = {\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "closing-brace/gemma-delimiters/old_string",
+   "pattern": "closing-brace",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,old_string:<|\"|>return mapping}<|\"|>,new_string:<|\"|>return mapping} # changed<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return mapping}",
+    "new_string": "return mapping} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "return mapping}",
+    "new_string": "return mapping} # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "closing-brace/json-values/old_string",
+   "pattern": "closing-brace",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"return mapping}\",new_string:\"return mapping} # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return mapping}",
+    "new_string": "return mapping} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"return mapping",
+    "}\",new_string": "\"return mapping"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "new_string"
+   ]
+  },
+  {
+   "id": "closing-brace/json-object/old_string",
+   "pattern": "closing-brace",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"return mapping}\", \"new_string\": \"return mapping} # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return mapping}",
+    "new_string": "return mapping} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"return mapping",
+    "}\", \"new_string\"": "\"return mapping"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "closing-brace/gemma-delimiters/new_string",
+   "pattern": "closing-brace",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:<|\"|>demo.py<|\"|>,new_string:<|\"|>return mapping} # changed<|\"|>,old_string:<|\"|>return mapping}<|\"|>",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return mapping}",
+    "new_string": "return mapping} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "return mapping} # changed",
+    "old_string": "return mapping}"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "closing-brace/json-values/new_string",
+   "pattern": "closing-brace",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"return mapping} # changed\",old_string:\"return mapping}\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return mapping}",
+    "new_string": "return mapping} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"return mapping",
+    "} # changed\",old_string": "\"return mapping"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "old_string"
+   ]
+  },
+  {
+   "id": "closing-brace/json-object/new_string",
+   "pattern": "closing-brace",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"return mapping} # changed\", \"old_string\": \"return mapping}\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "return mapping}",
+    "new_string": "return mapping} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"return mapping",
+    "} # changed\", \"old_string\"": "\"return mapping"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "dict-colon-comma/gemma-delimiters/old_string",
+   "pattern": "dict-colon-comma",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {'a': 1, 'b': 2}",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {'a': 1, 'b': 2}",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "dict-colon-comma/json-values/old_string",
+   "pattern": "dict-colon-comma",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"mapping = {'a': 1, 'b': 2}\",new_string:\"mapping = {'a': 1, 'b': 2} # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {'a': 1, 'b': 2}",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"mapping = {'a': 1",
+    "'b'": 2,
+    "}\",new_string": "\"mapping = {'a': 1"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "new_string"
+   ]
+  },
+  {
+   "id": "dict-colon-comma/json-object/old_string",
+   "pattern": "dict-colon-comma",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"mapping = {'a': 1, 'b': 2}\", \"new_string\": \"mapping = {'a': 1, 'b': 2} # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {'a': 1, 'b': 2}",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"mapping = {'a': 1",
+    "'b'": 2,
+    "}\", \"new_string\"": "\"mapping = {'a': 1"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "dict-colon-comma/gemma-delimiters/new_string",
+   "pattern": "dict-colon-comma",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {'a': 1, 'b': 2}",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed",
+    "old_string": "mapping = {'a': 1, 'b': 2}"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "dict-colon-comma/json-values/new_string",
+   "pattern": "dict-colon-comma",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"mapping = {'a': 1, 'b': 2} # changed\",old_string:\"mapping = {'a': 1, 'b': 2}\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {'a': 1, 'b': 2}",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"mapping = {'a': 1",
+    "'b'": 2,
+    "} # changed\",old_string": "\"mapping = {'a': 1"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "old_string"
+   ]
+  },
+  {
+   "id": "dict-colon-comma/json-object/new_string",
+   "pattern": "dict-colon-comma",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"mapping = {'a': 1, 'b': 2} # changed\", \"old_string\": \"mapping = {'a': 1, 'b': 2}\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "mapping = {'a': 1, 'b': 2}",
+    "new_string": "mapping = {'a': 1, 'b': 2} # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"mapping = {'a': 1",
+    "'b'": 2,
+    "} # changed\", \"old_string\"": "\"mapping = {'a': 1"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "quotes/gemma-delimiters/old_string",
+   "pattern": "quotes",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "say(\"hello\", 'world')",
+    "new_string": "say(\"hello\", 'world') # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "say(\"hello\", 'world')",
+    "new_string": "say(\"hello\", 'world') # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "quotes/json-values/old_string",
+   "pattern": "quotes",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"say(\\\"hello\\\", 'world')\",new_string:\"say(\\\"hello\\\", 'world') # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "say(\"hello\", 'world')",
+    "new_string": "say(\"hello\", 'world') # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"say(\\\"hello\\\"",
+    "'world')\",new_string": "\"say(\\\"hello\\\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "new_string"
+   ]
+  },
+  {
+   "id": "quotes/json-object/old_string",
+   "pattern": "quotes",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"say(\\\"hello\\\", 'world')\", \"new_string\": \"say(\\\"hello\\\", 'world') # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "say(\"hello\", 'world')",
+    "new_string": "say(\"hello\", 'world') # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"say(\\\"hello\\\"",
+    "'world')\", \"new_string\"": "\"say(\\\"hello\\\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "quotes/gemma-delimiters/new_string",
+   "pattern": "quotes",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "say(\"hello\", 'world')",
+    "new_string": "say(\"hello\", 'world') # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "say(\"hello\", 'world') # changed",
+    "old_string": "say(\"hello\", 'world')"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "quotes/json-values/new_string",
+   "pattern": "quotes",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"say(\\\"hello\\\", 'world') # changed\",old_string:\"say(\\\"hello\\\", 'world')\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "say(\"hello\", 'world')",
+    "new_string": "say(\"hello\", 'world') # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"say(\\\"hello\\\"",
+    "'world') # changed\",old_string": "\"say(\\\"hello\\\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "old_string"
+   ]
+  },
+  {
+   "id": "quotes/json-object/new_string",
+   "pattern": "quotes",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"say(\\\"hello\\\", 'world') # changed\", \"old_string\": \"say(\\\"hello\\\", 'world')\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "say(\"hello\", 'world')",
+    "new_string": "say(\"hello\", 'world') # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"say(\\\"hello\\\"",
+    "'world') # changed\", \"old_string\"": "\"say(\\\"hello\\\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "backslashes/gemma-delimiters/old_string",
+   "pattern": "backslashes",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\"",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\"",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "backslashes/json-values/old_string",
+   "pattern": "backslashes",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\"\",new_string:\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\" # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\"",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\"\"",
+    "new_string": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\" # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "backslashes/json-object/old_string",
+   "pattern": "backslashes",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\"",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\"\"",
+    "\"new_string\"": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\" # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "backslashes/gemma-delimiters/new_string",
+   "pattern": "backslashes",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\"",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\""
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "backslashes/json-values/new_string",
+   "pattern": "backslashes",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\" # changed\",old_string:\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\"\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\"",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\" # changed\"",
+    "old_string": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\"\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "backslashes/json-object/new_string",
+   "pattern": "backslashes",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "path = \"C:\\\\temp\\\\file.py\"",
+    "new_string": "path = \"C:\\\\temp\\\\file.py\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\" # changed\"",
+    "\"old_string\"": "\"path = \\\"C:\\\\\\\\temp\\\\\\\\file.py\\\"\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "regex/gemma-delimiters/old_string",
+   "pattern": "regex",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\"",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\"",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "regex/json-values/old_string",
+   "pattern": "regex",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\"",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"pattern = r\\\"^[a-z",
+    "]{1,3}": "\\\\\\\\s+(.+)$\\\" # changed\"",
+    "new_string": "\"pattern = r\\\"^[a-z"
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "regex/json-object/old_string",
+   "pattern": "regex",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\"",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"pattern = r\\\"^[a-z",
+    "]{1,3}": "\\\\\\\\s+(.+)$\\\" # changed\"",
+    "\"new_string\"": "\"pattern = r\\\"^[a-z"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "regex/gemma-delimiters/new_string",
+   "pattern": "regex",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\"",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\""
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "regex/json-values/new_string",
+   "pattern": "regex",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\"",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"pattern = r\\\"^[a-z",
+    "]{1,3}": "\\\\\\\\s+(.+)$\\\"\"",
+    "old_string": "\"pattern = r\\\"^[a-z"
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "regex/json-object/new_string",
+   "pattern": "regex",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\"",
+    "new_string": "pattern = r\"^[a-z]{1,3}:\\\\s+(.+)$\" # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"pattern = r\\\"^[a-z",
+    "]{1,3}": "\\\\\\\\s+(.+)$\\\"\"",
+    "\"old_string\"": "\"pattern = r\\\"^[a-z"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "multiline/gemma-delimiters/old_string",
+   "pattern": "multiline",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "multiline/json-values/old_string",
+   "pattern": "multiline",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"def f(x: int):\\n    return {\\\"x\\\": x",
+    "\\\"y\\\"": 2,
+    "}\\n\",new_string": "\"def f(x: int):\\n    return {\\\"x\\\": x"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "new_string"
+   ]
+  },
+  {
+   "id": "multiline/json-object/old_string",
+   "pattern": "multiline",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"def f(x: int):\\n    return {\\\"x\\\": x",
+    "\\\"y\\\"": 2,
+    "}\\n\", \"new_string\"": "\"def f(x: int):\\n    return {\\\"x\\\": x"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "multiline/gemma-delimiters/new_string",
+   "pattern": "multiline",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n"
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "multiline/json-values/new_string",
+   "pattern": "multiline",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"def f(x: int):\\n    return {\\\"x\\\": x",
+    "\\\"y\\\"": 2,
+    "}\\n # changed\",old_string": "\"def f(x: int):\\n    return {\\\"x\\\": x"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "old_string"
+   ]
+  },
+  {
+   "id": "multiline/json-object/new_string",
+   "pattern": "multiline",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n",
+    "new_string": "def f(x: int):\n    return {\"x\": x, \"y\": 2}\n # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"def f(x: int):\\n    return {\\\"x\\\": x",
+    "\\\"y\\\"": 2,
+    "}\\n # changed\", \"old_string\"": "\"def f(x: int):\\n    return {\\\"x\\\": x"
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "literal-delimiter/gemma-delimiters/old_string",
+   "pattern": "literal-delimiter",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "text = <|\"|>quoted<|\"|>",
+    "new_string": "text = <|\"|>quoted<|\"|> # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "old_string": "text = ",
+    "quoted<|\"|><|\"|>,new_string": "text = "
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "new_string"
+   ]
+  },
+  {
+   "id": "literal-delimiter/json-values/old_string",
+   "pattern": "literal-delimiter",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",old_string:\"text = <|\\\"|>quoted<|\\\"|>\",new_string:\"text = <|\\\"|>quoted<|\\\"|> # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "text = <|\"|>quoted<|\"|>",
+    "new_string": "text = <|\"|>quoted<|\"|> # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "old_string": "\"text = <|\\\"|>quoted<|\\\"|>\"",
+    "new_string": "\"text = <|\\\"|>quoted<|\\\"|> # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "literal-delimiter/json-object/old_string",
+   "pattern": "literal-delimiter",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "old_string",
+    "new_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"old_string\": \"text = <|\\\"|>quoted<|\\\"|>\", \"new_string\": \"text = <|\\\"|>quoted<|\\\"|> # changed\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "text = <|\"|>quoted<|\"|>",
+    "new_string": "text = <|\"|>quoted<|\"|> # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"old_string\"": "\"text = <|\\\"|>quoted<|\\\"|>\"",
+    "\"new_string\"": "\"text = <|\\\"|>quoted<|\\\"|> # changed\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "literal-delimiter/gemma-delimiters/new_string",
+   "pattern": "literal-delimiter",
+   "encoding": "gemma-delimiters",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "[removed: competition task data]",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "text = <|\"|>quoted<|\"|>",
+    "new_string": "text = <|\"|>quoted<|\"|> # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "demo.py",
+    "new_string": "text = ",
+    "quoted<|\"|> # changed<|\"|>,old_string": "text = "
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "old_string"
+   ]
+  },
+  {
+   "id": "literal-delimiter/json-values/new_string",
+   "pattern": "literal-delimiter",
+   "encoding": "json-values",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "filepath:\"demo.py\",new_string:\"text = <|\\\"|>quoted<|\\\"|> # changed\",old_string:\"text = <|\\\"|>quoted<|\\\"|>\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "text = <|\"|>quoted<|\"|>",
+    "new_string": "text = <|\"|>quoted<|\"|> # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "filepath": "\"demo.py\"",
+    "new_string": "\"text = <|\\\"|>quoted<|\\\"|> # changed\"",
+    "old_string": "\"text = <|\\\"|>quoted<|\\\"|>\""
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "literal-delimiter/json-object/new_string",
+   "pattern": "literal-delimiter",
+   "encoding": "json-object",
+   "order": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ],
+   "function": "args",
+   "raw": "\"filepath\": \"demo.py\", \"new_string\": \"text = <|\\\"|>quoted<|\\\"|> # changed\", \"old_string\": \"text = <|\\\"|>quoted<|\\\"|>\"",
+   "expected": {
+    "filepath": "demo.py",
+    "old_string": "text = <|\"|>quoted<|\"|>",
+    "new_string": "text = <|\"|>quoted<|\"|> # changed"
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "\"filepath\"": "\"demo.py\"",
+    "\"new_string\"": "\"text = <|\\\"|>quoted<|\\\"|> # changed\"",
+    "\"old_string\"": "\"text = <|\\\"|>quoted<|\\\"|>\""
+   },
+   "roundtrip": false,
+   "missing_keys": [
+    "filepath",
+    "new_string",
+    "old_string"
+   ]
+  },
+  {
+   "id": "array/special-strings",
+   "pattern": "special-strings",
+   "encoding": "array",
+   "function": "args",
+   "raw": "args:[<|\"|>None<|\"|>,<|\"|>return_type<|\"|>]",
+   "expected": {
+    "args": [
+     "None",
+     "return_type"
+    ]
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "args": [
+     "None",
+     "return_type"
+    ]
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "array/json-strings",
+   "pattern": "json-strings",
+   "encoding": "array",
+   "function": "args",
+   "raw": "args:[\"a\",\"b\"]",
+   "expected": {
+    "args": [
+     "a",
+     "b"
+    ]
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "args": [
+     "\"a\"",
+     "\"b\""
+    ]
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "array/backticked-json",
+   "pattern": "backticked-json",
+   "encoding": "array",
+   "function": "args",
+   "raw": "args:[`[\"None\", \"return_type\", \"routing.py\"]`]",
+   "expected": null,
+   "status": "TIMEOUT",
+   "roundtrip": false,
+   "timeout_seconds": 2
+  },
+  {
+   "id": "array/json-bracket-in-string",
+   "pattern": "json-bracket-in-string",
+   "encoding": "array",
+   "function": "args",
+   "raw": "args:[\"a]b\"]",
+   "expected": null,
+   "status": "RETURNED",
+   "parsed": {
+    "args": [
+     "\"a"
+    ]
+   },
+   "roundtrip": false,
+   "missing_keys": []
+  },
+  {
+   "id": "array/special-bracket-in-string",
+   "pattern": "special-bracket-in-string",
+   "encoding": "array",
+   "function": "args",
+   "raw": "args:[<|\"|>a]b<|\"|>]",
+   "expected": {
+    "args": [
+     "a]b"
+    ]
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "args": [
+     "a]b"
+    ]
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  },
+  {
+   "id": "array/nested-arrays",
+   "pattern": "nested-arrays",
+   "encoding": "array",
+   "function": "args",
+   "raw": "args:[[1,2],[3,4]]",
+   "expected": {
+    "args": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "status": "RETURNED",
+   "parsed": {
+    "args": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "roundtrip": true,
+   "missing_keys": []
+  }
+ ]
+}

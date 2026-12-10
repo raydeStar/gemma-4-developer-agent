@@ -1,0 +1,27 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 0.75,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "sqlfluff_2573"
+  ],
+  "bundles": [
+    "v2r-t512-c44",
+    "v2r-t2048-c44"
+  ],
+  "max_bench_minutes": 490,
+  "note": "Operating-point grid run 2 (23 tasks: swing20 + canaries): v2r-t512-c44 (thinking 512, 44 calls) and v2r-t2048-c44 (thinking 2048, 44 calls), both v2-reads60 with only those settings changed; no anchor arm (the anchor record on this panel is the reference). 2 arms concurrent per task, task_parallel=1. The Kaggle 4xL4 kernel overrides time_scale to 0.75. No promotion. | Kaggle 4xL4 override time_scale 0.75 (0.61 x measured L4 ratio)",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1794653135.4581645,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+  }
+}

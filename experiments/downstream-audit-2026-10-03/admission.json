@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "decided_at_utc": "2026-10-03T14:34:24.961506+00:00",
+  "decision": "NO_GO_INSUFFICIENT_EVIDENCE",
+  "selected_candidate": null,
+  "rubric_sha256": "7a9219d616884509440f47a70a0613fcff3de9b9a9f3ef1cb7c8bc425d2ce5ee",
+  "policy_sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+  "admission_minimum": {
+    "total": 18,
+    "dimension": 3
+  },
+  "mechanisms": [
+    {
+      "id": "diagnostic_evidence_checkpoint",
+      "failure_class_rank": 1,
+      "mechanism": "Require an observable issue-specific baseline-fail/repaired-pass diagnostic before treating a repair as verified.",
+      "hypothesis": "A diagnostic-evidence checkpoint improves unresolved downstream repairs by rejecting weak or irrelevant local success evidence.",
+      "affected_failed_runs": 5,
+      "affected_failed_tasks": [
+        "rich_3772",
+        "rich_3934",
+        "rich_3935",
+        "rich_4006"
+      ],
+      "scores": [
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "score_reasons": [
+        "Five failed runs have diagnostic attempts but remain unresolved; this is a descriptive gap, not proof of which predicate is deficient.",
+        "Historical taxonomy reuses these trajectories. One passing-suite failure and one passing-suite success do not causally isolate this checkpoint.",
+        "The official LlmAgent can express instructions with registered read/run/edit/status/submit tools; toy compilation passes. Target-model adherence and runtime parity are unqualified.",
+        "Extra diagnostic calls could crowd out a correct repair inside four minutes; six passing runs have no visible formal test-suite pass.",
+        "All failed tasks are Rich and no disjoint candidate benefit exists; ad-hoc zero-exit scripts may contain meaningful checks not established by counts alone."
+      ],
+      "evidence_refs": [
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:7:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:11:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:12:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:13:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:16:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:5:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:14:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:15:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:17:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:18:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:19:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:20:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:21:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:22:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:23:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:29:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:30:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:31:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:32:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:33:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:36:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:37:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:38:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:39:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:40:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:41:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:11:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:12:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:13:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:25:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:26:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:27:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:28:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:29:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:30:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:31:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:32:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:34:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:37:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:38:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:39:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:3:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:4:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:5:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:11:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:23:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:25:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:28:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:30:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:31:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:32:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:33:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:34:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:35:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:36:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:41:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:7:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:11:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:13:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:14:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:16:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:17:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:18:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:19:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:20:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:21:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:22:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:23:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:24:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:25:call:0"
+      ],
+      "counterexamples": [
+        {
+          "task_id": "fastapi_14356",
+          "run_id": "gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000",
+          "finding": "Verifier PASS without a recorded formal test-suite pass",
+          "refs": [
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:4:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:6:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:23:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:26:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:28:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:31:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:33:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14356-r1-20260925t20082000/trace.json:step:35:call:0"
+          ]
+        },
+        {
+          "task_id": "fastapi_12942",
+          "run_id": "gguf-bench-v2-neutral-fastapi_12942-r1-20260925t20082004",
+          "finding": "Verifier PASS without a recorded formal test-suite pass",
+          "refs": [
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_12942-r1-20260925t20082004/trace.json:step:4:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_12942-r1-20260925t20082004/trace.json:step:6:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_12942-r1-20260925t20082004/trace.json:step:32:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_12942-r1-20260925t20082004/trace.json:step:33:call:0"
+          ]
+        },
+        {
+          "task_id": "fastapi_14794",
+          "run_id": "gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008",
+          "finding": "Verifier PASS without a recorded formal test-suite pass",
+          "refs": [
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:5:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:9:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:11:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:13:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:15:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:17:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:18:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-fastapi_14794-r1-20260925t20082008/trace.json:step:21:call:0"
+          ]
+        },
+        {
+          "task_id": "rich_4077",
+          "run_id": "gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016",
+          "finding": "Verifier PASS without a recorded formal test-suite pass",
+          "refs": [
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:16:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:19:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:21:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:26:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:28:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:30:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:32:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:34:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:35:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:38:call:0"
+          ]
+        },
+        {
+          "task_id": "rich_4077",
+          "run_id": "gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001",
+          "finding": "Verifier PASS without a recorded formal test-suite pass",
+          "refs": [
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:18:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:20:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:22:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:24:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:26:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:29:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:32:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:34:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:36:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:38:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:41:call:0"
+          ]
+        },
+        {
+          "task_id": "fastapi_12942",
+          "run_id": "gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005",
+          "finding": "Verifier PASS without a recorded formal test-suite pass",
+          "refs": [
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:3:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:8:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:30:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:42:call:0"
+          ]
+        },
+        {
+          "task_id": "rich_4006",
+          "finding": "First pass: 56 local cells tests passed, preserved verifier still failed.",
+          "refs": [
+            "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:12:call:0"
+          ]
+        }
+      ],
+      "alternatives": [
+        "The patch has a semantic defect outside the chosen local test coverage.",
+        "Existing ad-hoc diagnostics are adequate but the implementation is incomplete."
+      ],
+      "refutation": "On a permitted paired study, the checkpoint increases diagnostic evidence but yields no strict repeatable gain, or loses a baseline-solved task.",
+      "cost_risk": "Additional root calls and diagnostic execution consume the fixed time/turn budget.",
+      "missing_evidence": "A faithful issue-specific predicate and controlled evidence that the checkpoint changes behavior beneficially, beyond this single-repository failure cohort.",
+      "dimension_names": [
+        "direct_evidence",
+        "independent_corroboration",
+        "shippability_and_parity",
+        "risk_adjusted_value",
+        "generalization"
+      ],
+      "total": 11,
+      "hard_disqualifiers": [],
+      "admitted": false,
+      "permitted_next_action": "Record missing evidence; no candidate implementation or hot run"
+    },
+    {
+      "id": "budget_aware_verification_checkpoint",
+      "failure_class_rank": 2,
+      "mechanism": "Use existing status/budget information to reserve a final verification and submission phase rather than continue diagnostic churn to exhaustion.",
+      "hypothesis": "A budget-aware checkpoint moves a useful source edit early enough for a final correction and improves strict outcomes within unchanged limits.",
+      "affected_failed_runs": 4,
+      "affected_failed_tasks": [
+        "rich_3934",
+        "rich_3935",
+        "rich_4006"
+      ],
+      "scores": [
+        3,
+        2,
+        3,
+        3,
+        2
+      ],
+      "score_reasons": [
+        "Four failed runs across three tasks have explicit budget terminal errors; Rich 3934 ends at 40 calls with no diagnostic after its last source edit.",
+        "Native results and timelines corroborate the occurrence, but they are two views of the same runs. No independent intervention/control proves budget allocation caused the loss.",
+        "Existing organizer tools and LlmAgent instructions support a checkpoint; structural primitives compile but behavioral resource contracts are unqualified.",
+        "A bounded checkpoint has plausible value under unchanged caps, with paired no-loss/cost guardrails. This is a risk grade, not measured savings.",
+        "Three successful runs also reach 40 root calls; all affected failures are Rich and repeated Rich 4006 is one task."
+      ],
+      "evidence_refs": [
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:7:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:11:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:12:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:13:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:16:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:5:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:14:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:15:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:17:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:18:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:19:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:20:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:21:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:22:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:23:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:29:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:30:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:31:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:32:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:33:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:36:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:37:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:38:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:39:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:40:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:41:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:3:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:4:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:5:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:11:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:23:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:25:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:28:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:30:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:31:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:32:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:33:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:34:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:35:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:36:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:41:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:6:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:7:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:9:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:11:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:13:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:14:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:16:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:17:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:18:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:19:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:20:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:21:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:22:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:23:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:24:call:0",
+        "trajectories/failed/gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002/trace.json:step:25:call:0"
+      ],
+      "counterexamples": [
+        {
+          "task_id": "rich_4077",
+          "run_id": "gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016",
+          "finding": "Verifier PASS at the 40-call limit",
+          "refs": [
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:15:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:16:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:18:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:19:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:20:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:21:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:22:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:26:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:27:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:28:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:30:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:31:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:32:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:34:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:35:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:38:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:42:call:0"
+          ]
+        },
+        {
+          "task_id": "rich_4077",
+          "run_id": "gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001",
+          "finding": "Verifier PASS at the 40-call limit",
+          "refs": [
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:17:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:18:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:19:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:20:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:21:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:22:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:23:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:24:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:25:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:26:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:28:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:29:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:30:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:31:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:32:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:33:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:34:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:36:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:37:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:38:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:39:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:40:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001/trace.json:step:41:call:0"
+          ]
+        },
+        {
+          "task_id": "fastapi_12942",
+          "run_id": "gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005",
+          "finding": "Verifier PASS at the 40-call limit",
+          "refs": [
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:3:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:8:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:29:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:30:call:0",
+            "trajectories/successful/gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005/trace.json:step:42:call:0"
+          ]
+        }
+      ],
+      "alternatives": [
+        "Wrong diagnosis or patch quality caused both churn and exhaustion.",
+        "Earlier stopping preserves an incomplete patch rather than enabling a correction."
+      ],
+      "refutation": "A paired checkpoint study stops earlier without improving strict resolution, or sacrifices a late baseline win.",
+      "cost_risk": "Status calls and phase changes have overhead; a hard early cutoff can lose correct late repairs.",
+      "missing_evidence": "Independent support for a useful intervention point and target-model adherence; evidence separating exhaustion as a cause from exhaustion as a consequence of a wrong repair.",
+      "dimension_names": [
+        "direct_evidence",
+        "independent_corroboration",
+        "shippability_and_parity",
+        "risk_adjusted_value",
+        "generalization"
+      ],
+      "total": 13,
+      "hard_disqualifiers": [],
+      "admitted": false,
+      "permitted_next_action": "Record missing evidence; no candidate implementation or hot run"
+    },
+    {
+      "id": "pre_submit_diff_integrity_checkpoint",
+      "failure_class_rank": 3,
+      "mechanism": "Inspect the agent-generated final diff for implementation coverage and unexpected tool-text/scratch paths before submitting.",
+      "hypothesis": "A final diff-integrity checkpoint removes observed patch-integrity defects without losing correct task repairs.",
+      "affected_failed_runs": 2,
+      "affected_failed_tasks": [
+        "rich_3772",
+        "rich_3935"
+      ],
+      "scores": [
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "score_reasons": [
+        "One scratch-only failure and one contaminated-filename failure exist. This does not prove cleanup supplies the absent semantic repair.",
+        "The historical E09 primitive proves /tmp can avoid Git pollution, not that a diff checkpoint changes model behavior or task outcomes.",
+        "Existing run_command/get_status and instructions can inspect agent-authored diffs. No custom registry or evaluator weakening is required.",
+        "A bounded review is plausible, but cleanup can accidentally remove required files; source-free patches can reflect legitimate creation tasks outside this cohort.",
+        "The defect appears in two failed tasks and one passing task, all Rich; no disjoint benefit has been demonstrated."
+      ],
+      "evidence_refs": [
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:5:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:8:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:14:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:17:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:19:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:21:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:22:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:30:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:32:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:36:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:38:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3935-r1-20260925t20082012/trace.json:step:40:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:10:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:12:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:25:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:26:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:28:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:30:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:31:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:34:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:37:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:39:call:0",
+        "trajectories/failed/gguf-bench-v2-neutral-rich_3772-r1-20260925t20082015/trace.json:step:40:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:15:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:18:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:20:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:22:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:27:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:31:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:35:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:36:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:38:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:39:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:40:call:0",
+        "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:42:call:0"
+      ],
+      "counterexamples": [
+        {
+          "task_id": "rich_4077",
+          "run_id": "gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016",
+          "finding": "Verifier PASS despite tool-text filename metadata",
+          "refs": [
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:15:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:18:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:20:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:22:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:27:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:31:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:35:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:38:call:0",
+            "trajectories/successful/gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016/trace.json:step:42:call:0"
+          ]
+        }
+      ],
+      "alternatives": [
+        "Path contamination is incidental to the failing semantic repair.",
+        "The scratch-only run never developed a correct implementation; hygiene alone cannot fix it."
+      ],
+      "refutation": "Cleaned patches remain unresolved or a valid baseline change is removed.",
+      "cost_risk": "Diff review consumes calls; model-directed cleanup can damage a correct patch.",
+      "missing_evidence": "Controlled evidence that a legal checkpoint repairs these defects and improves strict outcomes without removing legitimate changes.",
+      "dimension_names": [
+        "direct_evidence",
+        "independent_corroboration",
+        "shippability_and_parity",
+        "risk_adjusted_value",
+        "generalization"
+      ],
+      "total": 12,
+      "hard_disqualifiers": [],
+      "admitted": false,
+      "permitted_next_action": "Record missing evidence; no candidate implementation or hot run"
+    }
+  ],
+  "score_ranking": [
+    "budget_aware_verification_checkpoint",
+    "pre_submit_diff_integrity_checkpoint",
+    "diagnostic_evidence_checkpoint"
+  ],
+  "highest_total": 13,
+  "ineligible_avenues": [
+    {
+      "id": "unknown_tool_or_patch_capture_remedy",
+      "reason": "Public harness defects reproduce synthetically, but neither occurs in the 12 comparison runs. Private runner patches are not shippable agent interventions."
+    },
+    {
+      "id": "custom_recovery_callback",
+      "reason": "on_tool_error_callbacks is rejected; before_tool_callbacks names are ignored without a registry on the actual public general-harness path. No active organizer recovery callable is established."
+    },
+    {
+      "id": "AgentTool_delegation",
+      "reason": "Existing six budget/lifecycle/output safety failures remain disqualifying; unchanged ADK wheel is not evidence of repair."
+    },
+    {
+      "id": "already_fixed_v28_arguments",
+      "reason": "Numeric-string handling and nullable schema/reasoning serialization improved upstream. Do not rebrand them as a new candidate mechanism or claim task lift."
+    }
+  ],
+  "eligibility": {
+    "known_sources_reconciled": true,
+    "holdout_exclusion_attestation": null,
+    "fresh_validation_cohort": null,
+    "status": "NOT_READY_NO_QUALIFIED_METADATA_EXPORT_IDENTIFIED",
+    "design_task_ids": [
+      "fastapi_12942",
+      "fastapi_14356",
+      "fastapi_14786",
+      "fastapi_14794",
+      "rich_3772",
+      "rich_3894",
+      "rich_3934",
+      "rich_3935",
+      "rich_4006",
+      "rich_4077"
+    ]
+  },
+  "blockers": [
+    "No mechanism reaches 18/25 with every dimension >=3; strongest is 13/25 with independent corroboration and generalization at 2.",
+    "No candidate-level controlled target-model BEFORE/AFTER benefit or exact current-runtime behavioral evidence exists.",
+    "No qualified metadata-only fresh-validation/holdout-exclusion attestation was identified in reconciled process sources."
+  ],
+  "package": {
+    "archive": null,
+    "candidate_bundle": null,
+    "candidate_compile_receipt": null,
+    "status": "NOT_CREATED_ADMISSION_FAILED"
+  },
+  "screen": {
+    "task_ids": [],
+    "schedule": [],
+    "status": "NOT_FROZEN_ADMISSION_FAILED"
+  },
+  "validation": {
+    "task_ids": [],
+    "status": "NOT_RESERVED_ADMISSION_AND_ELIGIBILITY_FAILED"
+  },
+  "next_research_question": "On the already-consumed Rich 4006 first/repeat and Rich 3934 traces, what faithful observable predicate and correction opportunity were available before budget exhaustion, and does exhaustion explain the failure or merely follow an incorrect repair? A permitted targeted evidence export/review is needed; this decision authorizes no new task run.",
+  "evidence_refs": [
+    {
+      "path": "experiments/downstream-audit-2026-10-03/audit-r2.json",
+      "sha256": "36960a1f3e4688b6ba0f4750b956c0fbb4a225031f38489935fbdf3eadb15981"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/frozen-inputs.json",
+      "sha256": "c9394f0d43e825ab8181267e139a89ebe74a2af71749ed5ed756db13e30174c9"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/compiler-controls.json",
+      "sha256": "97007f35d5f619c9f690ffd6fb3f6de957ca4b7935cd77304de8f608ba621fb5"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/callback-controls.json",
+      "sha256": "02f8a492cbf12079f08e2768da67038916e12e7cc78abc62c68e8a55fbb334b8"
+    },
+    {
+      "path": "E09_PREFLIGHT_REPORT_2026-09-26.md",
+      "sha256": "64b41736eb2a105fd8e3a4fdd396cc76eb544e5a8f8393c633890904018cd23f"
+    },
+    {
+      "path": "AGENTTOOL_CPU_REPORT_2026-09-26.md",
+      "sha256": "5c5a1056f8070113e1637d9d9a5c383b54580116ebe0d13840b47ec1fad4b6a3"
+    }
+  ],
+  "inference_calls": 0,
+  "fresh_tasks_selected": 0,
+  "uploads": 0
+}

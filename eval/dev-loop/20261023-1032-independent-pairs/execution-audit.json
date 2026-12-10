@@ -1,0 +1,43 @@
+{
+  "freeze_intact": true,
+  "request_payloads_match_protocol": true,
+  "same_model_and_sampling": true,
+  "stage1_issue_isolation_verified": true,
+  "same_stage2_template": true,
+  "64_attempts_no_retries": true,
+  "complete_raw_responses": 64,
+  "format_counts": {
+    "valid": 62,
+    "invalid": 2
+  },
+  "finish_reasons": {
+    "stop": 62,
+    "length": 2
+  },
+  "resources_by_arm": {
+    "ordinary": {
+      "calls": 32,
+      "input_tokens": 257546,
+      "output_tokens": 21654,
+      "request_seconds": 380.268025636673
+    },
+    "independent": {
+      "calls": 32,
+      "input_tokens": 252390,
+      "output_tokens": 23163,
+      "request_seconds": 391.3855414390564
+    }
+  },
+  "closeout": {
+    "state": "FINISHED",
+    "finished_utc": "2026-10-23T17:19:49.848589+00:00",
+    "owned_gpu_seconds": 791.8664221763611,
+    "attempted_calls": 64,
+    "server_exit_code": 1,
+    "port_closed": true,
+    "gpu_after": "1568, 0",
+    "api_vertex_cost_usd": 0
+  },
+  "protected_or_reference_content_in_payload": false,
+  "scope": "Only archived own patch, exact reconstructed public source, public issue, and prior stage final answer enter prompts."
+}

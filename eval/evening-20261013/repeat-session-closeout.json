@@ -1,0 +1,100 @@
+{
+  "at_utc": "2026-10-14T01:11:16.091316+00:00",
+  "state": "COMPLETE_EVIDENCE_VERIFIED_RUNTIME_RELEASED",
+  "attempt_label": "repeatguard-evening-20261013",
+  "private_evidence_version": 16,
+  "evidence_files": 155,
+  "single_launch": true,
+  "scheduled_pairs": 12,
+  "completed_pairs": 12,
+  "repositories": 4,
+  "decision": "DO_NOT_ADVANCE",
+  "baseline": {
+    "tasks": 12,
+    "resolved": 3,
+    "timeouts": 1,
+    "outcomes": {
+      "FAIL_TIMEOUT": 1,
+      "FAIL": 8,
+      "PASS": 3
+    },
+    "mean_task_minutes": 5.544583333333334,
+    "timing_coverage": 12,
+    "trace_coverage": 12,
+    "trace_calls": 358,
+    "schema_invalid_calls": 35,
+    "identical_repeated_calls": 56
+  },
+  "candidate": {
+    "tasks": 12,
+    "resolved": 3,
+    "timeouts": 2,
+    "outcomes": {
+      "FAIL_TIMEOUT": 2,
+      "FAIL": 7,
+      "PASS": 3
+    },
+    "mean_task_minutes": 6.042083333333333,
+    "timing_coverage": 12,
+    "trace_coverage": 12,
+    "trace_calls": 370,
+    "schema_invalid_calls": 14,
+    "identical_repeated_calls": 54
+  },
+  "paired": {
+    "wins": 1,
+    "losses": 1,
+    "ties": 10,
+    "changed_tasks": {
+      "pydicom_1033": "loss",
+      "pydicom_1050": "win"
+    }
+  },
+  "candidate_mean_time_ratio": 1.0897272112422032,
+  "reason": "Frozen zero-schema-invalid-call criterion failed (14). Solves tied 3/12, repeats decreased only 56 to 54, timeouts increased 1 to 2, and mean time increased. No advancement or automatic retry.",
+  "mechanism": {
+    "counter_totals_agree_across_readers": true,
+    "edit_file_repeats_baseline_candidate": [
+      30,
+      10
+    ],
+    "run_command_repeats_baseline_candidate": [
+      9,
+      19
+    ],
+    "interpretation": "Small exposed screen shows redistribution of repeated calls, not meaningful overall repeat elimination or solve lift; no causal or broad-performance claim."
+  },
+  "runtime_active_sessions": 0,
+  "observed_cu_rate": 0,
+  "balance_before": 840.85,
+  "balance_after": 833.6,
+  "observed_balance_decrease_cu": 7.25,
+  "authorized_cap_cu": 12,
+  "billing_caveat": "Observed account-meter difference, not an itemized final invoice.",
+  "receipts": [
+    {
+      "path": "eval\\evening-20261013\\repeat-return-v16\\download-receipt.json",
+      "sha256": "f0af23542492329420445fbf461e7bd4a75aef806368af54759b207f5d8e5dac"
+    },
+    {
+      "path": "eval\\evening-20261013\\repeat-return-audit.json",
+      "sha256": "b433bd9c0b708eb2c57bdf4b26aa8e6e54c4e68dd1b787649ce3218c028c10ca"
+    },
+    {
+      "path": "eval\\evening-20261013\\repeat-readout.json",
+      "sha256": "008e3e71d169cec260276d56f40a9973d13475c287ae6a89584389cb1e167253"
+    },
+    {
+      "path": "eval\\evening-20261013\\repeat-mechanism-readout.json",
+      "sha256": "76f6862f57fc2365fc6a8770e117ea28e3a084b0bcb5918278ad3ade2469bd70"
+    },
+    {
+      "path": "eval\\evening-20261013\\repeat-session-released.png",
+      "sha256": "93ca6bcc6bf190928550c8b7f5aaa79e50c5057138dcdd68579c04593c774c8a"
+    }
+  ],
+  "competition_uploads": 0,
+  "promotion": false,
+  "lora_generation_started": false,
+  "qualification": "Exposed development screen only; no exact repeat or disjoint validation."
+}

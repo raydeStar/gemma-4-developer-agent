@@ -1,0 +1,99 @@
+{
+  "measurement_scope": "CPU contract decision and existing result metadata only",
+  "cpu_contract_elapsed_seconds": 5.882623572,
+  "preparation_cpu_seconds": 0.40709950000746176,
+  "profile_hash_cpu_seconds": 20.32968450000044,
+  "unit_test_process_seconds": 7.762224500009324,
+  "real_agent_seconds": 0,
+  "real_physical_requests": 0,
+  "real_completion_tokens": 0,
+  "turn_rejection": {
+    "physical_requests": 80,
+    "charged_tools": 60,
+    "fake_completion_tokens": 240
+  },
+  "historical_consistency_review": {
+    "source": {
+      "path": "experiments/downstream-audit-2026-10-03/audit-r2.json",
+      "sha256": "36960a1f3e4688b6ba0f4750b956c0fbb4a225031f38489935fbdf3eadb15981"
+    },
+    "comparison_runs": 12,
+    "distinct_tasks": 9,
+    "passing_at_40_root_calls": [
+      "gguf-bench-v2-neutral-rich_4077-r1-20260925t20082016",
+      "gguf-bench-repeat-v3-neutral-rich_4077-r2-20260925t21285001",
+      "gguf-bench-repeat-v3-neutral-fastapi_12942-r2-20260925t21285005"
+    ],
+    "selected_history": [
+      {
+        "run_id": "gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003",
+        "task_id": "fastapi_14786",
+        "status": "PASS",
+        "native_result": {
+          "instance_id": "fastapi_14786",
+          "resolved": true,
+          "error": null,
+          "test_exit_code": 0,
+          "duration_seconds": 96.37,
+          "tool_calls": 13,
+          "total_llm_calls": 18,
+          "agent_patch_size": 1673
+        },
+        "timeline_reference": "gguf-bench-v2-neutral-fastapi_14786-r1-20260925t20082003:audit.timeline"
+      },
+      {
+        "run_id": "gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011",
+        "task_id": "rich_4006",
+        "status": "FAIL",
+        "native_result": {
+          "instance_id": "rich_4006",
+          "resolved": false,
+          "error": "Agent exceeded session timeout (4.0 min)",
+          "test_exit_code": 1,
+          "duration_seconds": 249.42,
+          "tool_calls": 12,
+          "total_llm_calls": 14,
+          "agent_patch_size": 1558
+        },
+        "timeline_reference": "gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011:audit.timeline"
+      },
+      {
+        "run_id": "gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019",
+        "task_id": "rich_3934",
+        "status": "FAIL",
+        "native_result": {
+          "instance_id": "rich_3934",
+          "resolved": false,
+          "error": "Agent exceeded turns budget (40 turns)",
+          "test_exit_code": 1,
+          "duration_seconds": 180.65,
+          "tool_calls": 39,
+          "total_llm_calls": 40,
+          "agent_patch_size": 2348
+        },
+        "timeline_reference": "gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019:audit.timeline"
+      },
+      {
+        "run_id": "gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002",
+        "task_id": "rich_4006",
+        "status": "FAIL",
+        "native_result": {
+          "instance_id": "rich_4006",
+          "resolved": false,
+          "error": "Agent exceeded session timeout (4.0 min)",
+          "test_exit_code": 124,
+          "duration_seconds": 309.46,
+          "tool_calls": 23,
+          "total_llm_calls": 23,
+          "agent_patch_size": 2569
+        },
+        "timeline_reference": "gguf-bench-repeat-v3-neutral-rich_4006-r2-20260925t21285002:audit.timeline"
+      }
+    ]
+  },
+  "candidate_quality_false_rejection_rate": "UNKNOWN",
+  "development_solve_rate_gain": "UNMEASURED",
+  "process_improvement": "NOT_ESTABLISHED",
+  "reason": "Historical candidate budget outcomes do not exist. Saturation alone is not a sound rejection rule; three preserved passing runs also reached 40 root calls.",
+  "preparation_human_agent_work_wall_time": "not separately instrumented; CPU case elapsed is not total implementation decision latency"
+}

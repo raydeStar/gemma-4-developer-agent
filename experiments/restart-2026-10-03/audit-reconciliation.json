@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-03",
+  "mode": "reconcile completed audit; no re-extraction",
+  "checked_at_utc": "2026-10-03T12:28:06.077927+00:00",
+  "verdict": "INSUFFICIENT_EVIDENCE",
+  "historical_audit_rubric": {
+    "direct_evidence": 2,
+    "independent_corroboration": 2,
+    "shippability_parity": 2,
+    "risk_adjusted_value": 2,
+    "generalization": 2,
+    "total": 10,
+    "band": "low confidence / stop",
+    "inference_authorized": false
+  },
+  "aggregate_checks": {
+    "comparison_runs": 12,
+    "comparison_unique_tasks": 9,
+    "comparison_events": 374,
+    "all_strata_events": 416,
+    "searches": 62,
+    "zero_result_searches": 18,
+    "targeted_reads": 88,
+    "outcomes": {
+      "PASS": 7,
+      "FAIL": 5
+    },
+    "strata": {
+      "comparison_first_pass": 9,
+      "comparison_selective_repeat": 3,
+      "invalid_infrastructure": 1,
+      "calibration_only": 1
+    },
+    "event_kinds": {
+      "write": 49,
+      "test_execution": 87,
+      "edit": 34,
+      "targeted_read": 88,
+      "search": 62,
+      "tree_listing": 12,
+      "submit": 10,
+      "execution": 31,
+      "status": 1
+    },
+    "truncated_events": 30,
+    "nonparsed_arguments": 7,
+    "search_term_primary_provenance_counts": {
+      "M": 15,
+      "R": 97,
+      "T": 11,
+      "I": 9,
+      "X": 49
+    }
+  },
+  "frozen_comparison_task_ids": [
+    "fastapi_12942",
+    "fastapi_14356",
+    "fastapi_14786",
+    "fastapi_14794",
+    "rich_3772",
+    "rich_3934",
+    "rich_3935",
+    "rich_4006",
+    "rich_4077"
+  ],
+  "label_coverage": {
+    "searched_permitted_scoring_sources": {
+      "experiments/e08-localization/score.json": [
+        "fastapi_11355",
+        "fastapi_14512",
+        "requests_7427",
+        "requests_7505",
+        "rich_3278",
+        "rich_3535"
+      ],
+      "experiments/e10-localization/score-final.json": [
+        "fastapi_14953",
+        "fastapi_15661",
+        "requests_6644",
+        "requests_6757",
+        "rich_3905",
+        "rich_4076"
+      ]
+    },
+    "matching_b00_tasks": [],
+    "reference_contact_and_creation_metrics": "UNKNOWN"
+  },
+  "provenance_mapping": {
+    "I": "issue",
+    "T": "tree/path",
+    "R": "observed repository evidence",
+    "M": "historical H: apparent ungrounded model hypothesis, not proof of hallucination",
+    "X": "retained separately: execution output",
+    "U": "retained separately: ambiguous capture"
+  },
+  "historical_commands_executed": false,
+  "fresh_tasks_opened": false,
+  "raw_reference_or_test_patches_opened": false,
+  "limits": [
+    "The 12-run comparison includes three selective repeats and only nine unique tasks.",
+    "Clear adaptive PASS recurrence is concentrated in two FastAPI tasks, one repeated.",
+    "Agent-edited existing files are an observable proxy, not reference targets.",
+    "The depth-limited pre-action tree cannot prove absence; paths missing from it remain UNKNOWN.",
+    "Seven malformed or ambiguous captured tool arguments limit provenance certainty for parts of rich_3772 and rich_4077.",
+    "No hosted-runtime trajectory is available for this localization analysis.",
+    "A hand-coded CPU retriever tests retrieval feasibility and does not prove target-model prompt-policy adherence or lift over B00.",
+    "E10's frozen score, denominators, invalid original score, intermediate score, and recorded corrections are not modified."
+  ]
+}

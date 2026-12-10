@@ -1,0 +1,50 @@
+{
+  "label": "CT-PROXY CPU PARSER DEMONSTRATION; NO MODEL",
+  "source_bindings": [
+    {
+      "installed_file": "/tmp/ctproxy-runtime-resume-2026-10-06/env/lib/python3.12/site-packages/vllm/tool_parsers/gemma4_tool_parser.py",
+      "saved_copy": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-resume-2026-10-06/installed-source/vllm/tool_parsers/gemma4_tool_parser.py",
+      "sha256": "682b2152b76c031df9c58c3ffbb5b243945be5d8957ebdce00faef1b9de6b889",
+      "equals_V25_wheel_member": true,
+      "lines": 758
+    },
+    {
+      "installed_file": "/tmp/ctproxy-runtime-resume-2026-10-06/env/lib/python3.12/site-packages/vllm/tool_parsers/abstract_tool_parser.py",
+      "saved_copy": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-resume-2026-10-06/installed-source/vllm/tool_parsers/abstract_tool_parser.py",
+      "sha256": "4a6ed7fa3dabb3318136251bd0bc95fa15407ef3089d9017391d5bd0aa9078ce",
+      "equals_V25_wheel_member": true,
+      "lines": 289
+    },
+    {
+      "installed_file": "/tmp/ctproxy-runtime-resume-2026-10-06/env/lib/python3.12/site-packages/vllm/tool_parsers/utils.py",
+      "saved_copy": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-resume-2026-10-06/installed-source/vllm/tool_parsers/utils.py",
+      "sha256": "fbce1903ffb8bf7d805a687d6f9f8034f340572de930facd2b37abd0fa862d9c",
+      "equals_V25_wheel_member": true,
+      "lines": 423
+    }
+  ],
+  "multistring": {
+    "raw_native_arguments": "filepath:<|\"|>demo.txt<|\"|>,old_string:<|\"|>alpha<|\"|>,new_string:<|\"|>beta<|\"|>",
+    "parsed": {
+      "filepath": "demo.txt",
+      "old_string": "alpha",
+      "new_string": "beta"
+    },
+    "all_required_strings_present": true,
+    "function_line": 85,
+    "string_boundary_lines": [
+      141,
+      151
+    ]
+  },
+  "backtick_instead_of_closing_delimiter": {
+    "raw_native_arguments": "filepath:<|\"|>demo.txt<|\"|>,new_string:<|\"|>beta`,old_string:<|\"|>alpha<|\"|>",
+    "parsed": {
+      "filepath": "demo.txt",
+      "new_string": "beta`,old_string:"
+    },
+    "old_string_present": false
+  },
+  "execution_scope": "Only exact installed argument-function AST nodes; no full module import, ChatCompletionRequest path, streaming parser, schema rejection or model inference was exercised",
+  "full_vllm_runtime_import": "BLOCKED; see minimal-vllm-import.log"
+}

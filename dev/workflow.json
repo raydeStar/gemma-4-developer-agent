@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "project": "gemma-competition",
+  "handoff_paths": [
+    "AGENTS.md", "PROMOTION_POLICY.md", "CONFIDENCE_RUBRIC.md",
+    "experiments/process-v1/policy.json", "official/probes/promotion_gate.py",
+    "official/probes/submit_qualified_candidate.py",
+    "dev/workflow.ps1", "dev/workflow.json", "DEVELOPMENT_WORKFLOW.md",
+    "experiments/replay-adherence-2026-10-03-r2/launch.py",
+    "experiments/replay-adherence-2026-10-03-r2/runbook.json",
+    "experiments/replay-adherence-2026-10-03-r2/seal.json"
+  ],
+  "checks": {
+    "promotion-contracts": {
+      "argv": ["{python}", "official/probes/test_promotion_gate.py"],
+      "paths": ["official/probes/*promotion*", "official/probes/submit_qualified_candidate.py", "experiments/process-v1/*", "dev/*"],
+      "required_files": ["official/probes/test_promotion_gate.py", "official/probes/promotion_gate.py"],
+      "timeout_seconds": 120
+    },
+    "prepared-preflight": {
+      "argv": ["{python}", "experiments/replay-adherence-2026-10-03-r2/launch.py"],
+      "paths": ["experiments/replay-adherence-2026-10-03-r2/*", "dev/*"],
+      "required_files": ["experiments/replay-adherence-2026-10-03-r2/seal.json", "experiments/replay-adherence-2026-10-03-r2/launch.py"],
+      "timeout_seconds": 300
+    }
+  }
+}

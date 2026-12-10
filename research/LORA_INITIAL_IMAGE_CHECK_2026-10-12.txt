@@ -1,0 +1,57 @@
+Initial agent-image preparation: CPU fixture and metadata evidence
+2026-10-12 23:57 UTC
+
+Eleven CPU fixture tests pass. Eleven metadata-only preparation plans now bind
+the currently passing environments. The original sixteen-task roster remains
+unchanged; five unresolved tasks have no preparation plan and were not replaced.
+No actual image, task or model was launched.
+
+The agent environment must start from the pinned original image. The successful
+test-control containers received evaluator patches and scripts, so they cannot
+be reused as agent sandboxes. The new preparation primitive accepts only image,
+setup and control metadata. It has no evaluator input, file upload, image pull,
+test runner or model client.
+
+Preparation reuses the reviewed source setup. It checks the base commit,
+repository root, clean worktree, sole retained Git ref, empty reflogs and absence
+of unreachable Git objects. It inventories persistent file hashes, modes,
+ownership and symlink targets across the filesystem, including dependencies
+outside the repository. File bodies remain undisplayed and the inventory goes
+to opaque storage. The full immutable image identity binds the result.
+
+A single builder uses one CPU/four GiB, no network, mounts or GPU requests.
+It pauses at the supported idle boundary, commits the prepared image and removes
+its owned container. Unknown setup outcomes, changed source state, unsupported
+mounts, failed evidence writes or uncertain removal do not yield a ready result.
+The complete fixture can then start the prepared-runtime manager on a fresh
+container from that image, without applying evaluator files or repeating setup.
+
+The fixture uses real temporary files, Git cleanup and filesystem hashing behind
+a fake Docker API. It does not establish live Docker fidelity. The first check
+had7passes/3failures/1error because of image-ID and Python-path fixture mistakes.
+The second had10passes/1failure in quoted-command matching. The final11passed;
+the earlier logs remain preserved.
+
+The plan builder rechecked frozen controls, setup templates, image metadata and
+eligibility before producing the eleven plans. It opened no task-body files or
+evaluator input files. Agent-input hashes are recorded but those files are not
+copied into an image.
+
+Remaining work
+An inventory proves identity, not that every upstream image file is free of
+future answers. Actual retained dependency/cache artifacts and image lifecycle
+still need review in an admitted episode. Eight-GiB image/inventory caps and a
+thirty-two-GiB reserve are limits, not measured physical disk usage. The real
+launcher must bind complete episode admission and one-attempt scheduling.
+Actual bundle/engine/teacher/cost, independent final verification and the five
+unresolved environments remain open. These plans authorize no collection run.
+
+Environment readiness remains11/16tasks across7repositories. New training
+admissions0; real containers/model/paid/GPU calls in this step0. The owner's
+GPU hold remains active.
+
+Evidence:
+  eval/lora/recovery-review-20261012/initial-image-check-20261012.json
+  eval/lora/recovery-review-20261012/prospective-roster/initial-image-plans-20261012/index.json
+  dev/lora/recovery_initial_image.py
+  dev/lora/test_recovery_initial_image.py

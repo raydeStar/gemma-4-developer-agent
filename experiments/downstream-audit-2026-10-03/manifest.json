@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "closed_at_utc": "2026-10-03T14:53:01.171526+00:00",
+  "decision": "NO_GO_INSUFFICIENT_EVIDENCE",
+  "acceptance_branch": "EVIDENCE_BACKED_NO_GO",
+  "authoritative_report": "experiments/downstream-audit-2026-10-03/REPORT-r2.md",
+  "authoritative_audit": "experiments/downstream-audit-2026-10-03/audit-r2.json",
+  "admission_sha256": "ff8eec82c675cc4ac583d0b52529ef9620856aa562c4562cd453fa7cb539cc87",
+  "preservation": {
+    "inventory_source_checks": {
+      "checked": 56,
+      "mismatches": [],
+      "intact": true
+    },
+    "source_refs": {
+      "checked": 18,
+      "mismatches": [],
+      "intact": true
+    },
+    "protected_files": {
+      "checked": 91,
+      "mismatches": [],
+      "intact": true
+    },
+    "runtime_artifacts": {
+      "checked": 69,
+      "mismatches": [],
+      "intact": true
+    }
+  },
+  "synthetic_audit_process_tests": {
+    "passed": 26,
+    "failed": 0
+  },
+  "synthetic_document_tests": {
+    "passed": 2,
+    "failed": 0
+  },
+  "compiler_controls": {
+    "passed": 5,
+    "failed": 1,
+    "original_negative_control_retained": true
+  },
+  "explaining_callback_controls": {
+    "passed": 2,
+    "failed": 0
+  },
+  "candidate_archive_created": false,
+  "candidate_compiled": false,
+  "screen_frozen": false,
+  "validation_reserved": false,
+  "launch_ready": false,
+  "inference_calls": 0,
+  "services_started": 0,
+  "docker_tasks": 0,
+  "fresh_tasks_consumed": 0,
+  "uploads": 0,
+  "artifacts": [
+    {
+      "path": "experiments/downstream-audit-2026-10-03/admission.json",
+      "sha256": "ff8eec82c675cc4ac583d0b52529ef9620856aa562c4562cd453fa7cb539cc87"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/admission.py",
+      "sha256": "83a0d0e364aebc8eb45ad0b76ef737b347b9aee1353042f7083e415bda6d7172"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/artifact-identities.json",
+      "sha256": "69790161876d652283bf71078d49bea56c51d39364d695ec10b85fa3358b2f9f"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/audit-r1.py",
+      "sha256": "d470b1a0310bf9de08a304dce69d0b5fcc22e51264ea19ef7014d0a8a678bcf4"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/audit-r2.json",
+      "sha256": "36960a1f3e4688b6ba0f4750b956c0fbb4a225031f38489935fbdf3eadb15981"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/audit.json",
+      "sha256": "28593671bb35f5fac443253853df6a1ed9cd30b89e3c965211b73fe729a6ede7"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/audit.py",
+      "sha256": "8e18f733332588542050e824559b3c390972a8c83f80ded4f72dbe9a5456e3ed"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/callback-controls.json",
+      "sha256": "02f8a492cbf12079f08e2768da67038916e12e7cc78abc62c68e8a55fbb334b8"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/callback_controls.py",
+      "sha256": "5c9765aff6ca0d47595ea16bf199a71d083615e720de2a3d049c1195e04e16b7"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/closeout.py",
+      "sha256": "7d5f31aae2431128fb48f122984621295cd5ea8fec648decf84025819a04bdf5"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/compiler-controls.json",
+      "sha256": "97007f35d5f619c9f690ffd6fb3f6de957ca4b7935cd77304de8f608ba621fb5"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/compiler_controls.py",
+      "sha256": "bfdaae327b16c4e0afecdefbc38505b1604d661707b1d0a57f1b93e80307de1a"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/CORRECTION_R2.md",
+      "sha256": "4bb72d3cb0903f9b305bdbfbaa3fefe95d4c81beb05aa3930c962dfa77f1a50f"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/document-r1.py",
+      "sha256": "31748aeb05e771c0a6a95bbb26f4fc920de21d2c0aad8b60a75a4fdfdfcb574f"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/document-test-receipt.json",
+      "sha256": "6ae7710d2feab2315ab144297dee978e562c0ecc1c6348c2abeb8f6df1747b3d"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/document.py",
+      "sha256": "0be2dfd51da24413943877260b5114a07fb9dd803dc9732b81361c61e6e17486"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/DOCUMENT_CORRECTION_R2.md",
+      "sha256": "34bbe3c417ceab6768b70ac186d53e465eb0b2a1b07e3297d3fcafa1184e61d3"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/failure-stage-matrix-r2.csv",
+      "sha256": "f0ff5b411023c3cf58d961c219a0699c23a05b837b139a095b6b70a14af3db20"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/failure-stage-matrix.csv",
+      "sha256": "f0ff5b411023c3cf58d961c219a0699c23a05b837b139a095b6b70a14af3db20"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/freeze.py",
+      "sha256": "ef85b44850b1483acb8fb7b4d3ff730343822ecc043a922a549dd86d3ecfcb8a"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/frozen-inputs.json",
+      "sha256": "c9394f0d43e825ab8181267e139a89ebe74a2af71749ed5ed756db13e30174c9"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/launch-runbook.md",
+      "sha256": "c80625cc82f1cc202cfe0f39558f8630d466c6ab269541e08cd9759f2ae3691d"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/no-go-preflight.json",
+      "sha256": "db96298de7d06104fdca5e4c5d49a675a579232002a948a5ee497299da75468a"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/no_go_preflight.py",
+      "sha256": "115d1b546da2d3f61301324c718588bdb4f8bcf3a5feed53044442317e6ed82c"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/PLAN.md",
+      "sha256": "dbd8e609edcd73427f8d9df6991252acf259871ac1af435663e316dc4779a263"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/REPORT-r2.md",
+      "sha256": "804c10c9cbdbd7e5d9618e28f631b7cd4547efe4a4732fa1fdb0b316a748412c"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/REPORT.md",
+      "sha256": "057c7c1e2b894888cfc005f3a92c57d6f4d3076a21c6031bc1ac33fdbb086f88"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/RUN_TIMELINES.md",
+      "sha256": "991b6bf68e7bbf6c0b8891d58200af890c8b50b14b630837febb9a6539f08a6c"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/synthetic-test-receipt.json",
+      "sha256": "5e5a9bb02bca908acb0baa090dbe466688ba6a06b3ab822ee56dd819425bb37c"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/test_audit.py",
+      "sha256": "25a0ce7d361654d80c8bd7253a891e9a94a4a6e97297a1aadb68d07b2e47ab51"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/test_document.py",
+      "sha256": "cdd7c7ffc31c4ad5ec1b4097b8a0fd924eed9891bb81fe38a8967557c4f61a7a"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/test_readiness.py",
+      "sha256": "a93d9e1d0e64abe38bf303806fec8dbfb12af51e65000863da01b340558d7c67"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/timeline-r2.jsonl",
+      "sha256": "8c30fe28dd74753993a095a7fab585bee5bd0ffac4b593baa44fa41538c936ae"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/timeline.jsonl",
+      "sha256": "1d3fe3301637d787bc80f842292826e64e76104cb7a35cab91c231842e0b4b3e"
+    },
+    {
+      "path": "experiments/downstream-audit-2026-10-03/verify.py",
+      "sha256": "c563c859b2a390aac2963599217f01f046d05e07aee19cb6b022da8e94f397ac"
+    }
+  ],
+  "boundary": "No task-level benefit or hosted parity established. Existing evidence preserved; new dated study only."
+}

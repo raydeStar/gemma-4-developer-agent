@@ -1,0 +1,30 @@
+{
+  "at_utc": "2026-10-13T22:50:53.662361+00:00",
+  "state": "EPISODE_TO_VERIFIER_TO_SAVED_ARTIFACT_CPU_CHECKED",
+  "checks_passed": 4,
+  "mocked_provider_requests": 6,
+  "actual_model_calls": 0,
+  "paid_compute": 0,
+  "real_tasks_consumed": 0,
+  "full_flow": "Official evaluator and runner, fake sandboxes, mocked HTTP, official final verifier control flow, recorded JUnit counts, hashed saved attempts, artifact validator",
+  "negative_checks": [
+    "Changed compiled identity sends no request",
+    "Failed verifier remains failed after complete capture"
+  ],
+  "model_binding": {
+    "declared_model": "gemma-4-31b-it-qat-w4a16-ct",
+    "served_model_id": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "tools_unchanged": true,
+    "live_verified": false
+  },
+  "remaining": [
+    "Bind to bounded campaign driver and actual remote engine metadata",
+    "Rebuild and verify the selected task environments on that runtime",
+    "Report cost before paid generation"
+  ],
+  "code_hashes": {
+    "onpolicy_episode.py": "88b824e924186c446ba54b9d1fda6be7668cd4a1835e69748f7f9a7e03acac1e",
+    "test_onpolicy_episode.py": "1cf9c88db650e5aa346be94cef374fbefb8fa2debfa9069dc2f3c7977aeb8664",
+    "onpolicy_binding.py": "d66304a89d38e583b9d5e27c56079289ff78f28c34c4035eb8099659b17433e8"
+  }
+}

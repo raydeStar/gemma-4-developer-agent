@@ -1,0 +1,43 @@
+{
+  "at_utc": "2026-10-12T21:06:39.148613+00:00",
+  "dataset": "AweAI-Team/Scale-SWE",
+  "revision": "0d25455417c08a04d14ae42ff9889b11aebad888",
+  "files": [
+    "default/train/0000.parquet",
+    "default/train/0001.parquet"
+  ],
+  "columns": [
+    "instance_id",
+    "user",
+    "repo",
+    "language",
+    "workdir",
+    "image_url",
+    "parent_commit",
+    "github_url"
+  ],
+  "selection_seed": "gemma-recovery-training-pilot-20261012-metadata-v1",
+  "repositories": 8,
+  "tasks_per_repo": 2,
+  "selection": "Exclude reserved/fixed-validation/selected-training/known-exposed tasks; Python and complete identity fields required. Rank repositories with at least two eligible tasks by SHA256(seed NUL lowercase repo); then rank tasks the same way. No outcomes, lengths, patches, trajectories or issue text used.",
+  "input_sha256": {
+    "dev/lora/prepare_collection_roster.py": "3b9398a6e9ccf6c2117d7a917321a08c093fb1914d816c9a87ef2f208115efeb",
+    "eval/lora/sft_v8b_train.jsonl": "19ef9cb1ed266f2ef65e7cc868d7a26a6317a0f2da2ed88137179c90c5241e0a",
+    "eval/lora/sft_v8b_val.jsonl": "9a829bf5bff8cb07085c5b667d02bbb2b7c46e87850696d415f0d1ac79364386",
+    "eval/lora/sft_v8b_manifest.json": "b9e69052ba3dac918592879996f6debbdf4f05d1833b14aded0463578e16fe90",
+    "eval/lora/recovery-review-20261012/decision-prefix-review/upstream-metadata/dataset-preview-exposure-20261012.json": "5be52a78bfdceea725ff635511483a2be16c04646d1363b0094d08b9c7e84bd4",
+    "eval/lora/recovery-review-20261012/plan.json": "31194c931832c78f6663839828de2f68280c8c4caeb12a5ee3c2c7613ef97edd",
+    "experiments/process-v1/policy.json": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+    "official/competition/experiment-split-v1.json": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "eval/heldout/training-exclusions.json": "80407d6583f51811666fd9df02fa9bba55ead3c0263afdbd426d2d2ad1c31efc",
+    "eval/heldout-v2/training-exclusions.json": "f4c87230ac15aa5041a8ea4b2b94904a728e65ce6831a00026d3ecb0e9e87900",
+    "eval/heldout-v2/source/expansion-20261012/training-exclusions.json": "e63b03f83800275ec216c7788474c05bdc4d97ddae9828e772a4650572ebba26",
+    "eval/heldout-v2/source/repository-alias-exclusions-20261012.json": "20c352c22ee65cf71b9507b079d9a0ec38c4ae81da89dc1ae1df29fd11c24d55"
+  },
+  "task_bodies_to_decode": 0,
+  "no_replacement_after_selection": true,
+  "environment_check_required": true,
+  "campaign_launchable": false
+}

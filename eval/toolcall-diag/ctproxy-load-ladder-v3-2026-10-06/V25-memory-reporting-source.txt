@@ -1,0 +1,45 @@
+616: 
+617:             # empirically observed that the memory profiling may
+618:             # slightly underestimate the memory consumption.
+619:             # So leave a small buffer (=150MiB) to avoid OOM.
+620:             redundancy_buffer_memory = 150 * (1 << 20)
+621: 
+622:             non_kv_cache_memory = (
+623:                 self.model_runner.model_memory_usage
+624:                 + self.peak_activation_memory
+625:                 + self.non_torch_memory
+626:                 + cuda_graph_memory_bytes
+627:             )
+628:             kv_cache_memory_bytes_to_gpu_limit = (
+629:                 self.init_snapshot.free_memory
+630:                 - non_kv_cache_memory
+631:                 - redundancy_buffer_memory
+632:             )
+633:             kv_cache_memory_bytes_to_requested_limit = (
+634:                 int(self.requested_memory)
+635:                 - non_kv_cache_memory
+636:                 - redundancy_buffer_memory
+637:             )
+638: 
+639:             msg = (
+640:                 f"Free memory on device "
+641:                 f"({format_gib(self.init_snapshot.free_memory)}/"
+642:                 f"{format_gib(self.init_snapshot.total_memory)} GiB) on startup. "
+643:                 f"Desired GPU memory utilization is "
+644:                 f"({self.cache_config.gpu_memory_utilization}, "
+645:                 f"{format_gib(self.requested_memory)} GiB). "
+646:                 f"Actual usage is {format_gib(self.model_runner.model_memory_usage)} "
+647:                 f"GiB for weight, {format_gib(self.peak_activation_memory)} GiB "
+648:                 f"for peak activation, {format_gib(self.non_torch_memory)} GiB "
+649:                 f"for non-torch memory, and {format_gib(cuda_graph_memory_bytes)} "
+650:                 f"GiB for CUDAGraph memory. Replace gpu_memory_utilization "
+651:                 f"config with `--kv-cache-memory="
+652:                 f"{kv_cache_memory_bytes_to_requested_limit}` "
+653:                 f"({format_gib(kv_cache_memory_bytes_to_requested_limit)} GiB) to fit "
+654:                 f"into requested memory, or `--kv-cache-memory="
+655:                 f"{kv_cache_memory_bytes_to_gpu_limit}` "
+656:                 f"({format_gib(kv_cache_memory_bytes_to_gpu_limit)} GiB) to fully "
+657:                 f"utilize gpu memory. Current kv cache memory in use is "
+658:                 f"{format_gib(self.available_kv_cache_memory_bytes)} GiB."
+659:             )
+660: 

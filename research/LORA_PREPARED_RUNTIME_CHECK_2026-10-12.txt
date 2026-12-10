@@ -1,0 +1,66 @@
+Prepared-environment collection integration
+2026-10-12
+
+Fifteen distinct CPU fixture tests pass for a separately versioned collection
+adapter. It uses the installed swegemma/ADK loop with local function copies;
+installed modules, B00 and the original collection runner remain unchanged.
+Eighty-three historical source bindings still match.
+
+The adapter accepts a caller-supplied dedicated prepared container. It creates
+no image or container itself. Before the agent starts it checks ownership,
+immutable image/config identity, repository root and commit, a clean initial
+tree, empty writable layer and the explicit CPU/no-network/no-device limits.
+The seven normal harness setup mutations become ordered checks of that prepared
+environment. No wheel install, dependency install, snapshot extraction or new
+baseline commit occurs through those hooks.
+
+Read/write/edit, shell commands, status, submit, the workspace tree and built-in
+path guidance use the declared repository root. User problem text and arbitrary
+shell commands are not rewritten. Explicit and fallback patch capture compare
+against the pinned initial commit. A failed fallback indexing command does not
+silently produce a valid patch.
+
+Missing or malformed command exit status stops the episode without a retry.
+Exact stdout/stderr bytes remain available in the in-memory execution journal.
+Unknown execution and failed boundary saving still clean up the owned fixture.
+Unowned containers are not executed or removed. File transfer checks paths and
+container-side symlinks, preserves opaque bytes, and has explicit size caps.
+
+Validation scope
+These are synthetic CPU fixtures: real temporary POSIX files, subprocesses and
+Git repositories behind a fake Docker API; a scripted model and compiler fixture
+feed the installed agent loop. No real task, Docker task container, inference,
+paid service or GPU was used. The external dependency fixture remains unchanged.
+This proves integration behavior under the fixtures, not Docker runtime parity.
+
+Development failures are retained in the receipt. The first eleven-test run had
+one fixture failure because it omitted ADK's final response after submit_patch;
+the corrected eleven-test run passed. Four added tests exposed two fixture errors
+from trying to mutate a frozen budget; replacing that budget value produced the
+final fifteen passing tests. No real task was retried.
+
+Supported registry in this integration: run_command, read_file, write_file,
+edit_file, get_status, submit_patch. Graph tools and submission skill execution
+are not covered. An actual collection bundle and every serving difference must
+be bound before launch; this is not a claim of scorer equivalence.
+
+Still required
+Whole-container filesystem/config capture and restoration; supported process
+quiescence, ephemeral mounts and host runtime checks; durable export of command
+bytes alongside wire/context evidence; prepared image creation without evaluator
+patches or evaluator-only files; actual bundle/transport/tokenizer integration;
+the five remaining roster environments; teacher/provider/engine and hard cost
+limits; and independently verified correction/continuation outcomes.
+
+Dataset environment readiness remains 11/16 across seven repositories. Newly
+admitted training examples remain zero. The owner's GPU hold is still active.
+
+Receipt:
+  eval/lora/recovery-review-20261012/prepared-runtime-check-20261012.json
+Implementation:
+  dev/lora/recovery_prepared_runtime.py
+  dev/lora/recovery_runner_v2.py
+Tests:
+  dev/lora/test_recovery_prepared_runtime.py
+
+The butler has fixed the doorway; the contents still need a reliable moving van.

@@ -1,0 +1,52 @@
+{
+  "at_utc": "2026-10-12T20:53:04.591835+00:00",
+  "state": "FROZEN_BASE_TRACE_REVIEW_CLOSED",
+  "cohort": {
+    "traces": 29,
+    "tasks": 29,
+    "repositories": 2,
+    "all_exposed_development": true
+  },
+  "counts": {
+    "traces_reviewed": 29,
+    "selected_targets": 11,
+    "OVER_CAP_NO_LATER_REPLACEMENT": 10,
+    "NO_KNOWN_PATH_EXPLICIT_EDIT_RECOVERY": 18,
+    "WITHIN_CAP_REVIEW_CANDIDATE": 1,
+    "within_cap_supervised_tokens": 118,
+    "within_cap_recorded_final_passes": 1
+  },
+  "independently_final_repair_verified_candidates": 1,
+  "initial_cpu_render_attempt": "Preserved review.json with incorrect generation-header assertion; corrected r2 uses identical frozen cohort/targets.",
+  "checks": {
+    "own_recovery_review_synthetic_tests": 5,
+    "empty_verifier_tests": {
+      "failed": 1,
+      "passed": 82
+    },
+    "saved_patch_verifier_tests": {
+      "failed": 0,
+      "passed": 83
+    },
+    "new_containers_remaining": 0
+  },
+  "inputs": {
+    "eval/lora/recovery-review-20261012/own-base-recovery-review/plan.json": "1bc218a03338dba033f75d666c3c8d00aeab025ef4c9d95c8727b263e0b8c249",
+    "eval/lora/recovery-review-20261012/own-base-recovery-review/execution-plan-r2.json": "d2cb406862547764e7fa14ed816b5483f1a9501022e8ea2ec7fc4e7c79dfbcac",
+    "eval/lora/recovery-review-20261012/own-base-recovery-review/review-r2.json": "86cfcc6781daff74228a96bff30e59c48bc6feb79f0a7630a092ab600fa52278",
+    "eval/lora/recovery-review-20261012/own-base-recovery-review/prefixes-r2.jsonl": "8d31c77f5c8acf4ebf985ef9c551b684e6faecfad2a89887bfcd903b2761e142",
+    "eval/lora/recovery-review-20261012/own-base-recovery-review/verified-candidate-manifest.json": "ec43715aadbfcb281f28ee9cd1b01b90b595c43f55adeb24e24a75eea8f16b05",
+    "eval/lora/recovery-review-20261012/own-base-recovery-review/replay-rich3454/plan.json": "f447a11eee97c9573ca5cfc3050b20055655101832b4c47ac2e1a06421ec2800",
+    "eval/lora/recovery-review-20261012/own-base-recovery-review/replay-rich3454/receipt.json": "a66ed049af939706768328bea24e1019d6a0403e0e84004247e5adcfc2ecd5e6"
+  },
+  "training_release_changed": false,
+  "model_calls": 0,
+  "new_gpu_runs": 0,
+  "next_action": "Prepare prospective collection state-capture and exact roster/environment/provider/cost bindings. Retrospective two-repository yield does not replace the eight-repository pilot.",
+  "limits": [
+    "One task in one repository; no dataset-level or repair-lift claim.",
+    "Final verification used the pinned local Docker environment; source run used Colab subprocess.",
+    "Original failed-call encoding cannot be reconstructed from parsed arguments.",
+    "No original full filesystem boundary snapshot; pre-target reproduction script is retained in trace."
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "dataset": "nebius/SWE-rebench-V2",
+  "revision": "10483de0f50fe5da545942705a76c6150171af7f",
+  "last_modified": "2026-10-01T17:53:16.000Z",
+  "files": [
+    "data/train-00000-of-00001.parquet"
+  ],
+  "dataset_info": {
+    "features": [
+      {
+        "name": "base_commit",
+        "dtype": "string"
+      },
+      {
+        "name": "created_at",
+        "dtype": "string"
+      },
+      {
+        "name": "image_name",
+        "dtype": "string"
+      },
+      {
+        "name": "instance_id",
+        "dtype": "string"
+      },
+      {
+        "name": "interface",
+        "dtype": "string"
+      },
+      {
+        "name": "language",
+        "dtype": "string"
+      },
+      {
+        "name": "license",
+        "dtype": "string"
+      },
+      {
+        "name": "patch",
+        "dtype": "string"
+      },
+      {
+        "name": "pr_description",
+        "dtype": "string"
+      },
+      {
+        "name": "problem_statement",
+        "dtype": "string"
+      },
+      {
+        "name": "repo",
+        "dtype": "string"
+      },
+      {
+        "name": "test_patch",
+        "dtype": "string"
+      },
+      {
+        "name": "FAIL_TO_PASS",
+        "list": "string"
+      },
+      {
+        "name": "PASS_TO_PASS",
+        "list": "string"
+      },
+      {
+        "name": "install_config",
+        "struct": [
+          {
+            "name": "base_image_name",
+            "dtype": "string"
+          },
+          {
+            "name": "docker_specs",
+            "struct": [
+              {
+                "name": "_variant",
+                "dtype": "string"
+              },
+              {
+                "name": "bazel_version",
+                "dtype": "string"
+              },
+              {
+                "name": "bun_version",
+                "dtype": "string"
+              },
+              {
+                "name": "cargo_version",
+                "dtype": "string"
+              },
+              {
+                "name": "deno_version",
+                "dtype": "string"
+              },
+              {
+                "name": "docker_version",
+                "dtype": "string"
+              },
+              {
+                "name": "erlang_version",
+                "dtype": "string"
+              },
+              {
+                "name": "gcc_version",
+                "dtype": "string"
+              },
+              {
+                "name": "go_version",
+                "dtype": "string"
+              },
+              {
+                "name": "helm_version",
+                "dtype": "string"
+              },
+              {
+                "name": "java_version",
+                "dtype": "string"
+              },
+              {
+                "name": "jdk_version",
+                "dtype": "string"
+              },
+              {
+                "name": "llvm_version",
+                "dtype": "string"
+              },
+              {
+                "name": "lua_version",
+                "dtype": "string"
+              },
+              {
+                "name": "luajit_version",
+                "dtype": "string"
+              },
+              {
+                "name": "neovim_version",
+                "dtype": "string"
+              },
+              {
+                "name": "node_version",
+                "dtype": "string"
+              },
+              {
+                "name": "npm_version",
+                "dtype": "string"
+              },
+              {
+                "name": "nvim_version",
+                "dtype": "string"
+              },
+              {
+                "name": "pnpm_version",
+                "dtype": "string"
+              },
+              {
+                "name": "python_image",
+                "dtype": "string"
+              },
+              {
+                "name": "python_version",
+                "dtype": "string"
+              },
+              {
+                "name": "redis_version",
+                "dtype": "string"
+              },
+              {
+                "name": "ruby_version",
+                "dtype": "string"
+              },
+              {
+                "name": "rust_version",
+                "dtype": "string"
+              },
+              {
+                "name": "rustc_version",
+                "dtype": "string"
+              },
+              {
+                "name": "solana_version",
+                "dtype": "string"
+              },
+              {
+                "name": "sqlite_version",
+                "dtype": "string"
+              }
+            ]
+          },
+          {
+            "name": "install",
+            "list": "string"
+          },
+          {
+            "name": "log_parser",
+            "dtype": "string"
+          },
+          {
+            "name": "test_cmd",
+            "dtype": "string"
+          }
+        ]
+      },
+      {
+        "name": "meta",
+        "struct": [
+          {
+            "name": "llm_metadata",
+            "struct": [
+              {
+                "name": "code",
+                "dtype": "string"
+              },
+              {
+                "name": "confidence",
+                "dtype": "float64"
+              },
+              {
+                "name": "detected_issues",
+                "struct": [
+                  {
+                    "name": "B1",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "B2",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "B3",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "B4",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "B5",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "B6",
+                    "dtype": "bool"
+                  }
+                ]
+              },
+              {
+                "name": "difficulty",
+                "dtype": "string"
+              },
+              {
+                "name": "external_urls",
+                "list": "string"
+              },
+              {
+                "name": "intent_completeness",
+                "dtype": "string"
+              },
+              {
+                "name": "pr_categories",
+                "list": "string"
+              },
+              {
+                "name": "reasoning",
+                "dtype": "string"
+              },
+              {
+                "name": "test_alignment_issues",
+                "list": "string"
+              }
+            ]
+          },
+          {
+            "name": "num_modified_files",
+            "dtype": "int64"
+          },
+          {
+            "name": "num_modified_lines",
+            "dtype": "int64"
+          },
+          {
+            "name": "pr_author",
+            "dtype": "string"
+          },
+          {
+            "name": "pr_labels",
+            "list": "string"
+          },
+          {
+            "name": "pr_url",
+            "dtype": "string"
+          }
+        ]
+      }
+    ],
+    "splits": [
+      {
+        "name": "train",
+        "num_bytes": 2556647025,
+        "num_examples": 32079
+      }
+    ],
+    "download_size": 2262924633,
+    "dataset_size": 2556647025
+  }
+}

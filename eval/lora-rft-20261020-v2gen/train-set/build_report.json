@@ -1,0 +1,58 @@
+{
+ "gen_dirs": [
+  "eval/lora-rft-20261020-v2gen/gen-a/evidence/working/generation",
+  "eval/lora-rft-20261020-v2gen/gen-b/evidence/working/generation"
+ ],
+ "runs": 404,
+ "resolved_runs": 118,
+ "resolved_tasks": 72,
+ "selected_runs": 117,
+ "selected_tasks": 72,
+ "selection_skipped": {
+  "over max_calls": 1
+ },
+ "cap": 2,
+ "bundle": "submissions/ext-budgetaware-v2",
+ "val_tasks": [
+  "RDT_963",
+  "jinja_2022",
+  "markdown_1361",
+  "polyfactory_522",
+  "pystac_1361",
+  "werkzeug_2864",
+  "wtforms_808"
+ ],
+ "examples_runs": 117,
+ "render_failures": [],
+ "train_runs": 104,
+ "val_runs": 13,
+ "train_rows": 303,
+ "dup_short": 24,
+ "val_rows": 22,
+ "masked_turns_by_reason": {
+  "premature_submit": 17,
+  "budget_exceeded": 19,
+  "tool_error": 138,
+  "missing_thought": 12,
+  "repeat_tool_call": 10
+ },
+ "assistant_turns": 3067,
+ "full_tokens": {
+  "min": 7886,
+  "median": 20125,
+  "p90": 28729,
+  "max": 45886,
+  "total": 2421308
+ },
+ "over_8192": 116,
+ "over_16384": 88,
+ "over_max_len_windowed": 88,
+ "final_turn_trained": 112,
+ "last_submit_trained": 103,
+ "ends_with": {
+  "final_reply": 109,
+  "tool_call": 8
+ },
+ "no_submit_call": 7,
+ "max_len": 16384
+}

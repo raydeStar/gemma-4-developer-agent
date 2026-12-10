@@ -1,0 +1,60 @@
+{
+  "config": {
+    "mode": "bench",
+    "task_source": "heldout",
+    "bench_dataset": "raydestar/gemma-day-20261013",
+    "tasks": [
+      "sqlfluff_2419"
+    ],
+    "bundles": [
+      "v4-editguard-12b-day20261013"
+    ],
+    "max_bench_minutes": 100,
+    "heldout_work": "/content/heldout-runtime",
+    "concurrency": 2,
+    "task_parallel": 3,
+    "time_scale": 1.0,
+    "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+    "note": "D: one 12B attempt on all 54 declared tasks. Compare with preserved same-day 31B editguard rows. 120-minute total cell limit; rate <=6.8 CU/h and <=10min allocation reserve, within ~15CU. Same evaluator/settings; single arm means lower serving concurrency than A. No fresh-validation, hosted-timing, upload or promotion claim. No automatic retry.",
+    "vllm_extra_args": [
+      "--hf-overrides",
+      "{\"architectures\": [\"Gemma4ForCausalLM\"], \"model_type\": \"gemma4\"}"
+    ],
+    "_bench_deadline": 1791931009.5456514,
+    "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+    "_heldout_worker": true,
+    "_external_server": {
+      "base_url": "http://127.0.0.1:8000/v1",
+      "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2"
+    }
+  },
+  "started": 1791930296.6622,
+  "env": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "executable": "/content/heldout-runtime/envs/sqlfluff_2419/bin/python",
+    "gpus": "NVIDIA A100-SXM4-80GB, 81920 MiB",
+    "packages": "vllm 0.19.1\ntorch 2.10.0+cu128\nswegemma 0.2.11\nadk-submission 0.2.13\nadk-eval-core 0.1.0\ngoogle-adk 1.36.1\nlitellm 1.82.4\ntransformers 5.13.1",
+    "package_versions": {
+      "vllm": "0.19.1",
+      "torch": "2.10.0+cu128",
+      "swegemma": "0.2.11",
+      "adk-submission": "0.2.13",
+      "adk-eval-core": "0.1.0",
+      "google-adk": "1.36.1",
+      "litellm": "1.82.4",
+      "transformers": "5.13.1"
+    },
+    "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+    "model_config_sha256": "ba14713d084391532b285f7c252b954b7c6c0db97f427a9d8fb788edc2949168"
+  },
+  "server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+    "shared": true
+  },
+  "runs": [],
+  "wheels": {
+    "dir": "None",
+    "supplemental": []
+  }
+}

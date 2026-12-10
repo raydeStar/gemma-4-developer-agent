@@ -1,0 +1,164 @@
+{
+  "instance_id": "asdf_1739",
+  "source_instance_id": "asdf-format__asdf-1739",
+  "repo": "asdf-format/asdf",
+  "base_commit": "2a073371f051fb514878d5ef7ec2d9e404872d0b",
+  "created_at": "2024-01-23 17:51:11",
+  "version": "3.2",
+  "environment": "asdf",
+  "gold_files": [
+    "CHANGES.rst",
+    "asdf/_node_info.py"
+  ],
+  "changed_lines": 15,
+  "swe_rebench_filtered": false,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "asdf_1739",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.0447124960192014,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "asdf-format/asdf",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.059,
+      "targeted_test_files": [
+        "asdf/_tests/_regtests/test_1738.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532496]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8278,
+      "artifact": "validation/asdf_1739/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "asdf_1739",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.1417566850141156,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "asdf-format/asdf",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1553,
+      "targeted_test_files": [
+        "asdf/_tests/_regtests/test_1738.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.2769,
+      "artifact": "validation/asdf_1739/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "asdf_1739",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.1350509250187315,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "asdf-format/asdf",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1488,
+      "targeted_test_files": [
+        "asdf/_tests/_regtests/test_1738.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532437]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.9308,
+      "artifact": "validation/asdf_1739/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "asdf_1739",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.1350754860031884,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "asdf-format/asdf",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1486,
+      "targeted_test_files": [
+        "asdf/_tests/_regtests/test_1738.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8757,
+      "artifact": "validation/asdf_1739/empty-2"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 4010,
+  "base_build_receipt": "snapshots/asdf_1739.base-build.json",
+  "base_build_receipt_sha256": "81c9aabd8e6d687173c7ddaa4d8007984c2ace490872a02258a0e127c1e3024c",
+  "snapshot_sha256": "6915d8ec32d6dc2da48dc9068ade8eeb40728eec3e861ebf1b7ea24b465c3b80"
+}

@@ -1,0 +1,37 @@
+{
+  "slice_none": {
+    "expression": "'123'[:None]",
+    "value": "123"
+  },
+  "polyfactory_none_decimal_places": {
+    "arguments": {
+      "generated_decimal": "123.45",
+      "decimal_places": null,
+      "max_digits": 4
+    },
+    "value": "123.4"
+  },
+  "polyfactory_precision_example": {
+    "arguments": {
+      "generated_decimal": "123.45",
+      "decimal_places": 1,
+      "max_digits": 2
+    },
+    "value": "1.4",
+    "meets_precision_and_scale": true,
+    "note": "Changing a random generated sample is not itself a violated contract. Neither review identified the frozen bound-violation witness."
+  },
+  "pystac_collection_inheritance": {
+    "path": "pystac/collection.py",
+    "source_sha256": "708e6a42ca541dd5457b9609d393b68c2803fde590142cdbc1ca3a5b892fd704",
+    "line": 443,
+    "declaration": "class Collection(Catalog, Assets):",
+    "bases": [
+      "Catalog",
+      "Assets"
+    ],
+    "original_packet_contains_class_definition": false,
+    "note": "Public base source checked after outputs for adjudication only. Original bounded source packet had the changed Catalog file but omitted the Collection definition. No model inputs were changed."
+  },
+  "probe_setup_note": "Initial adjudication helper asserted exactly one Collection base and stopped. Corrected to membership after observing Catalog, Assets; source and model outputs unchanged."
+}

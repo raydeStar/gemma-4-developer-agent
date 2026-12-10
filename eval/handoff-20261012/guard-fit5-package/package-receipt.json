@@ -1,0 +1,55 @@
+{
+  "at_utc": "2026-10-12T14:47:48.403601+00:00",
+  "state": "PACKAGED_FOR_REVIEW; timing gate pending; no upload authorized",
+  "candidate": "submissions/v4-guard-fit5",
+  "members": {
+    "agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+    "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "eval_config.yaml": "9398a5fac059175fbb6e3de97074ed1902e61a5f3e1cdf2f60bf55e01d97b159",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "prompts/system.md": "328ff36ef43a5e0cb959250db7f512e087c6d35036f61fcee1d7c4399bc6c8d1",
+    "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+    "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+  },
+  "archive": "eval/handoff-20261012/guard-fit5-package/submission.zip",
+  "archive_sha256": "6ba0d25fb96610d6529ff08c76bf854909ae195d21c2b589b6e876491ca42cac",
+  "archive_bytes": 10417,
+  "plan_sha256": "67bba91d1e768e2bf876b140182c18df719e50a39c511d8e511a61fb292217e7",
+  "selection_sha256": "13b0e187fe6e04f8b674ff6cc5108fdaa7798300ec49351c1502b58a0319d7e6",
+  "package_script_sha256": "d396084ef84f7949894dcd61c1023cb35cf01ce5cb40a149c2a36edbe52763cd",
+  "validation": {
+    "exact_source_and_zip_members": true,
+    "crc": "PASS",
+    "compiled_from_extracted_archive": true,
+    "agent_name": "swe_agent",
+    "tools": [
+      "function",
+      "function",
+      "function",
+      "function",
+      "function",
+      "function",
+      "function",
+      "function",
+      "function",
+      "SkillToolset"
+    ],
+    "model_calls": 0,
+    "tool_executions": 0,
+    "network": "unshare -Urn",
+    "gpu_visible": false
+  },
+  "missing_normal_gates": [
+    "complete contemporaneous paired B00 screen for this exact configuration",
+    "unchanged exact screen repeat",
+    "disjoint validation and confirmation",
+    "normal offline promotion-gate READY decision"
+  ],
+  "pending_exploratory_requirements": [
+    "complete timing review under owner129-task/2min-overhead/10.5h gate",
+    "explicit owner approval naming archive and exploratory exception",
+    "fresh quota/pending-state check and separate auditable upload workflow"
+  ],
+  "upload_authorized": false,
+  "promotion_authorized": false
+}

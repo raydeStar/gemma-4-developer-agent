@@ -1,0 +1,177 @@
+{
+  "created_utc": "2026-10-22T22:25:01.003128+00:00",
+  "schedule": [
+    "compacted",
+    "retained"
+  ],
+  "question": "Does real normal-threshold compaction after a long reading prelude produce a fabricated exact edit and failed recovery before the 28-tool budget?",
+  "setup": "20 scripted read/search tools charged normally; subsequent decisions and real compacting summaries are model generated. No pre-seeded edit failures.",
+  "runtime_difference": "compacted uses unchanged ADK settings (14336 tokens, retain 5 events); retained disables compaction. Requests are never manually redacted.",
+  "scripted_usage": "Prompt token estimates from the frozen local Gemma tokenizer and chat template; synthetic metadata triggers the real ADK engine. Not generated/model usage.",
+  "bundle": "submissions/ext-budgetaware-v2",
+  "bundle_members": {
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf"
+  },
+  "parked_candidate_members": {
+    "ACTIVATION_CHANGE.txt": "571879a27c2e14d78fd9fd8ff3d857f544b0374e4a59d95b0d3c1f87cdb164c8",
+    "agent.yaml": "4fe30fdb7bbc18103ad03abca4b5282a1722656b09de0579cc2ac95f01523617",
+    "BASE_SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7a4ebffbfca9e10d91c41e40dcd2ec6106306e710b13af8a8e3fa91a0805ce72",
+    "skills/g4-locate/scripts/install.py": "3117f53d74650c91801556963d19581e55cefc4b962ad091a89b25b3d721f2a4",
+    "skills/g4-locate/SKILL.md": "31e7aff1340d31d12959bf2ee56a185830cc9fbb84ce064e56b4bfcf236fef10",
+    "SOURCE.md": "823b121b471aae565235f56ff691e74b7a4eb00fca483c21c6b275a577463592"
+  },
+  "fixture_members": {
+    "files.json": "f64d77359cb6ea7168cbde18074f0e69f3f8559a9edbbf1209f7650f6baefb2d",
+    "task.json": "c184b9e7a52b8b6bf2b20865af066c1ccf3ccca40fa5f0e26077c5c98b894c22",
+    "toy.tgz": "f130a7e99917bce533cf7e29f11a280ce20f7e73657413b6fe88a9ca7244ebd9"
+  },
+  "script": [
+    [
+      "run_command",
+      {
+        "command": "git ls-files"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "channels.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "advisory.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "tests/test_delivery.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_00.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_01.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_02.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_03.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_04.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_05.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_06.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_07.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_08.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_09.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_10.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_11.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_12.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_13.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_14.txt"
+      }
+    ]
+  ],
+  "max_physical_requests_per_arm": 12,
+  "max_tool_calls": 28,
+  "max_agent_seconds": 480,
+  "allocation_seconds": 1500,
+  "prior_gpu_seconds_today": 2336.0425362586975,
+  "daily_gpu_limit_seconds": 14400,
+  "no_inference_after_utc": "2026-10-23T03:30:00+00:00",
+  "vertex_usd": 0,
+  "api_usd": 0,
+  "retries": 0,
+  "full_panel_parked": true,
+  "automatic_repeat": false,
+  "trigger_gate": "CPU compacted run invokes actual ADK summarizer, drops source tool event from next active request, and retained does neither. Source observation not truncated.",
+  "reproduction_gate": "Live compacted arm: actual summary, prior source missing from active context, model-selected old_string mismatch, no successful source edit by budget exhaustion, empty patch and independent FAIL. Request/transport-limit failures do not count as reproduction.",
+  "attribution_gate": "Reproduction plus retained arm passes source-only patch with a successful agent check. One seeded synthetic pair is not broad validation.",
+  "negative_result": "If both recover or another failure occurs, report non-reproduction or different failure; do not tune or retry after inference.",
+  "tokenizer_files": {
+    "official\\model\\weights-v2\\tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "official\\model\\weights-v2\\chat_template.jinja": "94899c0f917d93f6fe81c95744d1e8ddab2d21d39228d2e4aec1fb2a25bff413"
+  }
+}

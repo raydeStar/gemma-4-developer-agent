@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "campaign_id": "B00-E01-dev-v2",
+  "generated_at_utc": "2026-09-25T21:22:06.619275+00:00",
+  "task_count": 10,
+  "solved": {
+    "neutral": 5,
+    "capped": 4
+  },
+  "jointly_solved": 4,
+  "neutral_only_solved": [
+    "rich_4077"
+  ],
+  "capped_only_solved": [],
+  "jointly_solved_median_task_seconds": {
+    "neutral": 129.585,
+    "capped": 156.215
+  },
+  "jointly_solved_median_completion_tokens": {
+    "neutral": 6435.0,
+    "capped": 6451.0
+  },
+  "continuation_events": {
+    "neutral": 0,
+    "capped": 8
+  },
+  "capped_responses_at_limit": 3,
+  "pairs": [
+    {
+      "task_id": "fastapi_14356",
+      "neutral": {
+        "result": "PASS",
+        "task_seconds": 187.26,
+        "completion_tokens": 7668,
+        "longest_response_tokens": 1823,
+        "model_calls": 34,
+        "tool_calls": 32,
+        "continuation_events": 0,
+        "failure_category": "none"
+      },
+      "capped": {
+        "result": "PASS",
+        "task_seconds": 275.56,
+        "completion_tokens": 9113,
+        "longest_response_tokens": 1341,
+        "model_calls": 36,
+        "tool_calls": 34,
+        "continuation_events": 0,
+        "failure_category": "none"
+      }
+    },
+    {
+      "task_id": "fastapi_14786",
+      "neutral": {
+        "result": "PASS",
+        "task_seconds": 96.37,
+        "completion_tokens": 3387,
+        "longest_response_tokens": 930,
+        "model_calls": 18,
+        "tool_calls": 13,
+        "continuation_events": 0,
+        "failure_category": "none"
+      },
+      "capped": {
+        "result": "PASS",
+        "task_seconds": 103.69,
+        "completion_tokens": 3395,
+        "longest_response_tokens": 497,
+        "model_calls": 20,
+        "tool_calls": 18,
+        "continuation_events": 0,
+        "failure_category": "none"
+      }
+    },
+    {
+      "task_id": "fastapi_12942",
+      "neutral": {
+        "result": "PASS",
+        "task_seconds": 160.81,
+        "completion_tokens": 7212,
+        "longest_response_tokens": 1113,
+        "model_calls": 32,
+        "tool_calls": 30,
+        "continuation_events": 0,
+        "failure_category": "none"
+      },
+      "capped": {
+        "result": "PASS",
+        "task_seconds": 208.74,
+        "completion_tokens": 10338,
+        "longest_response_tokens": 1693,
+        "model_calls": 35,
+        "tool_calls": 31,
+        "continuation_events": 3,
+        "failure_category": "none"
+      }
+    },
+    {
+      "task_id": "fastapi_14482",
+      "neutral": {
+        "result": "FAIL",
+        "task_seconds": 189.35,
+        "completion_tokens": 7794,
+        "longest_response_tokens": 1551,
+        "model_calls": 40,
+        "tool_calls": 39,
+        "continuation_events": 0,
+        "failure_category": "verifier-failure-needs-trace-review"
+      },
+      "capped": {
+        "result": "FAIL",
+        "task_seconds": 81.85,
+        "completion_tokens": 2236,
+        "longest_response_tokens": 684,
+        "model_calls": 16,
+        "tool_calls": 16,
+        "continuation_events": 0,
+        "failure_category": "malformed-tool-arguments"
+      }
+    },
+    {
+      "task_id": "fastapi_14794",
+      "neutral": {
+        "result": "PASS",
+        "task_seconds": 98.36,
+        "completion_tokens": 5658,
+        "longest_response_tokens": 2126,
+        "model_calls": 20,
+        "tool_calls": 17,
+        "continuation_events": 0,
+        "failure_category": "none"
+      },
+      "capped": {
+        "result": "PASS",
+        "task_seconds": 74.09,
+        "completion_tokens": 3789,
+        "longest_response_tokens": 1095,
+        "model_calls": 16,
+        "tool_calls": 13,
+        "continuation_events": 0,
+        "failure_category": "none"
+      }
+    },
+    {
+      "task_id": "rich_4006",
+      "neutral": {
+        "result": "FAIL",
+        "task_seconds": 249.42,
+        "completion_tokens": 9918,
+        "longest_response_tokens": 3851,
+        "model_calls": 14,
+        "tool_calls": 12,
+        "continuation_events": 0,
+        "failure_category": "time-budget-exhaustion"
+      },
+      "capped": {
+        "result": "FAIL",
+        "task_seconds": 191.67,
+        "completion_tokens": 8691,
+        "longest_response_tokens": 2048,
+        "model_calls": 11,
+        "tool_calls": 8,
+        "continuation_events": 3,
+        "failure_category": "malformed-tool-arguments"
+      }
+    },
+    {
+      "task_id": "rich_3935",
+      "neutral": {
+        "result": "FAIL",
+        "task_seconds": 249.5,
+        "completion_tokens": 11105,
+        "longest_response_tokens": 1345,
+        "model_calls": 39,
+        "tool_calls": 39,
+        "continuation_events": 0,
+        "failure_category": "time-budget-exhaustion"
+      },
+      "capped": {
+        "result": "FAIL",
+        "task_seconds": 182.25,
+        "completion_tokens": 10670,
+        "longest_response_tokens": 2048,
+        "model_calls": 40,
+        "tool_calls": 38,
+        "continuation_events": 1,
+        "failure_category": "verifier-failure-needs-trace-review"
+      }
+    },
+    {
+      "task_id": "rich_3772",
+      "neutral": {
+        "result": "FAIL",
+        "task_seconds": 203.51,
+        "completion_tokens": 7657,
+        "longest_response_tokens": 917,
+        "model_calls": 39,
+        "tool_calls": 36,
+        "continuation_events": 0,
+        "failure_category": "verifier-failure-needs-trace-review"
+      },
+      "capped": {
+        "result": "FAIL",
+        "task_seconds": 92.69,
+        "completion_tokens": 3327,
+        "longest_response_tokens": 1265,
+        "model_calls": 17,
+        "tool_calls": 17,
+        "continuation_events": 0,
+        "failure_category": "malformed-tool-arguments"
+      }
+    },
+    {
+      "task_id": "rich_4077",
+      "neutral": {
+        "result": "PASS",
+        "task_seconds": 151.31,
+        "completion_tokens": 7260,
+        "longest_response_tokens": 1021,
+        "model_calls": 40,
+        "tool_calls": 37,
+        "continuation_events": 0,
+        "failure_category": "none"
+      },
+      "capped": {
+        "result": "FAIL",
+        "task_seconds": 95.58,
+        "completion_tokens": 3928,
+        "longest_response_tokens": 853,
+        "model_calls": 30,
+        "tool_calls": 28,
+        "continuation_events": 0,
+        "failure_category": "verifier-failure-needs-trace-review"
+      }
+    },
+    {
+      "task_id": "rich_3934",
+      "neutral": {
+        "result": "FAIL",
+        "task_seconds": 180.65,
+        "completion_tokens": 9656,
+        "longest_response_tokens": 2006,
+        "model_calls": 40,
+        "tool_calls": 39,
+        "continuation_events": 0,
+        "failure_category": "verifier-failure-needs-trace-review"
+      },
+      "capped": {
+        "result": "FAIL",
+        "task_seconds": 188.72,
+        "completion_tokens": 9740,
+        "longest_response_tokens": 2048,
+        "model_calls": 36,
+        "tool_calls": 33,
+        "continuation_events": 1,
+        "failure_category": "verifier-failure-needs-trace-review"
+      }
+    }
+  ]
+}

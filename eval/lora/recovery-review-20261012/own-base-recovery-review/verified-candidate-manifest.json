@@ -1,0 +1,86 @@
+{
+  "at_utc": "2026-10-12T20:53:04.591835+00:00",
+  "state": "REVIEW_CANDIDATE_WITH_INDEPENDENT_FINAL_REPAIR",
+  "task": "rich_3454",
+  "repo": "Textualize/rich",
+  "source_engine": "colab-vllm0191-w4a16",
+  "source_arm": "bf-tools36",
+  "prefix_tokens": 10622,
+  "supervised_tokens_after_shift": 118,
+  "source_prefix": "eval/lora/recovery-review-20261012/own-base-recovery-review/prefixes-r2.jsonl",
+  "source_prefix_line": 9,
+  "source_prefix_sha256": "8d31c77f5c8acf4ebf985ef9c551b684e6faecfad2a89887bfcd903b2761e142",
+  "trace_sha256": "9546167bc6f5fcf632117961416da42378ea521c614c2455913b48827f68b54a",
+  "input_ids_sha256": "609e41a41913c08aec8341638c317ed0da27c50c7f507b9c2221360dc866dde5",
+  "labels_sha256": "a9a3d2f3a2df3e4e6feb3eda432060388a8711c4f6c4a3629ec9082b391b2557",
+  "target": {
+    "target_step_index": 10,
+    "failure_step_indices": [
+      7,
+      8,
+      9
+    ],
+    "filepath": "rich/highlighter.py",
+    "target_tool": "edit_file"
+  },
+  "earlier_command_exit_codes_known": true,
+  "independent_final_patch_verification": {
+    "at_utc": "2026-10-12T20:51:51.848256+00:00",
+    "state": "INDEPENDENT_FINAL_REPAIR_VERIFIED",
+    "rows": [
+      {
+        "arm": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": null,
+        "test_count_mentions": [
+          "1 failed",
+          "82 passed"
+        ],
+        "collection_failure": false,
+        "test_output_sha256": "70b373e0e39797dfb0c12e09d039bd15c81253c42ffa2801c1ba554385483dd6",
+        "wall_seconds": 7.451
+      },
+      {
+        "arm": "saved_agent_patch",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": null,
+        "test_count_mentions": [
+          "83 passed"
+        ],
+        "collection_failure": false,
+        "test_output_sha256": "8046c9e92b81cbad7a319e48ca73635c6e598a0374498b1b6fdd9ee1790ed785",
+        "wall_seconds": 6.59
+      }
+    ],
+    "new_containers_remaining": [],
+    "model_calls": 0,
+    "training_admission": false,
+    "full_action_boundary_replay": false,
+    "plan_sha256": "f447a11eee97c9573ca5cfc3050b20055655101832b4c47ac2e1a06421ec2800"
+  },
+  "target_file_static_grounding": {
+    "snapshot_source_sha256": "e9902351c3610516a3042a3dba6154725ca2db12f4fb9e492fb4b4bd819426ee",
+    "corrected_source_sha256": "1bfb27fbc0ca8ccd6c1232c6fe8738a2f9169a25295af8fc6d78b4c9e7762e76",
+    "baseline_git_blob": "27714b25b40b1e786305d6b1b6b19c1114063774",
+    "corrected_git_blob": "e4c462e2b632a268ecfb4772320206b94a3d859c",
+    "old_string_occurrences": 1,
+    "source_and_corrected_ast_parse": true,
+    "saved_patch_blob_prefixes_match": true,
+    "earlier_state_changes": "Trace writes and executes test_url_at.py; full filesystem boundary was not archived."
+  },
+  "exact_raw_model_output_available": false,
+  "full_historical_boundary_replay": false,
+  "source_context": "Exact ATIF-retained strings and parsed arguments; re-rendered under current frozen tokenizer/template, not the raw original request.",
+  "training_admission": false,
+  "training_release_changed": false,
+  "paid_calls": 0,
+  "new_inference": 0,
+  "limits": [
+    "One task in one repository; no dataset-level or repair-lift claim.",
+    "Final verification used the pinned local Docker environment; source run used Colab subprocess.",
+    "Original failed-call encoding cannot be reconstructed from parsed arguments.",
+    "No original full filesystem boundary snapshot; pre-target reproduction script is retained in trace."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "at_utc": "2026-10-12T19:18:00.790603+00:00",
+  "previous_goal_turn": "verified wait: locate advanced to36/54 with controller live",
+  "this_goal_turn": "progress: metadata-first and exclusive-output data intake safeguards added and verified",
+  "verification": {
+    "tests": 21,
+    "result": "PASS",
+    "command": ".venv-kaggle/Scripts/python.exe -m unittest discover -s dev/lora -p test_*.py -v",
+    "real_source_metadata_rows_checked": 31109,
+    "real_source_bodies_decoded": 0
+  },
+  "artifacts": [
+    {
+      "path": "dev/lora/source_intake.py",
+      "sha256": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5"
+    },
+    {
+      "path": "dev/lora/convert_openhands.py",
+      "sha256": "8a59b887c23805f62d6428c47337622b0ffc90afe47a772baa566447cb39d37c"
+    },
+    {
+      "path": "dev/lora/test_source_intake.py",
+      "sha256": "aa3c499bec54877db290168b759f7eedc3f372d333975d432c5e4a754e5afdae"
+    },
+    {
+      "path": "dev/lora/audit_source_exit_codes.py",
+      "sha256": "1d3b6588449b07460d3e689cb0a97f375496be01d8482dbad4a4b3496a00aba3"
+    },
+    {
+      "path": "eval/handoff-20261012/source-intake-metadata-check-20261012.json",
+      "sha256": "4f45d3e4a1be021f0f93885ec6d30a69bc112f10b59b685b97fee9484c2b8d3f"
+    },
+    {
+      "path": "research/LORA_DATASET_RESEARCH_BRIEF_2026-10-12.txt",
+      "sha256": "c04c59fdb48f3dca360f5ec1e14788f1b4352f2d41fd9f11b892b2c2d9ec1052"
+    }
+  ],
+  "running": {
+    "controller_session": 24000,
+    "verified_live_at_utc": "2026-10-12T19:17:01+00:00",
+    "returned": 39,
+    "scheduled": 54,
+    "last_task": "sqlfluff_2573",
+    "last_error": null
+  },
+  "next_steps": [
+    "Continue original frozen locate; inspect both complete comparisons and shutdown on finish.",
+    "For dataset refinement, inspect eligible cached Open-SWE recovery candidates while retaining existing validation exclusions; no model calls or training launch are implied."
+  ],
+  "goal_complete": false,
+  "remaining": "Full locate outcome and unmet timing/upload objective; no new dataset release approved."
+}

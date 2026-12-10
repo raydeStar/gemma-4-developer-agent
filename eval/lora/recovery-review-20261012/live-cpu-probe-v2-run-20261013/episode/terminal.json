@@ -1,0 +1,133 @@
+{
+  "agent_container_ids": [
+    "e3a7122a2662dec3a7edbe69593aec8cb7a6c96f1ae96dc1076b869d5bf9a01e"
+  ],
+  "all_agent_containers_closed": true,
+  "artifact_bindings": {
+    "agent-input.json": {
+      "bytes": 304,
+      "sha256": "2e300429cc15cd84d33f9fa2d657e1707e501157142800ed7a8a1a532c947a6f"
+    },
+    "agent.patch": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "binding.json": {
+      "bytes": 22494,
+      "sha256": "fc16043c6e5620b0cd710d27c61d4dcad8068643d6e8e4aeb6c820e94e6887e6"
+    },
+    "manager-0/command-0000-stderr.bin": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manager-0/command-0000-stdout.bin": {
+      "bytes": 32,
+      "sha256": "0a89c547a6cf280a389c85926e1e9c3fd2224a9bcddedc51b9588644ac3906b2"
+    },
+    "manager-0/command-0001-stderr.bin": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manager-0/command-0001-stdout.bin": {
+      "bytes": 41,
+      "sha256": "af28aee64b118762c4bdb2eba127881e4c1ab5d43394992ac896a49768fed093"
+    },
+    "manager-0/command-0002-stderr.bin": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manager-0/command-0002-stdout.bin": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manager-0/command-0003-stderr.bin": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manager-0/command-0003-stdout.bin": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manager-0/command-0004-stderr.bin": {
+      "bytes": 127,
+      "sha256": "9308b45e477427e751af4c580aadae62edaf3b287499599be838938562f62d51"
+    },
+    "manager-0/command-0004-stdout.bin": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manager-0/journal.json": {
+      "bytes": 5573,
+      "sha256": "98a4e4e867d9c70d5e99e0135659c2f9f0530dc8df13a1249ed4a2160e8a8899"
+    },
+    "prepared-image.json": {
+      "bytes": 1252,
+      "sha256": "d783c19972f65c368bdd1d41f0c7d22876c513536d7ba27f1d6f1acb9a54b9ed"
+    },
+    "prepared-receipt.json": {
+      "bytes": 1362,
+      "sha256": "912d6c68d4c047e45ad65abc3ccb4da40a239a6251b0e8534b2bdc12affd3ea6"
+    },
+    "start.json": {
+      "bytes": 521,
+      "sha256": "1ea4a449e599a653b496df24a5bb0cc39f878f30019e3d93799fbbbfe338da4f"
+    }
+  },
+  "attempt": "ddb64bbe-510d-48e5-a801-5cf34e05e101",
+  "episode_binding_sha256": "fc16043c6e5620b0cd710d27c61d4dcad8068643d6e8e4aeb6c820e94e6887e6",
+  "exception_frames": [
+    {
+      "file": "recovery_episode.py",
+      "function": "collect_episode",
+      "line": 272
+    },
+    {
+      "file": "recovery_runner_v2.py",
+      "function": "collect_agent",
+      "line": 132
+    },
+    {
+      "file": "agent_runner.py",
+      "function": "run_agent_sandbox",
+      "line": 493
+    },
+    {
+      "file": "base.py",
+      "function": "sandbox_start",
+      "line": 228
+    },
+    {
+      "file": "threads.py",
+      "function": "to_thread",
+      "line": 25
+    },
+    {
+      "file": "thread.py",
+      "function": "run",
+      "line": 59
+    },
+    {
+      "file": "recovery_container_capsule.py",
+      "function": "start",
+      "line": 179
+    },
+    {
+      "file": "recovery_container_capsule.py",
+      "function": "probe",
+      "line": 166
+    }
+  ],
+  "exception_type": "ValueError",
+  "final_repair_verified": false,
+  "fixture_transports": true,
+  "ledger_manifest_sha256": "d1143ad884f7721f91411c859da916c2e5dc18cd741e2aee5762da42dfa92931",
+  "patch_bytes": 0,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pending_verification": false,
+  "phase": "initial-learner",
+  "route": null,
+  "state": "EPISODE_ERROR_NO_RETRY",
+  "task_id": "synthetic_lifecycle_probe",
+  "teacher_dispatches": 0,
+  "training_admission": false
+}

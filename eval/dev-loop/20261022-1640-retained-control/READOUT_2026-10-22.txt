@@ -1,0 +1,59 @@
+Retained-source control — October 22, 2026
+
+Decision: INCONCLUSIVE_RETAINED_SERVER_STARTUP_FAILURE
+The authorized retained-source control could not start. The local server exited
+while loading its MTP draft model with "invalid vector subscript". No diagnostic
+driver was dispatched, no model request was sent, and no retained grade or trace
+exists. This is an infrastructure outcome, not a model task failure. No retry or
+relaunch occurred, and no frozen execution file or serving setting was changed.
+
+Verification
+Fresh CPU preflight passed before allocation. The fixture, source-bound execution
+files, baseline bundle, parked locator candidate, package versions, tokenizer and
+ADK runtime source hashes passed their frozen checks. Recorded GGUF, draft, server
+executable and template hashes passed; command and sampling match the prior run.
+The server executable is a loader stub. Historical manifests did not include all
+DLLs, so exact historical dependency bytes cannot be established retroactively.
+Current DLL hashes are saved separately for future diagnosis. This is a provenance
+limitation, not evidence that a DLL changed.
+All 111 entries in the prior evidence manifest were reverified.
+
+Startup finding
+The main model initialized; draft loading failed before "model loaded", readiness,
+or inference. The prior compacted startup loaded that same recorded draft/model
+configuration successfully. No CUDA allocation or out-of-memory error is in the
+failed log. GPU memory immediately before this allocation was 1202 MiB, versus
+1789 MiB before the prior successful allocation; those snapshots do not explain
+the failure. Unrelated desktop activity was preserved. Root cause remains unknown.
+
+What the available trace establishes
+The earlier compacted condition used 20 scripted read/search tools before live
+decisions. Actual ADK compaction removed the previously read source from the first
+live agent request. The model reread packets.py at call 22 and channels.py at 23,
+restoring both exact sources with five charged tool calls remaining. It then
+listed files, reread the helper and tests, ran failing tests and searched again.
+No edit was attempted. It submitted an empty patch; independent grading found
+5 failed / 1 passed. A later physical-request-cap denial prevented clean harness
+finalization and remains recorded as AGENT_INFRASTRUCTURE_ERROR. The no-edit
+submission happened before that denial.
+
+This continuation adds no behavioral comparison. It cannot establish whether
+retaining source prevents the reading loop. Source loss is observed, but the loop
+continued after source was restored. Compaction may contribute; it is not proven
+to cause the loop. Even a completed pair would cover one synthetic, fixed-order
+task with a scripted late-reading prelude on the Q4_0/MTP stand-in, not broad
+competition performance. The longer fabricated-old_string failure chain remains
+unreproduced. There is no basis for a full panel, promotion or leaderboard claim.
+
+Resources and release
+New inference requests: 0. New API/Vertex/cloud allocation: $0.
+Failed startup owned GPU allocation: 12.20 seconds.
+Today: 43.72/240 GPU minutes; 196.28 minutes remain.
+Owned server and watchdog exited; port 8022 is closed. Release verification is
+saved. The single-use allocation marker is retained and the full panel stays PARK.
+
+Next justified action
+Resolve or isolate the draft-loader startup issue, then run the same missing
+retained control once under a new explicit relaunch authorization. Do not disable
+MTP, change the backend, repeat the compacted arm or relax the diagnostic caps as
+an implicit recovery. The witness never reached the stand; no verdict is invented.

@@ -1,0 +1,296 @@
+[
+  {
+    "run": "optA",
+    "hw": "Kaggle 4xL4 conc2",
+    "candidate": "v2-k1024",
+    "thinking_budget": 1024,
+    "note": "clean",
+    "tasks": 20,
+    "tasks_neither_capped": 5,
+    "all_paired": {
+      "v2": {
+        "steps": 510,
+        "tokens": 142423,
+        "long_turns_ge_2048": 9,
+        "tool_calls": 447,
+        "seconds": 5355.0,
+        "solved": 12
+      },
+      "v2-k1024": {
+        "steps": 550,
+        "tokens": 142587,
+        "long_turns_ge_2048": 0,
+        "tool_calls": 452,
+        "seconds": 5308.6,
+        "solved": 11
+      },
+      "change_pct": {
+        "steps": 7.8,
+        "tokens": 0.1,
+        "long_turns_ge_2048": -100.0,
+        "tool_calls": 1.1,
+        "seconds": -0.9,
+        "solved": -8.3
+      },
+      "tokens_per_step": [
+        279.3,
+        259.2
+      ],
+      "capped_episodes": [
+        12,
+        11
+      ]
+    },
+    "neither_capped": {
+      "v2": {
+        "steps": 116,
+        "tokens": 25316,
+        "long_turns_ge_2048": 0,
+        "tool_calls": 91,
+        "seconds": 1122.9,
+        "solved": 4
+      },
+      "v2-k1024": {
+        "steps": 129,
+        "tokens": 25692,
+        "long_turns_ge_2048": 0,
+        "tool_calls": 77,
+        "seconds": 1060.0,
+        "solved": 5
+      },
+      "change_pct": {
+        "steps": 11.2,
+        "tokens": 1.5,
+        "long_turns_ge_2048": null,
+        "tool_calls": -15.4,
+        "seconds": -5.6,
+        "solved": 25.0
+      },
+      "tokens_per_step": [
+        218.2,
+        199.2
+      ],
+      "capped_episodes": [
+        0,
+        0
+      ]
+    },
+    "seconds_by_v2_ending": {
+      "time_cap": {
+        "tasks": 4,
+        "v2": 1401.0,
+        "v2-k1024": 1198.0,
+        "change_pct": -14.5
+      },
+      "all_calls": {
+        "tasks": 8,
+        "v2": 2046.7,
+        "v2-k1024": 2142.6,
+        "change_pct": 4.7
+      },
+      "early": {
+        "tasks": 8,
+        "v2": 1907.4,
+        "v2-k1024": 1968.1,
+        "change_pct": 3.2
+      }
+    },
+    "tasks_fewer_tokens_more_steps": 5
+  },
+  {
+    "run": "notes_think",
+    "hw": "Colab A100-40 conc4",
+    "candidate": "v2-think2048",
+    "thinking_budget": 2048,
+    "note": "clean",
+    "tasks": 20,
+    "tasks_neither_capped": 4,
+    "all_paired": {
+      "v2": {
+        "steps": 529,
+        "tokens": 166523,
+        "long_turns_ge_2048": 14,
+        "tool_calls": 473,
+        "seconds": 6146.1,
+        "solved": 9
+      },
+      "v2-think2048": {
+        "steps": 545,
+        "tokens": 158076,
+        "long_turns_ge_2048": 15,
+        "tool_calls": 461,
+        "seconds": 5982.6,
+        "solved": 7
+      },
+      "change_pct": {
+        "steps": 3.0,
+        "tokens": -5.1,
+        "long_turns_ge_2048": 7.1,
+        "tool_calls": -2.5,
+        "seconds": -2.7,
+        "solved": -22.2
+      },
+      "tokens_per_step": [
+        314.8,
+        290.0
+      ],
+      "capped_episodes": [
+        14,
+        15
+      ]
+    },
+    "neither_capped": {
+      "v2": {
+        "steps": 95,
+        "tokens": 32701,
+        "long_turns_ge_2048": 4,
+        "tool_calls": 78,
+        "seconds": 1180.6,
+        "solved": 4
+      },
+      "v2-think2048": {
+        "steps": 80,
+        "tokens": 30889,
+        "long_turns_ge_2048": 5,
+        "tool_calls": 56,
+        "seconds": 1110.6,
+        "solved": 3
+      },
+      "change_pct": {
+        "steps": -15.8,
+        "tokens": -5.5,
+        "long_turns_ge_2048": 25.0,
+        "tool_calls": -28.2,
+        "seconds": -5.9,
+        "solved": -25.0
+      },
+      "tokens_per_step": [
+        344.2,
+        386.1
+      ],
+      "capped_episodes": [
+        0,
+        0
+      ]
+    },
+    "seconds_by_v2_ending": {
+      "time_cap": {
+        "tasks": 8,
+        "v2": 2787.8,
+        "v2-think2048": 2543.1,
+        "change_pct": -8.8
+      },
+      "all_calls": {
+        "tasks": 6,
+        "v2": 1808.6,
+        "v2-think2048": 1936.9,
+        "change_pct": 7.1
+      },
+      "early": {
+        "tasks": 6,
+        "v2": 1549.8,
+        "v2-think2048": 1502.6,
+        "change_pct": -3.0
+      }
+    },
+    "tasks_fewer_tokens_more_steps": 8
+  },
+  {
+    "run": "v2fast6",
+    "hw": "Colab A100-40 conc2",
+    "candidate": "v2-fast6",
+    "thinking_budget": 2048,
+    "note": "confounded: output 4096, 6-min cap, prompt edit",
+    "tasks": 54,
+    "tasks_neither_capped": 8,
+    "all_paired": {
+      "v2": {
+        "steps": 1479,
+        "tokens": 398373,
+        "long_turns_ge_2048": 25,
+        "tool_calls": 1296,
+        "seconds": 12457.7,
+        "solved": 12
+      },
+      "v2-fast6": {
+        "steps": 1200,
+        "tokens": 315248,
+        "long_turns_ge_2048": 22,
+        "tool_calls": 1107,
+        "seconds": 9931.7,
+        "solved": 7
+      },
+      "change_pct": {
+        "steps": -18.9,
+        "tokens": -20.9,
+        "long_turns_ge_2048": -12.0,
+        "tool_calls": -14.6,
+        "seconds": -20.3,
+        "solved": -41.7
+      },
+      "tokens_per_step": [
+        269.4,
+        262.7
+      ],
+      "capped_episodes": [
+        39,
+        45
+      ]
+    },
+    "neither_capped": {
+      "v2": {
+        "steps": 181,
+        "tokens": 39997,
+        "long_turns_ge_2048": 1,
+        "tool_calls": 147,
+        "seconds": 1226.0,
+        "solved": 5
+      },
+      "v2-fast6": {
+        "steps": 150,
+        "tokens": 31693,
+        "long_turns_ge_2048": 0,
+        "tool_calls": 131,
+        "seconds": 973.8,
+        "solved": 5
+      },
+      "change_pct": {
+        "steps": -17.1,
+        "tokens": -20.8,
+        "long_turns_ge_2048": -100.0,
+        "tool_calls": -10.9,
+        "seconds": -20.6,
+        "solved": 0.0
+      },
+      "tokens_per_step": [
+        221.0,
+        211.3
+      ],
+      "capped_episodes": [
+        0,
+        0
+      ]
+    },
+    "seconds_by_v2_ending": {
+      "time_cap": {
+        "tasks": 16,
+        "v2": 4260.5,
+        "v2-fast6": 3001.0,
+        "change_pct": -29.6
+      },
+      "all_calls": {
+        "tasks": 23,
+        "v2": 5397.4,
+        "v2-fast6": 4536.4,
+        "change_pct": -16.0
+      },
+      "early": {
+        "tasks": 15,
+        "v2": 2799.8,
+        "v2-fast6": 2394.2,
+        "change_pct": -14.5
+      }
+    },
+    "tasks_fewer_tokens_more_steps": 6
+  }
+]

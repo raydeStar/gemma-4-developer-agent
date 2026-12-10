@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "kind": "engineering-verification",
+  "status": "PASS",
+  "complete": true,
+  "observed_utc": "2026-10-05T13:44:53.138909+00:00",
+  "snapshot": {
+    "root": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp",
+    "project": "gemma-competition",
+    "head": null,
+    "branch": "master",
+    "config_sha256": "ba2aa2df115d4324fe2da9bf33190b288669b8e8e1657b04aa965985adb1b416",
+    "files": {
+      "AGENTS.md": {
+        "sha256": "6d8885330d994272b0dcbebd0a3fba706f732d483d591f07d9b2226a58452507",
+        "index": "",
+        "status": "?? AGENTS.md"
+      },
+      "PROMOTION_POLICY.md": {
+        "sha256": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf",
+        "index": "",
+        "status": "?? PROMOTION_POLICY.md"
+      },
+      "CONFIDENCE_RUBRIC.md": {
+        "sha256": "7a9219d616884509440f47a70a0613fcff3de9b9a9f3ef1cb7c8bc425d2ce5ee",
+        "index": "",
+        "status": "?? CONFIDENCE_RUBRIC.md"
+      },
+      "experiments/process-v1/policy.json": {
+        "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+        "index": "",
+        "status": "?? experiments/process-v1/policy.json"
+      },
+      "official/probes/promotion_gate.py": {
+        "sha256": "36c1cd4346e8d25138fade5a9f8a735ef08b8a29c468546903e36dc86cce9128",
+        "index": "",
+        "status": "?? official/probes/promotion_gate.py"
+      },
+      "official/probes/submit_qualified_candidate.py": {
+        "sha256": "e234ef9d1ba230cfe80e35d5061034eb5ed06aa48f9bc2317cd0c416ccfd92ce",
+        "index": "",
+        "status": "?? official/probes/submit_qualified_candidate.py"
+      },
+      "dev/workflow.ps1": {
+        "sha256": "413683bf98bb82c38ceba423b03aa1a08b822b62254f78f597d82f0937a2b769",
+        "index": "",
+        "status": "?? dev/workflow.ps1"
+      },
+      "dev/workflow.json": {
+        "sha256": "ba2aa2df115d4324fe2da9bf33190b288669b8e8e1657b04aa965985adb1b416",
+        "index": "",
+        "status": "?? dev/workflow.json"
+      },
+      "DEVELOPMENT_WORKFLOW.md": {
+        "sha256": "c85d29c5e26a6bfc6aa25ec36bcbd7847bbed5d63ba0a6fe9088b95de3ce8a1e",
+        "index": "",
+        "status": "?? DEVELOPMENT_WORKFLOW.md"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/launch.py": {
+        "sha256": "5e0b3b8300f2c2483193f72bca6b6ea389e59ae766ab3cd1758a90fb41054a4e",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/launch.py"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/runbook.json": {
+        "sha256": "4494386ab0a4d384f13587ceafba0adbcc4a1e0ed47eec0cc48e0424185447f7",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/runbook.json"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/seal.json": {
+        "sha256": "f221218f9db959f63c4b895260dfc10b5c500b0e44d9df19f0d5abe1378a373b",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/seal.json"
+      }
+    },
+    "dirty": true,
+    "status_sha256": "9e68084bc8c9598e17e028e83c484fecc223fb62ee481f42c7ff458c7ff2fc6f"
+  },
+  "tool_sha256": "fdabdf6241a22e0d7f385763777a5f18919bdb751ee6f863813f14a8802dd726",
+  "checks": [
+    {
+      "id": "prepared-preflight",
+      "argv": [
+        "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Scripts\\python.exe",
+        "experiments/replay-adherence-2026-10-03-r2/launch.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "wall_seconds": 21.08351,
+      "stdout": {
+        "path": "artifacts/replay-resume-2026-10-05/preflight.json.logs/prepared-preflight.stdout.txt",
+        "bytes": 467,
+        "sha256": "7c62b55f9474bf8675bc9e86eecc5f2246399c86a6d00cd86c48e9d26b1e82d1"
+      },
+      "stderr": {
+        "path": "artifacts/replay-resume-2026-10-05/preflight.json.logs/prepared-preflight.stderr.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "claim": "Only the selected engineering commands; no capability or promotion claim.",
+  "command_exit_code": 0
+}

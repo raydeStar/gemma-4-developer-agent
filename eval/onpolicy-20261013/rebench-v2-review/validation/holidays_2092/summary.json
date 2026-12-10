@@ -1,0 +1,50 @@
+{
+  "instance_id": "holidays_2092",
+  "source_instance_id": "vacanza__holidays-2092",
+  "repo": "vacanza/holidays",
+  "base_commit": "a484f9a0a0a1ad13f3ec6c5cd2dd68990faf09b3",
+  "created_at": "2024-10-29 19:36:52",
+  "version": "unspecified",
+  "environment": "holidays",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "holidays_2092",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.729116721999958,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "vacanza/holidays",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.7473,
+      "targeted_test_files": [
+        "tests/countries/test_germany.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532292]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.7346,
+      "artifact": "validation/holidays_2092/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2644,
+  "snapshot_sha256": "71a74a34af5381ee3439623eda082157ab7cf52aa3814e6df98720db60273eda"
+}

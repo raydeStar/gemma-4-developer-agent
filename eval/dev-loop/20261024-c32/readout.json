@@ -1,0 +1,106 @@
+{
+ "r1": {
+  "tasks": 54,
+  "v2": {
+   "resolved": 13,
+   "mean_s": 254.3,
+   "cap_hits": 26,
+   "used_29_32": 0,
+   "at_call_cap": 26,
+   "empty_patch": 16
+  },
+  "c32": {
+   "resolved": 10,
+   "mean_s": 262.1,
+   "cap_hits": 32,
+   "used_29_32": 27,
+   "at_call_cap": 20,
+   "empty_patch": 19
+  },
+  "wins": [],
+  "losses": [
+   "pydicom_1000",
+   "pydicom_800",
+   "sqlfluff_4151"
+  ],
+  "net": -3,
+  "flagged_rows_tasks": [
+   "marshmallow_1524",
+   "sqlfluff_3435",
+   "sqlfluff_4051"
+  ],
+  "wins_using_calls_29_32": [],
+  "wins_where_v2_hit_28": [],
+  "time_change_pct": 3.1,
+  "sensitivity_excl_flagged_and_exposed": {
+   "n": 51,
+   "v2": 13,
+   "c32": 10
+  }
+ },
+ "r2": {
+  "tasks": 54,
+  "v2": {
+   "resolved": 10,
+   "mean_s": 265.8,
+   "cap_hits": 31,
+   "used_29_32": 0,
+   "at_call_cap": 29,
+   "empty_patch": 15
+  },
+  "c32": {
+   "resolved": 18,
+   "mean_s": 258.8,
+   "cap_hits": 28,
+   "used_29_32": 25,
+   "at_call_cap": 22,
+   "empty_patch": 15
+  },
+  "wins": [
+   "marshmallow_1524",
+   "marshmallow_1702",
+   "marshmallow_1810",
+   "pvlib_1165",
+   "pvlib_1193",
+   "pvlib_1606",
+   "pvlib_1707",
+   "pydicom_1050",
+   "pydicom_800",
+   "sqlfluff_2998"
+  ],
+  "losses": [
+   "pvlib_1349",
+   "pydicom_965"
+  ],
+  "net": 8,
+  "flagged_rows_tasks": [
+   "sqlfluff_3435"
+  ],
+  "wins_using_calls_29_32": [
+   "marshmallow_1524",
+   "marshmallow_1702",
+   "pvlib_1165",
+   "pvlib_1193",
+   "pydicom_1050"
+  ],
+  "wins_where_v2_hit_28": [
+   "marshmallow_1810",
+   "pvlib_1165",
+   "pydicom_1050",
+   "sqlfluff_2998"
+  ],
+  "time_change_pct": -2.6,
+  "sensitivity_excl_flagged_and_exposed": {
+   "n": 52,
+   "v2": 10,
+   "c32": 17
+  }
+ },
+ "combined": {
+  "w": 10,
+  "l": 5,
+  "v2": 23,
+  "c32": 28,
+  "net": 5
+ }
+}

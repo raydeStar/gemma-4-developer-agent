@@ -1,0 +1,10 @@
+{
+  "at_utc": "2026-10-22T15:30:12.889054+00:00",
+  "purpose": "Audit whether any returned fenced JSON contains an applicable repair. This does not amend the primary protocol or its failed gate.",
+  "selection": "Every one of the eight scheduled outputs, no selection by verifier result.",
+  "transformation": "Remove exactly one enclosing ```json newline ... newline ``` pair; do not alter JSON or edit contents. Empty strings remain invalid. No other repairs.",
+  "attempts_per_payload": 1,
+  "model_calls": 0,
+  "gpu": false,
+  "promotion_use": "None; post-generation diagnostic only."
+}

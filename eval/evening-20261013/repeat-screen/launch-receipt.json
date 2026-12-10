@@ -1,0 +1,26 @@
+{
+  "observed_at_utc": "2026-10-14T00:05:30.978807+00:00",
+  "state": "LAUNCHED_SETUP_RUNNING",
+  "ui_started_local": "2026-10-13 18:05 MDT",
+  "notebook_cell": 19,
+  "single_launch": true,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "rate_cu_per_hour": 6.77,
+  "balance_before": 840.85,
+  "launch_sha256": "c3f438163ccaf3ef543fc07b3fbe4b301862bd749a04627cdfecfaae5fb221b9",
+  "plan_sha256": "d989955bb0c1d5f0403e265c26b0b024d1d52675446a60937868a1b653ab0e32",
+  "private_code_version": 7,
+  "owner_decision": "eval/evening-20261013/owner-park-12b-decision.json",
+  "budget": {
+    "max_rate_cu_h": 6.8,
+    "execution_minutes": 99,
+    "hard_cell_minutes": 103,
+    "allocation_reserve_minutes": 2,
+    "max_estimated_cu": 11.9,
+    "ceiling_cu": 12,
+    "basis": "Before launch: observed 12B completion setup about 25 minutes, larger 31B download possible, and up to 48 task minutes for three non-SQL groups plus three single-task SQL groups. Replaces the unlaunched 8.5-CU draft budget; task/model settings and the frozen screen are unchanged.",
+    "scope": "Step 3 repeatguard study, separate from the 10-unit step 1 completion ceiling."
+  },
+  "competition_submission": false,
+  "lora_generation": false
+}

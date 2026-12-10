@@ -1,0 +1,157 @@
+{
+  "decision": "INCONCLUSIVE",
+  "reason": "Local driver failed during pre-panel exclusion-ledger hash verification: Windows path separators were interpreted literally on WSL. No repository attempt started.",
+  "at_utc": "2026-10-22T16:40:38.854324+00:00",
+  "backend": "local GGUF Q4_0 stand-in",
+  "repository_attempts": 0,
+  "graded_pairs": 0,
+  "screen": {
+    "pass": false,
+    "scheduled_attempts": 8,
+    "recorded_attempts": 0,
+    "distinct_tasks": 4,
+    "repositories": 3,
+    "complete": false,
+    "wins": [],
+    "losses": [],
+    "ties": [],
+    "incomplete_pairs": [
+      "click_2397",
+      "werkzeug_2692",
+      "cfn-lint_3947",
+      "cfn-lint_4023"
+    ],
+    "both_solved_controls_preserved": false,
+    "joint_solve_cost_ratios": {
+      "agent_seconds": null,
+      "physical_model_calls": null,
+      "output_tokens": null
+    },
+    "per_pair_cost_ratios": {},
+    "within_cost": false,
+    "candidate_protocol_clean": true,
+    "locator_before_winning_edit": false,
+    "decision": "INCONCLUSIVE"
+  },
+  "repeat_run": false,
+  "repeated_wins": [],
+  "confirmation_authorized_by_results": false,
+  "automatic_relaunch": false,
+  "repair": "CPU verified on real WSL host; path normalization and full preflight before GPU allocation added. No live replay after repair.",
+  "candidate_locator_used_in_live_smoke": false,
+  "synthetic_rows": [
+    {
+      "task": "synthetic_widget_20261022",
+      "arm": "control",
+      "state": "PASS",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 14.101415614999999,
+      "agent_error": "Agent exceeded turns budget (8 turns)",
+      "patch_sha256": "25951860cf7dd408d57d94e3bb456e6f58e4d0c56a6f32460de5f8bcadea3894",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "2 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "981fb3650212604c6b639edf4cea54322dd0cfe5e0f135fac6338b6f152b7989"
+      },
+      "seconds": 15.650657029,
+      "physical_model_calls": 8,
+      "output_tokens": 666,
+      "input_tokens": 31137,
+      "cost_usd": 0.0,
+      "transport_errors": 0,
+      "protocol_errors": 0,
+      "tool_calls": 8,
+      "first_edit_call": 4,
+      "locator_call": null,
+      "locator_before_edit": false,
+      "transport_failure": null
+    },
+    {
+      "task": "synthetic_widget_20261022",
+      "arm": "candidate",
+      "state": "PASS",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 16.105357289,
+      "agent_error": "Agent exceeded turns budget (8 turns)",
+      "patch_sha256": "09bda653bdce59599de833d5ae4506d41b859ffacebd7937e9b556b6e1584b0d",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "2 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "c817c4232f9f7a7ab81cfcfb13f37593240ce329adb16d23eb4c21bb27eec6bd"
+      },
+      "seconds": 17.58217263,
+      "physical_model_calls": 8,
+      "output_tokens": 723,
+      "input_tokens": 37529,
+      "cost_usd": 0.0,
+      "transport_errors": 0,
+      "protocol_errors": 0,
+      "tool_calls": 8,
+      "first_edit_call": 5,
+      "locator_call": null,
+      "locator_before_edit": false,
+      "transport_failure": null
+    }
+  ],
+  "resources_used": {
+    "additional_api_usd": 0.0,
+    "local_owned_seconds": 52.17113709449768,
+    "local_physical_model_requests": 16,
+    "colab_cu": 0,
+    "kaggle_gpu_hours": 0,
+    "vertex_usd": 0
+  },
+  "per_task": [
+    {
+      "task": "click_2397",
+      "control": "NOT_RUN",
+      "candidate": "NOT_RUN"
+    },
+    {
+      "task": "werkzeug_2692",
+      "control": "NOT_RUN",
+      "candidate": "NOT_RUN"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "control": "NOT_RUN",
+      "candidate": "NOT_RUN"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "control": "NOT_RUN",
+      "candidate": "NOT_RUN"
+    }
+  ],
+  "bundle_identity_kind": "SHA256 of sorted canonical JSON member-to-SHA256 map, not a submission ZIP",
+  "baseline_manifest_sha256": "d88e6e5835958aaed8b6be3fbe9944db0f77a789de99aa33287157703207cedc",
+  "candidate_manifest_sha256": "a0803531c552e40e6ce86cb756cbe1105a00a9b012b354287d5fb8f997020881",
+  "promotion_or_submission": false,
+  "best_reported_competition_score": 0.15
+}

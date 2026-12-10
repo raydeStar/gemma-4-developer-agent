@@ -1,0 +1,81 @@
+{
+  "intake_reference_root": "../20261023-1032-independent-pairs",
+  "public_reference_root": ".",
+  "scope": "Retrospective audit of eight existing certified pairs. Public native checks selected before execution. Manual explanations below use known defects and are not autonomous discovery evidence.",
+  "decision": "PARK_SIMPLE_NATIVE_TEST_SELECTION",
+  "incremental_bad_patch_separation": 0,
+  "pairs_separated_by_each_selection": ["packaging_73"],
+  "semantic_witness_replays": 0,
+  "rows": [
+    {
+      "task": "RDT_977",
+      "public_contract": "The issue combines missing_value_generation=from_column with min/max enforcement; the public fit/transform/reverse_transform interface uses a DataFrame.",
+      "public_evidence": ["intake/RDT_977/issue.txt", "public/RDT_977/rdt/transformers/datetime.py", "public/RDT_977/tests/integration/transformers/test_datetime.py"],
+      "original_bad_check": "Steps 18-20 checked NumPy clipping in isolation. Steps 24-30 failed to establish a valid post-edit package reproduction: missing file, wrong fit arguments, uninitialized transformer, then invalid shape.",
+      "native_result": "Legacy: 109 call passes and 16 missing-subtests fixture errors on every version. Issue selection: 8 passes on every version, including calls to reverse_transform; no relevant combined-contract assertion separated the pair.",
+      "missing_evidence": "Actual DataFrame representation under the combined options, rather than array arithmetic alone."
+    },
+    {
+      "task": "cfn-lint_3965",
+      "public_contract": "Custom resource references must remain valid after resource-type normalization.",
+      "public_evidence": ["intake/cfn-lint_3965/issue.txt", "public/cfn-lint_3965/src/cfnlint/context/context.py:404", "public/cfn-lint_3965/src/cfnlint/runner.py:459", "public/cfn-lint_3965/test/unit/rules/functions/test_ref_format.py"],
+      "original_bad_check": "Steps 7,18,19,27 ran python -m cfnlint.runner, which defines main but does not invoke it. Empty output and exit zero did not establish a successful linter run.",
+      "native_result": "Legacy: 15 passes on each version, with RefFormat.validate reached but no custom-resource case. Issue selection: 7 passes and the same unrelated graph-output failure on each version; validate was not reached.",
+      "missing_evidence": "A real linter invocation with the normalized resource type."
+    },
+    {
+      "task": "docformatter_177",
+      "public_contract": "Blank-line treatment after a class docstring must also handle its trailing comment.",
+      "public_evidence": ["intake/docformatter_177/issue.txt", "public/docformatter_177/tests/test_format_code.py:949", "public/docformatter_177/tests/test_format_code.py:984"],
+      "original_bad_check": "Last recorded check, step 25, printed the lost blank line for #noqa and the retained blank line without it, with exit zero. The check contained evidence of the unresolved behavior but did not assert it.",
+      "native_result": "Legacy: 109 passes, 1 skip on each version. Issue selection: 8 passes on each version. Changed formatting functions were reached, but the comment-sensitive behavior was not discriminated.",
+      "missing_evidence": "The original reproduction already exposed the defect; evidence enforcement was missing."
+    },
+    {
+      "task": "flask_4575",
+      "public_contract": "Public redirect retains its standalone fallback and compatible positional arguments while allowing application customization.",
+      "public_evidence": ["intake/flask_4575/issue.txt", "public/flask_4575/src/flask/__init__.py:4"],
+      "original_bad_check": "Step 29 caught and printed RuntimeError from flask.redirect outside an app context, then returned zero. Subsequent steps only displayed the diff and submitted.",
+      "native_result": "Legacy: identical 34 passes, 26 call failures and 27 setup errors on all versions. Issue selection: 2 passes, 7 setup errors on all versions. Deprecation/compatibility failures obscure behavior; redirect was not reached by the recorded changed-file calls.",
+      "missing_evidence": "Standalone failure was already visible; swallowing the exception did not make the patch correct."
+    },
+    {
+      "task": "jinja_1665",
+      "public_contract": "Keep the issue's outer elif and read-before-assignment branch structure when reproducing its undefined-variable failure.",
+      "public_evidence": ["intake/jinja_1665/issue.txt", "public/jinja_1665/src/jinja2/idtracking.py:123"],
+      "original_bad_check": "Step 3 reproduced the issue. Step 28 had a syntax error; step 29 succeeded with a different template that moved the elif into the inner conditional. This was not an unchanged reproduction of the original trigger.",
+      "native_result": "Legacy: 5 passes on every version. Issue selection: 8 passes on every version. Branch-analysis functions were reached without separating the pair.",
+      "missing_evidence": "Preserve the actual failing template instead of changing its decisive branch structure."
+    },
+    {
+      "task": "packaging_218",
+      "public_contract": "Use sys.implementation.name when available, including non-CPython implementations.",
+      "public_evidence": ["intake/packaging_218/issue.txt", "public/packaging_218/tests/test_tags.py"],
+      "original_bad_check": "Step 15 passed the four selected interpreter-name tests after editing; those tests did not exercise the distinct non-CPython identity required by the issue.",
+      "native_result": "Legacy: 94 passes on every version. Issue selection: 6 passes and platform-related skips on every version. _interpreter_name was reached without discriminating the required behavior.",
+      "missing_evidence": "An implementation identity distinct from the platform display name."
+    },
+    {
+      "task": "packaging_73",
+      "public_contract": "The added python_implementation spelling behaves consistently with the existing implementation marker, including supplied environment values.",
+      "public_evidence": ["intake/packaging_73/issue.txt", "public/packaging_73/packaging/markers.py:265", "public/packaging_73/tests/test_markers.py:105", "public/packaging_73/tests/test_markers.py:134"],
+      "original_bad_check": "Steps 19,20,29 compared marker names only against defaults; no canonical environment override was supplied.",
+      "native_result": "Both selectors separated this bad patch from base/good. Legacy found two exact-dictionary expectation failures, issue selection found one of those. The bad patch adds an extra environment key. These assertions do not demonstrate the certified alias/override defect, and the new selector adds no separation.",
+      "missing_evidence": "Override behavior remains untested. Treat the observed dictionary-shape failure as a regression signal, not proof of the semantic witness."
+    },
+    {
+      "task": "pystac_607",
+      "public_contract": "A target Item's title uses its public metadata/properties representation, while explicit link titles take precedence.",
+      "public_evidence": ["intake/pystac_607/issue.txt", "public/pystac_607/pystac/common_metadata.py:68", "public/pystac_607/pystac/item.py:416"],
+      "original_bad_check": "Step 28 passed by assigning item.title dynamically. That invented attribute bypassed the Item metadata representation involved in the defect.",
+      "native_result": "Legacy: 109 passes and the same 8 failures per version, including blocked network-dependent checks. Issue selection: 8 passes per version. Link serialization was reached without checking inherited Item title behavior.",
+      "missing_evidence": "Use the supported Item metadata field rather than a convenient synthetic attribute."
+    }
+  ],
+  "interpretation": {
+    "false_alarms": "No working patch introduced a new observed failure relative to base. This is not a clean 0/8 false-positive estimate because four tasks have failures/errors in at least one selected suite.",
+    "coverage": "Function calls are observed, not branch or assertion coverage. Reaching a changed function did not establish its omitted contract.",
+    "provenance_limit": "42 runs recorded project-module paths with no wrong roots. Six Jinja runs have an empty module-root inventory because the observer used jinja rather than jinja2; their changed-file function paths were observed. Isolated Linux scratch trees were unavailable after execution, so post-run byte identity could not be verified. The 191 historical frozen inputs and all extracted public inputs were unchanged.",
+    "next_research": "Audit whether the solver preserves a faithful reproduction and acts on its result within the existing verification allowance. Compare against the archived verify-fix behavior before proposing anything new. No GPU diagnostic, repair policy, or candidate is authorized or launched by this closeout."
+  }
+}

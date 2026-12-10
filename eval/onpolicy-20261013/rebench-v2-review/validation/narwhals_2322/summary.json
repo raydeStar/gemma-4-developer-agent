@@ -1,0 +1,51 @@
+{
+  "instance_id": "narwhals_2322",
+  "source_instance_id": "narwhals-dev__narwhals-2322",
+  "repo": "narwhals-dev/narwhals",
+  "base_commit": "df0bc2dad83c06fd77499b8290e67e138bbd58d6",
+  "created_at": "2025-03-31 16:37:29",
+  "version": "unspecified",
+  "environment": "narwhals",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "narwhals_2322",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 4.281200870999953,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "narwhals-dev/narwhals",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.2962,
+      "targeted_test_files": [
+        "tests/expr_and_series/rolling_std_test.py",
+        "tests/expr_and_series/rolling_var_test.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532445]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.2412,
+      "artifact": "validation/narwhals_2322/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2656,
+  "snapshot_sha256": "7e6557be6f4ae0de8137aefeefed597795b491cfb9bd87597ecd2060d96bbc76"
+}

@@ -1,0 +1,86 @@
+{
+  "state": "CPU_PREPARATION_ONLY_NOT_ADMITTED",
+  "training_target": [
+    200,
+    300
+  ],
+  "candidate_count": 234,
+  "repositories": [
+    "pytest-dev/pytest",
+    "pylint-dev/pylint",
+    "psf/requests",
+    "pallets/flask",
+    "mwaskom/seaborn"
+  ],
+  "selection": "Newest eligible rows up to the frozen per-repository counts; metadata only, no outcome selection",
+  "intake_sha256": "3639415152ae09b4155737cdb590cbe7ed25bbee458842a49a278bb32f11000e",
+  "roster_sha256": "5f248254f0addaf0ee700c1253dec71d8955e4e183606e5b99767b50ddc64a00",
+  "task_file_sha256": "2206441e8ae9dbd7736f27ca46dda1f095c53252cbb5a1012eb20edf1f7cd2b8",
+  "copied_pipeline": {
+    "bootstrap.py": {
+      "source_sha256": "9f025c60c3ba66f0fd5e00d92e97ee5e7fc80a288335dbdcc8b239a825d50bda",
+      "staged_sha256": "8f2d1409abb7083eaf66e6ed8cc8b2fe28c9b2884697572e13b6ebf1c22eb4b9"
+    },
+    "catalog.py": {
+      "source_sha256": "db6502f0779c596c93ca244db0789f5db7bb5f9e278bd6ee133ff1a1708f6dbd",
+      "staged_sha256": "db6502f0779c596c93ca244db0789f5db7bb5f9e278bd6ee133ff1a1708f6dbd"
+    },
+    "metadata_env.py": {
+      "source_sha256": "b43eee1537a63750f208094b6bff8ff7777be128d50560da647368c023b7b714",
+      "staged_sha256": "5f64c40293bc986aeae9624444bfe37690e2c0805e07e66ec272d5a4252abefe"
+    },
+    "validate.py": {
+      "source_sha256": "7e8e7f4c744f9c4f5b1f6527edef086157f820f4fdf55e075eb62c520ee88318",
+      "staged_sha256": "70e471850ae48ddfcd6117efd2d209a08dcc7597d6a0ebadb81ab09dd68a4e44"
+    },
+    "grade_one.py": {
+      "source_sha256": "68e5150d560720a376ee5b9845b566d4a9f4dd5bda7ee6af426d2072e7130b27",
+      "staged_sha256": "370428742fa1f5681dbeefda01911e938150f59ff6bc83b097c6bdc3e79b86bc"
+    },
+    "base_build_artifacts.py": {
+      "source_sha256": "8d4959df949e1809a1629d494d8f34c5ef9f119d02b0166c58bf4d2471bddb01",
+      "staged_sha256": "154228eb8ed25412b8ce518cf4c6a03a2825979ccce31f9ce8e5cbbe1c442f9f"
+    },
+    "workspace_sitecustomize.py": {
+      "source_sha256": "8f3dd42d6d38f0e0dad6317eba9a5a61f164a80bd4a205ff9af0a6b70ccd3b76",
+      "staged_sha256": "8f3dd42d6d38f0e0dad6317eba9a5a61f164a80bd4a205ff9af0a6b70ccd3b76"
+    },
+    "test_validation.py": {
+      "source_sha256": "611e4a4ed74e639caff09027ee4486f4e9b09a69d836602db369cbf30d289f89",
+      "staged_sha256": "611e4a4ed74e639caff09027ee4486f4e9b09a69d836602db369cbf30d289f89"
+    }
+  },
+  "work": "/home/raydestar/gemma4-onpolicy-public-20261013",
+  "validation": "gold-1, empty-1, gold-2, empty-2; offline; each under300seconds; real assertions; infrastructure/collection errors fail admission",
+  "no_automatic_retries": true,
+  "model_calls": 0,
+  "old_teacher_pipeline": "PAUSED_NO_BUILDS_PULLS_CALLS",
+  "off_policy_sft": "STOPPED_PRESERVE_ARTIFACTS",
+  "generation": {
+    "state": "NOT_LAUNCHABLE",
+    "bundle": "v4-locate-guard",
+    "bundle_decision": "A rejected this bundle; owner generation-bundle decision needed before paid generation",
+    "engine": "vllm0.19.1 scorer settings",
+    "attempts_per_task": 3,
+    "max_kept_per_task": 2,
+    "thought_loss": true,
+    "estimated_cu": 50
+  },
+  "training": {
+    "rank": 16,
+    "learning_rate": 5e-05,
+    "epochs": 1,
+    "estimated_cu": 20
+  },
+  "evaluation": {
+    "estimated_cu": 20,
+    "gate": "beat base on heldout with no increase in timeouts"
+  },
+  "counts_by_repository": {
+    "pytest-dev/pytest": 100,
+    "pylint-dev/pylint": 57,
+    "psf/requests": 44,
+    "pallets/flask": 11,
+    "mwaskom/seaborn": 22
+  }
+}

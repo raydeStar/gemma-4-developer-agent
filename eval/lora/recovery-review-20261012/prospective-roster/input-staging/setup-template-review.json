@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-10-12T21:51:46.947590+00:00",
+  "state": "COMMON_SETUP_TEMPLATE_REVIEWED_NOT_EXECUTED",
+  "matching_tasks": 16,
+  "template": "git clean -fd -e '*.egg-info' -e '.tox' -e '.venv' && git checkout BOUND_BASE_COMMIT -f && git reset --hard HEAD && git checkout -b scaleswe && git config user.email 'scaleswe@example.com' && git config user.name 'scaleswe-engine' && rm -f .git/packed-refs && find .git/refs/heads -type f ! -name 'scaleswe' -delete && rm -rf .git/refs/tags .git/refs/remotes && git reflog expire --expire=now --all && git gc --prune=now --aggressive\\n",
+  "semantics": [
+    "Preserve egg-info/.tox/.venv while cleaning other untracked files.",
+    "Force checkout the bound parent commit and reset to HEAD.",
+    "Create a scaleswe branch and configure a synthetic commit identity.",
+    "Remove packed refs, other branch refs, tags/remotes and reflogs; prune unreachable Git objects."
+  ],
+  "constraints": [
+    "Only in a fresh explicitly owned task container, never in the workspace or a shared checkout.",
+    "Any command failure stops setup; do not copy upstream warning-and-continue behavior.",
+    "Verify HEAD/tree, retained file inventory and no accessible future history afterward.",
+    "Keep evaluator-only fields outside the agent environment until independent verification."
+  ],
+  "initial_narrow_command_classifier": "All16were unrecognized because this is a shared compound cleanup script, not the simple checkout-only allowlist; nothing was executed.",
+  "environment_setup_executed": false
+}

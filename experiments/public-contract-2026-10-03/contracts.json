@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "complete_evaluator_oracle": false,
+  "contracts": [
+    {
+      "task_id": "rich_4006",
+      "source_url": "https://github.com/Textualize/rich/issues/3958",
+      "target": "Printing strings containing ANSI escape sequences must not hang.",
+      "scope_limit": "The original report does not require automatic ANSI formatting; redacted configuration and full grapheme semantics are not reconstructed.",
+      "observed_probe_gap": "No actual ANSI escape literal in the recovered agent-authored probe forms; formal suite coverage unknown.",
+      "safe_future_predicate_requirement": "A bounded baseline reproduction should cover the reported public operation and preserve the same actual input through recheck; no test body or candidate is supplied."
+    },
+    {
+      "task_id": "rich_3934",
+      "source_url": "https://github.com/Textualize/rich/issues/3796",
+      "target": "An empty live display should not leave a spurious newline after its contents disappear under the reporter's intended configuration.",
+      "scope_limit": "Exact mode/configuration and terminal rendering oracle are not recovered from removed code or screenshots.",
+      "observed_probe_gap": "No Group constructor observed in recovered generated probes; unsupported-list runtime errors are not the reported newline regression.",
+      "safe_future_predicate_requirement": "A relevant visible check must observe final terminal/output behavior of an empty grouped render, not merely whether an arbitrary object raises; no test body or candidate is supplied."
+    }
+  ],
+  "public_source_sha256": "c550509e68f791aff56764cd39cd90d5e13262f992f6f33ad86e61cda564215f",
+  "probe_mapping_sha256": "16a05acc25d2032869f13d2179ebd25fbd059123475376c8ef41174d186dbc33",
+  "comments_prs_patches_tests_images_opened": false,
+  "case_content_added_to_candidate": false
+}

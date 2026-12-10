@@ -1,0 +1,36 @@
+{
+  "AttachStderr": true,
+  "AttachStdin": false,
+  "AttachStdout": true,
+  "Cmd": [
+    "sleep",
+    "infinity"
+  ],
+  "Domainname": "",
+  "Entrypoint": [],
+  "Env": [
+    "CUDA_VISIBLE_DEVICES=",
+    "NVIDIA_VISIBLE_DEVICES=void",
+    "OMP_NUM_THREADS=1",
+    "PATH=/usr/local/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.local/bin/",
+    "LANG=C.UTF-8",
+    "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+    "PYTHON_VERSION=3.11.14",
+    "PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+    "TZ=Etc/UTC"
+  ],
+  "Hostname": "4cb9b531f9f0",
+  "Image": "sha256:5e467827dad3bc10076e02dba31ee9dd6176eb0af8af3ad19c114c60e2c3aa1a",
+  "Labels": {
+    "desktop.docker.io/wsl-distro": "Ubuntu-22.04",
+    "gemma.recovery.owner": "recovery-episode-c385f8a7-290e-4cfe-9927-c912c81ef6bd",
+    "gemma.recovery.role": "initial-learner",
+    "gemma.recovery.task": "synthetic_lifecycle_probe"
+  },
+  "OpenStdin": false,
+  "StdinOnce": false,
+  "Tty": false,
+  "User": "",
+  "Volumes": null,
+  "WorkingDir": "/workspace/gemma-recovery-probe"
+}

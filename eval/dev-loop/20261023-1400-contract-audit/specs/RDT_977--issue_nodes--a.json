@@ -1,0 +1,23 @@
+{
+  "run_id": "RDT_977--issue_nodes--a",
+  "task": "RDT_977",
+  "suite": "issue_nodes",
+  "version": "a",
+  "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/RDT_977/a",
+  "targets": [
+    "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_replacement_random",
+    "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_generation_none",
+    "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_no_nulls",
+    "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_with_nulls",
+    "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_random_no_nulls",
+    "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_from_manually_set_parameters_nans",
+    "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__fit_missing_value_generation",
+    "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_helper_nulls"
+  ],
+  "package": "rdt",
+  "changed_files": [
+    "rdt/transformers/datetime.py"
+  ],
+  "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/RDT_977--issue_nodes--a.json"
+}

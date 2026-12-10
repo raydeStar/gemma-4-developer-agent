@@ -1,0 +1,107 @@
+{
+ "task_id": "reframe_3114",
+ "resolved": false,
+ "status": "SUCCESS",
+ "duration_seconds": 2.1930094239942264,
+ "cost_usd": 0.0,
+ "total_tokens": 0,
+ "total_llm_calls": 0,
+ "error_message": null,
+ "trace_path": null,
+ "metadata": {},
+ "repo": "reframe-hpc/reframe",
+ "test_output": "[removed: competition task data]",
+ "test_exit_code": 1,
+ "trace": null,
+ "tool_calls": 0,
+ "task_index": null,
+ "arm": "empty",
+ "wall_seconds": 2.2084,
+ "targeted_test_files": [
+  "unittests/test_launchers.py"
+ ],
+ "runtime": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4",
+  "pytest": "8.3.5"
+ },
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "network_namespace": "net:[4026532489]",
+ "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+ "commands": [
+  {
+   "command": "ls /wheels/*.whl 2>/dev/null | wc -l",
+   "exit_code": 0,
+   "duration_seconds": 0.0025
+  },
+  {
+   "command": "(tar --no-same-owner -I pigz -xf /tmp/reframe_3114.tgz -C /workspace 2>/dev/null || tar --no-same-owner -xzf /tmp/reframe_3114.tgz -C /workspace) && rm -f /tmp/reframe_3114.tgz",
+   "exit_code": 0,
+   "duration_seconds": 0.2319
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0179
+  },
+  {
+   "command": "mkdir -p /workspace/.git/info && printf \"__pycache__/\\n*.pyc\\n.pytest_cache/\\n*.egg-info/\\nbuild/\\ndist/\\n.coverage\\n.adk_exec_*.py\\n\" >> /workspace/.git/info/exclude",
+   "exit_code": 0,
+   "duration_seconds": 0.0026
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0134
+  },
+  {
+   "command": "cd /workspace && git add -A && git commit -m \"eval_baseline\" --allow-empty -q && git tag -f _swegemma_baseline",
+   "exit_code": 0,
+   "duration_seconds": 0.0187
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0061
+  },
+  {
+   "command": "cd /workspace && git clean -f -- unittests/test_launchers.py conftest.py pytest.ini sitecustomize.py usercustomize.py _swegemma_stubs.py 2>/dev/null || true",
+   "exit_code": 0,
+   "duration_seconds": 0.0023
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0208
+  },
+  {
+   "command": "rm -f /tmp/tmpi6w1p88d.patch*",
+   "exit_code": 0,
+   "duration_seconds": 0.0022
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0147
+  },
+  {
+   "command": "rm -f /tmp/_swegemma_junit_7bc9e5d640aa.xml",
+   "exit_code": 0,
+   "duration_seconds": 0.0024
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 1,
+   "duration_seconds": 0.5374,
+   "stdout": "[removed: competition task data]",
+   "stderr": "",
+   "workspace": "/home/raydestar/gemma4-heldout-v2-20261011/sandboxes/swegemma_sandbox_22a2d4aa-1b6/workspace",
+   "tests": 42,
+   "failures": 13,
+   "errors": 3,
+   "skipped": 0
+  }
+ ]
+}

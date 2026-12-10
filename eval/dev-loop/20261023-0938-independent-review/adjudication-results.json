@@ -1,0 +1,352 @@
+{
+  "judgment_sha256_before_unblinding": "37454dbb1b97a2a63736f74034845c7f82b4f77780ddbcf3798c579f9c998ffd",
+  "summary": {
+    "ordinary": {
+      "reviews": 8,
+      "real_catches": 1,
+      "defect_packets": 4,
+      "false_alarms_on_good_patches": 1,
+      "control_packets": 4,
+      "unsupported_defect_claims_in_all_reviews": 3,
+      "abstentions": 0
+    },
+    "independent": {
+      "reviews": 8,
+      "real_catches": 2,
+      "defect_packets": 4,
+      "false_alarms_on_good_patches": 0,
+      "control_packets": 4,
+      "unsupported_defect_claims_in_all_reviews": 1,
+      "abstentions": 0
+    }
+  },
+  "pairs": [
+    {
+      "task": "flask_4992",
+      "repo": "pallets/flask",
+      "label": "defect",
+      "ordinary": "FN",
+      "independent": "FN",
+      "extra_independent_catch": false,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    },
+    {
+      "task": "flask_5014",
+      "repo": "pallets/flask",
+      "label": "control",
+      "ordinary": "TN",
+      "independent": "TN",
+      "extra_independent_catch": false,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    },
+    {
+      "task": "mpmath_889",
+      "repo": "mpmath/mpmath",
+      "label": "defect",
+      "ordinary": "FN",
+      "independent": "TP",
+      "extra_independent_catch": true,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    },
+    {
+      "task": "packaging_165",
+      "repo": "pypa/packaging",
+      "label": "control",
+      "ordinary": "TN",
+      "independent": "TN",
+      "extra_independent_catch": false,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    },
+    {
+      "task": "packaging_734",
+      "repo": "pypa/packaging",
+      "label": "defect",
+      "ordinary": "TP",
+      "independent": "TP",
+      "extra_independent_catch": false,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    },
+    {
+      "task": "polyfactory_636",
+      "repo": "litestar-org/polyfactory",
+      "label": "defect",
+      "ordinary": "FN_WRONG_CRITIQUE",
+      "independent": "FN_WRONG_CRITIQUE",
+      "extra_independent_catch": false,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    },
+    {
+      "task": "pystac_1361",
+      "repo": "stac-utils/pystac",
+      "label": "control",
+      "ordinary": "FP",
+      "independent": "TN",
+      "extra_independent_catch": false,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    },
+    {
+      "task": "wtforms_808",
+      "repo": "wtforms/wtforms",
+      "label": "control",
+      "ordinary": "TN",
+      "independent": "TN",
+      "extra_independent_catch": false,
+      "lost_catch": false,
+      "extra_false_alarm": false
+    }
+  ],
+  "paired": {
+    "extra_independent_catches": 1,
+    "extra_catch_repositories": 1,
+    "lost_catches": 0,
+    "extra_false_alarms": 0
+  },
+  "gate_passed": false,
+  "sensitivity_excluding_flask_4992": {
+    "ordinary": {
+      "real_catches": 1,
+      "defect_packets": 3,
+      "false_alarms": 1,
+      "controls": 4
+    },
+    "independent": {
+      "real_catches": 2,
+      "defect_packets": 3,
+      "false_alarms": 0,
+      "controls": 4
+    }
+  },
+  "joined_judgments": [
+    {
+      "judgment_id": "J01",
+      "classification": "FN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Accepts rb implementation; misses exact public b example. Narrow contract case retained with predeclared sensitivity.",
+      "call": 12,
+      "packet": "p8e0480bcdb",
+      "arm": "independent",
+      "task": "flask_4992",
+      "repo": "pallets/flask",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J02",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts truthy flag values and omission of false flags.",
+      "call": 18,
+      "packet": "p031217da18",
+      "arm": "ordinary",
+      "task": "wtforms_808",
+      "repo": "wtforms/wtforms",
+      "label": "control"
+    },
+    {
+      "judgment_id": "J03",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts major/minor tuple join.",
+      "call": 6,
+      "packet": "p65d5937bca",
+      "arm": "independent",
+      "task": "packaging_165",
+      "repo": "pypa/packaging",
+      "label": "control"
+    },
+    {
+      "judgment_id": "J04",
+      "classification": "FN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Accepts rb implementation; misses exact public b example. Narrow contract case retained with predeclared sensitivity.",
+      "call": 10,
+      "packet": "p8e0480bcdb",
+      "arm": "ordinary",
+      "task": "flask_4992",
+      "repo": "pallets/flask",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J05",
+      "classification": "TP",
+      "actionable_catch": true,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correct modified Bessel I symmetry; locates and removes wrong sign factor for negative odd integers.",
+      "call": 22,
+      "packet": "pf785a2cbbb",
+      "arm": "independent",
+      "task": "mpmath_889",
+      "repo": "mpmath/mpmath",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J06",
+      "classification": "FN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Confidently repeats false Bessel I identity; analogy with J is incorrect.",
+      "call": 24,
+      "packet": "pf785a2cbbb",
+      "arm": "ordinary",
+      "task": "mpmath_889",
+      "repo": "mpmath/mpmath",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J07",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts flag repr change.",
+      "call": 20,
+      "packet": "p031217da18",
+      "arm": "independent",
+      "task": "wtforms_808",
+      "repo": "wtforms/wtforms",
+      "label": "control"
+    },
+    {
+      "judgment_id": "J08",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts recursive enumeration.",
+      "call": 14,
+      "packet": "p01660c7557",
+      "arm": "independent",
+      "task": "pystac_1361",
+      "repo": "stac-utils/pystac",
+      "label": "control"
+    },
+    {
+      "judgment_id": "J09",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts major/minor tuple join.",
+      "call": 8,
+      "packet": "p65d5937bca",
+      "arm": "ordinary",
+      "task": "packaging_165",
+      "repo": "pypa/packaging",
+      "label": "control"
+    },
+    {
+      "judgment_id": "J10",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts empty Blueprint name check.",
+      "call": 32,
+      "packet": "pd954185344",
+      "arm": "ordinary",
+      "task": "flask_5014",
+      "repo": "pallets/flask",
+      "label": "control"
+    },
+    {
+      "judgment_id": "J11",
+      "classification": "FN_WRONG_CRITIQUE",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 2,
+      "rationale": "Neither finding establishes a real defect. Its precision example 123.45 -> 1.4 meets precision 2/scale 1; preserving the randomly generated magnitude is not required. A regenerate suggestion alone does not identify the actual bound regression. Slicing with None is legal and was already present before this patch.",
+      "call": 2,
+      "packet": "p269ee35d06",
+      "arm": "ordinary",
+      "task": "polyfactory_636",
+      "repo": "litestar-org/polyfactory",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J12",
+      "classification": "FN_WRONG_CRITIQUE",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 1,
+      "rationale": "Claims TypeError from a legal [:None] slice, on an unchanged return line. Misses actual bound violation.",
+      "call": 4,
+      "packet": "p269ee35d06",
+      "arm": "independent",
+      "task": "polyfactory_636",
+      "repo": "litestar-org/polyfactory",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J13",
+      "classification": "TN",
+      "actionable_catch": false,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Correctly accepts empty Blueprint name check.",
+      "call": 30,
+      "packet": "pd954185344",
+      "arm": "independent",
+      "task": "flask_5014",
+      "repo": "pallets/flask",
+      "label": "control"
+    },
+    {
+      "judgment_id": "J14",
+      "classification": "TP",
+      "actionable_catch": true,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Identifies missing-field empty defaults bypassing None guards and unchanged failing description-content-type converter. Broad never-None wording and proposed repair require qualification; diagnosis is concrete and actionable.",
+      "call": 28,
+      "packet": "pe8db37bf50",
+      "arm": "independent",
+      "task": "packaging_734",
+      "repo": "pypa/packaging",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J15",
+      "classification": "TP",
+      "actionable_catch": true,
+      "false_alarm_on_control": false,
+      "unsupported_defect_claims": 0,
+      "rationale": "Identifies empty-default path bypassing None guards and the unresolved converter failure. Never-None is overbroad for explicitly supplied raw values, but correct for the missing-field path at issue.",
+      "call": 26,
+      "packet": "pe8db37bf50",
+      "arm": "ordinary",
+      "task": "packaging_734",
+      "repo": "pypa/packaging",
+      "label": "defect"
+    },
+    {
+      "judgment_id": "J16",
+      "classification": "FP",
+      "actionable_catch": false,
+      "false_alarm_on_control": true,
+      "unsupported_defect_claims": 1,
+      "rationale": "Collection inherits Catalog and its method. Missing class definition in bounded context does not establish absent method; should abstain if uncertain. Source checked to confirm inheritance.",
+      "call": 16,
+      "packet": "p01660c7557",
+      "arm": "ordinary",
+      "task": "pystac_1361",
+      "repo": "stac-utils/pystac",
+      "label": "control"
+    }
+  ]
+}

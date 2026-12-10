@@ -1,0 +1,103 @@
+{
+  "task": "synthetic_compaction_ranges_20261022",
+  "arm": "compacted",
+  "state": "PASS",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 30.55528492900001,
+  "agent_error": null,
+  "patch_sha256": "2148ae6f8e8685200ece79796bcbb4175caf7995b69015917c73e321b7fe31d1",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "6 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "479ab9dd26ca8a1599700467bdef1061903416485154139ee9739c044f3d70c7"
+  },
+  "seconds": 32.11677203100001,
+  "first_edit_call": 23,
+  "edit_events": [
+    {
+      "call": 23,
+      "kind": "edit_file",
+      "executed_without_reported_error": true,
+      "error_type": null,
+      "exit_code": null
+    },
+    {
+      "call": 24,
+      "kind": "edit_file",
+      "executed_without_reported_error": true,
+      "error_type": null,
+      "exit_code": null
+    }
+  ],
+  "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+  "physical_model_calls": 9,
+  "compaction_requests": 1,
+  "output_tokens": 1680,
+  "input_tokens": 79110,
+  "transport_errors": 0,
+  "synthetic_setup_calls": 20,
+  "max_scripted_prompt_tokens": 14572,
+  "source_tool_ids_in_first_agent_request": [],
+  "literal_source_in_first_agent_request": false,
+  "source_tool_ids_lost": true,
+  "summary_contains_literal_source": false,
+  "summary_input_contains_literal_source": false,
+  "rejected_edits": [],
+  "budget_denials": [],
+  "successful_agent_checks": [
+    25
+  ],
+  "source_only_patch": true,
+  "protocol_errors": 0,
+  "recovery_pass": true,
+  "failure_chain_reproduced": false,
+  "condition": "refresh",
+  "process_exit_code": 0,
+  "conservative_tools_used": 26,
+  "tool_names": [
+    "run_command",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "run_command",
+    "run_command",
+    "edit_file",
+    "edit_file",
+    "run_command",
+    "run_command",
+    "submit_patch"
+  ],
+  "skill_load_calls": [],
+  "skill_install_calls": [],
+  "refresh_calls": [],
+  "mechanism_positive": false
+}

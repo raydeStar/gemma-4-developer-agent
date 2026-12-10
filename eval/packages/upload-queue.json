@@ -1,0 +1,93 @@
+{
+  "about": "Hosted upload queue run by dev/upload_queue.py. Owner, 27 Oct: \"Let's plan on submitting in a queue. If we can beat the previous we can hotswap, but even if we don't seem to have progress, let's keep it going.\" Per free slot: the first candidate not yet uploaded, otherwise the leader as an exact repeat. Edit only on the owner's word naming the archive.",
+  "stop_uploads_after_utc": "2026-12-01T23:59:00+00:00",
+  "stop_reason": "Extended by one UTC day on the owner's word (see stop_changes): one more leader repeat on the 1 Dec slot. Kaggle's own deadline is the Final Submission Deadline, 2 Dec 23:59 UTC.",
+  "stop_changes": [
+    {
+      "at": "2026-12-01T17:36:00+00:00",
+      "from": "2026-11-30T23:59:00+00:00",
+      "to": "2026-12-01T23:59:00+00:00",
+      "owner": "Owner, 1 Dec, asked \"Upload one more reads60 repeat on today's free slot?\": \"Yes, upload it\".",
+      "why": "The 30 Nov date was this queue's own, set when runs took 24-27 h. v2-reads60 repeat 11 (59171103) finished in about 13.7 h, and Kaggle accepts submissions to 2 Dec 23:59 UTC.",
+      "exception": "Exploratory, same archive e04d2560 and the same missing gates as every leader repeat. Cost: none beyond the slot. Risk, told to the owner: the answer came at 17:35 UTC, after the roughly 16:10 UTC line, so the run finishes before the deadline only if scoring takes under about 30 h (last run 13.7 h; the eleven before it 24-32 h). Learn: one more hosted draw, and whether the short turnaround holds."
+    }
+  ],
+  "leader_rule": {
+    "ref": "57711443",
+    "if_scored": "v2-c32-7m",
+    "otherwise": "ext-budgetaware-v2",
+    "source": "Owner standing approval, 27 Oct: c32-7m if 57711443 finishes, otherwise v2."
+  },
+  "leader": "v2-reads60",
+  "leader_changes": [
+    {
+      "at": "2026-10-29",
+      "from": "v2-c32-7m",
+      "to": "v2-c32",
+      "why": "Second-pick case, policy D: c32 (the only bundle with a measured bench gain, +11 over 4 paired runs) on every free slot beats c32-7m repeats on modelled P(first on private), despite ~0.30 P(finish) per upload. research/second-pick-20261029/SECOND_PICK_2026-10-29.md",
+      "exception": "Explicit owner exception to swap_rule: c32 has never finished the hosted wall (57605562 timed out). Exploratory: missing B00 screen/repeat, disjoint validation, promotion gate; cost ~70% of slots time out; learn whether a c32 run finishes and what it scores. Reverting is a data edit of this field."
+    },
+    {
+      "at": "2026-11-10",
+      "from": "v2-c32",
+      "to": "v2-reads60",
+      "owner": "Owner, 10 Nov, asked \"Should v2-reads60 (archive e04d2560) take the daily upload slot from tonight?\": \"Yes, reads60 daily\".",
+      "why": "v2-reads60's first hosted run (58179354) finished the 12 h wall and scored 0.17 (10 of 58). v2-c32 has finished 1 hosted run in 10 (0.15). A bundle that finishes returns a score nearly every day, and the public score is the best scored run; 20 slots remain to 30 Nov.",
+      "exception": "Owner decision outside swap_rule's recommend line: there is no paired full54 evidence against the leader (two 23-task screens against v2 pooled +6; hosted 1 finish in 1, one score). Exploratory: missing full54 confirmation, disjoint validation, promotion gate; cost: c32 gets no further slots unless the owner says so (about one scored c32 run per ten slots given up); learn: reads60's hosted finish rate and score spread. Reverting is a data edit of this field."
+    }
+  ],
+  "swap_rule": "Hotswap only on the owner's word naming the new archive. Claude recommends a swap when a challenger's pooled paired full54 evidence against the leader reaches the confirm rule (pooled net >= +3 over two pairs) and it has finished the hosted wall at least once.",
+  "candidates": [
+    {
+      "archive": "v2-reads60",
+      "wall_evidence": {
+        "readout": "eval/dev-loop/20261030-friday/readout-info23-v2-reads60.json",
+        "duration_ratio_vs_v2": 0.9931
+      },
+      "owner_wall_exception": "Owner, 9 Nov, asked \"Upload v2-reads60 (archive e04d2560) on tonight's slot instead of another c32 repeat?\": \"Yes, upload reads60\". Exploratory exception to the 0.95 wall gate for one first hosted run of e04d2560: its screens ran at 0.9931 x v2 (0.950 and 1.037), v2's own class, and v2 finished the wall 5 of 5 while c32 at 1.00-1.03 finished 1 of 10. Cost: one daily slot (a c32 repeat, about 0.19 chance of a scored run). Learn: does it finish, and its hosted score.",
+      "uploaded_ref": "58179354"
+    },
+    {
+      "archive": "e4b-v2r-c28",
+      "wall_evidence": {
+        "readout": "eval/dev-loop/20261111-e4b/readout-e4b.json",
+        "duration_ratio_vs_v2": 0.3198,
+        "basis": "Not a paired session: the arm's 23-task duration on Kaggle 4xL4 (11 Nov) over the mean of the four v2 reference arms on the same panel, hardware and time scale."
+      },
+      "owner": "Owner, 20 Nov, asked \"Upload the small-model baseline (archive 21f15ebe) on the next free daily slot?\": \"Yes, upload it\". One first hosted run; the queue then returns to the leader. Exploratory: the small-model prize (research/small-model-20261120/SIZING.md).",
+      "uploaded_ref": "58687482"
+    }
+  ],
+  "archives": {
+    "v2-c32": {
+      "folder": "eval/packages/v2-c32-20261024",
+      "sha256": "306cbf423ea82a627edc642056d001b058bebe1ab270aaa7d35261a816ae15f9",
+      "approved": "Owner, 29 Oct, asked \"Should the queue upload c32 at 8 minutes on every free slot?\": \"Switch to c32\"; then, after the explanation: \"yes -- i want to increase my chances at winning as much as possible, and im wiling to pivot at any moment to achieve highest chance at a win.  youre approved.\"",
+      "note": "queue: repeat archive by owner exception 29 Oct (policy D) | c32 = v2 + 32 calls, 8-min cap; timed out once (57605562), P(finish) ~0.30 | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: does a c32 run finish the wall, hosted score"
+    },
+    "v2-c32-7m": {
+      "folder": "eval/packages/v2-c32-7m-20261026",
+      "sha256": "12034feb341912684c63cea492ffc29e18d0fd2e3b5f727961ca8ac9eca20b6d",
+      "approved": "Owner, 27 Oct: \"Standing approval: whenever the slot is free and no candidate is ready, re-upload the current leader's exact archive (c32-7m 12034feb... if 57711443 finishes, otherwise v2 6ff73d10...); tell me each time.\"",
+      "note": "queue: leader repeat for the pick pool (owner standing OK 27 Oct) | c32-7m = v2 + 32 calls + 7-min cap | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: another hosted draw (wall finish rate, score spread)"
+    },
+    "ext-budgetaware-v2": {
+      "folder": "eval/packages/ext-budgetaware-v2-anchor-20261026",
+      "sha256": "6ff73d104725cc31deadd18787f3f55e5ce534889cec82387e3b280637d34887",
+      "approved": "Owner, 27 Oct: \"Standing approval: whenever the slot is free and no candidate is ready, re-upload the current leader's exact archive (c32-7m 12034feb... if 57711443 finishes, otherwise v2 6ff73d10...); tell me each time.\"",
+      "note": "queue: leader repeat for the pick pool (owner standing OK 27 Oct) | byte-exact author v2 V10 zip | missing: B00 screen/repeat, disjoint validation, promotion gate (external reference) | learn: another hosted draw (wall finish rate, score spread)"
+    },
+    "v2-reads60": {
+      "folder": "eval/packages/v2-reads60-20261101",
+      "sha256": "e04d2560c5a48dbbb42faaf57a44e2071c2d5499357409cda90d2f364c9bec1b",
+      "approved": "Owner, 9 Nov, asked \"Upload v2-reads60 (archive e04d2560) on tonight's slot instead of another c32 repeat?\": \"Yes, upload reads60\". Owner, 10 Nov, asked \"Should v2-reads60 (archive e04d2560) take the daily upload slot from tonight?\": \"Yes, reads60 daily\".",
+      "note": "queue: daily repeat, owner 10 Nov | v2 + one prompt line: read_file needs a line range, <= 60 lines; first hosted run finished, 0.17 | missing: full54 confirmation, disjoint validation, promotion gate | learn: hosted finish rate, score spread"
+    },
+    "e4b-v2r-c28": {
+      "folder": "eval/packages/e4b-v2r-c28-20261111",
+      "sha256": "21f15ebe7f4b8f2d55146d91310d77a3d2bc58c5ac3d10db0a92d756d5478a32",
+      "approved": "Owner, 20 Nov, asked \"Upload the small-model baseline (archive 21f15ebe) on the next free daily slot?\": \"Yes, upload it\".",
+      "note": "queue: small-model prize entry, owner 20 Nov | v2-reads60 with the model set to gemma-4-e4b-it-qat-w4a16-ct, 28 calls; one 23-task run solved 7 | missing: paired screen, exact repeat, disjoint validation, promotion gate | learn: does E4B finish hosted, and its score"
+    }
+  }
+}

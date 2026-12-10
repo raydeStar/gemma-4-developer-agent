@@ -1,0 +1,148 @@
+950:                 "num_bits=8, type=float, however "
+951:                 f"received num_bits={num_bits}, type={type_}"
+952:             )
+953: 
+954:         strategy = QuantizationStrategy(kv_cache_scheme.get("strategy"))
+955:         supported_strategies = (
+956:             QuantizationStrategy.TENSOR,
+957:             QuantizationStrategy.ATTN_HEAD,
+958:         )
+959:         if strategy not in supported_strategies:
+960:             raise NotImplementedError(
+961:                 "Invalid strategy for compressed-tensors KV cache. "
+962:                 f"Expected strategies: {supported_strategies}, found strategy:"
+963:                 f" {strategy}"
+964:             )
+965: 
+966:         is_symmetric = kv_cache_scheme.get("symmetric")
+967:         if not is_symmetric:
+968:             raise NotImplementedError(
+969:                 "Only support symmetric scaling factor "
+970:                 "for compressed-tensors KV cache. "
+971:                 f"However found symmetric: {is_symmetric}"
+972:             )
+973: 
+974:     def create_weights(self, layer: torch.nn.Module):
+975:         """
+976:         Initialize placeholder scales and zero points to enable loading of
+977:         quantized params from compressed-tensors checkpoints.
+978:         """
+979:         strategy = None  # for backward compatibility
+980:         if (
+981:             hasattr(self.quant_config, "kv_cache_scheme")
+982:             and self.quant_config.kv_cache_scheme is not None
+983:         ):
+984:             strategy = QuantizationStrategy(
+985:                 self.quant_config.kv_cache_scheme["strategy"]
+986:             )
+987: 
+988:         n_scales = int(layer.num_kv_heads) if strategy == "attn_head" else 1
+989: 
+990:         layer.k_scale = torch.nn.Parameter(
+991:             torch.ones(n_scales, requires_grad=False, dtype=torch.float32)
+992:         )
+993:         layer.v_scale = torch.nn.Parameter(
+994:             torch.ones(n_scales, requires_grad=False, dtype=torch.float32)
+995:         )
+996:         layer.q_scale = torch.nn.Parameter(
+997:             torch.ones(n_scales, requires_grad=False, dtype=torch.float32)
+998:         )
+999: 
+1000:         # Zero points are not used in vLLM as currently only symmetric quantization is
+1001:         # supported. We need to create them here to enable loading of llm-compressor
+1002:         # checkpoints which contain them irrespective of the symmetric/asymmetric
+1003:         # scheme used during quantization.
+1004:         layer.k_zero_point = torch.nn.Parameter(
+1005:             torch.zeros(n_scales, requires_grad=False)
+1006:         )
+1007:         layer.v_zero_point = torch.nn.Parameter(
+1008:             torch.zeros(n_scales, requires_grad=False)
+1009:         )
+1010:         layer.q_zero_point = torch.nn.Parameter(
+1011:             torch.zeros(n_scales, requires_grad=False)
+1012:         )
+1013: 
+1014:         # TP-aware loading for attn_head strategy follows attention head partitioning:
+1015:         # - q_scale is partitioned over query heads.
+1016:         # - k/v_scale is partitioned over kv heads when total_kv_heads >= tp_size,
+1017:         #   and replicated when total_kv_heads < tp_size.
+1018:         if strategy == QuantizationStrategy.ATTN_HEAD:
+1019: 
+1020:             def _tp_aware_loader(
+1021:                 param: torch.Tensor,
+1022:                 loaded_weight: torch.Tensor,
+1023:                 kind: Literal["q", "k", "v"],
+1024:                 param_type: Literal["scale", "zero_point"],
+1025:             ):
+1026:                 # Zero-points are not used as vLLM only supports symmetric quantization
+1027:                 if param_type == "zero_point":
+1028:                     return
+1029: 
+1030:                 # LLM-Compressor stores scales as 3D tensors of shape [num_heads, 1, 1]
+1031:                 loaded_weight = loaded_weight.flatten()
+1032: 
+1033:                 # FlashAttn expects [num_kv_heads] instead of [num_heads] for q_scale.
+1034:                 # We reduce by taking the max scale in each attention head group.
+1035:                 if kind == "q":
+1036:                     reduction_factor = (
+1037:                         self.quant_config.total_num_heads  # type: ignore[attr-defined]
+1038:                         // self.quant_config.total_num_kv_heads  # type: ignore[attr-defined]
+1039:                     )
+1040:                     loaded_weight = torch.amax(
+1041:                         loaded_weight.view(-1, reduction_factor), dim=1
+1042:                     )
+1043: 
+1044:                 tp_rank = get_tensor_model_parallel_rank()
+1045:                 tp_size = get_tensor_model_parallel_world_size()
+1046: 
+1047:                 if layer.num_kv_heads * tp_size == self.quant_config.total_num_kv_heads:  # type: ignore[attr-defined]
+1048:                     # heads evenly distributed
+1049:                     loaded_weight = loaded_weight[
+1050:                         tp_rank * layer.num_kv_heads : (tp_rank + 1)
+1051:                         * layer.num_kv_heads
+1052:                     ]
+1053:                 else:
+1054:                     # heads replicated to match TP size
+1055:                     assert layer.num_kv_heads == 1
+1056:                     replicas = tp_size // self.quant_config.total_num_kv_heads  # type: ignore[attr-defined]
+1057:                     shard_rank = tp_rank // replicas
+1058:                     loaded_weight = loaded_weight[shard_rank : shard_rank + 1]
+1059: 
+1060:                 param.data.copy_(loaded_weight.to(dtype=param.dtype))
+1061: 
+1062:             layer.q_scale.weight_loader = partial(
+1063:                 _tp_aware_loader, kind="q", param_type="scale"
+1064:             )
+1065:             layer.k_scale.weight_loader = partial(
+1066:                 _tp_aware_loader, kind="k", param_type="scale"
+1067:             )
+1068:             layer.v_scale.weight_loader = partial(
+1069:                 _tp_aware_loader, kind="v", param_type="scale"
+1070:             )
+1071: 
+1072:             layer.q_zero_point.weight_loader = partial(
+1073:                 _tp_aware_loader, kind="q", param_type="zero_point"
+1074:             )
+1075:             layer.k_zero_point.weight_loader = partial(
+1076:                 _tp_aware_loader, kind="k", param_type="zero_point"
+1077:             )
+1078:             layer.v_zero_point.weight_loader = partial(
+1079:                 _tp_aware_loader, kind="v", param_type="zero_point"
+1080:             )
+1081: 
+1082:     def process_weights_after_loading(self, layer: torch.nn.Module) -> None:
+1083:         """
+1084:         Override the default vLLM placeholder scales with the llm-compressor loaded
+1085:         scales. Zero points are not used as only symmetric quantization is supported.
+1086:         """
+1087:         layer._k_scale = layer.k_scale
+1088:         layer._v_scale = layer.v_scale
+1089:         layer._q_scale = layer.q_scale
+1090: 
+1091:         # Discard all placeholders.
+1092:         del layer.k_scale
+1093:         del layer.v_scale
+1094:         del layer.q_scale
+1095:         del layer.k_zero_point
+1096:         del layer.v_zero_point
+1097:         del layer.q_zero_point

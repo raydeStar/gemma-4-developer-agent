@@ -1,0 +1,147 @@
+{
+  "at_utc": "2026-10-13T20:37:52.161023+00:00",
+  "authorization": "Owner invoked CODEX_COMMAND_2026-10-13.md section D",
+  "state": "PREPARED_NOT_LAUNCHED",
+  "config": {
+    "mode": "bench",
+    "task_source": "heldout",
+    "bench_dataset": "raydestar/gemma-day-20261013",
+    "tasks": [
+      "marshmallow_1524",
+      "pvlib_1140",
+      "pydicom_1000",
+      "sqlfluff_2419",
+      "marshmallow_1702",
+      "pvlib_1154",
+      "pydicom_1033",
+      "sqlfluff_2509",
+      "marshmallow_1810",
+      "pvlib_1160",
+      "pydicom_1050",
+      "sqlfluff_2573",
+      "pvlib_1165",
+      "pydicom_1139",
+      "sqlfluff_2625",
+      "pvlib_1193",
+      "pydicom_1413",
+      "sqlfluff_2641",
+      "pvlib_1213",
+      "pydicom_793",
+      "sqlfluff_2998",
+      "pvlib_1218",
+      "pydicom_800",
+      "sqlfluff_3354",
+      "pvlib_1224",
+      "pydicom_816",
+      "sqlfluff_3411",
+      "pvlib_1349",
+      "pydicom_900",
+      "sqlfluff_3435",
+      "pvlib_1589",
+      "pydicom_901",
+      "sqlfluff_4041",
+      "pvlib_1606",
+      "pydicom_933",
+      "sqlfluff_4051",
+      "pvlib_1653",
+      "pydicom_938",
+      "sqlfluff_4151",
+      "pvlib_1707",
+      "pydicom_958",
+      "sqlfluff_4753",
+      "pvlib_1737",
+      "pydicom_965",
+      "sqlfluff_4778",
+      "pvlib_1738",
+      "pydicom_996",
+      "sqlfluff_4834",
+      "pvlib_1782",
+      "sqlfluff_4997",
+      "pvlib_1832",
+      "sqlfluff_5074",
+      "pvlib_1852",
+      "sqlfluff_5206"
+    ],
+    "bundles": [
+      "v4-editguard-12b-day20261013"
+    ],
+    "max_bench_minutes": 100,
+    "heldout_work": "/content/heldout-runtime",
+    "concurrency": 2,
+    "task_parallel": 3,
+    "time_scale": 1.0,
+    "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+    "note": "D: one 12B attempt on all 54 declared tasks. Compare with preserved same-day 31B editguard rows. 120-minute total cell limit; rate <=6.8 CU/h and <=10min allocation reserve, within ~15CU. Same evaluator/settings; single arm means lower serving concurrency than A. No fresh-validation, hosted-timing, upload or promotion claim. No automatic retry."
+  },
+  "derivation": {
+    "agent.yaml": {
+      "control": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+      "candidate": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260",
+      "change": "model alias only"
+    },
+    "configs/sampling.yaml": {
+      "control": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "candidate": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "change": "unchanged"
+    },
+    "DERIVED_FROM.md": {
+      "control": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+      "candidate": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+      "change": "unchanged"
+    },
+    "eval_config.yaml": {
+      "control": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+      "candidate": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+      "change": "unchanged"
+    },
+    "prompts/system.md": {
+      "control": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a",
+      "candidate": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a",
+      "change": "unchanged"
+    },
+    "skills/verify-fix/scripts/diffcheck.py": {
+      "control": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+      "candidate": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+      "change": "unchanged"
+    },
+    "skills/verify-fix/SKILL.md": {
+      "control": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+      "candidate": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+      "change": "unchanged"
+    }
+  },
+  "members": {
+    "bench_config.json": "cc4cc40e069bd759ac719a777f779a36e97a0ea2d0803fbcf29e846d5943d5fe",
+    "bench_entry_gemma.py": "b010bb0ad5b2e09c58e41760c973c8ceed5aa35508671e72c73df5ffad79af55",
+    "bench_heldout.py": "b1546d89bc40399d82fe68e554d74f718b8f607bde1220a4aee12087742b0f32",
+    "bench_main_gemma.py": "5abbe199925400715ee9187d633473e37cb43d9d92f21c4a0ceb4d9c83703607",
+    "kaggle_image_overrides.txt": "750589f0bbb6609a5518b47577e5c5600b818b26d73de16fe6f434a6093463b4",
+    "v4-editguard-12b-day20261013__agent.yaml": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260",
+    "v4-editguard-12b-day20261013__configs-SLASH-sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "v4-editguard-12b-day20261013__DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "v4-editguard-12b-day20261013__eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+    "v4-editguard-12b-day20261013__prompts-SLASH-system.md": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a",
+    "v4-editguard-12b-day20261013__skills-SLASH-verify-fix-SLASH-scripts-SLASH-diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+    "v4-editguard-12b-day20261013__skills-SLASH-verify-fix-SLASH-SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+  },
+  "launch_sha256": "51cd3831215b506415cea65c9846199cb7c1e7ca2d056ff2f2482f7253703b74",
+  "boot_sha256": "c04d17736c7fa9bd5ea3141a9568da7c7255208d2553db75eacea4ad41c12679",
+  "control_evidence": {
+    "a-gate-readout.json": "c8c0eb28bc4a70e4a4ebefb806739b1491a6e5ef5effab89f03977931fb3dbe1",
+    "colab-attempt2-return-v12/summary.json": "d9135cbd6cc048ae927ceb046500fe9b4ccadb83dbba1ab343bec727a36fd664",
+    "colab-completion-evidence-v13/summary.json": "1a56fc082d2b98e31791d7268222b0154defcc9621855ff2ea3bc3958133d5d3"
+  },
+  "budget": {
+    "max_cell_minutes": 120,
+    "allocation_reserve_minutes": 10,
+    "maximum_rate_cu_h": 6.8,
+    "maximum_estimated_cu": 14.733333333333333
+  },
+  "limitations": [
+    "31B preserved from A, not contemporaneous with D.",
+    "Single 12B arm reduces serving load from up to 6 to 3 requests; single-task SQL groups from 2 to 1.",
+    "54-task roster may not finish within the cap; all missing/incomplete/error rows remain visible.",
+    "Reused development panel, not untouched validation; no training from these traces.",
+    "A100 results do not establish hosted L4 timing or promotion."
+  ]
+}

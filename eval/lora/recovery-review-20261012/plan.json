@@ -1,0 +1,220 @@
+{
+  "at_utc": "2026-10-12T19:26:10.650676+00:00",
+  "state": "CPU_REVIEW_ONLY_NOT_TRAINING_ADMISSION",
+  "question": "Do already-cached, previously cleaned recovery trajectories survive fixed exclusions, source provenance and the actual16K cap?",
+  "source": {
+    "path": "eval/lora/oswe_recovery_clean.jsonl",
+    "sha256": "a0562501a20cf2fb202f488a2e92ac2f6cf12fb2700201b22bf8725b4890a8bb"
+  },
+  "metadata_selection_counts": {
+    "input_examples": 13,
+    "already_selected_training_task": 3,
+    "fixed_validation": 1
+  },
+  "eligible": [
+    {
+      "task": "imageio_imageio_pr162",
+      "run": "oswe:d1154937-23d8-4c63-adcf-2bc04f91fa17",
+      "repo": "imageio/imageio",
+      "tool_calls": 36,
+      "first_edit": 15
+    },
+    {
+      "task": "bufbuild_protovalidate-python_pr364",
+      "run": "oswe:2b29a024-35bf-4720-8866-5da912c6b2ef",
+      "repo": "bufbuild/protovalidate-python",
+      "tool_calls": 34,
+      "first_edit": 12
+    },
+    {
+      "task": "app-sre_qontract-reconcile_pr1105",
+      "run": "oswe:04d8b4ab-1101-4cdf-9f9b-abbbc4ec3789",
+      "repo": "app-sre/qontract-reconcile",
+      "tool_calls": 33,
+      "first_edit": 17
+    },
+    {
+      "task": "auth0_auth0-python_pr159",
+      "run": "oswe:999443bd-a25b-4c8b-b174-7a3e699cace1",
+      "repo": "auth0/auth0-python",
+      "tool_calls": 17,
+      "first_edit": 5
+    },
+    {
+      "task": "canonical_operator_pr191",
+      "run": "oswe:18833155-d330-46e6-b0fe-b97c955682ae",
+      "repo": "canonical/operator",
+      "tool_calls": 22,
+      "first_edit": 10
+    },
+    {
+      "task": "blackducksoftware_hub-rest-api-python_pr121",
+      "run": "oswe:ae19b3d3-6318-402b-b96b-2ce1e2583c3b",
+      "repo": "blackducksoftware/hub-rest-api-python",
+      "tool_calls": 22,
+      "first_edit": 4
+    },
+    {
+      "task": "mcu-tools_mcuboot_pr327",
+      "run": "oswe:5f22b286-f1db-4524-9b88-8e986add33a9",
+      "repo": "mcu-tools/mcuboot",
+      "tool_calls": 34,
+      "first_edit": 20
+    },
+    {
+      "task": "durandtibo_feu_pr139",
+      "run": "oswe:f39d7153-a981-4d11-91a0-87980f3418f1",
+      "repo": "durandtibo/feu",
+      "tool_calls": 20,
+      "first_edit": 8
+    },
+    {
+      "task": "alteryx__woodwork-1199",
+      "run": "oswe:55b2e385-5c98-41c5-8577-c45d9bacde64",
+      "repo": "alteryx/woodwork",
+      "tool_calls": 20,
+      "first_edit": 4
+    }
+  ],
+  "fixed_public_validation_repositories": [
+    "aio-libs/aioftp",
+    "aws/aws-iot-device-sdk-python-v2",
+    "benoitc/gunicorn",
+    "bulkan/robotframework-archivelibrary",
+    "celery/celery",
+    "codemagic-ci-cd/cli-tools",
+    "cphyc/matplotlib-label-lines",
+    "davisking/dlib",
+    "doloopwhile/pyjq",
+    "dwavesystems/dimod",
+    "evergreen-ci/evergreen.py",
+    "fox-it/dissect.target",
+    "getsentry/responses",
+    "google/pyglove",
+    "greyli/bootstrap-flask",
+    "hgrecco/stringparser",
+    "hynek/argon2-cffi-bindings",
+    "iterative/scmrepo",
+    "jborean93/smbprotocol",
+    "jupyter/nbclient",
+    "kurtbrose/pyjks",
+    "mapbox/mapbox-sdk-py",
+    "maxcountryman/flask-login",
+    "milvus-io/pymilvus",
+    "mwclient/mwclient",
+    "nylas/nylas-python",
+    "orsinium/textdistance",
+    "pennylaneai/pennylane",
+    "piccolo-orm/targ",
+    "psd-tools/psd-tools",
+    "pycontribs/ansi2html",
+    "pyscaffold/configupdater",
+    "python-parsy/parsy",
+    "riga/pymitter",
+    "scikit-build/scikit-build-core",
+    "sissaschool/elementpath",
+    "trailofbits/fickling",
+    "your-tools/python-cli-ui"
+  ],
+  "fixed_validation_tasks": [
+    "aio-libs_aioftp_pr169",
+    "aws_aws-iot-device-sdk-python-v2_pr276",
+    "benoitc_gunicorn_pr3196",
+    "bulkan_robotframework-archivelibrary_pr42",
+    "celery_celery_pr8107",
+    "codemagic-ci-cd_cli-tools_pr201",
+    "cphyc_matplotlib-label-lines_pr29",
+    "davisking_dlib_pr1557",
+    "doloopwhile_pyjq_pr53",
+    "dwavesystems_dimod_pr383",
+    "evergreen-ci_evergreen.py_pr89",
+    "fastapi_14873",
+    "fastapi_9425",
+    "fox-it_dissect.target_pr253",
+    "getsentry_responses_pr308",
+    "google_pyglove_pr49",
+    "greyli_bootstrap-flask_pr19",
+    "hgrecco_stringparser_pr1",
+    "hynek_argon2-cffi-bindings_pr2",
+    "iterative_scmrepo_pr118",
+    "jborean93_smbprotocol_pr264",
+    "jupyter_nbclient_pr100",
+    "kurtbrose_pyjks_pr18",
+    "mapbox_mapbox-sdk-py_pr137",
+    "maxcountryman_flask-login_pr464",
+    "milvus-io_pymilvus_pr2077",
+    "mwclient_mwclient_pr291",
+    "nylas_nylas-python_pr444",
+    "orsinium_textdistance_pr71",
+    "pennylaneai__pennylane-4421",
+    "piccolo-orm_targ_pr9",
+    "psd-tools_psd-tools_pr182",
+    "pycontribs_ansi2html_pr205",
+    "pyscaffold_configupdater_pr11",
+    "python-parsy_parsy_pr66",
+    "rich_3777",
+    "riga_pymitter_pr1",
+    "scikit-build_scikit-build-core_pr12",
+    "sissaschool_elementpath_pr69",
+    "trailofbits_fickling_pr13",
+    "your-tools_python-cli-ui_pr74"
+  ],
+  "existing_train_tasks_excluded": 283,
+  "checks_predeclared": [
+    "existing structural tool contract",
+    "explicit same-path edit recovery observations",
+    "exact source command/observation provenance including unknowns",
+    "existing primary/secondary judge ratings and missing-context flags",
+    "official local tokenizer/template, no thought loss, max16384tokens"
+  ],
+  "limits": {
+    "max_review_examples": 20,
+    "training_token_cap": 16384,
+    "model_calls": 0,
+    "paid_calls": 0
+  },
+  "no_new_dataset_release_or_training": true,
+  "caveats": [
+    "Source-reported success and judge ratings do not replace executable repair verification.",
+    "Review all frozen examples, including failures; do not silently refill or change the split."
+  ],
+  "metadata_inputs": [
+    {
+      "path": "eval/lora/sft_v8b_manifest.json",
+      "sha256": "b9e69052ba3dac918592879996f6debbdf4f05d1833b14aded0463578e16fe90"
+    },
+    {
+      "path": "eval/lora/sft_v8b_train.jsonl",
+      "sha256": "19ef9cb1ed266f2ef65e7cc868d7a26a6317a0f2da2ed88137179c90c5241e0a"
+    },
+    {
+      "path": "eval/lora/sft_v8b_val.jsonl",
+      "sha256": "9a829bf5bff8cb07085c5b667d02bbb2b7c46e87850696d415f0d1ac79364386"
+    },
+    {
+      "path": "experiments/process-v1/policy.json",
+      "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+    },
+    {
+      "path": "official/competition/experiment-split-v1.json",
+      "sha256": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559"
+    },
+    {
+      "path": "eval/heldout/training-exclusions.json",
+      "sha256": "80407d6583f51811666fd9df02fa9bba55ead3c0263afdbd426d2d2ad1c31efc"
+    },
+    {
+      "path": "eval/heldout-v2/training-exclusions.json",
+      "sha256": "f4c87230ac15aa5041a8ea4b2b94904a728e65ce6831a00026d3ecb0e9e87900"
+    },
+    {
+      "path": "eval/heldout-v2/source/expansion-20261012/training-exclusions.json",
+      "sha256": "e63b03f83800275ec216c7788474c05bdc4d97ddae9828e772a4650572ebba26"
+    },
+    {
+      "path": "eval/heldout-v2/source/repository-alias-exclusions-20261012.json",
+      "sha256": "20c352c22ee65cf71b9507b079d9a0ec38c4ae81da89dc1ae1df29fd11c24d55"
+    }
+  ],
+  "script_sha256": "14b837bbade6a734c2073eb43836007fae3a9ff555608da635bb8de30f2a7c42"
+}

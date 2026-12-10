@@ -1,0 +1,30 @@
+{
+  "kind": "FAKE_PROVIDER_OWNER_CONTRACTS",
+  "passed": true,
+  "test_methods": 6,
+  "test_seconds": 0.542,
+  "real_model_requests": 0,
+  "real_sandbox_commands": 0,
+  "cases": [
+    "tie stops at 12",
+    "survivor repeats all 24",
+    "paired loss blocks repeat",
+    "interrupted attempt retained without retry",
+    "truncation blocks repeat",
+    "partial edits and quote variants graded semantically"
+  ],
+  "sources": [
+    {
+      "path": "experiments/replay-adherence-2026-10-03/common.py",
+      "sha256": "72ed28ab8c9cce4d951c77167b1250598959152295c74434edd24e557ae5cf48"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-03/launch.py",
+      "sha256": "02b73ffb6e149da9cc91306a206377521d59ccdd0320cf4ee1f90f5b9c81b00a"
+    },
+    {
+      "path": "experiments/replay-adherence-2026-10-03/test_contracts.py",
+      "sha256": "11cebc37c54773ca8f2f2b82269aa935521808d34b0649104198f9f82bba2f55"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "instance_id": "mpmath_949",
+  "source_instance_id": "mpmath__mpmath-949",
+  "repo": "mpmath/mpmath",
+  "base_commit": "7a0b3f48b69fcfeed40e728cf354aa24f7f2c3ae",
+  "created_at": "2025-04-28 04:45:43",
+  "version": "unspecified",
+  "environment": "mpmath",
+  "status": "dropped",
+  "reason": "infrastructure_error",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "mpmath_949",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 6.227989959000013,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "mpmath/mpmath",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 6.2385,
+      "targeted_test_files": [
+        "mpmath/tests/test_basic_ops.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532229]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 9.1909,
+      "artifact": "validation/mpmath_949/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "mpmath_949",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.4754915309999888,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "mpmath/mpmath",
+      "test_exit_code": 2,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.4862,
+      "targeted_test_files": [
+        "mpmath/tests/test_basic_ops.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532324]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.3329,
+      "artifact": "validation/mpmath_949/empty-1"
+    }
+  ],
+  "snapshot_commit_count": 2081,
+  "snapshot_sha256": "1f2cb9574027a425a527356641b629704932c30e1a52d2f674a7e8f264697177"
+}

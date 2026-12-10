@@ -1,0 +1,49 @@
+{
+  "at_utc": "2026-10-12T18:20:11.962579+00:00",
+  "state": "CPU_AUDIT_STOPPED_AT_METADATA_EXCLUSION_CHECK",
+  "collisions": [
+    {
+      "split": "train",
+      "task": "construct__construct-277",
+      "run_sha256": "b23d7faf5e5c98a038f129a2411e67cf1bee9c772d21bdc03835c825093dc5a2",
+      "source": "nebius",
+      "repo": "construct/construct",
+      "reasons": [
+        "current heldout training exclusions"
+      ]
+    },
+    {
+      "split": "train",
+      "task": "statsmodels__statsmodels-8339",
+      "run_sha256": "f4d64bdb9c9e7117d5cb8662b1ae762b91992cb63a65058226a0ade945a630fa",
+      "source": "nebius",
+      "repo": "statsmodels/statsmodels",
+      "reasons": [
+        "current heldout training exclusions"
+      ]
+    },
+    {
+      "split": "train",
+      "task": "gammapy__gammapy-5028",
+      "run_sha256": "a9160c7dd2a5bd9dd182114a66daa2ac82290b102e8cd9c755f11bfa171db34a",
+      "source": "nebius",
+      "repo": "gammapy/gammapy",
+      "reasons": [
+        "current heldout training exclusions"
+      ]
+    },
+    {
+      "split": "train",
+      "task": "codesankalp__dsalgo-9",
+      "run_sha256": "590f2811262895b1b3f602cb6e89c8856104a5d8cb051b12d35c4c2aa614d3da",
+      "source": "nebius",
+      "repo": "codesankalp/dsalgo",
+      "reasons": [
+        "current heldout training exclusions"
+      ]
+    }
+  ],
+  "content_reviewed": false,
+  "raw_rendered_inspection_after_gate": false,
+  "note": "Earlier aggregate token-count scan is not proof of current training eligibility. Historical files preserved. No training or inference retry."
+}

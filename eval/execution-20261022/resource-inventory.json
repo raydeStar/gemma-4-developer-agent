@@ -1,0 +1,47 @@
+{
+  "at_utc": "2026-10-22T14:35:52.954321+00:00",
+  "kaggle_api": [
+    {
+      "period": "ModelProxyQuotaRefillPeriod.DAILY",
+      "used_usd": 0.0,
+      "total_usd": 10,
+      "remaining_usd": 10.0,
+      "refill_at": "None"
+    },
+    {
+      "period": "ModelProxyQuotaRefillPeriod.MONTHLY",
+      "used_usd": 20.288421604999996,
+      "total_usd": 100,
+      "remaining_usd": 79.711578395,
+      "refill_at": "2026-11-08 02:16:33.152000"
+    }
+  ],
+  "kaggle_accelerators": {
+    "quotaRefreshTime": "2026-10-24T00:00:00.000Z",
+    "gpuQuota": {
+      "timeUsed": "366.676.0s",
+      "timeReserved": "0s",
+      "totalTimeAllowed": "21600s",
+      "minimumTimeAllowed": "21600s",
+      "isPayToScaleEnabled": false,
+      "hasEverRun": true
+    },
+    "tpuQuota": {
+      "timeUsed": "0s",
+      "timeReserved": "0s",
+      "totalTimeAllowed": "72000s",
+      "minimumTimeAllowed": "72000s",
+      "isPayToScaleEnabled": false,
+      "hasEverRun": false
+    }
+  },
+  "local_gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 1795 MiB, 10 %",
+  "local_model": "official/gguf-standin/gemma-4-31B_q4_0-it.gguf exists; readiness not re-tested",
+  "routing": [
+    "Existing traces and local CPU replay",
+    "Kaggle model-proxy allowance or local RTX 4090 for bounded mechanism tests",
+    "Free Kaggle GPU quota for official-runtime development checks when sufficient",
+    "Vertex only for justified workloads that cannot be answered sufficiently by free/local routes"
+  ],
+  "new_inference_calls": 0
+}

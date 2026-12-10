@@ -1,0 +1,201 @@
+{
+  "profile": "google-qat-q4_0-llamacpp-b11146-cuda12-32k-f16kv-host-sampling-qat-mtp3",
+  "assets": [
+    {
+      "path": "official/gguf-standin/gemma-4-31B_q4_0-it.gguf",
+      "sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b"
+    },
+    {
+      "path": "official/gguf-standin/qat-assistant-q4_0.gguf",
+      "sha256": "53c6d04fd0d2add103ec63c4122a98e0be57fbf1995038689236481805b4a970"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/cublas64_12.dll",
+      "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/cublasLt64_12.dll",
+      "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/cudart64_12.dll",
+      "sha256": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-base.dll",
+      "sha256": "be315e18c795d15658f5d13b4a6e0b4cd534b7d69f6d4093db60ea74b0ada159"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-cpu-alderlake.dll",
+      "sha256": "ccd9f3c469b360afd285a2a96c84474483e0be728046f4fdd5b1a71ed735648a"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-cpu-cannonlake.dll",
+      "sha256": "e90b05f511dcc5df41f1a893c2e0aa9d5d20cc1ee41a064b1f85e7ed3c76da5e"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-cuda.dll",
+      "sha256": "a5a5e1e6c4a7cf9575ad7929dd1b5aca08dfbcbea2002e02b554a4895e03c679"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-rpc.dll",
+      "sha256": "a0ce8dca03a4c7dce8c666a908f99ee7ae8ae83ceb410c27d93e9f16cd7d136f"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml.dll",
+      "sha256": "da454325a1cdb658c469983ef78bc7c23a2729394607c2583446db4c19f7bcda"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/libomp.dll",
+      "sha256": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama-server-impl.dll",
+      "sha256": "64dacf4aa57ae009cba347a4c03ecd9c17d4dc677bec279b507c849a8b351c9e"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama-server.exe",
+      "sha256": "7b886298b688509ced3e92b420edd57dd3d665da72c1fc207d7a537be5870352"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama.dll",
+      "sha256": "8bc4713fde3b48a35c06c6d503c9fd128d349275e6fad6b48d235796c9d9739f"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama-common.dll",
+      "sha256": "5a07bd8dfb7626476a47b4931e278c82518991b4faf85ce42cde82eb0ce6bb50"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/mtmd.dll",
+      "sha256": "592ed18ee70d874c9d80ec0c9eb014258c10d9087462e03f8fc00b9acfb47b9a"
+    }
+  ],
+  "support": [
+    {
+      "path": "official/probes/e05_compaction_proxy.py",
+      "sha256": "7391011c84ff1da8b6c48c05ac4ab1f3637af9bf1fb661a4800d0637e419dbd2"
+    },
+    {
+      "path": "official/probes/e03j_live_key_proxy.py",
+      "sha256": "594bc60db4a8472c642caeb437e3e3ab82b69dbe41b6654b10a782e0a9313cc8"
+    },
+    {
+      "path": "official/probes/e03j_forward_decoder.py",
+      "sha256": "692dfe42ff70359b14290f52cf10c84255f4f800656e63ff681d9a9a0814cdf6"
+    },
+    {
+      "path": "official/probes/e03i_offline_gate_audit.py",
+      "sha256": "271655b5f127956acc2865041d08439e1e057218421cafff5227ce6b9b88b108"
+    },
+    {
+      "path": "official/probes/e03_live_key_proxy.py",
+      "sha256": "7c8a2d5885a00ff72260f6bc08293067d5a1af28ee27c6a8da1e632e58864b83"
+    },
+    {
+      "path": "official/probes/e03_declared_key_grammar.py",
+      "sha256": "154f7e413bd5ba5bbb6a5d4d2e6570e6594dba4c67f8b9ad9a8acc5b562dddfe"
+    },
+    {
+      "path": "official/probes/e03_prefix_fidelity.py",
+      "sha256": "b790626131351814934164f7c5c830419bfa16823b5388077b1515a9318744a0"
+    },
+    {
+      "path": "official/probes/http_capture_proxy.py",
+      "sha256": "38d07112492423c787dd15276cfa0de777698e26d0289d01fab7c085228a6968"
+    },
+    {
+      "path": "official/probes/e03j_owned_process.py",
+      "sha256": "ad394d7bfe77004889e347a4589dc4e47c861cacc57801b6202714ccc1f031f8"
+    }
+  ],
+  "source_receipts": [
+    {
+      "path": "runs/gguf-speed-20260925T173948298433Z/manifest.json",
+      "sha256": "243db5c89b2f26c6076332cabd38d29a9588cf975d688aa41e395f39448f2961"
+    },
+    {
+      "path": "runs/e03h-chat-adk-20260926T041949873127Z/manifest.json",
+      "sha256": "afc2b35aa3517fe5c9d951ad8a046601cf2420a8c42a4799bc14b6b577f74c33"
+    },
+    {
+      "path": "runs/e03h-chat-adk-20260926T041949873127Z/receipt.json",
+      "sha256": "e406175490b0259242f09ac10d734884f772c6efd616fcb2402deef0208bd7ae"
+    },
+    {
+      "path": "runs/e03j-live-task-20260926T124404878683Z/manifest.json",
+      "sha256": "648a071b5c8fd046fc5e0de78d056de76a8d4325746a7cc8a0e39f67a6818166"
+    }
+  ],
+  "command_template": [
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-server.exe",
+    "-m",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf",
+    "--alias",
+    "local-gemma4-31b-qat-q4_0-standin",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8001",
+    "-ngl",
+    "all",
+    "--fit",
+    "off",
+    "-c",
+    "32768",
+    "-np",
+    "1",
+    "-fa",
+    "on",
+    "-ctk",
+    "f16",
+    "-ctv",
+    "f16",
+    "-b",
+    "1024",
+    "-ub",
+    "256",
+    "-t",
+    "8",
+    "-tb",
+    "8",
+    "--jinja",
+    "--no-webui",
+    "--no-context-shift",
+    "--perf",
+    "-lv",
+    "4",
+    "--model-draft",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf",
+    "--spec-type",
+    "draft-mtp",
+    "--spec-draft-n-max",
+    "3",
+    "--spec-draft-ngl",
+    "all"
+  ],
+  "constraints_enabled": false,
+  "fidelity_limits": [
+    "Q4_0 GGUF is not hosted CT W4A16 checkpoint equivalence.",
+    "Windows llama.cpp CUDA/MTP is not hosted vLLM or L4 timing parity.",
+    "MTP may alter numerical sampling; retained local profile uses min_p 0.05.",
+    "Derived sandbox and curated FastAPI dependencies are local verifier profiles.",
+    "Development tasks are exposed; no private-set or cross-repository improvement is established."
+  ],
+  "kind": "SYNTHETIC_NATIVE_TOOL_CONTINUATIONS_V28",
+  "child_agents": false,
+  "compaction": false,
+  "v28_wheels": [
+    {
+      "path": "experiments/runtime-contract-2026-10-03/wheels-v28/adk_submission-0.2.12-py3-none-any.whl",
+      "sha256": "077c438c426e625b9f722081694e1d32856e6f7e932ef625002fc4a11aabdc10"
+    },
+    {
+      "path": "experiments/runtime-contract-2026-10-03/wheels-v28/google_adk-1.36.1-py3-none-any.whl",
+      "sha256": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0"
+    },
+    {
+      "path": "experiments/runtime-contract-2026-10-03/wheels-v28/swegemma-0.2.7-py3-none-any.whl",
+      "sha256": "27a2f60f8db46c8fef5defc16df722dac0402446c9a6252e7e6b4c280e843c81"
+    }
+  ]
+}

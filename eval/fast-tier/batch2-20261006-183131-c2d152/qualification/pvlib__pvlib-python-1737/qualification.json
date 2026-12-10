@@ -1,0 +1,54 @@
+{
+  "instance_id": "pvlib__pvlib-python-1737",
+  "repo": "pvlib/pvlib-python",
+  "base_commit": "5119b4281fa9de8a4dc97002b5c10a6d73c25a4f",
+  "version": "0.9",
+  "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1737:latest",
+  "validation_eligible": false,
+  "exclusion_reason": null,
+  "qualification": "CONTROL_ERROR",
+  "preparation_error": null,
+  "conditions": {
+    "gold": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pvlib__pvlib-python-1737",
+      "condition": "gold",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T01:28:26.268974+00:00",
+      "image_id": "sha256:873d83943ab87ca0ae7224866025d1e94dbcd99178c2c966454f6e96a288f73c",
+      "error_type": "ParseError",
+      "error_code": "GRADER_EXCEPTION",
+      "diagnostic_phase": "GOLD_EMPTY_VERIFICATION_OR_IDENTITY_AUDIT",
+      "error_sha256": "d5d346f34d9a5a844320bced662c280eabc4eb0089a3518a75689ce42c2b1588",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "cleanup_verified": true
+    },
+    "empty": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pvlib__pvlib-python-1737",
+      "condition": "empty",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T01:28:48.576762+00:00",
+      "image_id": "sha256:873d83943ab87ca0ae7224866025d1e94dbcd99178c2c966454f6e96a288f73c",
+      "error_type": "ParseError",
+      "error_code": "GRADER_EXCEPTION",
+      "diagnostic_phase": "GOLD_EMPTY_VERIFICATION_OR_IDENTITY_AUDIT",
+      "error_sha256": "d5d346f34d9a5a844320bced662c280eabc4eb0089a3518a75689ce42c2b1588",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "cleanup_verified": true
+    }
+  },
+  "binding": {
+    "image_id": "sha256:873d83943ab87ca0ae7224866025d1e94dbcd99178c2c966454f6e96a288f73c",
+    "registry_digests": [
+      "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1737@sha256:873d83943ab87ca0ae7224866025d1e94dbcd99178c2c966454f6e96a288f73c"
+    ],
+    "source_sha256": "ba819af21a42c1c86d1e7cee166cd29ef3eb55b930dc7311ee78461565f619ef",
+    "control_sha256": "bb4756dce6f5166e434bfbc526433abf39e11828aadfb904828da03f8c4ff343",
+    "source_tree": "c945d8590174bb878808345baa40f96aa59054a7",
+    "error_code": null,
+    "error_type": null
+  }
+}

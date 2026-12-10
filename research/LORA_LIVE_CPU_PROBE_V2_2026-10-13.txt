@@ -1,0 +1,83 @@
+Corrected synthetic Docker recovery probe - one follow-up decision
+
+The approved first attempt ran exactly once and failed after 9.288 seconds.
+Its toy repository was created cleanly and Docker committed one derived image,
+but our configuration equality check rejected that image. The original source
+layers survived. The sole container was removed; a fresh read-only Docker query
+confirms no probe containers remain. No image export, model request, paid call,
+GPU use, real repository task or training admission occurred. The derived image
+and all original evidence remain. The owner's GPU hold is still active.
+
+Evidence:
+eval/lora/recovery-review-20261012/live-cpu-probe-run-20261013/result.json
+eval/lora/recovery-review-20261012/live-cpu-probe-failure-20261013/result.json
+
+Diagnosis and its limit
+The retained image omits User, Entrypoint and Volumes when empty. The original
+comparison hashes their literal JSON representations, so omitted/null fields
+differ from empty strings/lists/maps. This reproduces with retained metadata.
+The OCI image schema explicitly omits these empty fields:
+https://github.com/opencontainers/image-spec/blob/main/specs-go/v1/config.go
+
+The exact original builder configuration was not saved. We can prove the
+configuration guard failed and the layers survived; omitted empty defaults are
+the likely mechanism, not retrospectively proven field-by-field. This follow-up
+saves both raw configurations before comparing them and records the created
+image ID even if validation fails.
+
+Correction
+A versioned runtime identity gives only User, Entrypoint and Volumes their typed
+empty defaults. Environment order, user identity, commands, working directory
+and all nonempty values remain bound. Capsule commit uses the same comparison.
+Raw Docker metadata remains unchanged in evidence. Original executed sources
+are archived under the failure directory; the first plan and outcomes remain
+byte-identical. The old plan is consumed and cannot launch the changed sources.
+
+59 CPU tests passed on their first run in 18.545 seconds. These include a full
+fake-Docker recovery lifecycle with omitted image fields (2 initial requests,
+1 mock teacher, 3 continued requests, 1 fail-to-pass and 1 pass-to-pass test),
+real configuration drift rejection, cleanup uncertainty, original source-image
+preservation, and no automatic retry. No second real container attempt ran.
+245 prior workspace bindings were preserved or reverified, along with 16
+installed runner sources, 7 compiler sources and graph dependency identities.
+
+One proposed follow-up
+Run the corrected entrypoint once using a fresh toy root inside newly created
+containers, with distinct output directories and no reuse of the failed image.
+The source remains the same already-present pinned runtime. No downloads,
+installs, image pulls, real task inputs or evaluator answers are opened.
+
+Resources remain unchanged:
+- At most four sequential containers, one active at a time.
+- 1 CPU, 4 GiB RAM, network disabled, no GPU or paid calls.
+- Twenty-minute interrupt deadline; cleanup/API completion can extend elapsed.
+- 8 GiB maximum export; 24 GiB working allowance plus 32 GiB reserve.
+- Require at least 56 GiB free initially; 93.468 GiB observed at proposal.
+- Docker layers have no hard disk quota. Recheck shared host space at boundaries.
+- Remove only owned containers once; retain images and evidence, including the
+  first failed attempt. No automatic rerun or image pruning.
+
+The first attempt's observed host free-space decrease was 1.188 MiB. That can
+include unrelated host activity and is not an exact measurement of its storage
+allocation. It produced no export, so full capture/restore sizing remains open.
+
+Execute only after a new explicit owner grant:
+
+wsl -d Ubuntu-22.04 -- env CUDA_VISIBLE_DEVICES= OMP_NUM_THREADS=1 /home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/bin/python '/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/dev/lora/recovery_live_probe_v2.py' --execute-reviewed-plan-sha256 4073fb31c05bf4a529a93dc3d0b02d2d4d24d232ac8ae60ff465a087d2dea8ae
+
+Frozen plan:
+eval/lora/recovery-review-20261012/live-cpu-probe-v2-20261013/plan.json
+Public destination (must not exist before the one attempt):
+eval/lora/recovery-review-20261012/live-cpu-probe-v2-run-20261013/
+Opaque synthetic evidence:
+/home/raydestar/gemma4-recon/synthetic-recovery-probe-v2-20261013/
+
+Why another decision
+AGENTS.md says "No automatic retries" and prohibits starting Docker tasks merely
+to check process code without a separate authorization. The owner approved the
+first real probe once; that grant is consumed. This correction is reviewable,
+but preparation and CPU tests do not authorize the second real attempt.
+
+A pass would verify one synthetic Docker capture/restore/verification lifecycle.
+It would not prove model/parser fidelity, teacher quality, repair improvement,
+new LoRA training data, the remaining five environments, or campaign readiness.

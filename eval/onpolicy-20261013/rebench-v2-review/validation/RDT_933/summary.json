@@ -1,0 +1,53 @@
+{
+  "instance_id": "RDT_933",
+  "source_instance_id": "sdv-dev__rdt-933",
+  "repo": "sdv-dev/RDT",
+  "base_commit": "d6ea5d1ed53cc53ec89279233d8a548674f7b29d",
+  "created_at": "2025-01-17 18:17:38",
+  "version": "unspecified",
+  "environment": "RDT",
+  "status": "dropped",
+  "reason": "infrastructure_error",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "RDT_933",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.5840412119998746,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sdv-dev/RDT",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.5924,
+      "targeted_test_files": [
+        "tests/integration/test_transformers.py",
+        "tests/integration/transformers/test_numerical.py",
+        "tests/unit/transformers/test_numerical.py",
+        "tests/unit/transformers/test_utils.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532232]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.4391,
+      "artifact": "validation/RDT_933/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1077,
+  "snapshot_sha256": "c7579f9362d5ad74be52b6ce5c277758c882907512e540c1d9b29cd5e01577bb"
+}

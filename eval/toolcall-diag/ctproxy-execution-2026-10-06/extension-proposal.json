@@ -1,0 +1,38 @@
+{
+  "status": "DRAFT_REQUIRES_EXPLICIT_TIME_EXTENSION",
+  "original_evaluation_stop_utc": "2026-10-06T21:17:57+00:00",
+  "original_inclusive_stop_utc": "2026-10-06T21:27:57+00:00",
+  "requested_extra_evaluation_minutes": 15,
+  "proposed_evaluation_stop_utc": "2026-10-06T21:32:57+00:00",
+  "proposed_inclusive_stop_utc": "2026-10-06T21:42:57+00:00",
+  "reason": "All eight exact Kaggle V2 files and required V25 imports are admitted. Full multimodal A1 reached weight loading in 67.657949 seconds but is still profiling three video items. Installed source establishes a supported text-only weight skip; this is a concrete existing optional route, not a new prompt or cohort.",
+  "source_gate": {
+    "gemma4_mm.py_lines": "931-935: vision tower and projection inside marked image/video tower context",
+    "interfaces.py_lines": "260-261,280-285: all-zero modality limits use no_init_weights and StageMissingLayer",
+    "utils.py_lines": "267-268,575-576: loader returns for StageMissingLayer and no_init_weights prevents device allocation",
+    "numerical_equivalence": "UNMEASURED; never claim exact parity with full multimodal or Kaggle"
+  },
+  "concrete_next_attempt": {
+    "attempt": "ONE optional A1 text-only retry, guarded main entry",
+    "model": "same verified google/gemma-4/Other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "dtype": "bfloat16",
+    "tensor_parallel_size": 1,
+    "max_num_seqs": 1,
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.9,
+    "cpu_offload_gb": 0,
+    "kv_cache_dtype": "auto",
+    "speculative_config": null,
+    "limit_mm_per_prompt": {"image": 0, "video": 0, "audio": 0},
+    "context_proposal": 17408,
+    "context_reason": "Fits existing 11481-token longest prefix plus the already requested 16384-input/1024-output harmless viability test; explicitly differs from first A1 context11993",
+    "replay": "same frozen17 rows; no new prompt/cohort variation or tool dispatch",
+    "viability": "Only after successful load, one harmless16384-input/1024-output call, then existing17 one-token observations; bounded by same process watchdog",
+    "fallback": "Existing authorized CPU-offload A2 ladder only after measured text-only memory failure, integer1..8GiB increasing monotonically, stop first success or deadline; do not assume complete ladder fits15minutes",
+    "load_cap_seconds_each": 180
+  },
+  "not_executed": true,
+  "no_clock_reset": true,
+  "no_task_episode": true,
+  "no_grader": true
+}

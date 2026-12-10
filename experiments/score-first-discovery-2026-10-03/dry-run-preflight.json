@@ -1,0 +1,125 @@
+{
+  "mode": "DRY_RUN_NO_INFERENCE_SERVICES_OR_DOCKER",
+  "studies": [
+    {
+      "id": "TIME",
+      "decision": "NEXT_RUN",
+      "reason": "CPU contracts passed",
+      "next_run": {
+        "id": "time-1-1",
+        "task_id": "rich_4006",
+        "arm": "b00",
+        "trial": 1,
+        "status": "UNRUN"
+      },
+      "observed_runs": 0,
+      "schedule": [
+        {
+          "id": "time-1-1",
+          "task_id": "rich_4006",
+          "arm": "b00",
+          "trial": 1,
+          "status": "UNRUN"
+        },
+        {
+          "id": "time-1-2",
+          "task_id": "rich_4006",
+          "arm": "time6",
+          "trial": 1,
+          "status": "UNRUN"
+        },
+        {
+          "id": "time-1-3",
+          "task_id": "fastapi_14786",
+          "arm": "time6",
+          "trial": 1,
+          "status": "UNRUN"
+        },
+        {
+          "id": "time-1-4",
+          "task_id": "fastapi_14786",
+          "arm": "b00",
+          "trial": 1,
+          "status": "UNRUN"
+        },
+        {
+          "id": "time-2-1",
+          "task_id": "rich_4006",
+          "arm": "b00",
+          "trial": 2,
+          "status": "UNRUN"
+        },
+        {
+          "id": "time-2-2",
+          "task_id": "rich_4006",
+          "arm": "time6",
+          "trial": 2,
+          "status": "UNRUN"
+        },
+        {
+          "id": "time-2-3",
+          "task_id": "fastapi_14786",
+          "arm": "time6",
+          "trial": 2,
+          "status": "UNRUN"
+        },
+        {
+          "id": "time-2-4",
+          "task_id": "fastapi_14786",
+          "arm": "b00",
+          "trial": 2,
+          "status": "UNRUN"
+        }
+      ]
+    }
+  ],
+  "next_run": {
+    "id": "time-1-1",
+    "task_id": "rich_4006",
+    "arm": "b00",
+    "trial": 1,
+    "status": "UNRUN",
+    "output_directory": "experiments/score-first-discovery-2026-10-03/runs/time-1-1",
+    "archive": {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/b00/submission.zip",
+      "sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d"
+    },
+    "task_metadata": {
+      "task_id": "rich_4006",
+      "repository": "Textualize/rich",
+      "design_exposed": true,
+      "consumed": true,
+      "excluded": false,
+      "sandbox_profile": "standard-v1",
+      "verifier_controls": {
+        "path": "runs/dev-verifier-rich_4006-20260925T195119977267Z/receipt.json",
+        "sha256": "884a0cdea74b735208ddec096c079bb2996f7a489d39adb4f196548365d8a52a"
+      },
+      "verifier_manifest": {
+        "path": "runs/dev-verifier-rich_4006-20260925T195119977267Z/manifest.json",
+        "sha256": "8e2bcd8f75ca345b309d9630d7384d87d331978bbc3dcf605bd973f22a262073"
+      },
+      "snapshot": {
+        "path": "official/competition/snapshots/rich_4006.tgz",
+        "sha256": "37bd5fef0e5b21a62dfecc64daf4e732dfbf10233467ed5d0f781eed2e493bc4"
+      },
+      "image_id": "sha256:b0d4e08e372757ee1d90749392d5baceea373dcb1282a90c3da9d05451a3ed8d",
+      "cache_tmpdir": "/tmp/gemma4-standard-v1-20260925",
+      "task_source_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+      "eligibility": "PERMITTED_EXPOSED_DEVELOPMENT_ONLY",
+      "fresh_validation_eligible": false
+    }
+  },
+  "promotion_eligible": false,
+  "physical_model_requests": 0,
+  "setup_limits_seconds": {
+    "setup_seconds_per_run": 120,
+    "verifier_seconds_per_run": 120,
+    "cleanup_seconds_per_run": 30,
+    "model_startup_seconds": 120
+  },
+  "startup_interpretation": "120 seconds per fresh server attempt; identical cold runtime for both arms",
+  "fresh_validation_ready": false,
+  "future_run_requires_explicit_execute": true,
+  "decision": "NEXT_RUN"
+}

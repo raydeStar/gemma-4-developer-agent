@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v3-2026-10-06/ladder_manager.py", line 248, in <module>
+    main()
+  File "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v3-2026-10-06/ladder_manager.py", line 217, in main
+    receipt=run_rung(offload,17408,'stage1','stop')
+  File "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v3-2026-10-06/ladder_manager.py", line 204, in run_rung
+    assert receipt['owned_group_absent'],'Owned group survives; cannot start another rung.'
+AssertionError: Owned group survives; cannot start another rung.

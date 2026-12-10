@@ -1,0 +1,39 @@
+{
+  "at_utc": "2026-10-12T19:38:08.282212+00:00",
+  "state": "CPU_BOUNDARY_CHECKS_COMPLETE_NO_LEAKAGE_FOUND_IN_CHECKED_CATEGORIES",
+  "examples": 227,
+  "prefixes_checked": 5478,
+  "input_ids_and_labels_match_saved": true,
+  "tool_responses_checked": 2386,
+  "thought_blocks_checked": 2243,
+  "supervised_tokens": 233238,
+  "nested_marker_separately_adjudicated": true,
+  "limits": [
+    "Current artifacts, not historical per-optimizer-input proof.",
+    "No semantic or executable repair validation.",
+    "Handoff opening marker remains supervised by the existing renderer; payload/closing marker are excluded.",
+    "Does not prove optimizer correctness, adapter export/load correctness or serving parity."
+  ],
+  "evidence": [
+    {
+      "path": "eval/handoff-20261012/v9-render-boundary-plan-20261012.json",
+      "sha256": "7571ce99084e063671d6be5a5e0fcdafadac50780c81cb61d86b9ebda7affcc5"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-render-boundary-audit-20261012.json",
+      "sha256": "c7dc527a8702bb54615baad92262707e79af367882d19c2d6bfa42808561d45e"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-render-marker-adjudication-20261012.json",
+      "sha256": "c24b3e9024fa123c860384828f05e503467e1b8bf1abd4c53d351d8c7dce6d5b"
+    },
+    {
+      "path": "dev/lora/audit_render_boundaries.py",
+      "sha256": "fb1dd991582eecb0c81aaf7bcea9daadf93872d10bf0d26a5025d7df2a127c65"
+    },
+    {
+      "path": "dev/lora/adjudicate_render_marker.py",
+      "sha256": "585f41b375fe21d6d8be704a777a11590a5ee60bab72327d7f6a8f2aebb49981"
+    }
+  ]
+}

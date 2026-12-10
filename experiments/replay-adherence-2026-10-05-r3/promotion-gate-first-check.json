@@ -1,0 +1,30 @@
+{
+  "kind": "UNCHANGED_SCHEMA_1_ZERO_RUN_GATE_CHECK",
+  "passed": true,
+  "gate_result": {
+    "schema_version": 1,
+    "decision": "BLOCKED",
+    "blockers": [
+      "Incomplete or unscheduled cohort; do not drop failed attempts"
+    ],
+    "stages": {},
+    "promotion_review_ready": false,
+    "automatic_promotion": false,
+    "archive_sha256": "fe560bfbf10b7e7e7e82603f3816c8beed3bf895476b9215cf233758e4ff556e",
+    "observed_outcome_counts": {},
+    "plan_sha256": "0615e8a84ce4341752126f759969cc48f90f1ee624847588da88ccbc5a30771e",
+    "evidence_sha256": "0cfb8ab24e669b23fa775dee318629477138fabb2ad4c89cf122d280e0560218"
+  },
+  "invented_fixture_only": true,
+  "real_model_requests": 0,
+  "sources": [
+    {
+      "path": "official/probes/promotion_gate.py",
+      "sha256": "36c1cd4346e8d25138fade5a9f8a735ef08b8a29c468546903e36dc86cce9128"
+    },
+    {
+      "path": "official/probes/test_promotion_gate.py",
+      "sha256": "9c9e1c22aa0462dd78f58b7490fb86549ff6cf9e00a3cff23adfe64ec16b14d5"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+Recovery collection: launch design v2
+2026-10-13 UTC / evening of October12 MDT
+
+The five owner-approved CPU environment follow-ups all passed. That brings the
+unchanged prospective roster to11 ready tasks across7 repositories, out of16
+tasks across8 repositories. The approval is consumed; no further control retry,
+replacement task, collection launch or training is implied.
+
+The recovery components now pass synthetic checks through independent final
+verification. The latest verifier suite passed20 tests, including the unchanged
+nine-tool bundle's recovered fixture patch. These use a fake provider and Docker
+API. Zero new real training examples have been admitted. Live engine behavior,
+Docker state fidelity and complete campaign orchestration remain unproven.
+
+What this design settles
+
+1. Keep the existing bf-tools36 bundle and its nine tools for the proposed
+   collection reference. Its budget is80 MODEL requests,36 counted TOOL calls
+   and480 active seconds, with240s command default. The older protocol draft's
+   36-model-request statement is superseded. A correction and continuation share
+   the remaining original budget; independent final pytest verification is300s.
+
+2. Prefer the previously used vLLM0.19.1/W4A16 model configuration on a remote
+   A100, with local CPU Docker environments. This avoids requiring the owner's
+   4090 and retains the parser family relevant to the hosted failure. It is
+   different hardware from scoring and still requires fresh artifact/version,
+   token-ID and wire checks. The private authenticated remote connection has
+   not been implemented for this collector. Existing Colab notebooks use task
+   virtual environments; they do not prove this Docker capsule lifecycle.
+
+3. Do not reuse the old Kaggle API proxy unchanged. Its source explicitly drops
+   unsupported sampling/vLLM fields and retries upstream failures. Prior usage
+   establishes that the service exists in this workspace; it does not establish
+   today's exact serving revision, token-ID reporting or parser behavior.
+   It remains a separate API-PROXY development lane, not this collection engine.
+
+4. A concrete teacher candidate is qwen/qwen3-coder through OpenRouter, pinned
+   to DeepInfra's deepinfra/turbo endpoint, currently advertised asFP4. The public
+   catalog advertises tools and the required sampling/output controls, at
+   $0.30/M input and$1.00/M output tokens. A read-only key check returned a$10
+   daily limit with$10 remaining and zero daily usage; no key value was logged.
+   No inference was requested. Model quality, immutable deployed weights and
+   teacher response provenance have not been tested.
+
+   Bound the proposed pilot to16 teacher requests, each at most65,536 TEACHER
+   input tokens including wrapper/tools,8,192 output tokens and90seconds.
+   Those token maxima imply$0.4456448 in token charges at the observed prices.
+   Proposed campaign cap:$1, subject to actual charge reservation and fees.
+   The input counter, one-action client and cost guard still need implementation.
+   A16K Gemma prefix is not automatically65K or fewer teacher tokens.
+
+   Source: https://openrouter.ai/api/v1/models/qwen/qwen3-coder/endpoints
+   Human-readable model page: https://openrouter.ai/qwen/qwen3-coder
+   Catalog and redacted key evidence are saved in provider-catalog.json.
+
+Teacher terms findings
+
+Qwen's published model license is Apache-2.0. OpenRouter passes model/provider
+terms through. The reviewed DeepInfra text contained no express restriction on
+customer training from output; account/model-specific terms still apply. This
+supports a candidate for the plan, not an affirmative provider permission letter.
+https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/blob/main/LICENSE
+https://openrouter.ai/terms
+https://deepinfra.com/terms
+
+Do not assume that buying Gemini, Anthropic or Nebius API output settles its use
+for training: their reviewed terms include restrictions concerning competing
+models or services. Applicability to this project has not been established.
+https://ai.google.dev/gemini-api/terms
+https://www.anthropic.com/legal/commercial-terms
+https://docs.nebius.com/legal/token-factory
+
+DeepSeek's direct terms explicitly include training other models in section4.2(3),
+subject to the rest of its terms. It remains an alternative: no direct API key
+was present in the checked process/user environment, and the pricing page fetch
+failed. No account was created and no alternative provider was invoked.
+https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html
+
+Cloud and storage arithmetic
+
+Prepare initial images BEFORE allocating the paid model runtime. Generate and
+retain terminal patches, delete the owned remote GPU allocation, then perform
+independent final verification from the initial images on CPU. Final verification
+does not need the model server. Deferring it does not alter the single-action
+selection rule or the target's remaining budget.
+
+Proposed paid-runtime envelope:
+-30minutes startup/download plus15minutes synthetic live fidelity checks.
+-16slots x12.5minutes:8active agent minutes,1.5teacher wait,2checkpoint/restore
+ minutes and1minute other cleanup. These are proposed caps, not measured ETAs.
+-10minutes export/shutdown/deletion.
+-Total255minutes, or28.90CU at the old6.8CU/hour handoff estimate.
+-Leaving the GPU allocated during16x300s verification would instead use about
+ 37.97CU. Moving this work saves about9.07CU in this scenario.
+
+The historical daily allowance was33CU and the last same-day usage estimate was
+22.8CU. These are not current billing figures. A full new campaign cannot be
+admitted on the assumption that old unused credit or a new calendar day covers
+it. Refresh the actual rate and available budget, and implement a stop/deletion
+guard before allocation. CPU verifier setup/cleanup adds time beyond80minutes.
+The machine's scheduled shutdown must be part of the live launch deadline.
+
+The filesystem reported93.72GiB free when the plan was written. Sixteen8GiB
+capsule exports plus a32GiB reserve require160GiB, excluding extra image layers
+and temporary archives. This conservative maximum does not prove the real
+capsules will be that large, but the current plan cannot promise retention of
+all16 maximum-size capsules. Need measured sizing and a lossless storage design;
+do not delete prior evidence or silently drop snapshots to make it fit.
+
+Remaining environments
+
+-frictionlessdata_frictionless-py_pr806: published reference patch syntax.
+-livekit_python-sdks_pr163: published reference patch syntax.
+-fetchai_cosmpy_pr1 and pr2: missing published images.
+-dbader_schedule_pr64: both missing image and reference patch syntax.
+
+Preserve all16 slots and the negative results. A corrected upstream artifact or
+a separately declared replacement roster would require a new identity and
+decision; no malformed reference patch is silently repaired. No new source task
+body or evaluator payload was opened to make this plan.
+
+Driver work still required
+
+The new plan records the complete ordered driver design, but is not an executable
+collector. Implement one exclusive campaign/task-attempt ledger before side
+effects, a teacher request/counting/cost adapter, and integrated ordinary-success
+handling. Crashes and uncertain billing consume their reserved attempt; an empty
+result folder never grants a retry. Bind final patches to their actual terminal
+episode and initial-image chronology. Report all16 scheduled slots, including
+unstarted/errors, with TierA local action verification and TierB final repair
+separate. Training admission remains a later decision.
+
+Next CPU work is those integrations, then one bounded live-fidelity proposal.
+No additional research task or local GPU is needed for that preparation.
+
+Evidence
+
+eval/lora/recovery-review-20261012/collection-plan-v2-20261013/plan.json
+dev/lora/plan_recovery_collection_v2.py
+
+The first planner execution succeeded and reverified194 distinct workspace file
+bindings, including prior component evidence, actual bundle members, initial
+image plans and operating rules. No runtime package was modified. This step ran
+no Docker container, real task test, model inference, paid call or training job.
+The owner GPU hold remains active. A tidy ledger is progress, not a trained model.

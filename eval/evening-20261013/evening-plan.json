@@ -1,0 +1,83 @@
+{
+  "at_utc": "2026-10-13T22:16:08.453081+00:00",
+  "authorization": {
+    "path": "CODEX_COMMAND_2026-10-13-evening.md",
+    "sha256": "c5455b6562060525e36c51f0a4b11a70835dde7b718b18f454d8af1df8a27055"
+  },
+  "state": "PREPARED_MODEL_SELECTION_PENDING",
+  "repeatguard": {
+    "rule": "Never send a tool call identical to an earlier one in this task; if a call gives the same result twice, change file, range or approach.",
+    "members": {
+      "agent.yaml": {
+        "baseline": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+        "candidate": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3"
+      },
+      "configs/sampling.yaml": {
+        "baseline": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "candidate": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+      },
+      "DERIVED_FROM.md": {
+        "baseline": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+        "candidate": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+      },
+      "eval_config.yaml": {
+        "baseline": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+        "candidate": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+      },
+      "prompts/system.md": {
+        "baseline": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a",
+        "candidate": "3f640b5da4374d0cd6aca8be2f8400a1d1d8d7db9d7a2a6fcee76caf2d5e42aa"
+      },
+      "skills/verify-fix/scripts/diffcheck.py": {
+        "baseline": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+        "candidate": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+      },
+      "skills/verify-fix/SKILL.md": {
+        "baseline": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+        "candidate": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+      }
+    },
+    "model": "Conditional on complete 12B paired readout; do not launch this placeholder.",
+    "screen_tasks": [
+      "marshmallow_1524",
+      "pvlib_1140",
+      "pydicom_1000",
+      "sqlfluff_2419",
+      "marshmallow_1702",
+      "pvlib_1154",
+      "pydicom_1033",
+      "sqlfluff_2509",
+      "marshmallow_1810",
+      "pvlib_1160",
+      "pydicom_1050",
+      "sqlfluff_2573"
+    ],
+    "screen_repositories": {
+      "marshmallow": 3,
+      "pvlib": 3,
+      "pydicom": 3,
+      "sqlfluff": 3
+    },
+    "selection": "First three IDs per repository in the already exposed frozen 54-task order; fixed before repeatguard outcomes.",
+    "baseline": "Same selected model, unchanged editguard bundle; both arms contemporaneous.",
+    "purpose": "Development screen: fewer exact repeated calls without solve regressions. Not disjoint validation.",
+    "decision": "Keep for further testing only if complete, no protocol errors, solves >= paired baseline, repeats lower; otherwise record rejection or inconclusive."
+  },
+  "completion": {
+    "only_missing_tasks": true,
+    "extra_compute_cap_cu": 10,
+    "automatic_retry": false
+  },
+  "upload": {
+    "hold_until_12b_readout": true,
+    "requires_owner_decision": true
+  },
+  "lora": {
+    "old_locate_binding_superseded_for_future_generation": true,
+    "paid_generation": false,
+    "next_binding": "Deploy candidate selected after the full paired readout; preserve the 202-task roster and all prior receipts."
+  },
+  "bf_locate": "PARKED; any future proposal must be one call and at most about 1500 output characters.",
+  "docker": "PARKED; read-only daemon check only.",
+  "local_evidence": "Timing projections and smoke tests only; keep/drop decisions require exact-engine evidence."
+}

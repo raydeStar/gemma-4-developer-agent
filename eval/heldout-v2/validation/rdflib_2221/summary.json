@@ -1,0 +1,159 @@
+{
+  "instance_id": "rdflib_2221",
+  "source_instance_id": "RDFLib__rdflib-2221",
+  "repo": "RDFLib/rdflib",
+  "base_commit": "9625ed0b432c9085e2d9dda1fd8acf707b9022ab",
+  "created_at": "2023-02-02 15:55:33",
+  "version": "6.2",
+  "environment": "rdflib",
+  "gold_files": [
+    "rdflib/plugins/sparql/algebra.py",
+    "rdflib/plugins/sparql/evaluate.py",
+    "rdflib/plugins/sparql/parser.py"
+  ],
+  "changed_lines": 69,
+  "swe_rebench_filtered": false,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "rdflib_2221",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.28366788601852,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "RDFLib/rdflib",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.331,
+      "targeted_test_files": [
+        "test/test_sparql/test_sparql.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532419]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.6753,
+      "artifact": "validation/rdflib_2221/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "rdflib_2221",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.4094508459966164,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "RDFLib/rdflib",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.4589,
+      "targeted_test_files": [
+        "test/test_sparql/test_sparql.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532418]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8253,
+      "artifact": "validation/rdflib_2221/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "rdflib_2221",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.332438056007959,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "RDFLib/rdflib",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.3805,
+      "targeted_test_files": [
+        "test/test_sparql/test_sparql.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532439]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8249,
+      "artifact": "validation/rdflib_2221/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "rdflib_2221",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.6335742450028192,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "RDFLib/rdflib",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.6842,
+      "targeted_test_files": [
+        "test/test_sparql/test_sparql.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532418]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.1794,
+      "artifact": "validation/rdflib_2221/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 4656,
+  "snapshot_sha256": "b783d883f30ba5f44ae56e820caeab81a4fc5f9f7afae7d3c2bf339766f8df62"
+}

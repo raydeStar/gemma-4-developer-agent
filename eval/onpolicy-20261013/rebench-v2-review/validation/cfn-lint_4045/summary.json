@@ -1,0 +1,152 @@
+{
+  "instance_id": "cfn-lint_4045",
+  "source_instance_id": "aws-cloudformation__cfn-lint-4045",
+  "repo": "aws-cloudformation/cfn-lint",
+  "base_commit": "bdec8890372ed4af29075dee22e4dfc8a9f0807f",
+  "created_at": "2025-03-20 19:08:04",
+  "version": "unspecified",
+  "environment": "cfn-lint",
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "cfn-lint_4045",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 7.896667481999998,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 7.9653,
+      "targeted_test_files": [
+        "test/unit/rules/resources/stepfunctions/test_state_machine_definition.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532229]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 10.5976,
+      "artifact": "validation/cfn-lint_4045/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "cfn-lint_4045",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 6.693429748999961,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 6.7623,
+      "targeted_test_files": [
+        "test/unit/rules/resources/stepfunctions/test_state_machine_definition.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532231]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 9.4125,
+      "artifact": "validation/cfn-lint_4045/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "cfn-lint_4045",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 6.494847557000014,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 6.5571,
+      "targeted_test_files": [
+        "test/unit/rules/resources/stepfunctions/test_state_machine_definition.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532233]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.9913,
+      "artifact": "validation/cfn-lint_4045/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "cfn-lint_4045",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 6.630319584000006,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 6.6991,
+      "targeted_test_files": [
+        "test/unit/rules/resources/stepfunctions/test_state_machine_definition.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532235]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 9.5032,
+      "artifact": "validation/cfn-lint_4045/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 3039,
+  "snapshot_sha256": "a68050aefc92f3ac4dce8be862dd26fdbcc1b915c4d8fe70e9ee705400b29844"
+}

@@ -1,0 +1,308 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261013",
+  "tasks": [
+   "sqlfluff_2419",
+   "sqlfluff_2509",
+   "sqlfluff_2573",
+   "sqlfluff_2625",
+   "sqlfluff_2641",
+   "sqlfluff_2998",
+   "sqlfluff_3354",
+   "sqlfluff_3411",
+   "sqlfluff_3435",
+   "sqlfluff_4041",
+   "sqlfluff_4051",
+   "sqlfluff_4151",
+   "sqlfluff_4753",
+   "sqlfluff_4778",
+   "sqlfluff_4834",
+   "sqlfluff_4997",
+   "sqlfluff_5074",
+   "sqlfluff_5206"
+  ],
+  "bundles": [
+   "v4-editguard-12b-day20261013"
+  ],
+  "max_bench_minutes": 78,
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "note": "Owner evening command: one missing-task completion, <=10 additional CU. Original returned results preserved; no automatic retry.",
+  "vllm_extra_args": [
+   "--hf-overrides",
+   "{\"architectures\": [\"Gemma4ForCausalLM\"], \"model_type\": \"gemma4\"}"
+  ],
+  "_bench_deadline": 1791937127.4564939
+ },
+ "started": 1791932447.4565978,
+ "runs": [
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 254.44147444099985,
+   "total_tokens": 0,
+   "total_llm_calls": 38,
+   "tool_calls": 36,
+   "test_exit_code": 4,
+   "error_message": "Agent exceeded tool call budget (36 calls)",
+   "trace_path": "/content/working/bench/groups/sqlfluff_2419/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2419.json",
+   "patch_chars": 1537,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_2419",
+   "wall_seconds": 254.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 357.4907122139998,
+   "total_tokens": 0,
+   "total_llm_calls": 38,
+   "tool_calls": 36,
+   "test_exit_code": 4,
+   "error_message": null,
+   "trace_path": "/content/working/bench/groups/sqlfluff_2509/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2509.json",
+   "patch_chars": 1089,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_2509",
+   "wall_seconds": 357.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 231.22181198999988,
+   "total_tokens": 0,
+   "total_llm_calls": 38,
+   "tool_calls": 36,
+   "test_exit_code": 4,
+   "error_message": "Agent exceeded tool call budget (36 calls)",
+   "trace_path": "/content/working/bench/groups/sqlfluff_2573/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2573.json",
+   "patch_chars": 1051,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_2573",
+   "wall_seconds": 231.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 303.6595583029998,
+   "total_tokens": 0,
+   "total_llm_calls": 39,
+   "tool_calls": 36,
+   "test_exit_code": 4,
+   "error_message": null,
+   "trace_path": "/content/working/bench/groups/sqlfluff_2625/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2625.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_2625",
+   "wall_seconds": 303.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 488.35931589899974,
+   "total_tokens": 0,
+   "total_llm_calls": 37,
+   "tool_calls": 35,
+   "test_exit_code": 4,
+   "error_message": "Agent exceeded session timeout (8.0 min)",
+   "trace_path": "/content/working/bench/groups/sqlfluff_2641/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2641.json",
+   "patch_chars": 1431,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_2641",
+   "wall_seconds": 488.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 174.3772830830003,
+   "total_tokens": 0,
+   "total_llm_calls": 37,
+   "tool_calls": 36,
+   "test_exit_code": -1,
+   "error_message": "Agent exceeded tool call budget (36 calls)",
+   "trace_path": "/content/working/bench/groups/sqlfluff_2998/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2998.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_2998",
+   "wall_seconds": 174.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 410.7993174999997,
+   "total_tokens": 0,
+   "total_llm_calls": 8,
+   "tool_calls": 8,
+   "test_exit_code": 4,
+   "error_message": "[removed: competition task data]",
+   "trace_path": "/content/working/bench/groups/sqlfluff_3354/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_3354.json",
+   "patch_chars": 1258,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_3354",
+   "wall_seconds": 410.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 176.41012331799993,
+   "total_tokens": 0,
+   "total_llm_calls": 37,
+   "tool_calls": 36,
+   "test_exit_code": 4,
+   "error_message": "Agent exceeded tool call budget (36 calls)",
+   "trace_path": "/content/working/bench/groups/sqlfluff_3411/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_3411.json",
+   "patch_chars": 1345,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_3411",
+   "wall_seconds": 176.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 488.9184539429998,
+   "total_tokens": 0,
+   "total_llm_calls": 37,
+   "tool_calls": 35,
+   "test_exit_code": 4,
+   "error_message": "Agent exceeded session timeout (8.0 min)",
+   "trace_path": "/content/working/bench/groups/sqlfluff_3435/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_3435.json",
+   "patch_chars": 2238,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_3435",
+   "wall_seconds": 489.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 294.2518585809994,
+   "total_tokens": 0,
+   "total_llm_calls": 37,
+   "tool_calls": 36,
+   "test_exit_code": -1,
+   "error_message": "Agent exceeded tool call budget (36 calls)",
+   "trace_path": "/content/working/bench/groups/sqlfluff_4041/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_4041.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_4041",
+   "wall_seconds": 294.3
+  }
+ ],
+ "groups": {
+  "sqlfluff_2419": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_2419/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_2419/summary.json",
+   "tasks": [
+    "sqlfluff_2419"
+   ]
+  },
+  "sqlfluff_2509": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_2509/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_2509/summary.json",
+   "tasks": [
+    "sqlfluff_2509"
+   ]
+  },
+  "sqlfluff_2573": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_2573/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_2573/summary.json",
+   "tasks": [
+    "sqlfluff_2573"
+   ]
+  },
+  "sqlfluff_2625": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_2625/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_2625/summary.json",
+   "tasks": [
+    "sqlfluff_2625"
+   ]
+  },
+  "sqlfluff_2641": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_2641/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_2641/summary.json",
+   "tasks": [
+    "sqlfluff_2641"
+   ]
+  },
+  "sqlfluff_2998": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_2998/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_2998/summary.json",
+   "tasks": [
+    "sqlfluff_2998"
+   ]
+  },
+  "sqlfluff_3354": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_3354/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_3354/summary.json",
+   "tasks": [
+    "sqlfluff_3354"
+   ]
+  },
+  "sqlfluff_3411": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_3411/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_3411/summary.json",
+   "tasks": [
+    "sqlfluff_3411"
+   ]
+  },
+  "sqlfluff_3435": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_3435/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_3435/summary.json",
+   "tasks": [
+    "sqlfluff_3435"
+   ]
+  },
+  "sqlfluff_4041": {
+   "repo": "sqlfluff/sqlfluff",
+   "python": "/content/heldout-runtime/envs/sqlfluff_4041/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/bench/groups/sqlfluff_4041/summary.json",
+   "tasks": [
+    "sqlfluff_4041"
+   ]
+  }
+ },
+ "task_source": "heldout"
+}

@@ -1,0 +1,91 @@
+{
+  "archive_sha256": "3525941664ab163e312a205d00acd98ffaadd3d022855b488576e800fc8b570b",
+  "as_specified": {
+    "agent.yaml": true,
+    "prompts/system.md": true,
+    "eval_config.yaml": true,
+    "configs/sampling.yaml": true
+  },
+  "parser": "parser-safe: no list-shaped tool-argument examples",
+  "result": {
+    "interface": {
+      "state": "PASS",
+      "agent_error": null,
+      "patch_files": [
+        "textkit/slug.py"
+      ],
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "6 passed"
+        ]
+      },
+      "tool_sets_offered": [
+        "[\"get_status\", \"run_command\", \"submit_patch\"]"
+      ],
+      "requests": 8,
+      "calls": [
+        "read_file",
+        "edit_file",
+        "run_command",
+        "run_command",
+        "run_command",
+        "get_status",
+        "submit_patch"
+      ],
+      "observations": [
+        "{\"content\": \"{\\\"status\\\": \\\"error\\\", \\\"error_type\\\": \\\"ValueError\\\", \\\"error\\\": \\\"Tool 'read_file' not found.\\\\nAvailable tools: run_command, get_status, submit_patch\\\\n\\\\nPossible causes:\\\\n  1. LLM hallucinated the function name - review agent instruction clarity\\\\n  2. Tool not registered - verif",
+        "{\"content\": \"{\\\"status\\\": \\\"error\\\", \\\"error_type\\\": \\\"ValueError\\\", \\\"error\\\": \\\"Tool 'edit_file' not found.\\\\nAvailable tools: run_command, get_status, submit_patch\\\\n\\\\nPossible causes:\\\\n  1. LLM hallucinated the function name - review agent instruction clarity\\\\n  2. Tool not registered - verif",
+        "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"stdout\\\": \\\"\\\\\\\"\\\\\\\"\\\\\\\"URL slugs.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n\\\\n\\\\ndef slugify(text, sep=\\\\\\\"-\\\\\\\"):\\\\n    \\\\\\\"\\\\\\\"\\\\\\\"Lower-case ``text`` and join its alphanumeric words with ``sep``.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n    out = []\\\\n    for ch in text.lower():\\\\n        if ch.isalnum():\\\\n     ",
+        "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"stdout\\\": \\\"edited textkit/slug.py\\\\n\\\", \\\"stderr\\\": \\\"\\\", \\\"exit_code\\\": 0}\", \"extra\": {\"tool_name\": \"run_command\", \"elapsed_s\": 0.6825699806213379, \"timestamp\": 1793450534.9882512, \"author\": \"swe_agent\"}}",
+        "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"stdout\\\": \\\"......                                                                   [100%]\\\\n6 passed in 0.01s\\\\n\\\", \\\"stderr\\\": \\\"\\\", \\\"exit_code\\\": 0}\", \"extra\": {\"tool_name\": \"run_command\", \"elapsed_s\": 0.8390624523162842, \"timestamp\": 1793450535.1447437, \"aut",
+        "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"tool_calls_used\\\": 3, \\\"patch_submitted\\\": false, \\\"patch_size\\\": 0, \\\"tool_calls_remaining\\\": 25, \\\"max_tool_calls\\\": 28, \\\"time_seconds_remaining\\\": 479.400587337, \\\"max_time_minutes\\\": 8, \\\"agent_elapsed_seconds\\\": 0.5994136200000071, \\\"max_turns\\\": 80, \\\"comma",
+        "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"patch_size\\\": 521, \\\"files_changed\\\": 1}\", \"extra\": {\"tool_name\": \"submit_patch\", \"elapsed_s\": 0.865964412689209, \"timestamp\": 1793450535.1716456, \"author\": \"swe_agent\"}}"
+      ],
+      "system_has_heredoc_rule": true,
+      "system_mentions_read_or_edit_file": false,
+      "task_prompt_mentions_read_file": false,
+      "task_prompt_mentions_graph_tools": false
+    },
+    "cap-v2": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (28 calls)",
+      "echo_calls_seen": 34,
+      "executed": 28,
+      "first_warning_call": 18,
+      "first_refused_call": 29
+    },
+    "cap": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (28 calls)",
+      "echo_calls_seen": 34,
+      "executed": 28,
+      "first_warning_call": 18,
+      "first_refused_call": 29
+    },
+    "unknown": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (28 calls)",
+      "echo_calls_seen": 34,
+      "executed": 28,
+      "first_warning_call": 18,
+      "first_refused_call": 29,
+      "first_observation": "{\"content\": \"{\\\"status\\\": \\\"error\\\", \\\"error_type\\\": \\\"ValueError\\\", \\\"error\\\": \\\"Tool 'read_file' not found.\\\\nAvailable tools: run_command, get_status, submit_patch\\\\n\\\\nPossible causes:\\\\n  1. LLM hallucinated the function name - review agent instruction clarity\\\\n  2. Tool not registered - verif"
+    }
+  },
+  "undeclared_call_counts": false,
+  "checks": {
+    "bundle == v2 plus exactly the three specified edits (eval_config, sampling byte-identical)": true,
+    "packaged archive == bundle files == package.json": true,
+    "parser-safe": true,
+    "every agent request offers exactly run_command, get_status, submit_patch": true,
+    "system prompt has the heredoc rule and names no removed workspace tool": true,
+    "harness task prompt mentions neither read_file nor graph tools": true,
+    "read_file and edit_file come back as tool errors and the episode continues": true,
+    "heredoc edit applied: patch touches only textkit/slug.py and the task resolves": true,
+    "cap: 28 calls execute, refusal from 29, budget_warning at the same call as v2 run alongside": true,
+    "unknown: episode survives an undeclared call and still stops at the 28-call cap": true
+  }
+}

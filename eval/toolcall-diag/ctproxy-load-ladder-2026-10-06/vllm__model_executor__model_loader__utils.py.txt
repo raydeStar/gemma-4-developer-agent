@@ -1,0 +1,53 @@
+98:     for _, module in model.named_modules():
+99:         quant_method = getattr(module, "quant_method", None)
+100:         if isinstance(quant_method, QuantizeMethodBase):
+101:             # When quant methods need to process weights after loading
+102:             # (for repacking, quantizing, etc), they expect parameters
+103:             # to be on the global target device. This scope is for the
+104:             # case where cpu offloading is used, where we will move the
+105:             # parameters onto device for processing and back off after.
+106:             with device_loading_context(module, target_device):
+107:                 quant_method.process_weights_after_loading(module)
+108: 
+109:     # Initialize post-load attention weights for both Attention and MLA.
+110:     # NOTE: Happens after other modules so we can easily decompress weights.
+111:     for _, module in model.named_modules():
+112:         if isinstance(module, (Attention, MLAAttention)) and hasattr(
+113:             module, "process_weights_after_loading"
+114:         ):
+115:             # TODO(lucas): see if there is a way to unify the signatures
+116:             # of process_weights_after_loading
+117:             with device_loading_context(module, target_device):
+118:                 module.process_weights_after_loading(model_config.dtype)
+119: 
+120:     # Needed for torchao model reloading via model.reload_weights
+121:     # @kylesayrs @jerryzh168 this can be removed if callers move to `reload_weights`
+122:     if model_config.quantization == "torchao":
+123:         set_torchao_reload_attrs(model, model_config)
+124: 
+125: 
+126: @contextmanager
+127: def device_loading_context(module: torch.nn.Module, target_device: torch.device):
+128:     if target_device.type == "cpu":
+129:         # If target is CPU, no need to move anything
+130:         yield module
+131:         return
+132: 
+133:     original_device_states: dict[str, torch.device] = {}
+134:     uva_offloaded_parameters: list[str] = []
+135: 
+136:     # Store original device states and move parameters to GPU if they're on CPU
+137:     for name, p in module.named_parameters():
+138:         if p.device.type == "cpu":
+139:             original_device_states[name] = p.device
+140:             p.data = p.data.to(target_device)
+141:         if getattr(p, "_vllm_is_uva_offloaded", False):
+142:             uva_offloaded_parameters.append(name)
+143:         # Parameters already on target device are not touched
+144: 
+145:     try:
+146:         yield module
+147: 
+148:     finally:
+149:         use_pin_memory = (
+150:             is_pin_memory_available()

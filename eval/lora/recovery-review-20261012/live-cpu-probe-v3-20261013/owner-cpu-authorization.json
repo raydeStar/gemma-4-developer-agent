@@ -1,0 +1,12 @@
+{
+  "at_utc": "2026-10-13T02:58:44.2546738Z",
+  "state": "CPU_CORRECTION_AUTHORIZED_BY_OWNER_STANDING_DIRECTION",
+  "owner_direction": "no need to ask approval to use the CPU -- you have approval, please proceed",
+  "plan_sha256": "3ecd500ab4f7ac96b6eedfecff59652ce8451b111508fc4c5b79b6986aff966c",
+  "prior_attempt": "v2 stopped at unsupported /usr/sbin/docker-init; both containers removed",
+  "correction": "Recognize only the read-only init alias resolving from /sbin/docker-init; retain executable digests and reject other mounts",
+  "cpu_tests_passed": 30,
+  "unchanged_retry": false,
+  "exact_plan_attempts": 1,
+  "gpu_hold_active": true
+}

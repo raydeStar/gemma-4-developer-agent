@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "12034feb341912684c63cea492ffc29e18d0fd2e3b5f727961ca8ac9eca20b6d",
+  "identical": {
+    "agent.yaml": true,
+    "configs/sampling.yaml": true,
+    "prompts/system.md": true
+  },
+  "cfg_diff": [
+    "  max_time_minutes: 7"
+  ],
+  "parser": "parser-safe: no list-shaped tool-argument examples",
+  "result": {
+    "v2-c32": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (32 calls)",
+      "calls_seen": 34,
+      "executed": 32,
+      "first_warning_call": 22,
+      "first_refused_call": 33,
+      "states_7_minutes": false,
+      "states_8_minutes": true
+    },
+    "v2-c32-7m": {
+      "state": "FAIL",
+      "agent_error": "Agent exceeded tool call budget (32 calls)",
+      "calls_seen": 34,
+      "executed": 32,
+      "first_warning_call": 22,
+      "first_refused_call": 33,
+      "states_7_minutes": true,
+      "states_8_minutes": false
+    }
+  },
+  "checks": {
+    "only max_time_minutes differs (agent, sampling, prompt byte-identical to v2-c32)": true,
+    "packaged archive == bundle files == package.json": true,
+    "parser-safe": true,
+    "both execute 32 calls, refuse from 33": true,
+    "budget_warning from call 22 in both": true,
+    "candidate prompt states 7 minutes, control 8": true
+  }
+}

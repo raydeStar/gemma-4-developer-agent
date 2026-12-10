@@ -1,0 +1,5505 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-v2gen-20261020",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+   "RDT_942",
+   "attrs_1009",
+   "cfn-lint_3817",
+   "click_1916",
+   "docformatter_148",
+   "flask_4575",
+   "holidays_2106",
+   "jinja_1444",
+   "markdown_1210",
+   "mpmath_881",
+   "narwhals_1021",
+   "packaging_165",
+   "pluggy_545",
+   "polyfactory_383",
+   "pyfakefs_1011",
+   "pystac_1003",
+   "requests_6028",
+   "seaborn_2813",
+   "werkzeug_2472",
+   "wtforms_551",
+   "RDT_963",
+   "attrs_1107",
+   "cfn-lint_3854",
+   "click_1930",
+   "docformatter_177",
+   "flask_4935",
+   "jinja_1449",
+   "markdown_1303",
+   "mpmath_889",
+   "narwhals_1625",
+   "packaging_185",
+   "polyfactory_405",
+   "pyfakefs_1015",
+   "pystac_1016",
+   "seaborn_2853",
+   "werkzeug_2497",
+   "wtforms_568",
+   "RDT_970",
+   "attrs_1172",
+   "cfn-lint_3855",
+   "click_2041",
+   "docformatter_179",
+   "flask_4992",
+   "jinja_1511",
+   "markdown_1348",
+   "mpmath_902",
+   "narwhals_1715",
+   "packaging_199",
+   "polyfactory_420",
+   "pyfakefs_1170",
+   "pystac_1018",
+   "seaborn_2946",
+   "werkzeug_2535",
+   "wtforms_592",
+   "RDT_977",
+   "attrs_1319",
+   "cfn-lint_3856",
+   "click_2271",
+   "docformatter_182",
+   "flask_5014",
+   "jinja_1559",
+   "markdown_1359",
+   "mpmath_903",
+   "narwhals_1801",
+   "packaging_213",
+   "polyfactory_422",
+   "pyfakefs_1181",
+   "pystac_1222",
+   "seaborn_3010",
+   "werkzeug_2596",
+   "wtforms_596",
+   "RDT_986",
+   "attrs_1320",
+   "cfn-lint_3866",
+   "click_2333",
+   "docformatter_188",
+   "flask_5063",
+   "jinja_1663",
+   "markdown_1361",
+   "mpmath_904",
+   "narwhals_1803",
+   "packaging_218",
+   "polyfactory_433",
+   "pyfakefs_903",
+   "pystac_1337",
+   "seaborn_3216",
+   "werkzeug_2614",
+   "wtforms_615",
+   "RDT_992",
+   "attrs_1321",
+   "cfn-lint_3875",
+   "click_2365",
+   "docformatter_195",
+   "jinja_1665",
+   "markdown_1380",
+   "mpmath_916",
+   "narwhals_1810",
+   "packaging_248",
+   "polyfactory_436",
+   "pystac_1361",
+   "seaborn_3217",
+   "werkzeug_2615",
+   "wtforms_661",
+   "attrs_1372",
+   "cfn-lint_3890",
+   "click_2397",
+   "docformatter_213",
+   "jinja_1702",
+   "markdown_1414",
+   "mpmath_922",
+   "narwhals_1814",
+   "packaging_607",
+   "polyfactory_472",
+   "pystac_1406",
+   "seaborn_3394",
+   "werkzeug_2639",
+   "wtforms_688",
+   "attrs_1410",
+   "cfn-lint_3900",
+   "click_2555",
+   "docformatter_254",
+   "jinja_2022",
+   "markdown_1440",
+   "mpmath_925",
+   "narwhals_1869",
+   "packaging_674",
+   "polyfactory_522",
+   "pystac_1423",
+   "seaborn_3407",
+   "werkzeug_2655",
+   "wtforms_694",
+   "attrs_586",
+   "cfn-lint_3908",
+   "click_2727",
+   "docformatter_284",
+   "jinja_2026",
+   "markdown_1448",
+   "mpmath_944",
+   "narwhals_1914",
+   "packaging_690",
+   "polyfactory_587",
+   "pystac_1495",
+   "werkzeug_2661",
+   "wtforms_739",
+   "attrs_760",
+   "cfn-lint_3920",
+   "click_2796",
+   "docformatter_313",
+   "markdown_1461",
+   "narwhals_1924",
+   "packaging_71",
+   "polyfactory_594",
+   "pystac_1496",
+   "werkzeug_2663",
+   "wtforms_808",
+   "attrs_806",
+   "cfn-lint_3937",
+   "click_2935",
+   "markdown_1494",
+   "narwhals_1948",
+   "packaging_728",
+   "polyfactory_636",
+   "pystac_1512",
+   "werkzeug_2673",
+   "wtforms_809",
+   "attrs_877",
+   "cfn-lint_3947",
+   "markdown_1513",
+   "narwhals_2062",
+   "packaging_73",
+   "polyfactory_643",
+   "pystac_1522",
+   "werkzeug_2692",
+   "attrs_888",
+   "cfn-lint_3965",
+   "narwhals_2106",
+   "packaging_734",
+   "polyfactory_653",
+   "pystac_607",
+   "werkzeug_2723",
+   "cfn-lint_3972",
+   "narwhals_2114",
+   "packaging_888",
+   "pystac_984",
+   "werkzeug_2753",
+   "cfn-lint_4008",
+   "narwhals_2864",
+   "werkzeug_2763",
+   "cfn-lint_4009",
+   "werkzeug_2864",
+   "cfn-lint_4023",
+   "werkzeug_2882",
+   "cfn-lint_4026",
+   "werkzeug_2894",
+   "cfn-lint_4032",
+   "werkzeug_2938",
+   "cfn-lint_4045",
+   "werkzeug_2979",
+   "cfn-lint_4051",
+   "werkzeug_2981",
+   "cfn-lint_4116",
+   "werkzeug_2995"
+  ],
+  "bundles": [
+   "v2-b"
+  ],
+  "concurrency": 2,
+  "task_parallel": 3,
+  "group_parallel": 6,
+  "time_scale": 1.6,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "max_bench_minutes": 460,
+  "note": "LoRA RFT generation with ext-budgetaware-v2 (Igor Zharov, Apache 2.0, public 0.22), 2 attempts/task via byte-identical copies v2-a/v2-b. Volume run, not parity; no promotion. Each Vertex job runs one copy (launch_a.py / launch_b.py override bundles and group_parallel=6: 6 tasks x 1 arm = 6 streams). Both copies together (group_parallel 3 x 2 arms) is also 6 streams.",
+  "vllm_extra_args": []
+ },
+ "started": 1792538139.7953658,
+ "env": {
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/content/py312/bin/python",
+  "gpus": "NVIDIA A100-SXM4-40GB, 40960 MiB",
+  "packages": "vllm 0.19.1\ntorch 2.10.0+cu128\nswegemma 0.2.11\nadk-submission 0.2.13\nadk-eval-core 0.1.0\ngoogle-adk 1.36.1\nlitellm 1.82.4\ntransformers 5.13.1",
+  "package_versions": {
+   "vllm": "0.19.1",
+   "torch": "2.10.0+cu128",
+   "swegemma": "0.2.11",
+   "adk-submission": "0.2.13",
+   "adk-eval-core": "0.1.0",
+   "google-adk": "1.36.1",
+   "litellm": "1.82.4",
+   "transformers": "5.13.1"
+  },
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "model_config_sha256": "b100d85e571c25b688e82919d819253063a1defb0e6cee3b9b1c1fbad99bd0c2"
+ },
+ "server": {
+  "startup_seconds": 224.5,
+  "base_url": "http://127.0.0.1:8000/v1"
+ },
+ "runs": [
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 311.16580660399995,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/flask_4575/results/v2-b/traces/trace_flask_4575.json",
+   "patch_chars": 1716,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "flask_4575",
+   "wall_seconds": 311.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 488.8531451419999,
+   "total_tokens": 0,
+   "total_llm_calls": 18,
+   "tool_calls": 16,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_1009/results/v2-b/traces/trace_attrs_1009.json",
+   "patch_chars": 1406,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_1009",
+   "wall_seconds": 488.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 489.080466958,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_148/results/v2-b/traces/trace_docformatter_148.json",
+   "patch_chars": 830,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_148",
+   "wall_seconds": 489.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 534.4450830150001,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3817/results/v2-b/traces/trace_cfn-lint_3817.json",
+   "patch_chars": 1422,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3817",
+   "wall_seconds": 534.7
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 375.2726430330001,
+   "total_tokens": 0,
+   "total_llm_calls": 25,
+   "tool_calls": 23,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/holidays_2106/results/v2-b/traces/trace_holidays_2106.json",
+   "patch_chars": 517,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "holidays_2106",
+   "wall_seconds": 375.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 728.993930158,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_1916/results/v2-b/traces/trace_click_1916.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_1916",
+   "wall_seconds": 729.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 740.340522279,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/RDT_942/results/v2-b/traces/trace_RDT_942.json",
+   "patch_chars": 1788,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "RDT_942",
+   "wall_seconds": 740.4
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 137.72241243000008,
+   "total_tokens": 0,
+   "total_llm_calls": 13,
+   "tool_calls": 11,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_165/results/v2-b/traces/trace_packaging_165.json",
+   "patch_chars": 553,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_165",
+   "wall_seconds": 137.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 520.140930734,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1210/results/v2-b/traces/trace_markdown_1210.json",
+   "patch_chars": 2039,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1210",
+   "wall_seconds": 520.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 477.43828878299973,
+   "total_tokens": 0,
+   "total_llm_calls": 34,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_881/results/v2-b/traces/trace_mpmath_881.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_881",
+   "wall_seconds": 477.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 345.87451473600004,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 13,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1021/results/v2-b/traces/trace_narwhals_1021.json",
+   "patch_chars": 1329,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1021",
+   "wall_seconds": 345.9
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 695.4252594830002,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_1444/results/v2-b/traces/trace_jinja_1444.json",
+   "patch_chars": 1802,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_1444",
+   "wall_seconds": 695.5
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 459.80840788600017,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_383/results/v2-b/traces/trace_polyfactory_383.json",
+   "patch_chars": 1798,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_383",
+   "wall_seconds": 459.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 777.236094077,
+   "total_tokens": 0,
+   "total_llm_calls": 26,
+   "tool_calls": 26,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/pluggy_545/results/v2-b/traces/trace_pluggy_545.json",
+   "patch_chars": 707,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pluggy_545",
+   "wall_seconds": 777.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 566.8968762950003,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pyfakefs_1011/results/v2-b/traces/trace_pyfakefs_1011.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pyfakefs_1011",
+   "wall_seconds": 566.9
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 594.1221137690004,
+   "total_tokens": 0,
+   "total_llm_calls": 26,
+   "tool_calls": 24,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1003/results/v2-b/traces/trace_pystac_1003.json",
+   "patch_chars": 2552,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1003",
+   "wall_seconds": 594.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 775.6681709640002,
+   "total_tokens": 0,
+   "total_llm_calls": 21,
+   "tool_calls": 19,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/requests_6028/results/v2-b/traces/trace_requests_6028.json",
+   "patch_chars": 476,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "requests_6028",
+   "wall_seconds": 775.7
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 269.46176931399987,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/RDT_963/results/v2-b/traces/trace_RDT_963.json",
+   "patch_chars": 882,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "RDT_963",
+   "wall_seconds": 269.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 764.6354071710002,
+   "total_tokens": 0,
+   "total_llm_calls": 39,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_2813/results/v2-b/traces/trace_seaborn_2813.json",
+   "patch_chars": 13101,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_2813",
+   "wall_seconds": 764.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 444.1437196050001,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_551/results/v2-b/traces/trace_wtforms_551.json",
+   "patch_chars": 2759,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_551",
+   "wall_seconds": 444.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 375.496156963,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_1107/results/v2-b/traces/trace_attrs_1107.json",
+   "patch_chars": 1766,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_1107",
+   "wall_seconds": 375.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 781.6806322539996,
+   "total_tokens": 0,
+   "total_llm_calls": 26,
+   "tool_calls": 26,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/werkzeug_2472/results/v2-b/traces/trace_werkzeug_2472.json",
+   "patch_chars": 1266,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2472",
+   "wall_seconds": 781.7
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 403.3923921280002,
+   "total_tokens": 0,
+   "total_llm_calls": 26,
+   "tool_calls": 24,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_1930/results/v2-b/traces/trace_click_1930.json",
+   "patch_chars": 562,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_1930",
+   "wall_seconds": 403.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 387.7243729650004,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 23,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/flask_4935/results/v2-b/traces/trace_flask_4935.json",
+   "patch_chars": 690,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "flask_4935",
+   "wall_seconds": 387.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 574.452867897,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3854/results/v2-b/traces/trace_cfn-lint_3854.json",
+   "patch_chars": 1048,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3854",
+   "wall_seconds": 574.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 777.3268097599998,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 23,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/docformatter_177/results/v2-b/traces/trace_docformatter_177.json",
+   "patch_chars": 2169,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_177",
+   "wall_seconds": 777.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 776.3932396430005,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 26,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_1449/results/v2-b/traces/trace_jinja_1449.json",
+   "patch_chars": 1222,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_1449",
+   "wall_seconds": 776.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 499.4826873840002,
+   "total_tokens": 0,
+   "total_llm_calls": 12,
+   "tool_calls": 10,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_889/results/v2-b/traces/trace_mpmath_889.json",
+   "patch_chars": 607,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_889",
+   "wall_seconds": 499.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 481.5891773180001,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1625/results/v2-b/traces/trace_narwhals_1625.json",
+   "patch_chars": 3578,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1625",
+   "wall_seconds": 481.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 735.3071607810002,
+   "total_tokens": 0,
+   "total_llm_calls": 80,
+   "tool_calls": 28,
+   "test_exit_code": -1,
+   "error_message": "Agent exceeded turns budget (80 turns)",
+   "trace_path": "/content/working/generation/groups/markdown_1303/results/v2-b/traces/trace_markdown_1303.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "",
+   "bundle": "v2-b",
+   "task": "markdown_1303",
+   "wall_seconds": 735.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 215.93166533500062,
+   "total_tokens": 0,
+   "total_llm_calls": 11,
+   "tool_calls": 9,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1016/results/v2-b/traces/trace_pystac_1016.json",
+   "patch_chars": 1421,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1016",
+   "wall_seconds": 216.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 661.1363710669998,
+   "total_tokens": 0,
+   "total_llm_calls": 18,
+   "tool_calls": 15,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_185/results/v2-b/traces/trace_packaging_185.json",
+   "patch_chars": 644,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_185",
+   "wall_seconds": 661.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 219.7676563089999,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_568/results/v2-b/traces/trace_wtforms_568.json",
+   "patch_chars": 1052,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_568",
+   "wall_seconds": 219.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 579.1837149909998,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pyfakefs_1015/results/v2-b/traces/trace_pyfakefs_1015.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pyfakefs_1015",
+   "wall_seconds": 579.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 707.93354353,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_405/results/v2-b/traces/trace_polyfactory_405.json",
+   "patch_chars": 971,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_405",
+   "wall_seconds": 708.0
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 638.4088901179994,
+   "total_tokens": 0,
+   "total_llm_calls": 19,
+   "tool_calls": 17,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_2853/results/v2-b/traces/trace_seaborn_2853.json",
+   "patch_chars": 1323,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_2853",
+   "wall_seconds": 638.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 322.41101250999964,
+   "total_tokens": 0,
+   "total_llm_calls": 25,
+   "tool_calls": 22,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_1172/results/v2-b/traces/trace_attrs_1172.json",
+   "patch_chars": 753,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_1172",
+   "wall_seconds": 322.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 739.5600319059995,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2497/results/v2-b/traces/trace_werkzeug_2497.json",
+   "patch_chars": 505,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2497",
+   "wall_seconds": 739.6
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 589.2685811629999,
+   "total_tokens": 0,
+   "total_llm_calls": 24,
+   "tool_calls": 22,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/RDT_970/results/v2-b/traces/trace_RDT_970.json",
+   "patch_chars": 521,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "RDT_970",
+   "wall_seconds": 589.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 514.4021996900001,
+   "total_tokens": 0,
+   "total_llm_calls": 20,
+   "tool_calls": 18,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3855/results/v2-b/traces/trace_cfn-lint_3855.json",
+   "patch_chars": 1578,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3855",
+   "wall_seconds": 514.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 465.1991959480001,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 24,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2041/results/v2-b/traces/trace_click_2041.json",
+   "patch_chars": 1381,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2041",
+   "wall_seconds": 465.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 437.80025870899954,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/flask_4992/results/v2-b/traces/trace_flask_4992.json",
+   "patch_chars": 1383,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "flask_4992",
+   "wall_seconds": 437.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 539.0896088990003,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_179/results/v2-b/traces/trace_docformatter_179.json",
+   "patch_chars": 2334,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_179",
+   "wall_seconds": 539.1
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 604.6990707690002,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1348/results/v2-b/traces/trace_markdown_1348.json",
+   "patch_chars": 565,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1348",
+   "wall_seconds": 604.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 410.2067686340006,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 20,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1715/results/v2-b/traces/trace_narwhals_1715.json",
+   "patch_chars": 635,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1715",
+   "wall_seconds": 410.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 480.64260194100007,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_902/results/v2-b/traces/trace_mpmath_902.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_902",
+   "wall_seconds": 480.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 761.6351032489993,
+   "total_tokens": 0,
+   "total_llm_calls": 51,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_1511/results/v2-b/traces/trace_jinja_1511.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_1511",
+   "wall_seconds": 761.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 378.192260414,
+   "total_tokens": 0,
+   "total_llm_calls": 18,
+   "tool_calls": 15,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_199/results/v2-b/traces/trace_packaging_199.json",
+   "patch_chars": 717,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_199",
+   "wall_seconds": 378.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 405.35761656199975,
+   "total_tokens": 0,
+   "total_llm_calls": 22,
+   "tool_calls": 20,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_420/results/v2-b/traces/trace_polyfactory_420.json",
+   "patch_chars": 598,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_420",
+   "wall_seconds": 405.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 135.5969262640001,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 14,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1018/results/v2-b/traces/trace_pystac_1018.json",
+   "patch_chars": 1379,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1018",
+   "wall_seconds": 135.7
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 317.4843511700001,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_2946/results/v2-b/traces/trace_seaborn_2946.json",
+   "patch_chars": 624,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_2946",
+   "wall_seconds": 317.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 475.5257658269993,
+   "total_tokens": 0,
+   "total_llm_calls": 25,
+   "tool_calls": 23,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_592/results/v2-b/traces/trace_wtforms_592.json",
+   "patch_chars": 908,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_592",
+   "wall_seconds": 475.6
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 479.00535663199935,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/RDT_977/results/v2-b/traces/trace_RDT_977.json",
+   "patch_chars": 3583,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "RDT_977",
+   "wall_seconds": 479.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 660.4723121650004,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pyfakefs_1170/results/v2-b/traces/trace_pyfakefs_1170.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pyfakefs_1170",
+   "wall_seconds": 660.5
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 516.9171212789997,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 19,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_1319/results/v2-b/traces/trace_attrs_1319.json",
+   "patch_chars": 569,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_1319",
+   "wall_seconds": 517.0
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 82.76519765499961,
+   "total_tokens": 0,
+   "total_llm_calls": 14,
+   "tool_calls": 12,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/flask_5014/results/v2-b/traces/trace_flask_5014.json",
+   "patch_chars": 436,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "flask_5014",
+   "wall_seconds": 82.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 772.3813562699997,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 28,
+   "test_exit_code": -1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/werkzeug_2535/results/v2-b/traces/trace_werkzeug_2535.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "",
+   "bundle": "v2-b",
+   "task": "werkzeug_2535",
+   "wall_seconds": 772.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 469.355168952,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3856/results/v2-b/traces/trace_cfn-lint_3856.json",
+   "patch_chars": 2726,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3856",
+   "wall_seconds": 469.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 379.7205771600002,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 4,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2271/results/v2-b/traces/trace_click_2271.json",
+   "patch_chars": 1716,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2271",
+   "wall_seconds": 379.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 385.933229194,
+   "total_tokens": 0,
+   "total_llm_calls": 20,
+   "tool_calls": 16,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_182/results/v2-b/traces/trace_docformatter_182.json",
+   "patch_chars": 737,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_182",
+   "wall_seconds": 386.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 407.19764441499956,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1359/results/v2-b/traces/trace_markdown_1359.json",
+   "patch_chars": 218,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1359",
+   "wall_seconds": 407.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 418.1324182750004,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 14,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1801/results/v2-b/traces/trace_narwhals_1801.json",
+   "patch_chars": 1559,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1801",
+   "wall_seconds": 418.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 377.51887859399994,
+   "total_tokens": 0,
+   "total_llm_calls": 22,
+   "tool_calls": 20,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_213/results/v2-b/traces/trace_packaging_213.json",
+   "patch_chars": 1485,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_213",
+   "wall_seconds": 377.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 632.2195108779997,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_903/results/v2-b/traces/trace_mpmath_903.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_903",
+   "wall_seconds": 632.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 777.7437474259996,
+   "total_tokens": 0,
+   "total_llm_calls": 24,
+   "tool_calls": 24,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/jinja_1559/results/v2-b/traces/trace_jinja_1559.json",
+   "patch_chars": 3675,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_1559",
+   "wall_seconds": 777.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 239.67924726300043,
+   "total_tokens": 0,
+   "total_llm_calls": 27,
+   "tool_calls": 25,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1222/results/v2-b/traces/trace_pystac_1222.json",
+   "patch_chars": 1117,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1222",
+   "wall_seconds": 239.8
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 240.73838172599972,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 21,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_3010/results/v2-b/traces/trace_seaborn_3010.json",
+   "patch_chars": 436,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_3010",
+   "wall_seconds": 240.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 668.1974723440007,
+   "total_tokens": 0,
+   "total_llm_calls": 21,
+   "tool_calls": 18,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_422/results/v2-b/traces/trace_polyfactory_422.json",
+   "patch_chars": 884,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_422",
+   "wall_seconds": 668.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 628.3832799370002,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pyfakefs_1181/results/v2-b/traces/trace_pyfakefs_1181.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pyfakefs_1181",
+   "wall_seconds": 628.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 520.4167224800003,
+   "total_tokens": 0,
+   "total_llm_calls": 10,
+   "tool_calls": 8,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_596/results/v2-b/traces/trace_wtforms_596.json",
+   "patch_chars": 1461,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_596",
+   "wall_seconds": 520.5
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 241.11972214199977,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2333/results/v2-b/traces/trace_click_2333.json",
+   "patch_chars": 614,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2333",
+   "wall_seconds": 241.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 778.0373864829999,
+   "total_tokens": 0,
+   "total_llm_calls": 28,
+   "tool_calls": 24,
+   "test_exit_code": 2,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/werkzeug_2596/results/v2-b/traces/trace_werkzeug_2596.json",
+   "patch_chars": 3004,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2596",
+   "wall_seconds": 778.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 779.1338070339998,
+   "total_tokens": 0,
+   "total_llm_calls": 27,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/RDT_986/results/v2-b/traces/trace_RDT_986.json",
+   "patch_chars": 2454,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "RDT_986",
+   "wall_seconds": 779.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 772.2918222640001,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 23,
+   "test_exit_code": -1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/attrs_1320/results/v2-b/traces/trace_attrs_1320.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "",
+   "bundle": "v2-b",
+   "task": "attrs_1320",
+   "wall_seconds": 772.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 758.0237285880003,
+   "total_tokens": 0,
+   "total_llm_calls": 27,
+   "tool_calls": 24,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3866/results/v2-b/traces/trace_cfn-lint_3866.json",
+   "patch_chars": 982,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3866",
+   "wall_seconds": 758.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 485.4777993760008,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/flask_5063/results/v2-b/traces/trace_flask_5063.json",
+   "patch_chars": 3061,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "flask_5063",
+   "wall_seconds": 485.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 299.46710367500054,
+   "total_tokens": 0,
+   "total_llm_calls": 28,
+   "tool_calls": 26,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_1663/results/v2-b/traces/trace_jinja_1663.json",
+   "patch_chars": 1393,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_1663",
+   "wall_seconds": 299.5
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 285.2110871829991,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1361/results/v2-b/traces/trace_markdown_1361.json",
+   "patch_chars": 779,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1361",
+   "wall_seconds": 285.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 176.2753199710005,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1803/results/v2-b/traces/trace_narwhals_1803.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1803",
+   "wall_seconds": 176.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 690.5257140139993,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_188/results/v2-b/traces/trace_docformatter_188.json",
+   "patch_chars": 1701,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_188",
+   "wall_seconds": 690.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 160.15851141799976,
+   "total_tokens": 0,
+   "total_llm_calls": 22,
+   "tool_calls": 20,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_433/results/v2-b/traces/trace_polyfactory_433.json",
+   "patch_chars": 694,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_433",
+   "wall_seconds": 160.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 283.97540173000016,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1337/results/v2-b/traces/trace_pystac_1337.json",
+   "patch_chars": 460,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1337",
+   "wall_seconds": 284.0
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 453.2339841489993,
+   "total_tokens": 0,
+   "total_llm_calls": 17,
+   "tool_calls": 15,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_218/results/v2-b/traces/trace_packaging_218.json",
+   "patch_chars": 565,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_218",
+   "wall_seconds": 453.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 272.59126463699977,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_3216/results/v2-b/traces/trace_seaborn_3216.json",
+   "patch_chars": 18558,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_3216",
+   "wall_seconds": 272.7
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 804.9327299659999,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 16,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_904/results/v2-b/traces/trace_mpmath_904.json",
+   "patch_chars": 534,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_904",
+   "wall_seconds": 805.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 207.0602859770006,
+   "total_tokens": 0,
+   "total_llm_calls": 22,
+   "tool_calls": 20,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/RDT_992/results/v2-b/traces/trace_RDT_992.json",
+   "patch_chars": 395,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "RDT_992",
+   "wall_seconds": 207.1
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 343.0545664050005,
+   "total_tokens": 0,
+   "total_llm_calls": 44,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_615/results/v2-b/traces/trace_wtforms_615.json",
+   "patch_chars": 513,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_615",
+   "wall_seconds": 343.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 704.3478570030002,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pyfakefs_903/results/v2-b/traces/trace_pyfakefs_903.json",
+   "patch_chars": 2010,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pyfakefs_903",
+   "wall_seconds": 704.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 638.0127365339995,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2614/results/v2-b/traces/trace_werkzeug_2614.json",
+   "patch_chars": 3352,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2614",
+   "wall_seconds": 638.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 262.3203183980004,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2365/results/v2-b/traces/trace_click_2365.json",
+   "patch_chars": 1297,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2365",
+   "wall_seconds": 262.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 183.30536144799953,
+   "total_tokens": 0,
+   "total_llm_calls": 13,
+   "tool_calls": 11,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_195/results/v2-b/traces/trace_docformatter_195.json",
+   "patch_chars": 750,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_195",
+   "wall_seconds": 183.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 518.719623469,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 25,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_1321/results/v2-b/traces/trace_attrs_1321.json",
+   "patch_chars": 1799,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_1321",
+   "wall_seconds": 518.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 193.45868565599994,
+   "total_tokens": 0,
+   "total_llm_calls": 14,
+   "tool_calls": 12,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_248/results/v2-b/traces/trace_packaging_248.json",
+   "patch_chars": 1000,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_248",
+   "wall_seconds": 193.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 319.6495271929998,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1810/results/v2-b/traces/trace_narwhals_1810.json",
+   "patch_chars": 2635,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1810",
+   "wall_seconds": 319.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 658.0953349039992,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3875/results/v2-b/traces/trace_cfn-lint_3875.json",
+   "patch_chars": 594,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3875",
+   "wall_seconds": 658.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 404.3571833699989,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_916/results/v2-b/traces/trace_mpmath_916.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_916",
+   "wall_seconds": 404.4
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 777.3943486839999,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_1665/results/v2-b/traces/trace_jinja_1665.json",
+   "patch_chars": 2910,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_1665",
+   "wall_seconds": 777.4
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 350.4207842809992,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 21,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1361/results/v2-b/traces/trace_pystac_1361.json",
+   "patch_chars": 503,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1361",
+   "wall_seconds": 350.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 777.1912884739995,
+   "total_tokens": 0,
+   "total_llm_calls": 19,
+   "tool_calls": 19,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/markdown_1380/results/v2-b/traces/trace_markdown_1380.json",
+   "patch_chars": 1682,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1380",
+   "wall_seconds": 777.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 552.1406692729997,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_436/results/v2-b/traces/trace_polyfactory_436.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_436",
+   "wall_seconds": 552.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 546.8012644930004,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_3217/results/v2-b/traces/trace_seaborn_3217.json",
+   "patch_chars": 730,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_3217",
+   "wall_seconds": 546.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 271.19806711099955,
+   "total_tokens": 0,
+   "total_llm_calls": 19,
+   "tool_calls": 17,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3890/results/v2-b/traces/trace_cfn-lint_3890.json",
+   "patch_chars": 1073,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3890",
+   "wall_seconds": 271.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 596.9089057509991,
+   "total_tokens": 0,
+   "total_llm_calls": 34,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2615/results/v2-b/traces/trace_werkzeug_2615.json",
+   "patch_chars": 2701,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2615",
+   "wall_seconds": 597.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 231.2714960250014,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2397/results/v2-b/traces/trace_click_2397.json",
+   "patch_chars": 1142,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2397",
+   "wall_seconds": 231.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 525.6095654620003,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_661/results/v2-b/traces/trace_wtforms_661.json",
+   "patch_chars": 2256,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_661",
+   "wall_seconds": 525.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 383.77417580399924,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_213/results/v2-b/traces/trace_docformatter_213.json",
+   "patch_chars": 580,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_213",
+   "wall_seconds": 383.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 739.0750864080001,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_1372/results/v2-b/traces/trace_attrs_1372.json",
+   "patch_chars": 1068,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_1372",
+   "wall_seconds": 739.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 550.9362458859996,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1414/results/v2-b/traces/trace_markdown_1414.json",
+   "patch_chars": 1297,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1414",
+   "wall_seconds": 551.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 693.9370045380001,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_922/results/v2-b/traces/trace_mpmath_922.json",
+   "patch_chars": 1587,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_922",
+   "wall_seconds": 694.0
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 777.2495050920006,
+   "total_tokens": 0,
+   "total_llm_calls": 26,
+   "tool_calls": 25,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_1702/results/v2-b/traces/trace_jinja_1702.json",
+   "patch_chars": 945,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_1702",
+   "wall_seconds": 777.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 615.3395902030006,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1814/results/v2-b/traces/trace_narwhals_1814.json",
+   "patch_chars": 1020,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1814",
+   "wall_seconds": 615.4
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 232.39491131199975,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1406/results/v2-b/traces/trace_pystac_1406.json",
+   "patch_chars": 509,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1406",
+   "wall_seconds": 232.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 640.0230647130011,
+   "total_tokens": 0,
+   "total_llm_calls": 28,
+   "tool_calls": 24,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_607/results/v2-b/traces/trace_packaging_607.json",
+   "patch_chars": 477,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_607",
+   "wall_seconds": 640.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 349.03728042700095,
+   "total_tokens": 0,
+   "total_llm_calls": 17,
+   "tool_calls": 15,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2639/results/v2-b/traces/trace_werkzeug_2639.json",
+   "patch_chars": 624,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2639",
+   "wall_seconds": 349.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 337.2138455250006,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_688/results/v2-b/traces/trace_wtforms_688.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_688",
+   "wall_seconds": 337.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 326.86145616499925,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 21,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_1410/results/v2-b/traces/trace_attrs_1410.json",
+   "patch_chars": 570,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_1410",
+   "wall_seconds": 326.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 778.086932614,
+   "total_tokens": 0,
+   "total_llm_calls": 37,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/polyfactory_472/results/v2-b/traces/trace_polyfactory_472.json",
+   "patch_chars": 562,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_472",
+   "wall_seconds": 778.1
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 347.75788745200043,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3900/results/v2-b/traces/trace_cfn-lint_3900.json",
+   "patch_chars": 1673,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3900",
+   "wall_seconds": 348.0
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 172.42609692000042,
+   "total_tokens": 0,
+   "total_llm_calls": 21,
+   "tool_calls": 18,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_254/results/v2-b/traces/trace_docformatter_254.json",
+   "patch_chars": 600,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_254",
+   "wall_seconds": 172.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 297.4601079889999,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2555/results/v2-b/traces/trace_click_2555.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2555",
+   "wall_seconds": 297.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 723.269392750999,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_3394/results/v2-b/traces/trace_seaborn_3394.json",
+   "patch_chars": 18965,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_3394",
+   "wall_seconds": 723.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 308.10960371000147,
+   "total_tokens": 0,
+   "total_llm_calls": 27,
+   "tool_calls": 25,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1440/results/v2-b/traces/trace_markdown_1440.json",
+   "patch_chars": 558,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1440",
+   "wall_seconds": 308.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 452.5844281769987,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_2022/results/v2-b/traces/trace_jinja_2022.json",
+   "patch_chars": 1758,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_2022",
+   "wall_seconds": 452.6
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 305.3746080050005,
+   "total_tokens": 0,
+   "total_llm_calls": 21,
+   "tool_calls": 19,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_522/results/v2-b/traces/trace_polyfactory_522.json",
+   "patch_chars": 1929,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_522",
+   "wall_seconds": 305.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 476.7968111409991,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1869/results/v2-b/traces/trace_narwhals_1869.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1869",
+   "wall_seconds": 476.8
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 356.7277566539997,
+   "total_tokens": 0,
+   "total_llm_calls": 17,
+   "tool_calls": 14,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1423/results/v2-b/traces/trace_pystac_1423.json",
+   "patch_chars": 1124,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1423",
+   "wall_seconds": 356.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 591.2624486759996,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_925/results/v2-b/traces/trace_mpmath_925.json",
+   "patch_chars": 1452,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_925",
+   "wall_seconds": 591.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 438.6083275159999,
+   "total_tokens": 0,
+   "total_llm_calls": 28,
+   "tool_calls": 26,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/seaborn_3407/results/v2-b/traces/trace_seaborn_3407.json",
+   "patch_chars": 501,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "seaborn_3407",
+   "wall_seconds": 438.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 687.7732942120001,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_674/results/v2-b/traces/trace_packaging_674.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_674",
+   "wall_seconds": 687.8
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 217.0373682820009,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_586/results/v2-b/traces/trace_attrs_586.json",
+   "patch_chars": 517,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_586",
+   "wall_seconds": 217.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 436.00259526300033,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_694/results/v2-b/traces/trace_wtforms_694.json",
+   "patch_chars": 2113,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_694",
+   "wall_seconds": 436.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 261.4430836520005,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2727/results/v2-b/traces/trace_click_2727.json",
+   "patch_chars": 1961,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2727",
+   "wall_seconds": 261.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 585.4968251970004,
+   "total_tokens": 0,
+   "total_llm_calls": 19,
+   "tool_calls": 17,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2655/results/v2-b/traces/trace_werkzeug_2655.json",
+   "patch_chars": 3007,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2655",
+   "wall_seconds": 585.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 642.1445292899989,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3908/results/v2-b/traces/trace_cfn-lint_3908.json",
+   "patch_chars": 805,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3908",
+   "wall_seconds": 642.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 327.79211270799897,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 14,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1448/results/v2-b/traces/trace_markdown_1448.json",
+   "patch_chars": 929,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1448",
+   "wall_seconds": 327.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 528.208568299,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/jinja_2026/results/v2-b/traces/trace_jinja_2026.json",
+   "patch_chars": 516,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "jinja_2026",
+   "wall_seconds": 528.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 398.90186173300026,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/mpmath_944/results/v2-b/traces/trace_mpmath_944.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "mpmath_944",
+   "wall_seconds": 398.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 653.5163113210001,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_284/results/v2-b/traces/trace_docformatter_284.json",
+   "patch_chars": 1000,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_284",
+   "wall_seconds": 653.6
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 160.3726876290002,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1495/results/v2-b/traces/trace_pystac_1495.json",
+   "patch_chars": 502,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1495",
+   "wall_seconds": 160.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 459.22316885300097,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1914/results/v2-b/traces/trace_narwhals_1914.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1914",
+   "wall_seconds": 459.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 415.236668218,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_587/results/v2-b/traces/trace_polyfactory_587.json",
+   "patch_chars": 2301,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_587",
+   "wall_seconds": 415.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 484.5256367860002,
+   "total_tokens": 0,
+   "total_llm_calls": 17,
+   "tool_calls": 15,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_690/results/v2-b/traces/trace_packaging_690.json",
+   "patch_chars": 670,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_690",
+   "wall_seconds": 484.6
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 453.58486054400055,
+   "total_tokens": 0,
+   "total_llm_calls": 43,
+   "tool_calls": 25,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2661/results/v2-b/traces/trace_werkzeug_2661.json",
+   "patch_chars": 466,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2661",
+   "wall_seconds": 453.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 382.8642060889997,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_760/results/v2-b/traces/trace_attrs_760.json",
+   "patch_chars": 606,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_760",
+   "wall_seconds": 382.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 472.94449783799973,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3920/results/v2-b/traces/trace_cfn-lint_3920.json",
+   "patch_chars": 1395,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3920",
+   "wall_seconds": 473.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 639.2532872289994,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_739/results/v2-b/traces/trace_wtforms_739.json",
+   "patch_chars": 3371,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_739",
+   "wall_seconds": 639.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 438.4823350400002,
+   "total_tokens": 0,
+   "total_llm_calls": 24,
+   "tool_calls": 22,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2796/results/v2-b/traces/trace_click_2796.json",
+   "patch_chars": 2979,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2796",
+   "wall_seconds": 438.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 475.23712699099997,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/docformatter_313/results/v2-b/traces/trace_docformatter_313.json",
+   "patch_chars": 1030,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "docformatter_313",
+   "wall_seconds": 475.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 328.1016406990002,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_1924/results/v2-b/traces/trace_narwhals_1924.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1924",
+   "wall_seconds": 328.1
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 175.49154382000052,
+   "total_tokens": 0,
+   "total_llm_calls": 11,
+   "tool_calls": 9,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1496/results/v2-b/traces/trace_pystac_1496.json",
+   "patch_chars": 534,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1496",
+   "wall_seconds": 175.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 342.65457821199925,
+   "total_tokens": 0,
+   "total_llm_calls": 37,
+   "tool_calls": 25,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_71/results/v2-b/traces/trace_packaging_71.json",
+   "patch_chars": 663,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_71",
+   "wall_seconds": 342.7
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 312.574875702001,
+   "total_tokens": 0,
+   "total_llm_calls": 24,
+   "tool_calls": 21,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_594/results/v2-b/traces/trace_polyfactory_594.json",
+   "patch_chars": 739,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_594",
+   "wall_seconds": 312.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 303.1025849000016,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 16,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_808/results/v2-b/traces/trace_wtforms_808.json",
+   "patch_chars": 819,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_808",
+   "wall_seconds": 303.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 241.96523382899977,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 21,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_806/results/v2-b/traces/trace_attrs_806.json",
+   "patch_chars": 513,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_806",
+   "wall_seconds": 242.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 777.1218699399997,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 13,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/markdown_1461/results/v2-b/traces/trace_markdown_1461.json",
+   "patch_chars": 855,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1461",
+   "wall_seconds": 777.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 451.99552739799947,
+   "total_tokens": 0,
+   "total_llm_calls": 36,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3937/results/v2-b/traces/trace_cfn-lint_3937.json",
+   "patch_chars": 1491,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3937",
+   "wall_seconds": 452.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 714.1931137949996,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2663/results/v2-b/traces/trace_werkzeug_2663.json",
+   "patch_chars": 1418,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2663",
+   "wall_seconds": 714.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 549.8393550689998,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/click_2935/results/v2-b/traces/trace_click_2935.json",
+   "patch_chars": 1789,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "click_2935",
+   "wall_seconds": 549.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 240.4244685779995,
+   "total_tokens": 0,
+   "total_llm_calls": 25,
+   "tool_calls": 23,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1512/results/v2-b/traces/trace_pystac_1512.json",
+   "patch_chars": 594,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1512",
+   "wall_seconds": 240.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 684.0991546900004,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/markdown_1494/results/v2-b/traces/trace_markdown_1494.json",
+   "patch_chars": 502,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1494",
+   "wall_seconds": 684.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 611.776706992001,
+   "total_tokens": 0,
+   "total_llm_calls": 27,
+   "tool_calls": 23,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_728/results/v2-b/traces/trace_packaging_728.json",
+   "patch_chars": 2347,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_728",
+   "wall_seconds": 611.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 351.04649891699955,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2673/results/v2-b/traces/trace_werkzeug_2673.json",
+   "patch_chars": 1996,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2673",
+   "wall_seconds": 351.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 778.2880178630003,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 16,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/narwhals_1948/results/v2-b/traces/trace_narwhals_1948.json",
+   "patch_chars": 880,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_1948",
+   "wall_seconds": 778.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 216.41314017700097,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 14,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_809/results/v2-b/traces/trace_wtforms_809.json",
+   "patch_chars": 1333,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_809",
+   "wall_seconds": 216.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 783.5204180499986,
+   "total_tokens": 0,
+   "total_llm_calls": 20,
+   "tool_calls": 20,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/polyfactory_636/results/v2-b/traces/trace_polyfactory_636.json",
+   "patch_chars": 1420,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_636",
+   "wall_seconds": 783.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 261.1220191839984,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_73/results/v2-b/traces/trace_packaging_73.json",
+   "patch_chars": 774,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_73",
+   "wall_seconds": 261.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 523.1362863249997,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_877/results/v2-b/traces/trace_attrs_877.json",
+   "patch_chars": 813,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_877",
+   "wall_seconds": 523.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 228.42928651699913,
+   "total_tokens": 0,
+   "total_llm_calls": 19,
+   "tool_calls": 17,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_643/results/v2-b/traces/trace_polyfactory_643.json",
+   "patch_chars": 555,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_643",
+   "wall_seconds": 228.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 668.6488263950014,
+   "total_tokens": 0,
+   "total_llm_calls": 33,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3947/results/v2-b/traces/trace_cfn-lint_3947.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3947",
+   "wall_seconds": 669.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 709.3119270670013,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_2062/results/v2-b/traces/trace_narwhals_2062.json",
+   "patch_chars": 1552,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_2062",
+   "wall_seconds": 709.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 777.0142011440003,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 23,
+   "test_exit_code": 1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/markdown_1513/results/v2-b/traces/trace_markdown_1513.json",
+   "patch_chars": 2301,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "markdown_1513",
+   "wall_seconds": 777.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 468.91426978799973,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_1522/results/v2-b/traces/trace_pystac_1522.json",
+   "patch_chars": 1469,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_1522",
+   "wall_seconds": 469.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 244.58993139199993,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3965/results/v2-b/traces/trace_cfn-lint_3965.json",
+   "patch_chars": 1013,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3965",
+   "wall_seconds": 244.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 420.2633038189997,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2692/results/v2-b/traces/trace_werkzeug_2692.json",
+   "patch_chars": 2807,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2692",
+   "wall_seconds": 420.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 291.58472372100005,
+   "total_tokens": 0,
+   "total_llm_calls": 34,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_2106/results/v2-b/traces/trace_narwhals_2106.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_2106",
+   "wall_seconds": 291.6
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 597.601978052,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/attrs_888/results/v2-b/traces/trace_attrs_888.json",
+   "patch_chars": 2666,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "attrs_888",
+   "wall_seconds": 597.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 348.42081363800025,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 14,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/polyfactory_653/results/v2-b/traces/trace_polyfactory_653.json",
+   "patch_chars": 617,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "polyfactory_653",
+   "wall_seconds": 348.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 187.78468960499958,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_3972/results/v2-b/traces/trace_cfn-lint_3972.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_3972",
+   "wall_seconds": 188.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 362.57093095100026,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 27,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/pystac_607/results/v2-b/traces/trace_pystac_607.json",
+   "patch_chars": 480,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "pystac_607",
+   "wall_seconds": 362.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 477.1011866120007,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2723/results/v2-b/traces/trace_werkzeug_2723.json",
+   "patch_chars": 539,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2723",
+   "wall_seconds": 477.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 264.7058965019987,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 27,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2753/results/v2-b/traces/trace_werkzeug_2753.json",
+   "patch_chars": 938,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2753",
+   "wall_seconds": 264.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 167.6620002180025,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 25,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4008/results/v2-b/traces/trace_cfn-lint_4008.json",
+   "patch_chars": 463,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4008",
+   "wall_seconds": 167.9
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 748.4770821790007,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_734/results/v2-b/traces/trace_packaging_734.json",
+   "patch_chars": 1008,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_734",
+   "wall_seconds": 748.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 485.135989614002,
+   "total_tokens": 0,
+   "total_llm_calls": 43,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_2114/results/v2-b/traces/trace_narwhals_2114.json",
+   "patch_chars": 888,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_2114",
+   "wall_seconds": 485.2
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 135.75653720500122,
+   "total_tokens": 0,
+   "total_llm_calls": 15,
+   "tool_calls": 13,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/narwhals_2864/results/v2-b/traces/trace_narwhals_2864.json",
+   "patch_chars": 574,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "narwhals_2864",
+   "wall_seconds": 135.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 656.5963271219989,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/packaging_888/results/v2-b/traces/trace_packaging_888.json",
+   "patch_chars": 2608,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "packaging_888",
+   "wall_seconds": 656.6
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 772.4212373740011,
+   "total_tokens": 0,
+   "total_llm_calls": 30,
+   "tool_calls": 28,
+   "test_exit_code": -1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/pystac_984/results/v2-b/traces/trace_pystac_984.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "",
+   "bundle": "v2-b",
+   "task": "pystac_984",
+   "wall_seconds": 772.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 689.2349076240025,
+   "total_tokens": 0,
+   "total_llm_calls": 32,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4009/results/v2-b/traces/trace_cfn-lint_4009.json",
+   "patch_chars": 1834,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4009",
+   "wall_seconds": 689.5
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 772.2795494310012,
+   "total_tokens": 0,
+   "total_llm_calls": 16,
+   "tool_calls": 16,
+   "test_exit_code": -1,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/werkzeug_2763/results/v2-b/traces/trace_werkzeug_2763.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "",
+   "bundle": "v2-b",
+   "task": "werkzeug_2763",
+   "wall_seconds": 772.3
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 780.7240134799977,
+   "total_tokens": 0,
+   "total_llm_calls": 22,
+   "tool_calls": 22,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2864/results/v2-b/traces/trace_werkzeug_2864.json",
+   "patch_chars": 1663,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2864",
+   "wall_seconds": 780.8
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 400.0957266940022,
+   "total_tokens": 0,
+   "total_llm_calls": 22,
+   "tool_calls": 19,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4026/results/v2-b/traces/trace_cfn-lint_4026.json",
+   "patch_chars": 1736,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4026",
+   "wall_seconds": 400.4
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 783.5279067020019,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4023/results/v2-b/traces/trace_cfn-lint_4023.json",
+   "patch_chars": 1385,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4023",
+   "wall_seconds": 783.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 597.5857955779975,
+   "total_tokens": 0,
+   "total_llm_calls": 23,
+   "tool_calls": 21,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2882/results/v2-b/traces/trace_werkzeug_2882.json",
+   "patch_chars": 5354,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2882",
+   "wall_seconds": 597.6
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 339.1195645100015,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 26,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2894/results/v2-b/traces/trace_werkzeug_2894.json",
+   "patch_chars": 438,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2894",
+   "wall_seconds": 339.2
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 244.00113627999963,
+   "total_tokens": 0,
+   "total_llm_calls": 21,
+   "tool_calls": 19,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2938/results/v2-b/traces/trace_werkzeug_2938.json",
+   "patch_chars": 837,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2938",
+   "wall_seconds": 244.0
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 443.0046329680008,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4032/results/v2-b/traces/trace_cfn-lint_4032.json",
+   "patch_chars": 1255,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4032",
+   "wall_seconds": 443.3
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 443.1671204939994,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4051/results/v2-b/traces/trace_cfn-lint_4051.json",
+   "patch_chars": 1431,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4051",
+   "wall_seconds": 443.4
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 529.4836018770002,
+   "total_tokens": 0,
+   "total_llm_calls": 29,
+   "tool_calls": 25,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4045/results/v2-b/traces/trace_cfn-lint_4045.json",
+   "patch_chars": 1492,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4045",
+   "wall_seconds": 529.8
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 545.9245593209998,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2979/results/v2-b/traces/trace_werkzeug_2979.json",
+   "patch_chars": 1101,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2979",
+   "wall_seconds": 546.0
+  },
+  {
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 313.02782017799836,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 0,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/werkzeug_2995/results/v2-b/traces/trace_werkzeug_2995.json",
+   "patch_chars": 1106,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2995",
+   "wall_seconds": 313.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 484.8149419319998,
+   "total_tokens": 0,
+   "total_llm_calls": 31,
+   "tool_calls": 28,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/cfn-lint_4116/results/v2-b/traces/trace_cfn-lint_4116.json",
+   "patch_chars": 0,
+   "patch": "",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "cfn-lint_4116",
+   "wall_seconds": 485.1
+  },
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 777.6306442869973,
+   "total_tokens": 0,
+   "total_llm_calls": 27,
+   "tool_calls": 24,
+   "test_exit_code": 2,
+   "error_message": "Agent exceeded session timeout (12.8 min)",
+   "trace_path": "/content/working/generation/groups/werkzeug_2981/results/v2-b/traces/trace_werkzeug_2981.json",
+   "patch_chars": 5138,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "werkzeug_2981",
+   "wall_seconds": 777.7
+  }
+ ],
+ "vllm_extra_args": [],
+ "groups": {
+  "flask_4575": {
+   "repo": "pallets/flask",
+   "python": "/content/heldout-runtime/envs/flask_4575/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/flask_4575/summary.json",
+   "tasks": [
+    "flask_4575"
+   ]
+  },
+  "attrs_1009": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1009/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1009/summary.json",
+   "tasks": [
+    "attrs_1009"
+   ]
+  },
+  "docformatter_148": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_148/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_148/summary.json",
+   "tasks": [
+    "docformatter_148"
+   ]
+  },
+  "cfn-lint_3817": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3817/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3817/summary.json",
+   "tasks": [
+    "cfn-lint_3817"
+   ]
+  },
+  "holidays_2106": {
+   "repo": "vacanza/holidays",
+   "python": "/content/heldout-runtime/envs/holidays_2106/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/holidays_2106/summary.json",
+   "tasks": [
+    "holidays_2106"
+   ]
+  },
+  "click_1916": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_1916/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_1916/summary.json",
+   "tasks": [
+    "click_1916"
+   ]
+  },
+  "RDT_942": {
+   "repo": "sdv-dev/RDT",
+   "python": "/content/heldout-runtime/envs/RDT_942/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/RDT_942/summary.json",
+   "tasks": [
+    "RDT_942"
+   ]
+  },
+  "packaging_165": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_165/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_165/summary.json",
+   "tasks": [
+    "packaging_165"
+   ]
+  },
+  "markdown_1210": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1210/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1210/summary.json",
+   "tasks": [
+    "markdown_1210"
+   ]
+  },
+  "mpmath_881": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_881/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_881/summary.json",
+   "tasks": [
+    "mpmath_881"
+   ]
+  },
+  "narwhals_1021": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1021/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1021/summary.json",
+   "tasks": [
+    "narwhals_1021"
+   ]
+  },
+  "jinja_1444": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_1444/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_1444/summary.json",
+   "tasks": [
+    "jinja_1444"
+   ]
+  },
+  "polyfactory_383": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_383/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_383/summary.json",
+   "tasks": [
+    "polyfactory_383"
+   ]
+  },
+  "pluggy_545": {
+   "repo": "pytest-dev/pluggy",
+   "python": "/content/heldout-runtime/envs/pluggy_545/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pluggy_545/summary.json",
+   "tasks": [
+    "pluggy_545"
+   ]
+  },
+  "pyfakefs_1011": {
+   "repo": "pytest-dev/pyfakefs",
+   "python": "/content/heldout-runtime/envs/pyfakefs_1011/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pyfakefs_1011/summary.json",
+   "tasks": [
+    "pyfakefs_1011"
+   ]
+  },
+  "pystac_1003": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1003/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1003/summary.json",
+   "tasks": [
+    "pystac_1003"
+   ]
+  },
+  "requests_6028": {
+   "repo": "psf/requests",
+   "python": "/content/heldout-runtime/envs/requests_6028/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/requests_6028/summary.json",
+   "tasks": [
+    "requests_6028"
+   ]
+  },
+  "RDT_963": {
+   "repo": "sdv-dev/RDT",
+   "python": "/content/heldout-runtime/envs/RDT_963/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/RDT_963/summary.json",
+   "tasks": [
+    "RDT_963"
+   ]
+  },
+  "seaborn_2813": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_2813/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_2813/summary.json",
+   "tasks": [
+    "seaborn_2813"
+   ]
+  },
+  "wtforms_551": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_551/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_551/summary.json",
+   "tasks": [
+    "wtforms_551"
+   ]
+  },
+  "attrs_1107": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1107/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1107/summary.json",
+   "tasks": [
+    "attrs_1107"
+   ]
+  },
+  "werkzeug_2472": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2472/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2472/summary.json",
+   "tasks": [
+    "werkzeug_2472"
+   ]
+  },
+  "click_1930": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_1930/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_1930/summary.json",
+   "tasks": [
+    "click_1930"
+   ]
+  },
+  "flask_4935": {
+   "repo": "pallets/flask",
+   "python": "/content/heldout-runtime/envs/flask_4935/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/flask_4935/summary.json",
+   "tasks": [
+    "flask_4935"
+   ]
+  },
+  "cfn-lint_3854": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3854/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3854/summary.json",
+   "tasks": [
+    "cfn-lint_3854"
+   ]
+  },
+  "docformatter_177": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_177/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_177/summary.json",
+   "tasks": [
+    "docformatter_177"
+   ]
+  },
+  "jinja_1449": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_1449/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_1449/summary.json",
+   "tasks": [
+    "jinja_1449"
+   ]
+  },
+  "mpmath_889": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_889/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_889/summary.json",
+   "tasks": [
+    "mpmath_889"
+   ]
+  },
+  "narwhals_1625": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1625/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1625/summary.json",
+   "tasks": [
+    "narwhals_1625"
+   ]
+  },
+  "markdown_1303": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1303/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1303/summary.json",
+   "tasks": [
+    "markdown_1303"
+   ]
+  },
+  "pystac_1016": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1016/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1016/summary.json",
+   "tasks": [
+    "pystac_1016"
+   ]
+  },
+  "packaging_185": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_185/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_185/summary.json",
+   "tasks": [
+    "packaging_185"
+   ]
+  },
+  "wtforms_568": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_568/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_568/summary.json",
+   "tasks": [
+    "wtforms_568"
+   ]
+  },
+  "pyfakefs_1015": {
+   "repo": "pytest-dev/pyfakefs",
+   "python": "/content/heldout-runtime/envs/pyfakefs_1015/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pyfakefs_1015/summary.json",
+   "tasks": [
+    "pyfakefs_1015"
+   ]
+  },
+  "polyfactory_405": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_405/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_405/summary.json",
+   "tasks": [
+    "polyfactory_405"
+   ]
+  },
+  "seaborn_2853": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_2853/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_2853/summary.json",
+   "tasks": [
+    "seaborn_2853"
+   ]
+  },
+  "attrs_1172": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1172/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1172/summary.json",
+   "tasks": [
+    "attrs_1172"
+   ]
+  },
+  "werkzeug_2497": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2497/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2497/summary.json",
+   "tasks": [
+    "werkzeug_2497"
+   ]
+  },
+  "RDT_970": {
+   "repo": "sdv-dev/RDT",
+   "python": "/content/heldout-runtime/envs/RDT_970/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/RDT_970/summary.json",
+   "tasks": [
+    "RDT_970"
+   ]
+  },
+  "cfn-lint_3855": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3855/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3855/summary.json",
+   "tasks": [
+    "cfn-lint_3855"
+   ]
+  },
+  "click_2041": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2041/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2041/summary.json",
+   "tasks": [
+    "click_2041"
+   ]
+  },
+  "flask_4992": {
+   "repo": "pallets/flask",
+   "python": "/content/heldout-runtime/envs/flask_4992/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/flask_4992/summary.json",
+   "tasks": [
+    "flask_4992"
+   ]
+  },
+  "docformatter_179": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_179/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_179/summary.json",
+   "tasks": [
+    "docformatter_179"
+   ]
+  },
+  "markdown_1348": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1348/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1348/summary.json",
+   "tasks": [
+    "markdown_1348"
+   ]
+  },
+  "narwhals_1715": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1715/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1715/summary.json",
+   "tasks": [
+    "narwhals_1715"
+   ]
+  },
+  "mpmath_902": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_902/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_902/summary.json",
+   "tasks": [
+    "mpmath_902"
+   ]
+  },
+  "jinja_1511": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_1511/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_1511/summary.json",
+   "tasks": [
+    "jinja_1511"
+   ]
+  },
+  "packaging_199": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_199/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_199/summary.json",
+   "tasks": [
+    "packaging_199"
+   ]
+  },
+  "polyfactory_420": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_420/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_420/summary.json",
+   "tasks": [
+    "polyfactory_420"
+   ]
+  },
+  "pystac_1018": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1018/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1018/summary.json",
+   "tasks": [
+    "pystac_1018"
+   ]
+  },
+  "seaborn_2946": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_2946/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_2946/summary.json",
+   "tasks": [
+    "seaborn_2946"
+   ]
+  },
+  "wtforms_592": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_592/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_592/summary.json",
+   "tasks": [
+    "wtforms_592"
+   ]
+  },
+  "RDT_977": {
+   "repo": "sdv-dev/RDT",
+   "python": "/content/heldout-runtime/envs/RDT_977/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/RDT_977/summary.json",
+   "tasks": [
+    "RDT_977"
+   ]
+  },
+  "pyfakefs_1170": {
+   "repo": "pytest-dev/pyfakefs",
+   "python": "/content/heldout-runtime/envs/pyfakefs_1170/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pyfakefs_1170/summary.json",
+   "tasks": [
+    "pyfakefs_1170"
+   ]
+  },
+  "attrs_1319": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1319/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1319/summary.json",
+   "tasks": [
+    "attrs_1319"
+   ]
+  },
+  "flask_5014": {
+   "repo": "pallets/flask",
+   "python": "/content/heldout-runtime/envs/flask_5014/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/flask_5014/summary.json",
+   "tasks": [
+    "flask_5014"
+   ]
+  },
+  "werkzeug_2535": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2535/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2535/summary.json",
+   "tasks": [
+    "werkzeug_2535"
+   ]
+  },
+  "cfn-lint_3856": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3856/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3856/summary.json",
+   "tasks": [
+    "cfn-lint_3856"
+   ]
+  },
+  "click_2271": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2271/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2271/summary.json",
+   "tasks": [
+    "click_2271"
+   ]
+  },
+  "docformatter_182": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_182/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_182/summary.json",
+   "tasks": [
+    "docformatter_182"
+   ]
+  },
+  "markdown_1359": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1359/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1359/summary.json",
+   "tasks": [
+    "markdown_1359"
+   ]
+  },
+  "narwhals_1801": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1801/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1801/summary.json",
+   "tasks": [
+    "narwhals_1801"
+   ]
+  },
+  "packaging_213": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_213/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_213/summary.json",
+   "tasks": [
+    "packaging_213"
+   ]
+  },
+  "mpmath_903": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_903/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_903/summary.json",
+   "tasks": [
+    "mpmath_903"
+   ]
+  },
+  "jinja_1559": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_1559/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_1559/summary.json",
+   "tasks": [
+    "jinja_1559"
+   ]
+  },
+  "pystac_1222": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1222/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1222/summary.json",
+   "tasks": [
+    "pystac_1222"
+   ]
+  },
+  "seaborn_3010": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_3010/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_3010/summary.json",
+   "tasks": [
+    "seaborn_3010"
+   ]
+  },
+  "polyfactory_422": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_422/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_422/summary.json",
+   "tasks": [
+    "polyfactory_422"
+   ]
+  },
+  "pyfakefs_1181": {
+   "repo": "pytest-dev/pyfakefs",
+   "python": "/content/heldout-runtime/envs/pyfakefs_1181/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pyfakefs_1181/summary.json",
+   "tasks": [
+    "pyfakefs_1181"
+   ]
+  },
+  "wtforms_596": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_596/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_596/summary.json",
+   "tasks": [
+    "wtforms_596"
+   ]
+  },
+  "click_2333": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2333/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2333/summary.json",
+   "tasks": [
+    "click_2333"
+   ]
+  },
+  "werkzeug_2596": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2596/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2596/summary.json",
+   "tasks": [
+    "werkzeug_2596"
+   ]
+  },
+  "RDT_986": {
+   "repo": "sdv-dev/RDT",
+   "python": "/content/heldout-runtime/envs/RDT_986/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/RDT_986/summary.json",
+   "tasks": [
+    "RDT_986"
+   ]
+  },
+  "attrs_1320": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1320/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1320/summary.json",
+   "tasks": [
+    "attrs_1320"
+   ]
+  },
+  "cfn-lint_3866": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3866/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3866/summary.json",
+   "tasks": [
+    "cfn-lint_3866"
+   ]
+  },
+  "flask_5063": {
+   "repo": "pallets/flask",
+   "python": "/content/heldout-runtime/envs/flask_5063/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/flask_5063/summary.json",
+   "tasks": [
+    "flask_5063"
+   ]
+  },
+  "jinja_1663": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_1663/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_1663/summary.json",
+   "tasks": [
+    "jinja_1663"
+   ]
+  },
+  "markdown_1361": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1361/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1361/summary.json",
+   "tasks": [
+    "markdown_1361"
+   ]
+  },
+  "narwhals_1803": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1803/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1803/summary.json",
+   "tasks": [
+    "narwhals_1803"
+   ]
+  },
+  "docformatter_188": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_188/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_188/summary.json",
+   "tasks": [
+    "docformatter_188"
+   ]
+  },
+  "polyfactory_433": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_433/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_433/summary.json",
+   "tasks": [
+    "polyfactory_433"
+   ]
+  },
+  "pystac_1337": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1337/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1337/summary.json",
+   "tasks": [
+    "pystac_1337"
+   ]
+  },
+  "packaging_218": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_218/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_218/summary.json",
+   "tasks": [
+    "packaging_218"
+   ]
+  },
+  "seaborn_3216": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_3216/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_3216/summary.json",
+   "tasks": [
+    "seaborn_3216"
+   ]
+  },
+  "mpmath_904": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_904/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_904/summary.json",
+   "tasks": [
+    "mpmath_904"
+   ]
+  },
+  "RDT_992": {
+   "repo": "sdv-dev/RDT",
+   "python": "/content/heldout-runtime/envs/RDT_992/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/RDT_992/summary.json",
+   "tasks": [
+    "RDT_992"
+   ]
+  },
+  "wtforms_615": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_615/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_615/summary.json",
+   "tasks": [
+    "wtforms_615"
+   ]
+  },
+  "pyfakefs_903": {
+   "repo": "pytest-dev/pyfakefs",
+   "python": "/content/heldout-runtime/envs/pyfakefs_903/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pyfakefs_903/summary.json",
+   "tasks": [
+    "pyfakefs_903"
+   ]
+  },
+  "werkzeug_2614": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2614/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2614/summary.json",
+   "tasks": [
+    "werkzeug_2614"
+   ]
+  },
+  "click_2365": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2365/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2365/summary.json",
+   "tasks": [
+    "click_2365"
+   ]
+  },
+  "docformatter_195": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_195/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_195/summary.json",
+   "tasks": [
+    "docformatter_195"
+   ]
+  },
+  "attrs_1321": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1321/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1321/summary.json",
+   "tasks": [
+    "attrs_1321"
+   ]
+  },
+  "packaging_248": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_248/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_248/summary.json",
+   "tasks": [
+    "packaging_248"
+   ]
+  },
+  "narwhals_1810": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1810/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1810/summary.json",
+   "tasks": [
+    "narwhals_1810"
+   ]
+  },
+  "cfn-lint_3875": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3875/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3875/summary.json",
+   "tasks": [
+    "cfn-lint_3875"
+   ]
+  },
+  "mpmath_916": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_916/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_916/summary.json",
+   "tasks": [
+    "mpmath_916"
+   ]
+  },
+  "jinja_1665": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_1665/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_1665/summary.json",
+   "tasks": [
+    "jinja_1665"
+   ]
+  },
+  "pystac_1361": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1361/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1361/summary.json",
+   "tasks": [
+    "pystac_1361"
+   ]
+  },
+  "markdown_1380": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1380/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1380/summary.json",
+   "tasks": [
+    "markdown_1380"
+   ]
+  },
+  "polyfactory_436": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_436/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_436/summary.json",
+   "tasks": [
+    "polyfactory_436"
+   ]
+  },
+  "seaborn_3217": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_3217/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_3217/summary.json",
+   "tasks": [
+    "seaborn_3217"
+   ]
+  },
+  "cfn-lint_3890": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3890/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3890/summary.json",
+   "tasks": [
+    "cfn-lint_3890"
+   ]
+  },
+  "werkzeug_2615": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2615/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2615/summary.json",
+   "tasks": [
+    "werkzeug_2615"
+   ]
+  },
+  "click_2397": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2397/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2397/summary.json",
+   "tasks": [
+    "click_2397"
+   ]
+  },
+  "wtforms_661": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_661/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_661/summary.json",
+   "tasks": [
+    "wtforms_661"
+   ]
+  },
+  "docformatter_213": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_213/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_213/summary.json",
+   "tasks": [
+    "docformatter_213"
+   ]
+  },
+  "attrs_1372": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1372/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1372/summary.json",
+   "tasks": [
+    "attrs_1372"
+   ]
+  },
+  "markdown_1414": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1414/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1414/summary.json",
+   "tasks": [
+    "markdown_1414"
+   ]
+  },
+  "mpmath_922": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_922/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_922/summary.json",
+   "tasks": [
+    "mpmath_922"
+   ]
+  },
+  "jinja_1702": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_1702/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_1702/summary.json",
+   "tasks": [
+    "jinja_1702"
+   ]
+  },
+  "narwhals_1814": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1814/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1814/summary.json",
+   "tasks": [
+    "narwhals_1814"
+   ]
+  },
+  "pystac_1406": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1406/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1406/summary.json",
+   "tasks": [
+    "pystac_1406"
+   ]
+  },
+  "packaging_607": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_607/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_607/summary.json",
+   "tasks": [
+    "packaging_607"
+   ]
+  },
+  "werkzeug_2639": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2639/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2639/summary.json",
+   "tasks": [
+    "werkzeug_2639"
+   ]
+  },
+  "wtforms_688": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_688/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_688/summary.json",
+   "tasks": [
+    "wtforms_688"
+   ]
+  },
+  "attrs_1410": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_1410/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_1410/summary.json",
+   "tasks": [
+    "attrs_1410"
+   ]
+  },
+  "polyfactory_472": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_472/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_472/summary.json",
+   "tasks": [
+    "polyfactory_472"
+   ]
+  },
+  "cfn-lint_3900": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3900/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3900/summary.json",
+   "tasks": [
+    "cfn-lint_3900"
+   ]
+  },
+  "docformatter_254": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_254/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_254/summary.json",
+   "tasks": [
+    "docformatter_254"
+   ]
+  },
+  "click_2555": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2555/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2555/summary.json",
+   "tasks": [
+    "click_2555"
+   ]
+  },
+  "seaborn_3394": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_3394/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_3394/summary.json",
+   "tasks": [
+    "seaborn_3394"
+   ]
+  },
+  "markdown_1440": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1440/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1440/summary.json",
+   "tasks": [
+    "markdown_1440"
+   ]
+  },
+  "jinja_2022": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_2022/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_2022/summary.json",
+   "tasks": [
+    "jinja_2022"
+   ]
+  },
+  "polyfactory_522": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_522/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_522/summary.json",
+   "tasks": [
+    "polyfactory_522"
+   ]
+  },
+  "narwhals_1869": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1869/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1869/summary.json",
+   "tasks": [
+    "narwhals_1869"
+   ]
+  },
+  "pystac_1423": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1423/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1423/summary.json",
+   "tasks": [
+    "pystac_1423"
+   ]
+  },
+  "mpmath_925": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_925/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_925/summary.json",
+   "tasks": [
+    "mpmath_925"
+   ]
+  },
+  "seaborn_3407": {
+   "repo": "mwaskom/seaborn",
+   "python": "/content/heldout-runtime/envs/seaborn_3407/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/seaborn_3407/summary.json",
+   "tasks": [
+    "seaborn_3407"
+   ]
+  },
+  "packaging_674": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_674/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_674/summary.json",
+   "tasks": [
+    "packaging_674"
+   ]
+  },
+  "attrs_586": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_586/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_586/summary.json",
+   "tasks": [
+    "attrs_586"
+   ]
+  },
+  "wtforms_694": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_694/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_694/summary.json",
+   "tasks": [
+    "wtforms_694"
+   ]
+  },
+  "click_2727": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2727/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2727/summary.json",
+   "tasks": [
+    "click_2727"
+   ]
+  },
+  "werkzeug_2655": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2655/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2655/summary.json",
+   "tasks": [
+    "werkzeug_2655"
+   ]
+  },
+  "cfn-lint_3908": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3908/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3908/summary.json",
+   "tasks": [
+    "cfn-lint_3908"
+   ]
+  },
+  "markdown_1448": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1448/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1448/summary.json",
+   "tasks": [
+    "markdown_1448"
+   ]
+  },
+  "jinja_2026": {
+   "repo": "pallets/jinja",
+   "python": "/content/heldout-runtime/envs/jinja_2026/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/jinja_2026/summary.json",
+   "tasks": [
+    "jinja_2026"
+   ]
+  },
+  "mpmath_944": {
+   "repo": "mpmath/mpmath",
+   "python": "/content/heldout-runtime/envs/mpmath_944/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/mpmath_944/summary.json",
+   "tasks": [
+    "mpmath_944"
+   ]
+  },
+  "docformatter_284": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_284/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_284/summary.json",
+   "tasks": [
+    "docformatter_284"
+   ]
+  },
+  "pystac_1495": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1495/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1495/summary.json",
+   "tasks": [
+    "pystac_1495"
+   ]
+  },
+  "narwhals_1914": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1914/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1914/summary.json",
+   "tasks": [
+    "narwhals_1914"
+   ]
+  },
+  "polyfactory_587": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_587/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_587/summary.json",
+   "tasks": [
+    "polyfactory_587"
+   ]
+  },
+  "packaging_690": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_690/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_690/summary.json",
+   "tasks": [
+    "packaging_690"
+   ]
+  },
+  "werkzeug_2661": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2661/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2661/summary.json",
+   "tasks": [
+    "werkzeug_2661"
+   ]
+  },
+  "attrs_760": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_760/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_760/summary.json",
+   "tasks": [
+    "attrs_760"
+   ]
+  },
+  "cfn-lint_3920": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3920/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3920/summary.json",
+   "tasks": [
+    "cfn-lint_3920"
+   ]
+  },
+  "wtforms_739": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_739/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_739/summary.json",
+   "tasks": [
+    "wtforms_739"
+   ]
+  },
+  "click_2796": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2796/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2796/summary.json",
+   "tasks": [
+    "click_2796"
+   ]
+  },
+  "docformatter_313": {
+   "repo": "PyCQA/docformatter",
+   "python": "/content/heldout-runtime/envs/docformatter_313/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/docformatter_313/summary.json",
+   "tasks": [
+    "docformatter_313"
+   ]
+  },
+  "narwhals_1924": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1924/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1924/summary.json",
+   "tasks": [
+    "narwhals_1924"
+   ]
+  },
+  "pystac_1496": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1496/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1496/summary.json",
+   "tasks": [
+    "pystac_1496"
+   ]
+  },
+  "packaging_71": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_71/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_71/summary.json",
+   "tasks": [
+    "packaging_71"
+   ]
+  },
+  "polyfactory_594": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_594/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_594/summary.json",
+   "tasks": [
+    "polyfactory_594"
+   ]
+  },
+  "wtforms_808": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_808/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_808/summary.json",
+   "tasks": [
+    "wtforms_808"
+   ]
+  },
+  "attrs_806": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_806/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_806/summary.json",
+   "tasks": [
+    "attrs_806"
+   ]
+  },
+  "markdown_1461": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1461/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1461/summary.json",
+   "tasks": [
+    "markdown_1461"
+   ]
+  },
+  "cfn-lint_3937": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3937/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3937/summary.json",
+   "tasks": [
+    "cfn-lint_3937"
+   ]
+  },
+  "werkzeug_2663": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2663/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2663/summary.json",
+   "tasks": [
+    "werkzeug_2663"
+   ]
+  },
+  "click_2935": {
+   "repo": "pallets/click",
+   "python": "/content/heldout-runtime/envs/click_2935/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/click_2935/summary.json",
+   "tasks": [
+    "click_2935"
+   ]
+  },
+  "pystac_1512": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1512/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1512/summary.json",
+   "tasks": [
+    "pystac_1512"
+   ]
+  },
+  "markdown_1494": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1494/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1494/summary.json",
+   "tasks": [
+    "markdown_1494"
+   ]
+  },
+  "packaging_728": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_728/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_728/summary.json",
+   "tasks": [
+    "packaging_728"
+   ]
+  },
+  "werkzeug_2673": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2673/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2673/summary.json",
+   "tasks": [
+    "werkzeug_2673"
+   ]
+  },
+  "narwhals_1948": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_1948/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_1948/summary.json",
+   "tasks": [
+    "narwhals_1948"
+   ]
+  },
+  "wtforms_809": {
+   "repo": "wtforms/wtforms",
+   "python": "/content/heldout-runtime/envs/wtforms_809/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/wtforms_809/summary.json",
+   "tasks": [
+    "wtforms_809"
+   ]
+  },
+  "polyfactory_636": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_636/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_636/summary.json",
+   "tasks": [
+    "polyfactory_636"
+   ]
+  },
+  "packaging_73": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_73/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_73/summary.json",
+   "tasks": [
+    "packaging_73"
+   ]
+  },
+  "attrs_877": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_877/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_877/summary.json",
+   "tasks": [
+    "attrs_877"
+   ]
+  },
+  "polyfactory_643": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_643/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_643/summary.json",
+   "tasks": [
+    "polyfactory_643"
+   ]
+  },
+  "cfn-lint_3947": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3947/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3947/summary.json",
+   "tasks": [
+    "cfn-lint_3947"
+   ]
+  },
+  "narwhals_2062": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_2062/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_2062/summary.json",
+   "tasks": [
+    "narwhals_2062"
+   ]
+  },
+  "markdown_1513": {
+   "repo": "Python-Markdown/markdown",
+   "python": "/content/heldout-runtime/envs/markdown_1513/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/markdown_1513/summary.json",
+   "tasks": [
+    "markdown_1513"
+   ]
+  },
+  "pystac_1522": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_1522/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_1522/summary.json",
+   "tasks": [
+    "pystac_1522"
+   ]
+  },
+  "cfn-lint_3965": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3965/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3965/summary.json",
+   "tasks": [
+    "cfn-lint_3965"
+   ]
+  },
+  "werkzeug_2692": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2692/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2692/summary.json",
+   "tasks": [
+    "werkzeug_2692"
+   ]
+  },
+  "narwhals_2106": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_2106/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_2106/summary.json",
+   "tasks": [
+    "narwhals_2106"
+   ]
+  },
+  "attrs_888": {
+   "repo": "python-attrs/attrs",
+   "python": "/content/heldout-runtime/envs/attrs_888/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/attrs_888/summary.json",
+   "tasks": [
+    "attrs_888"
+   ]
+  },
+  "polyfactory_653": {
+   "repo": "litestar-org/polyfactory",
+   "python": "/content/heldout-runtime/envs/polyfactory_653/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/polyfactory_653/summary.json",
+   "tasks": [
+    "polyfactory_653"
+   ]
+  },
+  "cfn-lint_3972": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_3972/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_3972/summary.json",
+   "tasks": [
+    "cfn-lint_3972"
+   ]
+  },
+  "pystac_607": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_607/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_607/summary.json",
+   "tasks": [
+    "pystac_607"
+   ]
+  },
+  "werkzeug_2723": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2723/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2723/summary.json",
+   "tasks": [
+    "werkzeug_2723"
+   ]
+  },
+  "werkzeug_2753": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2753/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2753/summary.json",
+   "tasks": [
+    "werkzeug_2753"
+   ]
+  },
+  "cfn-lint_4008": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4008/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4008/summary.json",
+   "tasks": [
+    "cfn-lint_4008"
+   ]
+  },
+  "packaging_734": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_734/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_734/summary.json",
+   "tasks": [
+    "packaging_734"
+   ]
+  },
+  "narwhals_2114": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_2114/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_2114/summary.json",
+   "tasks": [
+    "narwhals_2114"
+   ]
+  },
+  "narwhals_2864": {
+   "repo": "narwhals-dev/narwhals",
+   "python": "/content/heldout-runtime/envs/narwhals_2864/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/narwhals_2864/summary.json",
+   "tasks": [
+    "narwhals_2864"
+   ]
+  },
+  "packaging_888": {
+   "repo": "pypa/packaging",
+   "python": "/content/heldout-runtime/envs/packaging_888/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/packaging_888/summary.json",
+   "tasks": [
+    "packaging_888"
+   ]
+  },
+  "pystac_984": {
+   "repo": "stac-utils/pystac",
+   "python": "/content/heldout-runtime/envs/pystac_984/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/pystac_984/summary.json",
+   "tasks": [
+    "pystac_984"
+   ]
+  },
+  "cfn-lint_4009": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4009/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4009/summary.json",
+   "tasks": [
+    "cfn-lint_4009"
+   ]
+  },
+  "werkzeug_2763": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2763/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2763/summary.json",
+   "tasks": [
+    "werkzeug_2763"
+   ]
+  },
+  "werkzeug_2864": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2864/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2864/summary.json",
+   "tasks": [
+    "werkzeug_2864"
+   ]
+  },
+  "cfn-lint_4026": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4026/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4026/summary.json",
+   "tasks": [
+    "cfn-lint_4026"
+   ]
+  },
+  "cfn-lint_4023": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4023/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4023/summary.json",
+   "tasks": [
+    "cfn-lint_4023"
+   ]
+  },
+  "werkzeug_2882": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2882/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2882/summary.json",
+   "tasks": [
+    "werkzeug_2882"
+   ]
+  },
+  "werkzeug_2894": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2894/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2894/summary.json",
+   "tasks": [
+    "werkzeug_2894"
+   ]
+  },
+  "werkzeug_2938": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2938/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2938/summary.json",
+   "tasks": [
+    "werkzeug_2938"
+   ]
+  },
+  "cfn-lint_4032": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4032/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4032/summary.json",
+   "tasks": [
+    "cfn-lint_4032"
+   ]
+  },
+  "cfn-lint_4051": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4051/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4051/summary.json",
+   "tasks": [
+    "cfn-lint_4051"
+   ]
+  },
+  "cfn-lint_4045": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4045/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4045/summary.json",
+   "tasks": [
+    "cfn-lint_4045"
+   ]
+  },
+  "werkzeug_2979": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2979/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2979/summary.json",
+   "tasks": [
+    "werkzeug_2979"
+   ]
+  },
+  "werkzeug_2995": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2995/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2995/summary.json",
+   "tasks": [
+    "werkzeug_2995"
+   ]
+  },
+  "cfn-lint_4116": {
+   "repo": "aws-cloudformation/cfn-lint",
+   "python": "/content/heldout-runtime/envs/cfn-lint_4116/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/cfn-lint_4116/summary.json",
+   "tasks": [
+    "cfn-lint_4116"
+   ]
+  },
+  "werkzeug_2981": {
+   "repo": "pallets/werkzeug",
+   "python": "/content/heldout-runtime/envs/werkzeug_2981/bin/python",
+   "returncode": 0,
+   "summary": "/content/working/generation/groups/werkzeug_2981/summary.json",
+   "tasks": [
+    "werkzeug_2981"
+   ]
+  }
+ },
+ "finished": 1792555279.7264893
+}

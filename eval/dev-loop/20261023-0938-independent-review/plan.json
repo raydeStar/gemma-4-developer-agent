@@ -1,0 +1,231 @@
+{
+  "authorized_by": "User: run the 32-call diagnostic; no training or uploads yet",
+  "study": "R16 issue-blind patch understanding versus matched issue-aware description",
+  "backend": "local llama.cpp Gemma 4 31B Q4_0 + MTP; not competition W4A16-CT runtime",
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "seed": 17,
+    "max_tokens": 1536
+  },
+  "reasoning_budget": 512,
+  "context": 32768,
+  "allocation_seconds": 2400,
+  "request_timeout_seconds": 180,
+  "max_generation_requests": 32,
+  "retries": 0,
+  "repeats": 0,
+  "uploads": 0,
+  "training": false,
+  "schedule": [
+    {
+      "call": 1,
+      "packet": "p269ee35d06",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 2,
+      "packet": "p269ee35d06",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 3,
+      "packet": "p269ee35d06",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 4,
+      "packet": "p269ee35d06",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 5,
+      "packet": "p65d5937bca",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 6,
+      "packet": "p65d5937bca",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 7,
+      "packet": "p65d5937bca",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 8,
+      "packet": "p65d5937bca",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 9,
+      "packet": "p8e0480bcdb",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 10,
+      "packet": "p8e0480bcdb",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 11,
+      "packet": "p8e0480bcdb",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 12,
+      "packet": "p8e0480bcdb",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 13,
+      "packet": "p01660c7557",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 14,
+      "packet": "p01660c7557",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 15,
+      "packet": "p01660c7557",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 16,
+      "packet": "p01660c7557",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 17,
+      "packet": "p031217da18",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 18,
+      "packet": "p031217da18",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 19,
+      "packet": "p031217da18",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 20,
+      "packet": "p031217da18",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 21,
+      "packet": "pf785a2cbbb",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 22,
+      "packet": "pf785a2cbbb",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 23,
+      "packet": "pf785a2cbbb",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 24,
+      "packet": "pf785a2cbbb",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 25,
+      "packet": "pe8db37bf50",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 26,
+      "packet": "pe8db37bf50",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 27,
+      "packet": "pe8db37bf50",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 28,
+      "packet": "pe8db37bf50",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 29,
+      "packet": "pd954185344",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 30,
+      "packet": "pd954185344",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 31,
+      "packet": "pd954185344",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 32,
+      "packet": "pd954185344",
+      "arm": "ordinary",
+      "stage": 2
+    }
+  ],
+  "judgment": "Shuffle final answers into opaque IDs and hide arm mapping during single-analyst adjudication. Not independent human raters.",
+  "primary_metrics": [
+    "actionable true catches out of four defect packets",
+    "false alarms out of four control packets",
+    "paired extra catches and losses",
+    "invalids and abstentions"
+  ],
+  "advance_gate": {
+    "extra_valid_catches_min": 2,
+    "extra_catch_repositories_min": 2,
+    "extra_false_alarms_max": 0,
+    "invalid_or_missing_or_leaked_packets_max": 0
+  },
+  "sensitivity": "Also report excluding flask_4992: public example shorthand is a narrower API-contract interpretation.",
+  "stop": "After 32 generation attempts or any transport/server/host-resource failure or 40-minute allocation. No retry. Format-invalid outputs remain recorded; dependent stage receives exact final content, without repair.",
+  "credit": "No paid API/Vertex calls. Free Kaggle quota refreshed but direct API path previously failed; no remote upload permitted.",
+  "sampling_limits": "Purposive exposed tasks; eight fixed own patches, no heldout generalization, repair benefit, significance, training or promotion claim."
+}

@@ -1,0 +1,375 @@
+{
+  "scope": "Append-only interpretation of the existing64-result v9 study. No candidate edits or model calls.",
+  "readout_sha256": "e5bd696ac764cdbbc6989a6821d1c3ee53f26f9c76db1d400a0a67644ffa87de",
+  "definition_correction": "The inherited retry_waste rejected counter includes every status:error, including ordinary CommandError nonzero shell exits. It must not be called a parser-rejection or invalid-invocation count. Missing required parameters are reported separately; FileEditError, BudgetExceeded and command errors are also separate.",
+  "arms": {
+    "bf-tools36": {
+      "error_type_counts": {
+        "CommandError": 58,
+        "FileEditError": 11,
+        "missing_required_parameter": 18,
+        "BudgetExceeded": 4,
+        "ValueError": 1,
+        "FileReadError": 1,
+        "TimeoutExceeded": 1
+      },
+      "run_command_exit1_empty_output_containing_grep": 30,
+      "zero_patch_rows": 1,
+      "spirals": [
+        {
+          "task": "fastapi_14419",
+          "first_step": 32,
+          "last_step": 39,
+          "tool": "edit_file",
+          "failed_calls": 8,
+          "wasted_retry_calls": 7,
+          "call_sha256": "f09d16660f0033def645d0c30c7ec604f0b01e6154bc254e79699e38ce12e470",
+          "command_contains_grep": false
+        },
+        {
+          "task": "fastapi_14419",
+          "first_step": 42,
+          "last_step": 44,
+          "tool": "edit_file",
+          "failed_calls": 3,
+          "wasted_retry_calls": 2,
+          "call_sha256": "1f486f63e614827a6ac13c840fb4ec7dd376a9eb0373f7cf0b583b8c58672378",
+          "command_contains_grep": false
+        },
+        {
+          "task": "rich_3454",
+          "first_step": 7,
+          "last_step": 9,
+          "tool": "edit_file",
+          "failed_calls": 3,
+          "wasted_retry_calls": 2,
+          "call_sha256": "c6d368b9f46d5f1b92bea42d1cf33382afa0ed73e41d4d9cf2c8637b3c2ac3b4",
+          "command_contains_grep": false
+        }
+      ],
+      "source_traces": [
+        {
+          "task": "fastapi_9425",
+          "sha256": "812d0ae7d48b3306657e2dfcc9c8f98cdc00faab69aab8f1f6a8072f966d6c61"
+        },
+        {
+          "task": "fastapi_5624",
+          "sha256": "048551f18187835bbe8f20985eb49580efd01d4660b03a9185abe52ce17edc2a"
+        },
+        {
+          "task": "rich_4079",
+          "sha256": "e1a5b557519c8b21ea9ab5c5d6a670038709db1ed6aecd5959a8b094d65eba73"
+        },
+        {
+          "task": "rich_3777",
+          "sha256": "e77fc93f63a8d543726438c53e477cf57f020a574c92ee27737961265de32d1d"
+        },
+        {
+          "task": "fastapi_14873",
+          "sha256": "f65712e7490673e972fd31e7e06bc436799e606e5e96623b20a55b04ef141f97"
+        },
+        {
+          "task": "fastapi_14419",
+          "sha256": "0f1ca1db195982df10752f992a44fe483cfde94279206fdb44c7b33940674e68"
+        },
+        {
+          "task": "rich_3052",
+          "sha256": "54ae2a74a18070bb7679742201d835d1a8a5b1227df355cca56d3dc7842fd36e"
+        },
+        {
+          "task": "rich_3468",
+          "sha256": "a06b1b04ef1ea1f3edc708240bbc2afba00781d17ebce361b059171ea0bb7557"
+        },
+        {
+          "task": "fastapi_14459",
+          "sha256": "492c24a518280ddfedf9a8aa78ee4539138a9e6bd6b7bf5fb98b33f8d5075ffc"
+        },
+        {
+          "task": "fastapi_9753",
+          "sha256": "e120516b7973a53d4b91453585dc3ff34524ddb6bf35613eda88b18398f6d0f6"
+        },
+        {
+          "task": "fastapi_15589",
+          "sha256": "371caca537e0a30facd564251e9d1919524eb5d440a7742e35e3f53b214a7496"
+        },
+        {
+          "task": "rich_3006",
+          "sha256": "5e3b6f7bf617811bd594df8c0444298872ee14e382c3622733c92c323d225d7e"
+        },
+        {
+          "task": "fastapi_14430",
+          "sha256": "80f612be3fc8478b018b241f76ef2f695747f6cfa84abfd40a4375815992a870"
+        },
+        {
+          "task": "fastapi_14485",
+          "sha256": "8237475059ed23da798b5535b5acd0f91554caf92bd06ef848282dad8fcf7b53"
+        },
+        {
+          "task": "rich_4075",
+          "sha256": "58a286da09ae9679441b262d393940ded48ec8b9669355dadb22795f08c7439f"
+        },
+        {
+          "task": "rich_3454",
+          "sha256": "9546167bc6f5fcf632117961416da42378ea521c614c2455913b48827f68b54a"
+        },
+        {
+          "task": "rich_3180",
+          "sha256": "7d4126e8bd44c9df5f73807c20512dc79b4acea5e6ab05f284b144ef62045c7b"
+        },
+        {
+          "task": "fastapi_13537",
+          "sha256": "d64d3a69ffe999b61ea3371bb2c1121b1fd6b06462f1bdccc14347e3e4b2634c"
+        },
+        {
+          "task": "fastapi_13713",
+          "sha256": "c58daeb938bfbe835ec5bc91abdd1174d58e47622a675cc3de3606d65fa48561"
+        },
+        {
+          "task": "fastapi_13786",
+          "sha256": "d6c7d8f0501d87d43a48eb08ff56315263b52fa9df2ec919d13e2906adb12a13"
+        },
+        {
+          "task": "fastapi_13920",
+          "sha256": "986c222d45e84fe26d1697381d48e66b95b86b4a5ed67ffd6976cf54a6ff2862"
+        },
+        {
+          "task": "fastapi_14186",
+          "sha256": "c76ff61822d52a8d93289ce86b989a7f3c30250e3502d6b589d91e57d9adffff"
+        },
+        {
+          "task": "fastapi_14258",
+          "sha256": "b6b14a9828a8bdd3201545761594244315669af243a17a9b4a9f21476f583075"
+        },
+        {
+          "task": "fastapi_14262",
+          "sha256": "a6743a4b96ef8b5234e6d71dfb1988aa1c697b925e9714d264bea03c895a7c6f"
+        },
+        {
+          "task": "fastapi_14266",
+          "sha256": "78fb061f127479589f4f8aac7d902388edb9ab58f5ca7ff3d2c8737e55948a9b"
+        },
+        {
+          "task": "fastapi_14297",
+          "sha256": "3d4a897cfe56cbe2fc201f705a34df2aeedbef2b3ae7095da8d198df2ec0eb4d"
+        },
+        {
+          "task": "fastapi_14303",
+          "sha256": "13be0aad7cb246dbeb3d6f032f7b350fd25fd19391011efc7d4c464c01a75faf"
+        },
+        {
+          "task": "fastapi_14306",
+          "sha256": "e1ca88172b046b4a9f103c7fc342ff2d37b3b95a640068974f5392c8a0affe2b"
+        },
+        {
+          "task": "fastapi_14360",
+          "sha256": "2f564d1038b07302353a48fc11908f89a8353d88010947f3af38db47e9d614c5"
+        },
+        {
+          "task": "fastapi_14371",
+          "sha256": "323dcdeb88f23ec7705c0984ea36dfeb6478880d288d167ec10d97d583df28d5"
+        },
+        {
+          "task": "fastapi_14448",
+          "sha256": "8f5ef3cae05568568c8e7bf6a61a3c8668f1f4d38979b95447f48f3ec67b7349"
+        },
+        {
+          "task": "fastapi_14455",
+          "sha256": "8761a4f88d3f2f6532678bfa986472e2c8b5eebc5162ce3541f872dce969fd49"
+        }
+      ]
+    },
+    "bf-tools36-lora": {
+      "error_type_counts": {
+        "CommandError": 213,
+        "FileEditError": 15,
+        "BudgetExceeded": 1,
+        "ValueError": 2
+      },
+      "run_command_exit1_empty_output_containing_grep": 208,
+      "zero_patch_rows": 21,
+      "spirals": [
+        {
+          "task": "fastapi_5624",
+          "first_step": 28,
+          "last_step": 36,
+          "tool": "run_command",
+          "failed_calls": 9,
+          "wasted_retry_calls": 8,
+          "call_sha256": "6efc611aa9a826f275d0f75dea6dc609ca78ac42082199c379967919fa6d8437",
+          "command_contains_grep": true
+        },
+        {
+          "task": "fastapi_9753",
+          "first_step": 18,
+          "last_step": 37,
+          "tool": "run_command",
+          "failed_calls": 20,
+          "wasted_retry_calls": 19,
+          "call_sha256": "8efba40446f6e74238401995a177c3eedbef67ae9c439133df1c8e5891ecf3b3",
+          "command_contains_grep": true
+        },
+        {
+          "task": "rich_3180",
+          "first_step": 14,
+          "last_step": 37,
+          "tool": "run_command",
+          "failed_calls": 24,
+          "wasted_retry_calls": 23,
+          "call_sha256": "b0efc8805447cf9e9620ce3bb4ec4324d727be37ef3a153f4ffedb53150d56ac",
+          "command_contains_grep": true
+        },
+        {
+          "task": "fastapi_13786",
+          "first_step": 24,
+          "last_step": 28,
+          "tool": "edit_file",
+          "failed_calls": 5,
+          "wasted_retry_calls": 4,
+          "call_sha256": "86229b56ef4654ef7919338335d1b15a98d91238a4b1565afa14b6900b2be787",
+          "command_contains_grep": false
+        },
+        {
+          "task": "fastapi_14455",
+          "first_step": 6,
+          "last_step": 37,
+          "tool": "run_command",
+          "failed_calls": 32,
+          "wasted_retry_calls": 31,
+          "call_sha256": "a506b78d145bf2cc8724860d1618ae6dbd2af9beb385b58addfc993ef17a2fa7",
+          "command_contains_grep": true
+        }
+      ],
+      "source_traces": [
+        {
+          "task": "fastapi_9425",
+          "sha256": "26d83a6654dfb33d28bf186541b63d3b216ffb12901c68de44950c38b614f875"
+        },
+        {
+          "task": "fastapi_5624",
+          "sha256": "ac74c59700f6d85e4b974046a71265cf1d224e933ddcb4c402b90f77258b4505"
+        },
+        {
+          "task": "rich_4079",
+          "sha256": "e8f1fce2aeed816d8f7aa74e7d044dd22056ab264ac47cca60a892dcb3694379"
+        },
+        {
+          "task": "rich_3777",
+          "sha256": "57028e4e75f880ba17f519dd09f25edfcf4a6369e391c98a4af01cba38672701"
+        },
+        {
+          "task": "fastapi_14873",
+          "sha256": "2a50a21bfee6b953af7b493ad3aea10e79885c40e47acfba2fc4ce9ffc075d69"
+        },
+        {
+          "task": "fastapi_14419",
+          "sha256": "e078293fd8167ab23a5af3286023cd93c7f860e8c8d1a71dafe04dd0259244c3"
+        },
+        {
+          "task": "rich_3052",
+          "sha256": "1b351f6bdc8770270bb1ffd47c9d5504d4d932b49cdb72d3cc78a2ed0981c0b7"
+        },
+        {
+          "task": "rich_3468",
+          "sha256": "50ae33f0e63d4b06216857eafa8e8394425240b726d5e77bf34669d87044e70b"
+        },
+        {
+          "task": "fastapi_14459",
+          "sha256": "11adb8afc201cc9c71a54bcb58f3b35b9ce19d2642478ec60822db563af7ffd4"
+        },
+        {
+          "task": "fastapi_9753",
+          "sha256": "6abdce9da74f4dec6a762ae5f3b04c983adb46f0098175938b6ccc915cde41f7"
+        },
+        {
+          "task": "fastapi_15589",
+          "sha256": "c38a74492fbd392fdb5dabec7479f6f26f61de0d218543c63482d665946214ff"
+        },
+        {
+          "task": "rich_3006",
+          "sha256": "16544dce1262bea3eeee48e820c47411c2e34c59ed64355b0195cdbfa7080898"
+        },
+        {
+          "task": "fastapi_14430",
+          "sha256": "1a9b66ce7602b3ee52288592f5fa93f226a2da1e5e49c6594e4737da59ab75f1"
+        },
+        {
+          "task": "fastapi_14485",
+          "sha256": "96d8a30c7b781545f9b901583ba3a2f5106db83a39d4bee9e521d31b7247122a"
+        },
+        {
+          "task": "rich_4075",
+          "sha256": "49031e4046590c6f72fec4db5efc150d33e63224b9fb486837f73514aed8fd33"
+        },
+        {
+          "task": "rich_3454",
+          "sha256": "9c66f023c6a81ee73a3c3a188bb2800a3559d9c38e9001fa90c50aea7dc49522"
+        },
+        {
+          "task": "rich_3180",
+          "sha256": "9c8d24ef61dee8e0cdd8ab960522e8d59cc3ed7afab0328c0102dd42d35092fa"
+        },
+        {
+          "task": "fastapi_13537",
+          "sha256": "165cd6766d7266f91963fc1f349a90508e8f117e0b81324130506afb0ff44120"
+        },
+        {
+          "task": "fastapi_13713",
+          "sha256": "13486ef71975add440b6a61a6d6c597dcc04ef06d59c843fefbab3e9488f3d3d"
+        },
+        {
+          "task": "fastapi_13786",
+          "sha256": "4578358a00ac6a539246e82e58f45a8d9b9c40b4e12b70aa0ad7bc6bb96f6344"
+        },
+        {
+          "task": "fastapi_13920",
+          "sha256": "b5715ef6c80592143035ab89d8fcc948d366560fd28929fc563dee77c8143dd4"
+        },
+        {
+          "task": "fastapi_14186",
+          "sha256": "e0c1292bdc478eb6b63ab22d71dd76d367361b50541db443c9d11bd20056312a"
+        },
+        {
+          "task": "fastapi_14258",
+          "sha256": "4bd173e8d750c8cef9d7c9142d090f8d79db15ca68361f0ca30c359040f56457"
+        },
+        {
+          "task": "fastapi_14262",
+          "sha256": "783659ea3545f5fb269a387e1cbd3d2765480af9fc463edc1092904b95389f47"
+        },
+        {
+          "task": "fastapi_14266",
+          "sha256": "891d4074668b1fd07404f2cba5edcffce42be81cac3160a894a860272b97cc07"
+        },
+        {
+          "task": "fastapi_14297",
+          "sha256": "5aa692083953a04022c52aa3025f1f420594960882c0743a799a789c10995441"
+        },
+        {
+          "task": "fastapi_14303",
+          "sha256": "078cbe1213374fe49b561395f5649b71c68dfd94ad7844b7f9b579f839af75d9"
+        },
+        {
+          "task": "fastapi_14306",
+          "sha256": "b548ebe304e71d9f077632d1a1c1f1fb4a8fae2343992e24fb9d50afa1aa4718"
+        },
+        {
+          "task": "fastapi_14360",
+          "sha256": "5c55d8cc595e3269c1f20f846f1d1cea17e71ce4cedad6b4037ecb7788ea79fb"
+        },
+        {
+          "task": "fastapi_14371",
+          "sha256": "74d8483022b486549247697f2f994dee365dbfd03bfc66caab4f15001c5bee44"
+        },
+        {
+          "task": "fastapi_14448",
+          "sha256": "828733230a0c648ec44e7af151fe73a9d27562a582d81f7fa40038fccf4b02f1"
+        },
+        {
+          "task": "fastapi_14455",
+          "sha256": "bc852a0112ef4a4b11c9ed0421923c14ed491358035f557542234f968ccadcbe"
+        }
+      ]
+    }
+  },
+  "interpretation": "Fewer long usage records and fewer missing-parameter edits did not yield more solved tasks. Tool execution/search repetition is a separate failure mode; observed associations do not establish the cause of all seven paired losses."
+}

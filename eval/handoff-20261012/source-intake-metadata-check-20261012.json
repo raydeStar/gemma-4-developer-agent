@@ -1,0 +1,69 @@
+{
+  "at_utc": "2026-10-12T19:13:19.692072+00:00",
+  "state": "SOURCE_HEADER_COMPATIBILITY_AND_EXCLUSION_CHECK_ONLY",
+  "sources": [
+    {
+      "source": "nebius",
+      "path": "eval/lora/nebius_stage1.jsonl",
+      "bytes": 51583799,
+      "sha256": "2ea215b8296b3e83e23434a4520a7f67d413e25118528d35cda33e493c47a86d",
+      "counts": {
+        "metadata_rows": 421,
+        "competition_metadata_excluded": 0,
+        "transfer_metadata_excluded": 421,
+        "currently_metadata_eligible": 0
+      },
+      "trajectory_or_patch_bodies_decoded": 0
+    },
+    {
+      "source": "scale",
+      "path": "eval/lora/scale_stage1.jsonl",
+      "bytes": 1855866717,
+      "sha256": "4c0db7574170126d0806c30cbf0e26e3820ce768beb76ba15b8d1a7075c85a9a",
+      "counts": {
+        "metadata_rows": 21052,
+        "competition_metadata_excluded": 0,
+        "transfer_metadata_excluded": 16,
+        "currently_metadata_eligible": 21036
+      },
+      "trajectory_or_patch_bodies_decoded": 0
+    },
+    {
+      "source": "oswe",
+      "path": "eval/lora/oswe_stage1.jsonl",
+      "bytes": 784059355,
+      "sha256": "5ca49d6d8b2941c53f0a2224822e25787fe4869aacc3794663695dfbc00bc545",
+      "counts": {
+        "metadata_rows": 9636,
+        "competition_metadata_excluded": 0,
+        "transfer_metadata_excluded": 0,
+        "currently_metadata_eligible": 9636
+      },
+      "trajectory_or_patch_bodies_decoded": 0
+    }
+  ],
+  "synthetic_tests": {
+    "count": 20,
+    "result": "PASS",
+    "command": ".venv-kaggle/Scripts/python.exe -m unittest discover -s dev/lora -p test_*.py -v"
+  },
+  "source_code": [
+    {
+      "path": "dev/lora/source_intake.py",
+      "sha256": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5"
+    },
+    {
+      "path": "dev/lora/convert_openhands.py",
+      "sha256": "9fbf275ea6f5ced1509466c8c2af223eeaf4d472581140ec57a86fb8e12482a1"
+    },
+    {
+      "path": "dev/lora/test_source_intake.py",
+      "sha256": "1d7928b551127b79a0c80ac8175cdcee6a33fe23c6189ccf7378cf805520efa4"
+    }
+  ],
+  "limitations": [
+    "Metadata eligibility is not training admission or verification of trajectory quality.",
+    "No trajectory or patch bodies decoded during the real-file compatibility scan.",
+    "No new converted dataset, training, inference, upload, or alteration of existing datasets."
+  ]
+}

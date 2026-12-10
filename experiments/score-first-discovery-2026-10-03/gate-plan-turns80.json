@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-03T16:59:01.880479+00:00",
+  "policy_sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+  "hypothesis": "Discovery-only budget probe; no qualification protocol or real paired evidence yet.",
+  "mechanism_count": 1,
+  "confidence": {
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      2
+    ],
+    "hard_disqualifiers": [
+      "Newly exposed tool-budget termination failure"
+    ],
+    "rubric_sha256": "7a9219d616884509440f47a70a0613fcff3de9b9a9f3ef1cb7c8bc425d2ce5ee",
+    "assessment_source": {
+      "path": "experiments/downstream-audit-2026-10-03/admission.json",
+      "sha256": "ff8eec82c675cc4ac583d0b52529ef9620856aa562c4562cd453fa7cb539cc87"
+    },
+    "scope": "Preserved hypothesis grade; no new candidate admission or inflation"
+  },
+  "baseline_files": {
+    "agent.yaml": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+    "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+  },
+  "candidate_files": {
+    "agent.yaml": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+    "eval_config.yaml": "2de5e929c90f81027c7908875aadeae48dc56b12ebc86b2813b2511ff5213074"
+  },
+  "runtime": {
+    "path": "experiments/score-first-discovery-2026-10-03/runtime.json",
+    "sha256": "98d957b17bce55bee7607879d4aa95811deab47dacb304e6fa815632e765213b"
+  },
+  "evaluator": {
+    "path": "experiments/score-first-discovery-2026-10-03/cpu-receipt-r2.json",
+    "sha256": "6c08f750e0ea9e0a318922f6268ec2d26b177de2b36ca8c39d992004722293f1"
+  },
+  "eligibility": {
+    "path": "experiments/score-first-discovery-2026-10-03/frozen-inputs.json",
+    "sha256": "d2835bd9511878f8db6b5010255ae2f082fcbd86b8cd5738cc6b4f8cc3fcee59"
+  },
+  "design_task_ids": [
+    "rich_4006",
+    "rich_3934",
+    "fastapi_14786"
+  ],
+  "stages": {},
+  "discovery_only": true
+}

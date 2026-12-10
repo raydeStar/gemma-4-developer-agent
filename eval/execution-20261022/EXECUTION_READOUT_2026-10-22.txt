@@ -1,0 +1,141 @@
+22 October 2026 — tidy adjudication, rejected-edit audit, and resource allocation
+
+Decision
+
+Keep v2-tidy parked. Hold the proposed 28-to-30-call comparison: the bounded
+CPU replay produced no new passing repair. This is insufficient positive
+evidence to buy the paid comparison, not proof that 30 calls can never help.
+No new model inference, paid job, or Kaggle competition submission was launched.
+The owner's verified hosted high is 0.15; the external author's 0.22 is not ours.
+
+Resources verified today
+
+Google Cloud Billing reported $105.80 gross usage for October 1–22 and $105.80
+of savings, leaving $0.00 net cost in that report. The Credits page separately
+showed $175.99 active trial credit (expires January 15, 2027) and $40.00 active
+Google Developer Program credit (displayed expiry October 16, 2027): $215.99
+combined active balance. Expired credit rows were excluded.
+
+The live Vertex job ledger remains 11 historical jobs, zero active jobs,
+44.984 hours, estimated $122.56–$136.59. Against the owner's $175 working cap,
+conservative remaining room is $38.41. These estimates, billing usage and
+credit balances are separate accounting views; no exact reconciliation is
+asserted. Free cloud credits do not increase the authorized experiment cap.
+
+The authenticated Kaggle Model Proxy quota response at 14:35 UTC reported:
+  Daily:   $0 used of $10; $10 available today.
+  Monthly: $20.288421605 used of $100; $79.711578395 available.
+These limits overlap; they are not additive. Monthly refill was returned as
+November 8, 2026 at 02:16:33.152; no daily refill timestamp was returned.
+
+The authenticated Kaggle CLI reported 5.90 GPU quota-hours remaining and
+20 TPU hours, with accelerator refresh October 24 at 00:00 UTC. GPU quota-hours
+are not guaranteed wall hours for every accelerator. The SDK's raw duration
+serialization is preserved in resource-inventory.json; the human-readable
+GPU figure comes from `kaggle quota`.
+
+Local nvidia-smi confirmed RTX 4090, 24,564 MiB total, 1,795 MiB used at the
+latest snapshot (about 22.2 GiB free), 10% utilization. The existing Gemma 31B
+QAT Q4_0 GGUF and llama.cpp runtime are present. No model server was started;
+current inference readiness and throughput were not re-tested.
+
+Resource order, incorporating the owner's correction
+
+1. Existing evidence and local CPU replay.
+2. Free Kaggle API allowance or the local RTX 4090 for a small mechanism
+   comparison, keeping control and candidate on the same backend.
+3. Free Kaggle GPU quota for official-runtime development checks, when the
+   selected hardware and quota can accommodate the frozen experiment.
+4. Vertex only when evidence justifies the experiment and cheaper available
+   resources cannot answer its question adequately.
+
+The existing API proxy drops unsupported sampling fields and has different
+thinking/tool-serving behavior. Local GGUF also differs from scorer W4A16.
+Use these outlets to screen ideas; their wins do not establish scorer timing,
+scorer equivalence, or promotion. The current Kaggle CLI documentation also
+supports local Model Proxy credentials, subject to its restricted model list;
+the older integration's notebook-only comment should not be assumed current.
+https://github.com/Kaggle/kaggle-cli/blob/main/docs/benchmarks.md
+
+Tidy flags
+
+All 108 returned rows remain in the readout: v2 10/54, tidy 9/54; 3 paired
+wins, 4 losses, 47 ties; mean task wall time about 5.08% lower. Excluding the
+already exposure-flagged marshmallow_1524 for sensitivity gives v2 10/53,
+tidy 8/53, 2 wins/4 losses/47 ties. Neither view supports adoption.
+
+pydicom_901: the tidy agent deleted the debug API, changed filereader, ran a
+test at an incorrect path, and exhausted its tools before valid verification.
+This raises an agent-regression concern but does not establish the cause of
+the evaluator's exit 2. sqlfluff_4778: tidy made a late edit and submitted it
+without testing; agent-side evidence does not establish its evaluator exit 4.
+Both causes remain unresolved. They were not relabeled as infrastructure or
+removed. Aggregate speed cannot be attributed causally from four inspected
+traces. Runtime identity and source hashes are retained separately.
+
+Rejected-edit audit
+
+Metadata eligibility checks admitted all 202 existing training tasks across
+20 repositories. All 404 A/B runs had exactly one trace; none were missing.
+Only agent tool events and outcome metadata were analyzed. All 176 denials
+were tool-budget denials, across 121 runs:
+  94 typed edits, 5 possible shell mutations, 22 reads,
+  43 other/read shell commands, 12 verification/Python commands.
+
+79 runs (61 tasks, 15 repositories) contained a denied mutation; 75 were
+originally unsolved and 4 solved. Only 54 runs (48 tasks, 14 repositories)
+proposed a mutation as their FIRST denied call: 49 typed edits and 5 unverified
+shell mutations. The other 25 first proposed edits after rejection feedback;
+they are not faithful live extended-budget continuations. All agent steps
+had at most one tool call, so no multi-call observation was double-attributed.
+
+Bounded CPU replay
+
+Frozen before outcomes: five reconstructable unsolved cases in audit order,
+at most one per repository, plus both solved controls whose first denied call
+was a typed edit. Seven distinct tasks across six repositories. Active Linux
+dependencies matched the staged locks; harness versions and tool-base hash
+matched the archived runtime. Network disabled; two CPU workers; no inference.
+
+Recorded commands and tool arguments reconstructed the saved submitted source
+patch exactly in all seven cases. No guessed undo or model-generated repair
+was used. Results, each attempted once:
+  click_2397:     edit applied; exit 1 before and after; no new pass observed.
+  cfn-lint_3947:  edit applied; exit 1 before and after; no new pass observed.
+  narwhals_2106:  edit would fail because old_string was not found.
+  wtforms_592:    exit 4 before and after, also exit 4 historically; flagged.
+  pystac_984:     exit 1 before and after locally, versus historical exit -1;
+                 baseline drift, inconclusive.
+  werkzeug_2692:  solved control passed before and after.
+  cfn-lint_4023:  solved control passed before and after.
+
+Total worker time was about 66.3 seconds. This is a selected diagnostic, not
+seven independent samples of expected leaderboard lift. Original generation
+allowed 768 seconds with six parallel groups. Three replays had read_file
+argument-binding differences; saved source patches still matched, but full
+observation/process-state equivalence is not claimed. CPU command/verifier
+cap was 120 seconds versus the original bundle's 240; every replayed tool
+finished in under 0.5 seconds and each verifier in under 5 seconds, so the
+smaller cap did not bind. Only verdict metadata/output hashes were retained;
+exit 1 alone cannot certify collection completeness. No automatic retries.
+
+Next action
+
+Do not spend on a 30-call full screen from these observations. For the next
+model experiment, prepare one small context-quality diagnostic on eligible
+already exposed training tasks, using only agent-available evidence and
+including solved controls. Prefer the $10/day Kaggle allowance or local GPU.
+Choose a single change and mechanism measurement before launching. Advance
+to official-runtime/free-GPU confirmation only after a positive signal.
+No outside research task is currently necessary; backend fidelity and a
+discriminating experiment matter more than another broad literature sweep.
+
+Receipts
+
+execution-adjudication.json — refined counts, cases, limitations, evidence hashes
+tidy-adjudication.json — flag observations and unchanged denominators
+billing-observation.json — billing, credit and Vertex accounting distinctions
+resource-inventory.json — authenticated free quota and local GPU observations
+training-audit-eligibility.json — exclusion/consumption metadata bindings
+rejected-edit-summary.json / rejected-edit-details.json — complete audit
+replay-plan.json / replay-results.json / replay/ — frozen selection and all attempts

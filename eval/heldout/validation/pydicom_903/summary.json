@@ -1,0 +1,54 @@
+{
+  "instance_id": "pydicom_903",
+  "source_instance_id": "pydicom__pydicom-903",
+  "repo": "pydicom/pydicom",
+  "base_commit": "88ca0bff105c75a632d7351acb6895b70230fa12",
+  "version": "1.3",
+  "gold_files": [
+    "pydicom/filewriter.py"
+  ],
+  "changed_lines": 57,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pydicom_903",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.382086491008522,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pydicom/pydicom",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.3919,
+      "targeted_test_files": [
+        "pydicom/tests/test_filewriter.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.8813,
+      "artifact": "validation/pydicom_903/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1174,
+  "snapshot_sha256": "3573aa2819b25adcc859f35475eda3d11b53ac79797cafb665c25124293e1997"
+}

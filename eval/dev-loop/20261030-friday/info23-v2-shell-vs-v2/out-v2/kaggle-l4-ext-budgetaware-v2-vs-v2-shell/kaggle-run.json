@@ -1,0 +1,69 @@
+{
+  "label": "kaggle-l4-ext-budgetaware-v2-vs-v2-shell",
+  "started_unix": 1794029784.5795465,
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "phases": [
+    "full54"
+  ],
+  "gpu": "NVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB\nNVIDIA L4, 23034 MiB",
+  "host": {
+    "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+    "executable": "/usr/bin/python3",
+    "nproc": "46",
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\noverlay         8.0T  7.1T  967G  89% /\n/dev/loop2       20G  192K   20G   1% /kaggle/working\noverlay         8.0T  7.1T  967G  89% /",
+    "mem": "total        used        free      shared  buff/cache   available\nMem:             188           1         182           0           4         185\nSwap:              0           0           0",
+    "python312": "/usr/bin/python3.12\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'ensurepip'",
+    "input_listing": "/kaggle/input:\ncompetitions\ndatasets\nmodels\n\n/kaggle/input/competitions:\ngemma-4-developer-agent\n\n/kaggle/input/datasets:\nmetric\nraydestar\n\n/kaggle/input/models:\ngoogle"
+  },
+  "members_sha256": {
+    "bench_config.json": "24cca68003415d4780b3dc67707730ed4c762cd5bcbb59598a9fe421fb30ff76",
+    "bench_entry_gemma.py": "f85de91d681691668e4044fa8f5446ee57794552fe697388e3c28594e6722d97",
+    "bench_heldout.py": "d69381e4621cb9054ff8396ea35300b46ea77226db51cc0b91031a1bf2c4148e",
+    "bench_main_gemma.py": "5abbe199925400715ee9187d633473e37cb43d9d92f21c4a0ceb4d9c83703607",
+    "ext-budgetaware-v2__agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "ext-budgetaware-v2__configs-SLASH-sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "ext-budgetaware-v2__eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "ext-budgetaware-v2__prompts-SLASH-system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+    "ext-budgetaware-v2__SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "kaggle_image_overrides.txt": "750589f0bbb6609a5518b47577e5c5600b818b26d73de16fe6f434a6093463b4",
+    "launch.py": "1f69455ca988fa952316e077f0634f9ea6dfdd66817587def08f7587f8838f65",
+    "queue.json": "2061c353eb89f94583281b7d3ff7e2e779bee0c45f4de0bdcfe1f18027c64748",
+    "run_bench.py": "1edd66bdfad38eff699d61ff6a745bfa50cc18dc3ff7bbf1bf4019285524d55d",
+    "setup_download.py": "2645c704534462a7f0c4dddfa89e8630fb8e1e9008160f6a9c817c2706095021",
+    "setup_install.py": "0fb5c93e23091fec2d08adc5b1a24f5de0d9eadabadb6353a217befe1b2877c2",
+    "v2-shell__agent.yaml": "1c28944fe019e095265b4cdd6414c090259f0d617218c9260b421c6aa669c454",
+    "v2-shell__configs-SLASH-sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "v2-shell__eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "v2-shell__prompts-SLASH-system.md": "79688c43bbf97eecd90bfcc07de4549fb5a404422556378bd50f2f364989e0d1",
+    "v2-shell__SOURCE.md": "063123bd278b4a07d8b444e331a6b95eab3f164baae61862d6d165a048ac7ba7"
+  },
+  "layout": {
+    "/content/kaggle_input/datasets/raydestar/gemma-day-20261014": "/kaggle/input/datasets/raydestar/gemma-day-20261014",
+    "/content/kaggle_input/datasets/raydestar/gemma-heldout": "/kaggle/input/datasets/raydestar/gemma-heldout",
+    "/content/kaggle_input/datasets/metric/gemma-4-developer-agent-wheelhouse": "/kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse",
+    "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "/content/working": "/kaggle/working/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working"
+  },
+  "heldout_data": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "ensurepip_present": false,
+  "install_minutes": 2.5,
+  "bench_python": "/content/py312/bin/python",
+  "phase_results": {
+    "full54": {
+      "returncode": 0,
+      "cutoff": false,
+      "rows": 46,
+      "complete": true,
+      "infrastructure_rows": 0,
+      "resolved": {
+        "ext-budgetaware-v2": 15,
+        "v2-shell": 10
+      },
+      "minutes_since_start": 138.2
+    }
+  },
+  "env_smoke_minutes": 2.6,
+  "verdict": "COMPLETE_AWAITING_READOUT",
+  "finished_unix": 1794038075.93843,
+  "session_minutes": 138.2
+}

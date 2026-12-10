@@ -1,0 +1,269 @@
+{
+  "at_utc": "2026-10-12T22:17:21.592817+00:00",
+  "state": "CPU_ENVIRONMENT_CHECKPOINT",
+  "previous_goal_turn": "PROGRESS: corrected Docker metadata binding, original preparation failure retained.",
+  "roster_tasks": 16,
+  "initial_controls_passed": 1,
+  "rows": [
+    {
+      "instance_id": "frictionlessdata_frictionless-py_pr1047",
+      "repository": "frictionlessdata/frictionless-py",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "CONTROL_PREPARATION_OR_EXECUTION_FAILED",
+      "initial_controls_passed": false,
+      "arms": [],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/failure.json"
+    },
+    {
+      "instance_id": "frictionlessdata_frictionless-py_pr806",
+      "repository": "frictionlessdata/frictionless-py",
+      "image_resolved": true,
+      "reference_parses": false,
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "initial_controls_passed": false,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "FAIL",
+          "stage": "verification",
+          "passed": 365,
+          "failed": 2,
+          "expected": 367,
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "f2p_failed": 2,
+          "p2p_passed": 365
+        },
+        {
+          "arm": "reference",
+          "state": "ERROR",
+          "stage": "reference-apply"
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/frictionlessdata_frictionless-py_pr806/result.json"
+    },
+    {
+      "instance_id": "fetchai_cosmpy_pr2",
+      "repository": "fetchai/cosmpy",
+      "image_resolved": false,
+      "reference_parses": true,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "fetchai_cosmpy_pr1",
+      "repository": "fetchai/cosmpy",
+      "image_resolved": false,
+      "reference_parses": true,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "dbader_schedule_pr64",
+      "repository": "dbader/schedule",
+      "image_resolved": false,
+      "reference_parses": false,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "dbader_schedule_pr15",
+      "repository": "dbader/schedule",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "initial_controls_passed": true,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "FAIL",
+          "stage": "verification",
+          "passed": 10,
+          "failed": 1,
+          "expected": 11,
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "f2p_failed": 1,
+          "p2p_passed": 10
+        },
+        {
+          "arm": "reference",
+          "state": "PASS",
+          "stage": "verification",
+          "passed": 11,
+          "failed": 0,
+          "expected": 11,
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "f2p_failed": 0,
+          "p2p_passed": 10
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/dbader_schedule_pr15/result.json"
+    },
+    {
+      "instance_id": "more-itertools_more-itertools_pr1095",
+      "repository": "more-itertools/more-itertools",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "initial_controls_passed": false,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "ERROR",
+          "stage": "verification",
+          "passed": 0,
+          "failed": 0,
+          "expected": 605,
+          "reason": "UNEXPECTED_OR_REPEATED_TEST_PHASE",
+          "f2p_failed": 0,
+          "p2p_passed": 0
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr1095/result.json"
+    },
+    {
+      "instance_id": "more-itertools_more-itertools_pr503",
+      "repository": "more-itertools/more-itertools",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "initial_controls_passed": false,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "ERROR",
+          "stage": "verification",
+          "passed": 0,
+          "failed": 0,
+          "expected": 409,
+          "reason": "UNEXPECTED_OR_REPEATED_TEST_PHASE",
+          "f2p_failed": 0,
+          "p2p_passed": 0
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr503/result.json"
+    },
+    {
+      "instance_id": "livekit_python-sdks_pr194",
+      "repository": "livekit/python-sdks",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "livekit_python-sdks_pr163",
+      "repository": "livekit/python-sdks",
+      "image_resolved": true,
+      "reference_parses": false,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "pallets-eco_flask-debugtoolbar_pr242",
+      "repository": "pallets-eco/flask-debugtoolbar",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "pallets-eco_flask-debugtoolbar_pr250",
+      "repository": "pallets-eco/flask-debugtoolbar",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "h5io_h5io_pr79",
+      "repository": "h5io/h5io",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "h5io_h5io_pr69",
+      "repository": "h5io/h5io",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "NOT_STARTED",
+      "initial_controls_passed": false
+    },
+    {
+      "instance_id": "dbt-labs_dbt-common_pr314",
+      "repository": "dbt-labs/dbt-common",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "PREPARATION_UNSUPPORTED_PATCH_FORMAT",
+      "initial_controls_passed": false,
+      "patch_format_metadata": {
+        "patch": {
+          "git_diff_header": true,
+          "unified_diff_header": false,
+          "email_patch_header": false,
+          "empty": false
+        },
+        "f2p_patch": {
+          "git_diff_header": false,
+          "unified_diff_header": false,
+          "email_patch_header": false,
+          "empty": true
+        }
+      }
+    },
+    {
+      "instance_id": "dbt-labs_dbt-common_pr323",
+      "repository": "dbt-labs/dbt-common",
+      "image_resolved": true,
+      "reference_parses": true,
+      "state": "PREPARATION_UNSUPPORTED_PATCH_FORMAT",
+      "initial_controls_passed": false,
+      "patch_format_metadata": {
+        "patch": {
+          "git_diff_header": true,
+          "unified_diff_header": false,
+          "email_patch_header": false,
+          "empty": false
+        },
+        "f2p_patch": {
+          "git_diff_header": false,
+          "unified_diff_header": false,
+          "email_patch_header": false,
+          "empty": true
+        }
+      }
+    }
+  ],
+  "reference_syntax_rejections": 3,
+  "missing_images": 3,
+  "batch_worker_pid": 221447,
+  "batch_process_live_observed": true,
+  "batch_terminal_exists": false,
+  "owned_containers": [],
+  "free_c_drive_bytes": 91095662592,
+  "this_turn_cpu_unit_tests_passed": 14,
+  "this_turn_upstream_synthetic_patch_probe_cases": 1,
+  "raw_patch_bodies_displayed": 0,
+  "gpu_calls": 0,
+  "inference_calls": 0,
+  "paid_calls": 0,
+  "training": false,
+  "source_hashes": {
+    "eval/lora/recovery-review-20261012/prospective-roster/patch-framing-audit-20261012-r2/result.json": "60c9c25ae7fbc3562784d01602bfa147d2476f50537295d6329a7878c6ebb6ee",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/failure.json": "37b6eea3850b8a0373a6a5368b7a9fcbe8b2a203bb3cfe94cd5de340c540ecbc",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/frictionlessdata_frictionless-py_pr806/result.json": "0bf3ec09675ea0fa11f09b8efc189be85a3434a2590b651c345c79ac0ab1c7c4",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/dbader_schedule_pr15/result.json": "66e5a2114a029c4155d44d22bbf2b86d0a4edfc54e2dd24715e4467db8305b80",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr1095/result.json": "6059bb18043b0a650d74fe42479c35680561fc18c1e2031df92597dc2a4a4e89",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v2/more-itertools_more-itertools_pr503/result.json": "62a2bbaa464eeb8c45b329def5f1e8f3b50b8a96442657089feca29e3c8022ab"
+  },
+  "owner_gpu_hold": "Active until affirmative owner release. No restart.",
+  "campaign_launchable": false,
+  "remaining": [
+    "Finish every scheduled CPU control and classify infrastructure separately.",
+    "Resolve source-patch format and unavailable-image issues under explicit future plans; no retries or replacements.",
+    "Full runtime-state capture/restore and real serving/token verification.",
+    "Teacher/provider, hard cost bound and eventual training admission."
+  ]
+}

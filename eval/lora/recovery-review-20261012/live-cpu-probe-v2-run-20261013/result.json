@@ -1,0 +1,59 @@
+{
+ "artifact_bytes": 109997,
+ "automatic_retry": false,
+ "container_receipts": [
+  {
+   "id": "e6e207941dbc6211fb0056714183413b6a12471b9bb00591f4d7451186845c03",
+   "owner": "synthetic-cpu-probe-builder",
+   "removal_attempted": true,
+   "removed": true
+  },
+  {
+   "id": "e3a7122a2662dec3a7edbe69593aec8cb7a6c96f1ae96dc1076b869d5bf9a01e",
+   "owner": "recovery-episode-ddb64bbe-510d-48e5-a801-5cf34e05e101",
+   "removal_attempted": true,
+   "removed": true
+  }
+ ],
+ "elapsed_seconds": 18.028,
+ "episode_state": "EPISODE_ERROR_NO_RETRY",
+ "exception_type": "ValueError",
+ "export_files": [],
+ "final_host_observation": {
+  "free_bytes": 100325515264,
+  "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c"
+ },
+ "gpu_devices": 0,
+ "host_observations": [
+  {
+   "at_utc": "2026-10-13T02:54:09.778356+00:00",
+   "free_bytes": 100325658624,
+   "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+   "phase": "before-container-0"
+  },
+  {
+   "at_utc": "2026-10-13T02:54:25.690629+00:00",
+   "free_bytes": 100325818368,
+   "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+   "phase": "before-container-1"
+  }
+ ],
+ "images_deleted": 0,
+ "owned_containers_removed": true,
+ "paid_calls": 0,
+ "physical_delta_includes_unrelated_host_activity": true,
+ "prepared_image_id": "sha256:bdb8ced2c86adc744c7664e4c1ca313fb2aada73f72e9b522a69a25afd50e017",
+ "real_model_calls": 0,
+ "real_tasks_consumed": 0,
+ "scripted_dispatches": [
+  0,
+  0,
+  0
+ ],
+ "source_image": "aweaiteam/scaleswe@sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+ "state": "SYNTHETIC_PROBE_FAILED_NO_RETRY",
+ "synthetic_only": true,
+ "traceback": "[removed: competition task data]",
+ "training_admission": false,
+ "working_allowance_is_not_a_hard_docker_quota": true
+}

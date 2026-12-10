@@ -1,0 +1,39 @@
+{
+  "kind": "CPU_ENGINEERING_INTEGRATION",
+  "started_utc": "2026-10-03T21:26:54.899558+00:00",
+  "change": "Require an explicit AGENT_WORKFLOW_TOOLS consumer binding; no inferred checkout path.",
+  "baseline": [
+    {
+      "path": "dev/workflow.ps1",
+      "sha256": "d5e946d4f6705e84155546f9fe10a1e89fe3bacb4d8f0035c925e50c1193d6c2"
+    },
+    {
+      "path": "DEVELOPMENT_WORKFLOW.md",
+      "sha256": "008164e49f4d237b5cc5817159c4d695d0603b66a2c1984868f6e53a83560eb0"
+    }
+  ],
+  "registered_checks": "dev/workflow.json",
+  "check_bounds_seconds": {
+    "promotion-contracts": 120,
+    "prepared-preflight": 300
+  },
+  "fixture": "Existing public promotion-gate Fixture with zero runs; never actual competition task content.",
+  "acceptance": [
+    "Existing handoff inspected before change",
+    "Unset/missing dependency exits 2; valid binding forwards native exit",
+    "Registered checks pass",
+    "Empty synthetic run evidence stays BLOCKED",
+    "Protected identities unchanged"
+  ],
+  "decision_authority": "PROMOTION_POLICY.md and existing schema-1 promotion_gate.py; no efficacy decision from helper",
+  "model_calls": 0,
+  "data_boundaries": {
+    "consumed": [
+      "Public engineering source and already-public synthetic fixtures"
+    ],
+    "untouched": [
+      "All competition task bodies, sealed/holdout/quarantine and hidden test material"
+    ]
+  },
+  "measurement": "Elapsed cycle from this timestamp through final handoff; command times measured separately; human interventions counted during execution. No comparable baseline, no productivity claim."
+}

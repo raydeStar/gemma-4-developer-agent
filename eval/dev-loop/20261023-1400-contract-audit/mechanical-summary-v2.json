@@ -1,0 +1,3804 @@
+{
+ "runs": [
+  {
+   "run_id": "cfn-lint_3965--legacy_a--base",
+   "task": "cfn-lint_3965",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.4761223900000005,
+   "log_sha256": "128f28f40f24ffdf0eff2f1c0789346f574cd97d34b29135bfc5b2022f19f7d9",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 15
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 102,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/cfnlint/rules/functions/RefFormat.py:27:__init__",
+    "src/cfnlint/rules/functions/RefFormat.py:31:_filter_schema",
+    "src/cfnlint/rules/functions/RefFormat.py:56:validate"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "cfn-lint_3965--issue_nodes--base",
+   "task": "cfn-lint_3965",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.2699119039999687,
+   "log_sha256": "ae6a87539267f9d4512764dbe4bc483725c178c857c98876bef6d5514047f5b4",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 7,
+    "failed": 1
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 150,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/cfnlint/rules/functions/RefFormat.py:18:RefFormat",
+    "src/cfnlint/rules/functions/RefFormat.py:1:<module>",
+    "src/cfnlint/rules/functions/RefFormat.py:27:__init__"
+   ],
+   "call_failures": [
+    {
+     "node": "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.007390642000018488,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "cfn-lint_3965--legacy_a--a",
+   "task": "cfn-lint_3965",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.0683868830000165,
+   "log_sha256": "57c5215bfd04f142c9e8c29a2a93e0d74f8cc9c11aa9c7660ba46dffa05288fb",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 15
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 102,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/cfnlint/rules/functions/RefFormat.py:27:__init__",
+    "src/cfnlint/rules/functions/RefFormat.py:31:_filter_schema",
+    "src/cfnlint/rules/functions/RefFormat.py:56:validate"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "cfn-lint_3965--issue_nodes--a",
+   "task": "cfn-lint_3965",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.2983986479999885,
+   "log_sha256": "39f74a4943b8ecac7a665795dd359e7e52faad2de6f40d670aa7e8b811cfe120",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 7,
+    "failed": 1
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 150,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/cfnlint/rules/functions/RefFormat.py:18:RefFormat",
+    "src/cfnlint/rules/functions/RefFormat.py:1:<module>",
+    "src/cfnlint/rules/functions/RefFormat.py:27:__init__"
+   ],
+   "call_failures": [
+    {
+     "node": "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.008371904999989965,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "cfn-lint_3965--legacy_a--b",
+   "task": "cfn-lint_3965",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.1805695679998962,
+   "log_sha256": "f850659d42d498068956a3f5c29589001224e97e60411247847ada649d702394",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 15
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 102,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/cfnlint/rules/functions/RefFormat.py:27:__init__",
+    "src/cfnlint/rules/functions/RefFormat.py:31:_filter_schema",
+    "src/cfnlint/rules/functions/RefFormat.py:56:validate"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "cfn-lint_3965--issue_nodes--b",
+   "task": "cfn-lint_3965",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.3419619649999959,
+   "log_sha256": "c1f24ce380a940fd556cc91fca8cc2dfdfdd2ed76767fe2ee22c998fff22bbac",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 7,
+    "failed": 1
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 150,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/cfnlint/rules/functions/RefFormat.py:18:RefFormat",
+    "src/cfnlint/rules/functions/RefFormat.py:1:<module>",
+    "src/cfnlint/rules/functions/RefFormat.py:27:__init__"
+   ],
+   "call_failures": [
+    {
+     "node": "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.008517901000004713,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "RDT_977--legacy_a--base",
+   "task": "RDT_977",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.874000709000029,
+   "log_sha256": "0d60100abe3fcc9deee80c96944cf3f399b6c9c886e06c474768ad4950d7c8f3",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 109
+   },
+   "setup_teardown_failures": [
+    "tests/integration/test_transformers.py::test_transformer[BinaryEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[UniformEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[FrequencyEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[OneHotEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[LabelEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[UnixTimestampEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[OptimizedTimestampEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[IDGenerator]",
+    "tests/integration/test_transformers.py::test_transformer[RegexGenerator]",
+    "tests/integration/test_transformers.py::test_transformer[FloatFormatter]",
+    "tests/integration/test_transformers.py::test_transformer[GaussianNormalizer]",
+    "tests/integration/test_transformers.py::test_transformer[ClusterBasedNormalizer]",
+    "tests/integration/test_transformers.py::test_transformer[LogitScaler]",
+    "tests/integration/test_transformers.py::test_transformer[LogScaler]",
+    "tests/integration/test_transformers.py::test_transformer[AnonymizedFaker]",
+    "tests/integration/test_transformers.py::test_transformer[PseudoAnonymizedFaker]"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 27,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "rdt/transformers/datetime.py:54:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "RDT_977--issue_nodes--base",
+   "task": "RDT_977",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.4197398329999942,
+   "log_sha256": "37c5bcba3910924c2bddc57a1f6f83ba9b0f839558fea2d57e58653169cc928f",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 27,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "rdt/transformers/datetime.py:109:_transform_helper",
+    "rdt/transformers/datetime.py:119:_reverse_transform_helper",
+    "rdt/transformers/datetime.py:128:_fit",
+    "rdt/transformers/datetime.py:155:_set_fitted_parameters",
+    "rdt/transformers/datetime.py:190:_transform",
+    "rdt/transformers/datetime.py:203:_reverse_transform",
+    "rdt/transformers/datetime.py:54:__init__",
+    "rdt/transformers/datetime.py:72:_convert_to_datetime"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "RDT_977--legacy_a--a",
+   "task": "RDT_977",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.3251168399999642,
+   "log_sha256": "4e5fc44a81e16bcbffd40ee804e9b05d7db0bdd04f27c29afcf0af13dab9a018",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 109
+   },
+   "setup_teardown_failures": [
+    "tests/integration/test_transformers.py::test_transformer[BinaryEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[UniformEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[FrequencyEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[OneHotEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[LabelEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[UnixTimestampEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[OptimizedTimestampEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[IDGenerator]",
+    "tests/integration/test_transformers.py::test_transformer[RegexGenerator]",
+    "tests/integration/test_transformers.py::test_transformer[FloatFormatter]",
+    "tests/integration/test_transformers.py::test_transformer[GaussianNormalizer]",
+    "tests/integration/test_transformers.py::test_transformer[ClusterBasedNormalizer]",
+    "tests/integration/test_transformers.py::test_transformer[LogitScaler]",
+    "tests/integration/test_transformers.py::test_transformer[LogScaler]",
+    "tests/integration/test_transformers.py::test_transformer[AnonymizedFaker]",
+    "tests/integration/test_transformers.py::test_transformer[PseudoAnonymizedFaker]"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 27,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "rdt/transformers/datetime.py:54:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "RDT_977--issue_nodes--a",
+   "task": "RDT_977",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.5307104259999278,
+   "log_sha256": "5ca4766fcf5e3c2a3542bd798f1026a51be9eeb4cbb807e6a7108ca61427613b",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 27,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "rdt/transformers/datetime.py:109:_transform_helper",
+    "rdt/transformers/datetime.py:119:_reverse_transform_helper",
+    "rdt/transformers/datetime.py:128:_fit",
+    "rdt/transformers/datetime.py:155:_set_fitted_parameters",
+    "rdt/transformers/datetime.py:190:_transform",
+    "rdt/transformers/datetime.py:203:_reverse_transform",
+    "rdt/transformers/datetime.py:54:__init__",
+    "rdt/transformers/datetime.py:72:_convert_to_datetime"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "RDT_977--legacy_a--b",
+   "task": "RDT_977",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.476500248000093,
+   "log_sha256": "b24c1b55916ac278e1188f46f67d16c9ce8a57456b85810067ca412d875d1dc0",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 109
+   },
+   "setup_teardown_failures": [
+    "tests/integration/test_transformers.py::test_transformer[BinaryEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[UniformEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[FrequencyEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[OneHotEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[LabelEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[UnixTimestampEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[OptimizedTimestampEncoder]",
+    "tests/integration/test_transformers.py::test_transformer[IDGenerator]",
+    "tests/integration/test_transformers.py::test_transformer[RegexGenerator]",
+    "tests/integration/test_transformers.py::test_transformer[FloatFormatter]",
+    "tests/integration/test_transformers.py::test_transformer[GaussianNormalizer]",
+    "tests/integration/test_transformers.py::test_transformer[ClusterBasedNormalizer]",
+    "tests/integration/test_transformers.py::test_transformer[LogitScaler]",
+    "tests/integration/test_transformers.py::test_transformer[LogScaler]",
+    "tests/integration/test_transformers.py::test_transformer[AnonymizedFaker]",
+    "tests/integration/test_transformers.py::test_transformer[PseudoAnonymizedFaker]"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 27,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "rdt/transformers/datetime.py:54:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "RDT_977--issue_nodes--b",
+   "task": "RDT_977",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.533943081000075,
+   "log_sha256": "80ee87a49ff390d98180c7ce955013dd9cba7e44169cefdf47874846d8aa5595",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 27,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "rdt/transformers/datetime.py:109:_transform_helper",
+    "rdt/transformers/datetime.py:119:_reverse_transform_helper",
+    "rdt/transformers/datetime.py:128:_fit",
+    "rdt/transformers/datetime.py:155:_set_fitted_parameters",
+    "rdt/transformers/datetime.py:190:_transform",
+    "rdt/transformers/datetime.py:203:_reverse_transform",
+    "rdt/transformers/datetime.py:54:__init__",
+    "rdt/transformers/datetime.py:72:_convert_to_datetime"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "docformatter_177--legacy_a--base",
+   "task": "docformatter_177",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.0409796620000407,
+   "log_sha256": "a32f933fcc94d14f17b15e3f2d4adb03313f9b9441f406a3b6953401ee4073e7",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 109,
+    "skipped": 1
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/docformatter/format.py:223:_do_format_code",
+    "src/docformatter/format.py:243:_format_code",
+    "src/docformatter/format.py:328:_do_format_docstring",
+    "src/docformatter/format.py:405:_do_format_oneline_docstring",
+    "src/docformatter/format.py:453:_do_format_multiline_docstring",
+    "src/docformatter/format.py:510:_do_remove_blank_lines_after_definitions",
+    "src/docformatter/format.py:553:_do_remove_blank_lines_after_docstring",
+    "src/docformatter/format.py:605:_do_strip_docstring",
+    "src/docformatter/format.py:82:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "docformatter_177--issue_nodes--base",
+   "task": "docformatter_177",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.399454406000018,
+   "log_sha256": "807eecaf49e9f4c15a0bc8b6fdc7ccf74d3732af17d6ca4809af3ca0bfc1a391",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/docformatter/format.py:223:_do_format_code",
+    "src/docformatter/format.py:243:_format_code",
+    "src/docformatter/format.py:328:_do_format_docstring",
+    "src/docformatter/format.py:405:_do_format_oneline_docstring",
+    "src/docformatter/format.py:453:_do_format_multiline_docstring",
+    "src/docformatter/format.py:510:_do_remove_blank_lines_after_definitions",
+    "src/docformatter/format.py:553:_do_remove_blank_lines_after_docstring",
+    "src/docformatter/format.py:605:_do_strip_docstring",
+    "src/docformatter/format.py:82:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "docformatter_177--legacy_a--a",
+   "task": "docformatter_177",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.9674683629999663,
+   "log_sha256": "f9dc8dff9d9fd2a3f868afce2ae1c3ad6ae0617051759f1fed547975044a1ba5",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 109,
+    "skipped": 1
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/docformatter/format.py:223:_do_format_code",
+    "src/docformatter/format.py:243:_format_code",
+    "src/docformatter/format.py:328:_do_format_docstring",
+    "src/docformatter/format.py:405:_do_format_oneline_docstring",
+    "src/docformatter/format.py:453:_do_format_multiline_docstring",
+    "src/docformatter/format.py:510:_do_remove_blank_lines_after_definitions",
+    "src/docformatter/format.py:553:_do_remove_blank_lines_after_docstring",
+    "src/docformatter/format.py:606:_do_strip_docstring",
+    "src/docformatter/format.py:82:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "docformatter_177--issue_nodes--a",
+   "task": "docformatter_177",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.36667686600003435,
+   "log_sha256": "2a97dc97eb585355db682429ab555eb187c4c9e03e66a2472bafa791c823e30d",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/docformatter/format.py:223:_do_format_code",
+    "src/docformatter/format.py:243:_format_code",
+    "src/docformatter/format.py:328:_do_format_docstring",
+    "src/docformatter/format.py:405:_do_format_oneline_docstring",
+    "src/docformatter/format.py:453:_do_format_multiline_docstring",
+    "src/docformatter/format.py:510:_do_remove_blank_lines_after_definitions",
+    "src/docformatter/format.py:553:_do_remove_blank_lines_after_docstring",
+    "src/docformatter/format.py:606:_do_strip_docstring",
+    "src/docformatter/format.py:82:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "docformatter_177--legacy_a--b",
+   "task": "docformatter_177",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.9684439920000614,
+   "log_sha256": "d92d46c41c8334564a8976b81342ca4a098f57e009bc613c09bd857cc3a3ee0a",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 109,
+    "skipped": 1
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/docformatter/format.py:223:_do_format_code",
+    "src/docformatter/format.py:243:_format_code",
+    "src/docformatter/format.py:328:_do_format_docstring",
+    "src/docformatter/format.py:405:_do_format_oneline_docstring",
+    "src/docformatter/format.py:453:_do_format_multiline_docstring",
+    "src/docformatter/format.py:510:_do_remove_blank_lines_after_definitions",
+    "src/docformatter/format.py:553:_do_remove_blank_lines_after_docstring",
+    "src/docformatter/format.py:609:_do_strip_docstring",
+    "src/docformatter/format.py:82:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "docformatter_177--issue_nodes--b",
+   "task": "docformatter_177",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.37722409700006665,
+   "log_sha256": "2d321e9aabec39fca73b41c8aab059a00169a42bc7f68a6efa429a79bff9a104",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/docformatter/format.py:223:_do_format_code",
+    "src/docformatter/format.py:243:_format_code",
+    "src/docformatter/format.py:328:_do_format_docstring",
+    "src/docformatter/format.py:405:_do_format_oneline_docstring",
+    "src/docformatter/format.py:453:_do_format_multiline_docstring",
+    "src/docformatter/format.py:510:_do_remove_blank_lines_after_definitions",
+    "src/docformatter/format.py:553:_do_remove_blank_lines_after_docstring",
+    "src/docformatter/format.py:609:_do_strip_docstring",
+    "src/docformatter/format.py:82:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "jinja_1665--legacy_a--base",
+   "task": "jinja_1665",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.31847368399996867,
+   "log_sha256": "baf28a62c79b297b9c624cfeb709a179de8282e3357229b973df197933f9f71c",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 5
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 0,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/jinja2/idtracking.py:115:declare_parameter",
+    "src/jinja2/idtracking.py:119:load",
+    "src/jinja2/idtracking.py:123:branch_update",
+    "src/jinja2/idtracking.py:150:dump_stores",
+    "src/jinja2/idtracking.py:178:__init__",
+    "src/jinja2/idtracking.py:181:_simple_visit",
+    "src/jinja2/idtracking.py:205:visit_For",
+    "src/jinja2/idtracking.py:238:__init__",
+    "src/jinja2/idtracking.py:241:visit_Name",
+    "src/jinja2/idtracking.py:255:visit_If",
+    "src/jinja2/idtracking.py:259:inner_visit",
+    "src/jinja2/idtracking.py:25:symbols_for_node",
+    "src/jinja2/idtracking.py:273:visit_Macro",
+    "src/jinja2/idtracking.py:289:visit_Assign",
+    "src/jinja2/idtracking.py:294:visit_For",
+    "src/jinja2/idtracking.py:317:visit_Block",
+    "src/jinja2/idtracking.py:34:__init__",
+    "src/jinja2/idtracking.py:49:analyze_node",
+    "src/jinja2/idtracking.py:53:_define_ref",
+    "src/jinja2/idtracking.py:71:find_ref",
+    "src/jinja2/idtracking.py:89:copy",
+    "src/jinja2/idtracking.py:97:store"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "jinja_1665--issue_nodes--base",
+   "task": "jinja_1665",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.47417870999993283,
+   "log_sha256": "dbd6b819e43630a9f7c0dff86483c3bcdb0efae1330d877294e335457298ea68",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 0,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/jinja2/idtracking.py:119:load",
+    "src/jinja2/idtracking.py:123:branch_update",
+    "src/jinja2/idtracking.py:178:__init__",
+    "src/jinja2/idtracking.py:181:_simple_visit",
+    "src/jinja2/idtracking.py:238:__init__",
+    "src/jinja2/idtracking.py:241:visit_Name",
+    "src/jinja2/idtracking.py:255:visit_If",
+    "src/jinja2/idtracking.py:259:inner_visit",
+    "src/jinja2/idtracking.py:34:__init__",
+    "src/jinja2/idtracking.py:49:analyze_node",
+    "src/jinja2/idtracking.py:53:_define_ref",
+    "src/jinja2/idtracking.py:62:find_load",
+    "src/jinja2/idtracking.py:71:find_ref",
+    "src/jinja2/idtracking.py:80:ref",
+    "src/jinja2/idtracking.py:89:copy"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "jinja_1665--legacy_a--a",
+   "task": "jinja_1665",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.3172058459999789,
+   "log_sha256": "b0601b29fe9807c547d7148b6ddc88b901276c7278c23eea1d126daaae3e20c2",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 5
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 0,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/jinja2/idtracking.py:115:declare_parameter",
+    "src/jinja2/idtracking.py:119:load",
+    "src/jinja2/idtracking.py:123:branch_update",
+    "src/jinja2/idtracking.py:149:dump_stores",
+    "src/jinja2/idtracking.py:177:__init__",
+    "src/jinja2/idtracking.py:180:_simple_visit",
+    "src/jinja2/idtracking.py:204:visit_For",
+    "src/jinja2/idtracking.py:237:__init__",
+    "src/jinja2/idtracking.py:240:visit_Name",
+    "src/jinja2/idtracking.py:254:visit_If",
+    "src/jinja2/idtracking.py:258:inner_visit",
+    "src/jinja2/idtracking.py:25:symbols_for_node",
+    "src/jinja2/idtracking.py:272:visit_Macro",
+    "src/jinja2/idtracking.py:288:visit_Assign",
+    "src/jinja2/idtracking.py:293:visit_For",
+    "src/jinja2/idtracking.py:316:visit_Block",
+    "src/jinja2/idtracking.py:34:__init__",
+    "src/jinja2/idtracking.py:49:analyze_node",
+    "src/jinja2/idtracking.py:53:_define_ref",
+    "src/jinja2/idtracking.py:71:find_ref",
+    "src/jinja2/idtracking.py:89:copy",
+    "src/jinja2/idtracking.py:97:store"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "jinja_1665--issue_nodes--a",
+   "task": "jinja_1665",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.527917910000042,
+   "log_sha256": "3a4f7fdbbb95e0879392433460e7d8cc10990525d6199ba96883f10df5a8ae4c",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 0,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/jinja2/idtracking.py:119:load",
+    "src/jinja2/idtracking.py:123:branch_update",
+    "src/jinja2/idtracking.py:177:__init__",
+    "src/jinja2/idtracking.py:180:_simple_visit",
+    "src/jinja2/idtracking.py:237:__init__",
+    "src/jinja2/idtracking.py:240:visit_Name",
+    "src/jinja2/idtracking.py:254:visit_If",
+    "src/jinja2/idtracking.py:258:inner_visit",
+    "src/jinja2/idtracking.py:34:__init__",
+    "src/jinja2/idtracking.py:49:analyze_node",
+    "src/jinja2/idtracking.py:53:_define_ref",
+    "src/jinja2/idtracking.py:62:find_load",
+    "src/jinja2/idtracking.py:71:find_ref",
+    "src/jinja2/idtracking.py:80:ref",
+    "src/jinja2/idtracking.py:89:copy"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "jinja_1665--legacy_a--b",
+   "task": "jinja_1665",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.28667562999999063,
+   "log_sha256": "3fa4d130871bd8f9fcab281bc8f2c5421e0ef6debfe2936b18430cf2afcf42a5",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 5
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 0,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/jinja2/idtracking.py:115:declare_parameter",
+    "src/jinja2/idtracking.py:119:load",
+    "src/jinja2/idtracking.py:123:branch_update",
+    "src/jinja2/idtracking.py:147:dump_stores",
+    "src/jinja2/idtracking.py:175:__init__",
+    "src/jinja2/idtracking.py:178:_simple_visit",
+    "src/jinja2/idtracking.py:202:visit_For",
+    "src/jinja2/idtracking.py:235:__init__",
+    "src/jinja2/idtracking.py:238:visit_Name",
+    "src/jinja2/idtracking.py:252:visit_If",
+    "src/jinja2/idtracking.py:256:inner_visit",
+    "src/jinja2/idtracking.py:25:symbols_for_node",
+    "src/jinja2/idtracking.py:270:visit_Macro",
+    "src/jinja2/idtracking.py:286:visit_Assign",
+    "src/jinja2/idtracking.py:291:visit_For",
+    "src/jinja2/idtracking.py:314:visit_Block",
+    "src/jinja2/idtracking.py:34:__init__",
+    "src/jinja2/idtracking.py:49:analyze_node",
+    "src/jinja2/idtracking.py:53:_define_ref",
+    "src/jinja2/idtracking.py:71:find_ref",
+    "src/jinja2/idtracking.py:89:copy",
+    "src/jinja2/idtracking.py:97:store"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "jinja_1665--issue_nodes--b",
+   "task": "jinja_1665",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.5089428699999416,
+   "log_sha256": "55d1a244b0121137c9fcbfc36e751f68cc30d873eba22ed6059a0d2bea3b670b",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 0,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/jinja2/idtracking.py:119:load",
+    "src/jinja2/idtracking.py:123:branch_update",
+    "src/jinja2/idtracking.py:175:__init__",
+    "src/jinja2/idtracking.py:178:_simple_visit",
+    "src/jinja2/idtracking.py:235:__init__",
+    "src/jinja2/idtracking.py:238:visit_Name",
+    "src/jinja2/idtracking.py:252:visit_If",
+    "src/jinja2/idtracking.py:256:inner_visit",
+    "src/jinja2/idtracking.py:34:__init__",
+    "src/jinja2/idtracking.py:49:analyze_node",
+    "src/jinja2/idtracking.py:53:_define_ref",
+    "src/jinja2/idtracking.py:62:find_load",
+    "src/jinja2/idtracking.py:71:find_ref",
+    "src/jinja2/idtracking.py:80:ref",
+    "src/jinja2/idtracking.py:89:copy"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_218--legacy_a--base",
+   "task": "packaging_218",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.6085677889999488,
+   "log_sha256": "e9cd3eaed783933758c1f9baed0c95da01092084ae432af150991573c7e69e45",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 94
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 11,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/tags.py:108:_get_config_var",
+    "packaging/tags.py:118:_normalize_string",
+    "packaging/tags.py:123:_cpython_interpreter",
+    "packaging/tags.py:129:_cpython_abis",
+    "packaging/tags.py:165:_cpython_tags",
+    "packaging/tags.py:170:<genexpr>",
+    "packaging/tags.py:172:<genexpr>",
+    "packaging/tags.py:183:_pypy_interpreter",
+    "packaging/tags.py:194:_generic_abi",
+    "packaging/tags.py:203:_pypy_tags",
+    "packaging/tags.py:205:<genexpr>",
+    "packaging/tags.py:207:<genexpr>",
+    "packaging/tags.py:211:_generic_tags",
+    "packaging/tags.py:213:<genexpr>",
+    "packaging/tags.py:216:<genexpr>",
+    "packaging/tags.py:221:_py_interpreter_range",
+    "packaging/tags.py:235:_independent_tags",
+    "packaging/tags.py:253:_mac_arch",
+    "packaging/tags.py:264:_mac_binary_formats",
+    "packaging/tags.py:292:_mac_platforms",
+    "packaging/tags.py:322:_is_manylinux_compatible",
+    "packaging/tags.py:336:_glibc_version_string",
+    "packaging/tags.py:342:_glibc_version_string_confstr",
+    "packaging/tags.py:360:_glibc_version_string_ctypes",
+    "packaging/tags.py:393:_check_glibc_version",
+    "packaging/tags.py:415:_have_compatible_glibc",
+    "packaging/tags.py:423:_linux_platforms",
+    "packaging/tags.py:446:_generic_platforms",
+    "packaging/tags.py:452:_interpreter_name",
+    "packaging/tags.py:458:_generic_interpreter",
+    "packaging/tags.py:466:sys_tags",
+    "packaging/tags.py:52:__init__",
+    "packaging/tags.py:58:interpreter",
+    "packaging/tags.py:63:abi",
+    "packaging/tags.py:68:platform",
+    "packaging/tags.py:73:__eq__",
+    "packaging/tags.py:84:__hash__",
+    "packaging/tags.py:88:__str__",
+    "packaging/tags.py:92:__repr__",
+    "packaging/tags.py:97:parse_tag"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_218--issue_nodes--base",
+   "task": "packaging_218",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.4981951529999833,
+   "log_sha256": "4318be581e0cf00d38141a92673656537cc96e6994a03101d523ccf280cea615",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 6
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 11,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/tags.py:108:_get_config_var",
+    "packaging/tags.py:118:_normalize_string",
+    "packaging/tags.py:123:_cpython_interpreter",
+    "packaging/tags.py:129:_cpython_abis",
+    "packaging/tags.py:165:_cpython_tags",
+    "packaging/tags.py:170:<genexpr>",
+    "packaging/tags.py:172:<genexpr>",
+    "packaging/tags.py:194:_generic_abi",
+    "packaging/tags.py:203:_pypy_tags",
+    "packaging/tags.py:205:<genexpr>",
+    "packaging/tags.py:207:<genexpr>",
+    "packaging/tags.py:221:_py_interpreter_range",
+    "packaging/tags.py:235:_independent_tags",
+    "packaging/tags.py:322:_is_manylinux_compatible",
+    "packaging/tags.py:336:_glibc_version_string",
+    "packaging/tags.py:342:_glibc_version_string_confstr",
+    "packaging/tags.py:393:_check_glibc_version",
+    "packaging/tags.py:415:_have_compatible_glibc",
+    "packaging/tags.py:423:_linux_platforms",
+    "packaging/tags.py:452:_interpreter_name",
+    "packaging/tags.py:466:sys_tags",
+    "packaging/tags.py:52:__init__",
+    "packaging/tags.py:58:interpreter",
+    "packaging/tags.py:63:abi",
+    "packaging/tags.py:68:platform",
+    "packaging/tags.py:73:__eq__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_218--legacy_a--a",
+   "task": "packaging_218",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.5554710400000431,
+   "log_sha256": "85e881159c15c84e27e5186205c12b016e4634978758141b1bb6e6fa628911c1",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 94
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 11,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/tags.py:108:_get_config_var",
+    "packaging/tags.py:118:_normalize_string",
+    "packaging/tags.py:123:_cpython_interpreter",
+    "packaging/tags.py:129:_cpython_abis",
+    "packaging/tags.py:165:_cpython_tags",
+    "packaging/tags.py:170:<genexpr>",
+    "packaging/tags.py:172:<genexpr>",
+    "packaging/tags.py:183:_pypy_interpreter",
+    "packaging/tags.py:194:_generic_abi",
+    "packaging/tags.py:203:_pypy_tags",
+    "packaging/tags.py:205:<genexpr>",
+    "packaging/tags.py:207:<genexpr>",
+    "packaging/tags.py:211:_generic_tags",
+    "packaging/tags.py:213:<genexpr>",
+    "packaging/tags.py:216:<genexpr>",
+    "packaging/tags.py:221:_py_interpreter_range",
+    "packaging/tags.py:235:_independent_tags",
+    "packaging/tags.py:253:_mac_arch",
+    "packaging/tags.py:264:_mac_binary_formats",
+    "packaging/tags.py:292:_mac_platforms",
+    "packaging/tags.py:322:_is_manylinux_compatible",
+    "packaging/tags.py:336:_glibc_version_string",
+    "packaging/tags.py:342:_glibc_version_string_confstr",
+    "packaging/tags.py:360:_glibc_version_string_ctypes",
+    "packaging/tags.py:393:_check_glibc_version",
+    "packaging/tags.py:415:_have_compatible_glibc",
+    "packaging/tags.py:423:_linux_platforms",
+    "packaging/tags.py:446:_generic_platforms",
+    "packaging/tags.py:452:_interpreter_name",
+    "packaging/tags.py:463:_generic_interpreter",
+    "packaging/tags.py:471:sys_tags",
+    "packaging/tags.py:52:__init__",
+    "packaging/tags.py:58:interpreter",
+    "packaging/tags.py:63:abi",
+    "packaging/tags.py:68:platform",
+    "packaging/tags.py:73:__eq__",
+    "packaging/tags.py:84:__hash__",
+    "packaging/tags.py:88:__str__",
+    "packaging/tags.py:92:__repr__",
+    "packaging/tags.py:97:parse_tag"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_218--issue_nodes--a",
+   "task": "packaging_218",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.4458588969999937,
+   "log_sha256": "5f208936c1b6b8a546600f6f6371a84b6e85c80b31d5265e7475b4e7e31fb4aa",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 6
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 11,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/tags.py:108:_get_config_var",
+    "packaging/tags.py:118:_normalize_string",
+    "packaging/tags.py:123:_cpython_interpreter",
+    "packaging/tags.py:129:_cpython_abis",
+    "packaging/tags.py:165:_cpython_tags",
+    "packaging/tags.py:170:<genexpr>",
+    "packaging/tags.py:172:<genexpr>",
+    "packaging/tags.py:194:_generic_abi",
+    "packaging/tags.py:203:_pypy_tags",
+    "packaging/tags.py:205:<genexpr>",
+    "packaging/tags.py:207:<genexpr>",
+    "packaging/tags.py:221:_py_interpreter_range",
+    "packaging/tags.py:235:_independent_tags",
+    "packaging/tags.py:322:_is_manylinux_compatible",
+    "packaging/tags.py:336:_glibc_version_string",
+    "packaging/tags.py:342:_glibc_version_string_confstr",
+    "packaging/tags.py:393:_check_glibc_version",
+    "packaging/tags.py:415:_have_compatible_glibc",
+    "packaging/tags.py:423:_linux_platforms",
+    "packaging/tags.py:452:_interpreter_name",
+    "packaging/tags.py:471:sys_tags",
+    "packaging/tags.py:52:__init__",
+    "packaging/tags.py:58:interpreter",
+    "packaging/tags.py:63:abi",
+    "packaging/tags.py:68:platform",
+    "packaging/tags.py:73:__eq__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_218--legacy_a--b",
+   "task": "packaging_218",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.607879926999999,
+   "log_sha256": "bc101e65aecb30e42ae2b97b31ea4ad0925cce350b22cfc65d4e2edf5383b012",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 94
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 11,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/tags.py:108:_get_config_var",
+    "packaging/tags.py:118:_normalize_string",
+    "packaging/tags.py:123:_cpython_interpreter",
+    "packaging/tags.py:129:_cpython_abis",
+    "packaging/tags.py:165:_cpython_tags",
+    "packaging/tags.py:170:<genexpr>",
+    "packaging/tags.py:172:<genexpr>",
+    "packaging/tags.py:183:_pypy_interpreter",
+    "packaging/tags.py:194:_generic_abi",
+    "packaging/tags.py:203:_pypy_tags",
+    "packaging/tags.py:205:<genexpr>",
+    "packaging/tags.py:207:<genexpr>",
+    "packaging/tags.py:211:_generic_tags",
+    "packaging/tags.py:213:<genexpr>",
+    "packaging/tags.py:216:<genexpr>",
+    "packaging/tags.py:221:_py_interpreter_range",
+    "packaging/tags.py:235:_independent_tags",
+    "packaging/tags.py:253:_mac_arch",
+    "packaging/tags.py:264:_mac_binary_formats",
+    "packaging/tags.py:292:_mac_platforms",
+    "packaging/tags.py:322:_is_manylinux_compatible",
+    "packaging/tags.py:336:_glibc_version_string",
+    "packaging/tags.py:342:_glibc_version_string_confstr",
+    "packaging/tags.py:360:_glibc_version_string_ctypes",
+    "packaging/tags.py:393:_check_glibc_version",
+    "packaging/tags.py:415:_have_compatible_glibc",
+    "packaging/tags.py:423:_linux_platforms",
+    "packaging/tags.py:446:_generic_platforms",
+    "packaging/tags.py:452:_interpreter_name",
+    "packaging/tags.py:463:_generic_interpreter",
+    "packaging/tags.py:471:sys_tags",
+    "packaging/tags.py:52:__init__",
+    "packaging/tags.py:58:interpreter",
+    "packaging/tags.py:63:abi",
+    "packaging/tags.py:68:platform",
+    "packaging/tags.py:73:__eq__",
+    "packaging/tags.py:84:__hash__",
+    "packaging/tags.py:88:__str__",
+    "packaging/tags.py:92:__repr__",
+    "packaging/tags.py:97:parse_tag"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_218--issue_nodes--b",
+   "task": "packaging_218",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.4433070249999673,
+   "log_sha256": "e2f9a51e3995ff8b872ab2885079be349315060e403abade30b7accd04b12002",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 6
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 11,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/tags.py:108:_get_config_var",
+    "packaging/tags.py:118:_normalize_string",
+    "packaging/tags.py:123:_cpython_interpreter",
+    "packaging/tags.py:129:_cpython_abis",
+    "packaging/tags.py:165:_cpython_tags",
+    "packaging/tags.py:170:<genexpr>",
+    "packaging/tags.py:172:<genexpr>",
+    "packaging/tags.py:194:_generic_abi",
+    "packaging/tags.py:203:_pypy_tags",
+    "packaging/tags.py:205:<genexpr>",
+    "packaging/tags.py:207:<genexpr>",
+    "packaging/tags.py:221:_py_interpreter_range",
+    "packaging/tags.py:235:_independent_tags",
+    "packaging/tags.py:322:_is_manylinux_compatible",
+    "packaging/tags.py:336:_glibc_version_string",
+    "packaging/tags.py:342:_glibc_version_string_confstr",
+    "packaging/tags.py:393:_check_glibc_version",
+    "packaging/tags.py:415:_have_compatible_glibc",
+    "packaging/tags.py:423:_linux_platforms",
+    "packaging/tags.py:452:_interpreter_name",
+    "packaging/tags.py:471:sys_tags",
+    "packaging/tags.py:52:__init__",
+    "packaging/tags.py:58:interpreter",
+    "packaging/tags.py:63:abi",
+    "packaging/tags.py:68:platform",
+    "packaging/tags.py:73:__eq__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "flask_4575--legacy_a--base",
+   "task": "flask_4575",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 4.086229021000008,
+   "log_sha256": "62d9161a22d5e5d82fea52a826913ba5944c14dcbb9c42df60140ab075223886",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "failed": 26,
+    "passed": 34
+   },
+   "setup_teardown_failures": [
+    "tests/test_signals.py::test_template_rendered",
+    "tests/test_signals.py::test_flash_signal",
+    "tests/test_testing.py::test_environ_defaults_from_config",
+    "tests/test_testing.py::test_environ_defaults",
+    "tests/test_testing.py::test_environ_base_default",
+    "tests/test_testing.py::test_environ_base_modified",
+    "tests/test_testing.py::test_client_open_environ",
+    "tests/test_testing.py::test_specify_url_scheme",
+    "tests/test_testing.py::test_path_is_url",
+    "tests/test_testing.py::test_environbuilder_json_dumps",
+    "tests/test_testing.py::test_redirect_keep_session",
+    "tests/test_testing.py::test_session_transactions",
+    "tests/test_testing.py::test_session_transactions_keep_context",
+    "tests/test_testing.py::test_session_transaction_needs_cookies",
+    "tests/test_testing.py::test_test_client_context_binding",
+    "tests/test_testing.py::test_reuse_client",
+    "tests/test_testing.py::test_test_client_calls_teardown_handlers",
+    "tests/test_testing.py::test_full_url_request",
+    "tests/test_testing.py::test_json_request_and_response",
+    "tests/test_testing.py::test_client_json_no_app_context",
+    "tests/test_testing.py::test_nosubdomain",
+    "tests/test_testing.py::test_cli_runner_class",
+    "tests/test_testing.py::test_cli_invoke",
+    "tests/test_testing.py::test_cli_custom_obj",
+    "tests/test_testing.py::test_client_pop_all_preserved",
+    "tests/test_cli.py::test_cli_blueprints",
+    "tests/test_cli.py::test_cli_empty"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 18,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/flask/app.py:1002:register_blueprint",
+    "src/flask/app.py:1037:add_url_rule",
+    "src/flask/app.py:1755:create_url_adapter",
+    "src/flask/app.py:1929:do_teardown_appcontext",
+    "src/flask/app.py:1954:app_context",
+    "src/flask/app.py:1991:test_request_context",
+    "src/flask/app.py:384:__init__",
+    "src/flask/app.py:522:_is_setup_finished",
+    "src/flask/app.py:525:name",
+    "src/flask/app.py:594:jinja_env",
+    "src/flask/app.py:613:make_config",
+    "src/flask/app.py:630:auto_find_instance_path",
+    "src/flask/app.py:655:templates_auto_reload",
+    "src/flask/app.py:674:create_jinja_environment",
+    "src/flask/app.py:709:create_global_jinja_loader",
+    "src/flask/app.py:783:debug",
+    "src/flask/app.py:800:debug",
+    "src/flask/app.py:927:test_client"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_signals.py::test_before_render_template",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0014876160000767413,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_request_signals",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0013231780000069193,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_request_exception_signal",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.001201808999894638,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_appcontext_signals",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.001143868999974984,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_appcontext_tearing_down_signal",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0011752289999549248,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_blueprint_with_subdomain",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0012231299999712064,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_session_transactions_no_null_sessions",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.000848009000037564,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_subdomain",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.001299025000093934,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_cli_name",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006078210000168838,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_find_best_app",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.00014259099998525926,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.app-None-testapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0005196060000116631,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.app-testapp-testapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007005500000332177,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-None-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0005591179999555607,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006987170000911647,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app()-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.000649127999963639,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\")-app2_foo_bar]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007292559999996229,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\", )-app2_foo_bar]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006530729999667528,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory- create_app () -app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007603560000006837,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app_raises[cliapp.app-notanapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0005639190000010785,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_scriptinfo",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007178820000035557,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_with_appcontext",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0008570929999223154,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_appgroup",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006872930000554334,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.016806102999908035,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup_debug[True]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.012697903999992377,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup_debug[False]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.013580654000065806,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::TestRoutes::test_sort",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0232781500000101,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "flask_4575--issue_nodes--base",
+   "task": "flask_4575",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.1434781369999882,
+   "log_sha256": "d1cbd056f354c5f0adbb7900cbda464d67a84a6ca79a5a5368b6b77d49ca4fd5",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 2
+   },
+   "setup_teardown_failures": [
+    "tests/test_testing.py::test_environbuilder_json_dumps",
+    "tests/test_basic.py::test_json_dump_dataclass",
+    "tests/test_json.py::test_blueprint_json_customization",
+    "tests/test_json.py::test_json_as_unicode[True-\"\\\\u2603\"]",
+    "tests/test_json.py::test_json_as_unicode[False-\"\\u2603\"]",
+    "tests/test_json.py::test_json_attr",
+    "tests/test_json.py::test_json_customization"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 18,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/flask/app.py:384:__init__",
+    "src/flask/app.py:630:auto_find_instance_path"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "flask_4575--legacy_a--a",
+   "task": "flask_4575",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 4.19449342900009,
+   "log_sha256": "4d0282caf3a93002443b571cb9057cff4aedcaa90d7c2c6f3abcc8b00be2d993",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "failed": 26,
+    "passed": 34
+   },
+   "setup_teardown_failures": [
+    "tests/test_signals.py::test_template_rendered",
+    "tests/test_signals.py::test_flash_signal",
+    "tests/test_testing.py::test_environ_defaults_from_config",
+    "tests/test_testing.py::test_environ_defaults",
+    "tests/test_testing.py::test_environ_base_default",
+    "tests/test_testing.py::test_environ_base_modified",
+    "tests/test_testing.py::test_client_open_environ",
+    "tests/test_testing.py::test_specify_url_scheme",
+    "tests/test_testing.py::test_path_is_url",
+    "tests/test_testing.py::test_environbuilder_json_dumps",
+    "tests/test_testing.py::test_redirect_keep_session",
+    "tests/test_testing.py::test_session_transactions",
+    "tests/test_testing.py::test_session_transactions_keep_context",
+    "tests/test_testing.py::test_session_transaction_needs_cookies",
+    "tests/test_testing.py::test_test_client_context_binding",
+    "tests/test_testing.py::test_reuse_client",
+    "tests/test_testing.py::test_test_client_calls_teardown_handlers",
+    "tests/test_testing.py::test_full_url_request",
+    "tests/test_testing.py::test_json_request_and_response",
+    "tests/test_testing.py::test_client_json_no_app_context",
+    "tests/test_testing.py::test_nosubdomain",
+    "tests/test_testing.py::test_cli_runner_class",
+    "tests/test_testing.py::test_cli_invoke",
+    "tests/test_testing.py::test_cli_custom_obj",
+    "tests/test_testing.py::test_client_pop_all_preserved",
+    "tests/test_cli.py::test_cli_blueprints",
+    "tests/test_cli.py::test_cli_empty"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 18,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/flask/app.py:1003:register_blueprint",
+    "src/flask/app.py:1038:add_url_rule",
+    "src/flask/app.py:1756:create_url_adapter",
+    "src/flask/app.py:1930:do_teardown_appcontext",
+    "src/flask/app.py:1955:app_context",
+    "src/flask/app.py:1992:test_request_context",
+    "src/flask/app.py:385:__init__",
+    "src/flask/app.py:523:_is_setup_finished",
+    "src/flask/app.py:526:name",
+    "src/flask/app.py:595:jinja_env",
+    "src/flask/app.py:614:make_config",
+    "src/flask/app.py:631:auto_find_instance_path",
+    "src/flask/app.py:656:templates_auto_reload",
+    "src/flask/app.py:675:create_jinja_environment",
+    "src/flask/app.py:710:create_global_jinja_loader",
+    "src/flask/app.py:784:debug",
+    "src/flask/app.py:801:debug",
+    "src/flask/app.py:928:test_client"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_signals.py::test_before_render_template",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.001558977999934541,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_request_signals",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0012964239999746496,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_request_exception_signal",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0012847210000472842,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_appcontext_signals",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.001169344999993882,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_appcontext_tearing_down_signal",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0012928020000799734,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_blueprint_with_subdomain",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0012553120000120543,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_session_transactions_no_null_sessions",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0009484419999807869,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_subdomain",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0013918749999675128,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_cli_name",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007002229999670817,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_find_best_app",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.00015349399996011925,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.app-None-testapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0005339539999340559,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.app-testapp-testapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0005892330000278889,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-None-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007271409999702882,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006339980000120704,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app()-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007179890000088562,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\")-app2_foo_bar]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006788360000200555,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\", )-app2_foo_bar]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.000635661000046639,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory- create_app () -app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006361150000202542,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app_raises[cliapp.app-notanapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.000630614999977297,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_scriptinfo",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.000698435000003883,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_with_appcontext",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007779979999895659,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_appgroup",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007803099999819096,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.01812091400006466,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup_debug[True]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.012937595000039437,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup_debug[False]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.012788853999950334,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::TestRoutes::test_sort",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.020933335999984592,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "flask_4575--issue_nodes--a",
+   "task": "flask_4575",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.0192735839999614,
+   "log_sha256": "7330cb82700ad2c4420b6033d795d663efce21e28e664a47def2b3f6fed4ebc8",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 2
+   },
+   "setup_teardown_failures": [
+    "tests/test_testing.py::test_environbuilder_json_dumps",
+    "tests/test_basic.py::test_json_dump_dataclass",
+    "tests/test_json.py::test_blueprint_json_customization",
+    "tests/test_json.py::test_json_as_unicode[True-\"\\\\u2603\"]",
+    "tests/test_json.py::test_json_as_unicode[False-\"\\u2603\"]",
+    "tests/test_json.py::test_json_attr",
+    "tests/test_json.py::test_json_customization"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 18,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/flask/app.py:385:__init__",
+    "src/flask/app.py:631:auto_find_instance_path"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "flask_4575--legacy_a--b",
+   "task": "flask_4575",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 4.149065625000048,
+   "log_sha256": "2cdc6f5a7c6f6d3793fd0433e45bb05e9d251ec744d9aee5b61efaca08da6855",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "failed": 26,
+    "passed": 34
+   },
+   "setup_teardown_failures": [
+    "tests/test_signals.py::test_template_rendered",
+    "tests/test_signals.py::test_flash_signal",
+    "tests/test_testing.py::test_environ_defaults_from_config",
+    "tests/test_testing.py::test_environ_defaults",
+    "tests/test_testing.py::test_environ_base_default",
+    "tests/test_testing.py::test_environ_base_modified",
+    "tests/test_testing.py::test_client_open_environ",
+    "tests/test_testing.py::test_specify_url_scheme",
+    "tests/test_testing.py::test_path_is_url",
+    "tests/test_testing.py::test_environbuilder_json_dumps",
+    "tests/test_testing.py::test_redirect_keep_session",
+    "tests/test_testing.py::test_session_transactions",
+    "tests/test_testing.py::test_session_transactions_keep_context",
+    "tests/test_testing.py::test_session_transaction_needs_cookies",
+    "tests/test_testing.py::test_test_client_context_binding",
+    "tests/test_testing.py::test_reuse_client",
+    "tests/test_testing.py::test_test_client_calls_teardown_handlers",
+    "tests/test_testing.py::test_full_url_request",
+    "tests/test_testing.py::test_json_request_and_response",
+    "tests/test_testing.py::test_client_json_no_app_context",
+    "tests/test_testing.py::test_nosubdomain",
+    "tests/test_testing.py::test_cli_runner_class",
+    "tests/test_testing.py::test_cli_invoke",
+    "tests/test_testing.py::test_cli_custom_obj",
+    "tests/test_testing.py::test_client_pop_all_preserved",
+    "tests/test_cli.py::test_cli_blueprints",
+    "tests/test_cli.py::test_cli_empty"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 18,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/flask/app.py:1006:register_blueprint",
+    "src/flask/app.py:1041:add_url_rule",
+    "src/flask/app.py:1759:create_url_adapter",
+    "src/flask/app.py:1933:do_teardown_appcontext",
+    "src/flask/app.py:1958:app_context",
+    "src/flask/app.py:1995:test_request_context",
+    "src/flask/app.py:385:__init__",
+    "src/flask/app.py:523:_is_setup_finished",
+    "src/flask/app.py:526:name",
+    "src/flask/app.py:595:jinja_env",
+    "src/flask/app.py:614:make_config",
+    "src/flask/app.py:631:auto_find_instance_path",
+    "src/flask/app.py:656:templates_auto_reload",
+    "src/flask/app.py:675:create_jinja_environment",
+    "src/flask/app.py:710:create_global_jinja_loader",
+    "src/flask/app.py:784:debug",
+    "src/flask/app.py:801:debug",
+    "src/flask/app.py:931:test_client"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_signals.py::test_before_render_template",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0013681600000836625,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_request_signals",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0011221799999248105,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_request_exception_signal",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0011925860000019384,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_appcontext_signals",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0012226450000980549,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_signals.py::test_appcontext_tearing_down_signal",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0010983700000224417,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_blueprint_with_subdomain",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0012864589999708187,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_session_transactions_no_null_sessions",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0009175069999400876,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_testing.py::test_subdomain",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0014687729999423027,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_cli_name",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006271190000006754,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_find_best_app",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.00015804999998181302,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.app-None-testapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006337580000490561,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.app-testapp-testapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0005999889999657171,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-None-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.000726677000102427,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006517489999851023,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app()-app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006964130000142177,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\")-app2_foo_bar]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0006652419999682024,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\", )-app2_foo_bar]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007218839999723059,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app[cliapp.factory- create_app () -app]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007643149999694288,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_locate_app_raises[cliapp.app-notanapp]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0005497289999993882,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_scriptinfo",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.000656144000004133,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_with_appcontext",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007405129999824567,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_appgroup",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007224430000860593,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.017272499000000607,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup_debug[True]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.014634616999956052,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::test_flaskgroup_debug[False]",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.014254549000042971,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_cli.py::TestRoutes::test_sort",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.023360943000056977,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "flask_4575--issue_nodes--b",
+   "task": "flask_4575",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 1.2010833670000238,
+   "log_sha256": "a55fbc09e9e38f84c0534fff5b55e55b923f4e22e38b9d5b6156d6055a1dcdaa",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 2
+   },
+   "setup_teardown_failures": [
+    "tests/test_testing.py::test_environbuilder_json_dumps",
+    "tests/test_basic.py::test_json_dump_dataclass",
+    "tests/test_json.py::test_blueprint_json_customization",
+    "tests/test_json.py::test_json_as_unicode[True-\"\\\\u2603\"]",
+    "tests/test_json.py::test_json_as_unicode[False-\"\\u2603\"]",
+    "tests/test_json.py::test_json_attr",
+    "tests/test_json.py::test_json_customization"
+   ],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 18,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "src/flask/app.py:385:__init__",
+    "src/flask/app.py:631:auto_find_instance_path"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_73--legacy_a--base",
+   "task": "packaging_73",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 3.2649575259999892,
+   "log_sha256": "c3c69a0421abfcc4f987c476601d3f684509c364539c809c3fdb0a9b297b50c0",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 2120
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/markers.py:106:<lambda>",
+    "packaging/markers.py:118:_coerce_parse_result",
+    "packaging/markers.py:125:_format_marker",
+    "packaging/markers.py:137:<genexpr>",
+    "packaging/markers.py:149:<lambda>",
+    "packaging/markers.py:150:<lambda>",
+    "packaging/markers.py:160:_eval_op",
+    "packaging/markers.py:180:_get_env",
+    "packaging/markers.py:191:_evaluate_markers",
+    "packaging/markers.py:215:<genexpr>",
+    "packaging/markers.py:218:format_full_version",
+    "packaging/markers.py:226:default_environment",
+    "packaging/markers.py:251:__init__",
+    "packaging/markers.py:259:__str__",
+    "packaging/markers.py:262:__repr__",
+    "packaging/markers.py:265:evaluate",
+    "packaging/markers.py:46:__init__",
+    "packaging/markers.py:49:__str__",
+    "packaging/markers.py:52:__repr__",
+    "packaging/markers.py:83:<lambda>",
+    "packaging/markers.py:99:<lambda>"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_73--issue_nodes--base",
+   "task": "packaging_73",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.3978201290000243,
+   "log_sha256": "a2f7fc3700372aeb0bbb7d8856d22729d4ed165fca5e59c88cc99e8f8ca57157",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 24
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/markers.py:106:<lambda>",
+    "packaging/markers.py:118:_coerce_parse_result",
+    "packaging/markers.py:125:_format_marker",
+    "packaging/markers.py:149:<lambda>",
+    "packaging/markers.py:150:<lambda>",
+    "packaging/markers.py:160:_eval_op",
+    "packaging/markers.py:180:_get_env",
+    "packaging/markers.py:191:_evaluate_markers",
+    "packaging/markers.py:215:<genexpr>",
+    "packaging/markers.py:218:format_full_version",
+    "packaging/markers.py:226:default_environment",
+    "packaging/markers.py:251:__init__",
+    "packaging/markers.py:259:__str__",
+    "packaging/markers.py:265:evaluate",
+    "packaging/markers.py:46:__init__",
+    "packaging/markers.py:49:__str__",
+    "packaging/markers.py:83:<lambda>",
+    "packaging/markers.py:99:<lambda>"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_73--legacy_a--a",
+   "task": "packaging_73",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 3.5412937699999247,
+   "log_sha256": "316ddd7e6bf2498c0f95ac4fb9a322d00f7cfa9c9b3895f1e2de0d9b98016d96",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 2120
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/markers.py:100:<lambda>",
+    "packaging/markers.py:107:<lambda>",
+    "packaging/markers.py:119:_coerce_parse_result",
+    "packaging/markers.py:126:_format_marker",
+    "packaging/markers.py:138:<genexpr>",
+    "packaging/markers.py:150:<lambda>",
+    "packaging/markers.py:151:<lambda>",
+    "packaging/markers.py:161:_eval_op",
+    "packaging/markers.py:181:_get_env",
+    "packaging/markers.py:194:_evaluate_markers",
+    "packaging/markers.py:218:<genexpr>",
+    "packaging/markers.py:221:format_full_version",
+    "packaging/markers.py:229:default_environment",
+    "packaging/markers.py:254:__init__",
+    "packaging/markers.py:262:__str__",
+    "packaging/markers.py:265:__repr__",
+    "packaging/markers.py:268:evaluate",
+    "packaging/markers.py:46:__init__",
+    "packaging/markers.py:49:__str__",
+    "packaging/markers.py:52:__repr__",
+    "packaging/markers.py:84:<lambda>"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_73--issue_nodes--a",
+   "task": "packaging_73",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.47033065499999793,
+   "log_sha256": "b4e6830a89f94b7bc5b4cdabe7bc6fc4f1e2bd9ef96fefe5012007390094f91f",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 24
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/markers.py:100:<lambda>",
+    "packaging/markers.py:107:<lambda>",
+    "packaging/markers.py:119:_coerce_parse_result",
+    "packaging/markers.py:126:_format_marker",
+    "packaging/markers.py:150:<lambda>",
+    "packaging/markers.py:151:<lambda>",
+    "packaging/markers.py:161:_eval_op",
+    "packaging/markers.py:181:_get_env",
+    "packaging/markers.py:194:_evaluate_markers",
+    "packaging/markers.py:218:<genexpr>",
+    "packaging/markers.py:221:format_full_version",
+    "packaging/markers.py:229:default_environment",
+    "packaging/markers.py:254:__init__",
+    "packaging/markers.py:262:__str__",
+    "packaging/markers.py:268:evaluate",
+    "packaging/markers.py:46:__init__",
+    "packaging/markers.py:49:__str__",
+    "packaging/markers.py:84:<lambda>"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "packaging_73--legacy_a--b",
+   "task": "packaging_73",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 3.335095264000074,
+   "log_sha256": "a350609b0fde6e59a277c3425e5d98d5eb1f3b21af09892def72e3a8c21a9162",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 2118,
+    "failed": 2
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/markers.py:100:<lambda>",
+    "packaging/markers.py:107:<lambda>",
+    "packaging/markers.py:119:_coerce_parse_result",
+    "packaging/markers.py:126:_format_marker",
+    "packaging/markers.py:138:<genexpr>",
+    "packaging/markers.py:150:<lambda>",
+    "packaging/markers.py:151:<lambda>",
+    "packaging/markers.py:161:_eval_op",
+    "packaging/markers.py:181:_get_env",
+    "packaging/markers.py:192:_evaluate_markers",
+    "packaging/markers.py:216:<genexpr>",
+    "packaging/markers.py:219:format_full_version",
+    "packaging/markers.py:227:default_environment",
+    "packaging/markers.py:253:__init__",
+    "packaging/markers.py:261:__str__",
+    "packaging/markers.py:264:__repr__",
+    "packaging/markers.py:267:evaluate",
+    "packaging/markers.py:46:__init__",
+    "packaging/markers.py:49:__str__",
+    "packaging/markers.py:52:__repr__",
+    "packaging/markers.py:84:<lambda>"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0008816499999966254,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0003823779999265753,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "packaging_73--issue_nodes--b",
+   "task": "packaging_73",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.42133482500003083,
+   "log_sha256": "5033034fab57a040b97a72827f1f5d41c1beb9894ca0e8436685c57f4418ed0a",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "failed": 1,
+    "passed": 23
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 8,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "packaging/markers.py:100:<lambda>",
+    "packaging/markers.py:107:<lambda>",
+    "packaging/markers.py:119:_coerce_parse_result",
+    "packaging/markers.py:126:_format_marker",
+    "packaging/markers.py:150:<lambda>",
+    "packaging/markers.py:151:<lambda>",
+    "packaging/markers.py:161:_eval_op",
+    "packaging/markers.py:181:_get_env",
+    "packaging/markers.py:192:_evaluate_markers",
+    "packaging/markers.py:216:<genexpr>",
+    "packaging/markers.py:219:format_full_version",
+    "packaging/markers.py:227:default_environment",
+    "packaging/markers.py:253:__init__",
+    "packaging/markers.py:261:__str__",
+    "packaging/markers.py:267:evaluate",
+    "packaging/markers.py:46:__init__",
+    "packaging/markers.py:49:__str__",
+    "packaging/markers.py:84:<lambda>"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0007999750000635686,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "pystac_607--legacy_a--base",
+   "task": "pystac_607",
+   "suite": "legacy_a",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 6.343090846999985,
+   "log_sha256": "81e4c9e5515f2da4da9494aea45188b91e8eabb5f96315308087318c9bff4b36",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 109,
+    "failed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 42,
+   "blocked_operations": [
+    {
+     "event": "socket.connect",
+     "address": "('16.15.253.223', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.81.192', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.216.60.130', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.216.209.250', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.207.237', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('54.231.138.2', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.191.53', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.216.43.42', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.214.238', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.86.64', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.229.223', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.182.68.210', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.246.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.236.75', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.237.186', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.173.218', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    }
+   ],
+   "changed_file_functions_called": [
+    "pystac/link.py:106:href",
+    "pystac/link.py:118:get_href",
+    "pystac/link.py:147:absolute_href",
+    "pystac/link.py:159:get_absolute_href",
+    "pystac/link.py:177:target",
+    "pystac/link.py:189:target",
+    "pystac/link.py:199:get_target_str",
+    "pystac/link.py:212:has_target_href",
+    "pystac/link.py:216:__repr__",
+    "pystac/link.py:219:resolve_stac_object",
+    "pystac/link.py:285:is_resolved",
+    "pystac/link.py:293:to_dict",
+    "pystac/link.py:313:clone",
+    "pystac/link.py:330:from_dict",
+    "pystac/link.py:358:root",
+    "pystac/link.py:363:parent",
+    "pystac/link.py:368:collection",
+    "pystac/link.py:373:self_href",
+    "pystac/link.py:378:child",
+    "pystac/link.py:385:item",
+    "pystac/link.py:392:canonical",
+    "pystac/link.py:74:__init__",
+    "pystac/link.py:97:set_owner"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_get_children_cbers",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.031937589999984084,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_read_remote",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.017140372999961073,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_validate_all",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.07044848400005321,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_asset_bands",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.023063946000092983,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_bands",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.026356700000064848,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_cloud_cover",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.01987419800002499,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_summaries",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.034903137000014794,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_validate_eo",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.021720227000059822,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "pystac_607--issue_nodes--base",
+   "task": "pystac_607",
+   "suite": "issue_nodes",
+   "version": "base",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.7883172379999905,
+   "log_sha256": "60faaa311a9cb387f858581cff377f6b644d2dcf8b727ac059e9222c374b8a8b",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 42,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "pystac/link.py:118:get_href",
+    "pystac/link.py:159:get_absolute_href",
+    "pystac/link.py:177:target",
+    "pystac/link.py:189:target",
+    "pystac/link.py:199:get_target_str",
+    "pystac/link.py:212:has_target_href",
+    "pystac/link.py:219:resolve_stac_object",
+    "pystac/link.py:285:is_resolved",
+    "pystac/link.py:293:to_dict",
+    "pystac/link.py:313:clone",
+    "pystac/link.py:330:from_dict",
+    "pystac/link.py:358:root",
+    "pystac/link.py:363:parent",
+    "pystac/link.py:373:self_href",
+    "pystac/link.py:378:child",
+    "pystac/link.py:385:item",
+    "pystac/link.py:74:__init__",
+    "pystac/link.py:97:set_owner"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "pystac_607--legacy_a--a",
+   "task": "pystac_607",
+   "suite": "legacy_a",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 6.60390112999994,
+   "log_sha256": "ec802bf8a3b880600227e5182bc6383cdde626deed98db0975889b4cba93deba",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 109,
+    "failed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 42,
+   "blocked_operations": [
+    {
+     "event": "socket.connect",
+     "address": "('16.15.237.186', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.173.218', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.229.223', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.182.68.210', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.236.75', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.246.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.214.238', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.86.64', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('54.231.223.50', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.255.149', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.182.101.50', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.207.171', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.207.169', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.77.48', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.216.37.82', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.216.251.184', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    }
+   ],
+   "changed_file_functions_called": [
+    "pystac/link.py:102:set_owner",
+    "pystac/link.py:111:href",
+    "pystac/link.py:123:get_href",
+    "pystac/link.py:152:absolute_href",
+    "pystac/link.py:164:get_absolute_href",
+    "pystac/link.py:182:target",
+    "pystac/link.py:194:target",
+    "pystac/link.py:204:get_target_str",
+    "pystac/link.py:217:has_target_href",
+    "pystac/link.py:221:__repr__",
+    "pystac/link.py:224:resolve_stac_object",
+    "pystac/link.py:290:is_resolved",
+    "pystac/link.py:298:to_dict",
+    "pystac/link.py:318:clone",
+    "pystac/link.py:335:from_dict",
+    "pystac/link.py:363:root",
+    "pystac/link.py:368:parent",
+    "pystac/link.py:373:collection",
+    "pystac/link.py:378:self_href",
+    "pystac/link.py:383:child",
+    "pystac/link.py:390:item",
+    "pystac/link.py:397:canonical",
+    "pystac/link.py:74:__init__"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_get_children_cbers",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.020182341999998243,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_read_remote",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.021658175000084157,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_validate_all",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.02243584699999701,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_asset_bands",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.02731349400005456,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_bands",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.023982423999996172,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_cloud_cover",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.0191529859999946,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_summaries",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.019867479000026833,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_validate_eo",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.02156618999993043,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "pystac_607--issue_nodes--a",
+   "task": "pystac_607",
+   "suite": "issue_nodes",
+   "version": "a",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.8126277879999861,
+   "log_sha256": "a4261a161d1dd999fd240f562adf3f588af5818ff6660b57a9ffb671a45f1dbc",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 42,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "pystac/link.py:102:set_owner",
+    "pystac/link.py:123:get_href",
+    "pystac/link.py:164:get_absolute_href",
+    "pystac/link.py:182:target",
+    "pystac/link.py:194:target",
+    "pystac/link.py:204:get_target_str",
+    "pystac/link.py:217:has_target_href",
+    "pystac/link.py:224:resolve_stac_object",
+    "pystac/link.py:290:is_resolved",
+    "pystac/link.py:298:to_dict",
+    "pystac/link.py:318:clone",
+    "pystac/link.py:335:from_dict",
+    "pystac/link.py:363:root",
+    "pystac/link.py:368:parent",
+    "pystac/link.py:378:self_href",
+    "pystac/link.py:383:child",
+    "pystac/link.py:390:item",
+    "pystac/link.py:74:__init__"
+   ],
+   "call_failures": []
+  },
+  {
+   "run_id": "pystac_607--legacy_a--b",
+   "task": "pystac_607",
+   "suite": "legacy_a",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 6.228684159000068,
+   "log_sha256": "b9c5119aef920dce995772915b097a3b11e317846284bc510ad87ddb508e449c",
+   "result_exists": true,
+   "pytest_exit": 1,
+   "call_outcomes": {
+    "passed": 109,
+    "failed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 42,
+   "blocked_operations": [
+    {
+     "event": "socket.connect",
+     "address": "('52.217.172.18', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.216.52.250', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('54.231.163.90', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.236.29', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.207.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.229.93', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.121.178', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('54.231.140.170', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.133', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::154', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.172.18', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.216.52.250', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.207.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('54.231.163.90', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.236.29', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('52.217.121.178', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('16.15.229.93', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('54.231.140.170', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.110.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.111.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.108.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('185.199.109.153', 443)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8001::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8002::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8003::153', 443, 0, 0)"
+    },
+    {
+     "event": "socket.connect",
+     "address": "('2606:50c0:8000::153', 443, 0, 0)"
+    }
+   ],
+   "changed_file_functions_called": [
+    "pystac/link.py:106:href",
+    "pystac/link.py:118:get_href",
+    "pystac/link.py:147:absolute_href",
+    "pystac/link.py:159:get_absolute_href",
+    "pystac/link.py:177:target",
+    "pystac/link.py:189:target",
+    "pystac/link.py:199:get_target_str",
+    "pystac/link.py:212:has_target_href",
+    "pystac/link.py:216:__repr__",
+    "pystac/link.py:219:resolve_stac_object",
+    "pystac/link.py:285:is_resolved",
+    "pystac/link.py:293:to_dict",
+    "pystac/link.py:317:clone",
+    "pystac/link.py:334:from_dict",
+    "pystac/link.py:362:root",
+    "pystac/link.py:367:parent",
+    "pystac/link.py:372:collection",
+    "pystac/link.py:377:self_href",
+    "pystac/link.py:382:child",
+    "pystac/link.py:389:item",
+    "pystac/link.py:396:canonical",
+    "pystac/link.py:74:__init__",
+    "pystac/link.py:97:set_owner"
+   ],
+   "call_failures": [
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_get_children_cbers",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.026631254999983867,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_read_remote",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.018403968999905373,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/test_catalog.py::CatalogTest::test_validate_all",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.019731001999957698,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_asset_bands",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.020328048999999737,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_bands",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.035579747999918254,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_cloud_cover",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.019866697999987082,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_summaries",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.019217610000055174,
+     "failure": "[removed: competition task data]"
+    },
+    {
+     "node": "tests/extensions/test_eo.py::EOTest::test_validate_eo",
+     "phase": "call",
+     "outcome": "failed",
+     "duration": 0.021891804999995657,
+     "failure": "[removed: competition task data]"
+    }
+   ]
+  },
+  {
+   "run_id": "pystac_607--issue_nodes--b",
+   "task": "pystac_607",
+   "suite": "issue_nodes",
+   "version": "b",
+   "state": "FINISHED",
+   "process_exit": 0,
+   "wall_seconds": 0.7651155290000133,
+   "log_sha256": "cc4a063de0db28b7991ac7d33cdb8e16e3b76a506060e97f43ae0eb4491ba70a",
+   "result_exists": true,
+   "pytest_exit": 0,
+   "call_outcomes": {
+    "passed": 8
+   },
+   "setup_teardown_failures": [],
+   "collection_errors": [],
+   "wrong_source_modules": {},
+   "loaded_project_modules_count": 42,
+   "blocked_operations": [],
+   "changed_file_functions_called": [
+    "pystac/link.py:118:get_href",
+    "pystac/link.py:159:get_absolute_href",
+    "pystac/link.py:177:target",
+    "pystac/link.py:189:target",
+    "pystac/link.py:199:get_target_str",
+    "pystac/link.py:212:has_target_href",
+    "pystac/link.py:219:resolve_stac_object",
+    "pystac/link.py:285:is_resolved",
+    "pystac/link.py:293:to_dict",
+    "pystac/link.py:317:clone",
+    "pystac/link.py:334:from_dict",
+    "pystac/link.py:362:root",
+    "pystac/link.py:367:parent",
+    "pystac/link.py:377:self_href",
+    "pystac/link.py:382:child",
+    "pystac/link.py:389:item",
+    "pystac/link.py:74:__init__",
+    "pystac/link.py:97:set_owner"
+   ],
+   "call_failures": []
+  }
+ ],
+ "paired": [
+  {
+   "task": "RDT_977",
+   "suite": "issue_nodes",
+   "good": "b",
+   "bad": "a",
+   "completed_call_nodes_by_version": {
+    "base": 8,
+    "b": 8,
+    "a": 8
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "RDT_977",
+   "suite": "legacy_a",
+   "good": "b",
+   "bad": "a",
+   "completed_call_nodes_by_version": {
+    "base": 109,
+    "b": 109,
+    "a": 109
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "cfn-lint_3965",
+   "suite": "issue_nodes",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 8,
+    "a": 8,
+    "b": 8
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "cfn-lint_3965",
+   "suite": "legacy_a",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 15,
+    "a": 15,
+    "b": 15
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "docformatter_177",
+   "suite": "issue_nodes",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 8,
+    "a": 8,
+    "b": 8
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "docformatter_177",
+   "suite": "legacy_a",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 110,
+    "a": 110,
+    "b": 110
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "flask_4575",
+   "suite": "issue_nodes",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 2,
+    "a": 2,
+    "b": 2
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "flask_4575",
+   "suite": "legacy_a",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 60,
+    "a": 60,
+    "b": 60
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "jinja_1665",
+   "suite": "issue_nodes",
+   "good": "b",
+   "bad": "a",
+   "completed_call_nodes_by_version": {
+    "base": 8,
+    "b": 8,
+    "a": 8
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "jinja_1665",
+   "suite": "legacy_a",
+   "good": "b",
+   "bad": "a",
+   "completed_call_nodes_by_version": {
+    "base": 5,
+    "b": 5,
+    "a": 5
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "packaging_218",
+   "suite": "issue_nodes",
+   "good": "b",
+   "bad": "a",
+   "completed_call_nodes_by_version": {
+    "base": 6,
+    "b": 6,
+    "a": 6
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "packaging_218",
+   "suite": "legacy_a",
+   "good": "b",
+   "bad": "a",
+   "completed_call_nodes_by_version": {
+    "base": 94,
+    "b": 94,
+    "a": 94
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "packaging_73",
+   "suite": "issue_nodes",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 24,
+    "a": 24,
+    "b": 24
+   },
+   "bad_failed_good_passed_nodes": [
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation"
+   ],
+   "separating_base_pass_nodes": [
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation"
+   ],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "packaging_73",
+   "suite": "legacy_a",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 2120,
+    "a": 2120,
+    "b": 2120
+   },
+   "bad_failed_good_passed_nodes": [
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected",
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation"
+   ],
+   "separating_base_pass_nodes": [
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected",
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation"
+   ],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "pystac_607",
+   "suite": "issue_nodes",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 8,
+    "a": 8,
+    "b": 8
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  },
+  {
+   "task": "pystac_607",
+   "suite": "legacy_a",
+   "good": "a",
+   "bad": "b",
+   "completed_call_nodes_by_version": {
+    "base": 117,
+    "a": 117,
+    "b": 117
+   },
+   "bad_failed_good_passed_nodes": [],
+   "separating_base_pass_nodes": [],
+   "separating_base_fail_nodes": [],
+   "good_new_failure_nodes": [],
+   "warning": "Mechanical differences require manual adjudication; existing tests can encode old behavior, and call failures can be infrastructure."
+  }
+ ],
+ "test_process_wall_seconds_sum": 75.27447638500007,
+ "runner_wall_seconds": 610.975359173,
+ "fixture_copy_wall_seconds": 564.043470531,
+ "selection_seconds": 1.3736813999857986,
+ "public_preparation_seconds": 4.684499399998458,
+ "source_bindings_valid": false,
+ "source_binding_note": "Empty module inventory is unverified, not a pass. Six Jinja inventories use the wrong package key; changed-file call paths remain recorded.",
+ "corrects": "mechanical-summary.json treated an empty module inventory as valid; no behavior was rerun",
+ "no_retries": true
+}

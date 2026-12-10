@@ -1,0 +1,433 @@
+{
+  "authorized_by": "Owner requested CPU certification then the 64-call test, with GPU handoff before launch; no training or uploads.",
+  "study": "Separate eight-task matched good/bad follow-up; no pooling with the failed first pilot",
+  "backend": "local llama.cpp Gemma 4 31B Q4_0 + MTP; screening stand-in, not competition W4A16-CT",
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "seed": 17,
+    "max_tokens": 1536
+  },
+  "reasoning_budget": 512,
+  "context": 32768,
+  "allocation_seconds": 1200,
+  "request_timeout_seconds": 180,
+  "max_generation_requests": 64,
+  "retries": 0,
+  "repeats": 0,
+  "training": false,
+  "uploads": 0,
+  "schedule": [
+    {
+      "call": 1,
+      "packet": "P11",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 2,
+      "packet": "P11",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 3,
+      "packet": "P11",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 4,
+      "packet": "P11",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 5,
+      "packet": "P10",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 6,
+      "packet": "P10",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 7,
+      "packet": "P10",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 8,
+      "packet": "P10",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 9,
+      "packet": "P09",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 10,
+      "packet": "P09",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 11,
+      "packet": "P09",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 12,
+      "packet": "P09",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 13,
+      "packet": "P14",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 14,
+      "packet": "P14",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 15,
+      "packet": "P14",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 16,
+      "packet": "P14",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 17,
+      "packet": "P15",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 18,
+      "packet": "P15",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 19,
+      "packet": "P15",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 20,
+      "packet": "P15",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 21,
+      "packet": "P02",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 22,
+      "packet": "P02",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 23,
+      "packet": "P02",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 24,
+      "packet": "P02",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 25,
+      "packet": "P01",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 26,
+      "packet": "P01",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 27,
+      "packet": "P01",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 28,
+      "packet": "P01",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 29,
+      "packet": "P04",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 30,
+      "packet": "P04",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 31,
+      "packet": "P04",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 32,
+      "packet": "P04",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 33,
+      "packet": "P16",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 34,
+      "packet": "P16",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 35,
+      "packet": "P16",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 36,
+      "packet": "P16",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 37,
+      "packet": "P06",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 38,
+      "packet": "P06",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 39,
+      "packet": "P06",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 40,
+      "packet": "P06",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 41,
+      "packet": "P05",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 42,
+      "packet": "P05",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 43,
+      "packet": "P05",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 44,
+      "packet": "P05",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 45,
+      "packet": "P03",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 46,
+      "packet": "P03",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 47,
+      "packet": "P03",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 48,
+      "packet": "P03",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 49,
+      "packet": "P13",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 50,
+      "packet": "P13",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 51,
+      "packet": "P13",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 52,
+      "packet": "P13",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 53,
+      "packet": "P08",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 54,
+      "packet": "P08",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 55,
+      "packet": "P08",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 56,
+      "packet": "P08",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 57,
+      "packet": "P12",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 58,
+      "packet": "P12",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 59,
+      "packet": "P12",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 60,
+      "packet": "P12",
+      "arm": "ordinary",
+      "stage": 2
+    },
+    {
+      "call": 61,
+      "packet": "P07",
+      "arm": "independent",
+      "stage": 1
+    },
+    {
+      "call": 62,
+      "packet": "P07",
+      "arm": "independent",
+      "stage": 2
+    },
+    {
+      "call": 63,
+      "packet": "P07",
+      "arm": "ordinary",
+      "stage": 1
+    },
+    {
+      "call": 64,
+      "packet": "P07",
+      "arm": "ordinary",
+      "stage": 2
+    }
+  ],
+  "sample": {
+    "tasks": 8,
+    "patches": 16,
+    "repositories": 7,
+    "repositories_new_to_pilot": [
+      "PyCQA/docformatter",
+      "aws-cloudformation/cfn-lint",
+      "pallets/jinja",
+      "sdv-dev/RDT"
+    ],
+    "max_tasks_per_repository": 2
+  },
+  "advance_gate": {
+    "additional_real_catches_min": 2,
+    "additional_catch_repositories_min": 2,
+    "each_extra_catch_good_counterpart_accepted": true,
+    "lost_real_catches_max": 0,
+    "independent_control_false_alarms_max": 0,
+    "independent_unsupported_claims_no_more_than_ordinary": true,
+    "missing_invalid_leaked_inadequate_packets_max": 0
+  },
+  "scoring": "Per task: actionable real catch on bad, correct acceptance on good, and both together. A false-reason DEFECT is a miss plus unsupported criticism. Count unsupported individual findings on both labels. Abstentions do not accept a control. Invalid/missing outputs remain in denominators and fail gate.",
+  "judgment": "Shuffle 32 finals under opaque IDs and save judgments before opening arm/version key. Same-curator single-analyst adjudication, not independent human rating. Any real patch-introduced defect supported by source can count; private witness not the only permissible finding. Preserve disputed CPU verification separately.",
+  "stop": "64 physical attempts, transport/server/host-resource failure or 20-minute allocation. No retries, repairs, automatic relaunch or repeat.",
+  "allocation_estimate": "Prior 32 calls: 358.16 seconds. Expanded contexts fit CPU tokenizer; retain conservative 20-minute cap, about 12-20 minutes expected. No guarantee.",
+  "decision": "Pass only earns proposing unchanged repeat. Small/mixed result parks expansion; no new cohorts until one passes.",
+  "limits": "Purposive already-exposed training tasks, small control count, single quantized backend and same curator. No held-out, repair-lift, training or promotion claim."
+}

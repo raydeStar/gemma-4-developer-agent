@@ -1,0 +1,156 @@
+{
+  "instance_id": "marshmallow_1164",
+  "source_instance_id": "marshmallow-code__marshmallow-1164",
+  "repo": "marshmallow-code/marshmallow",
+  "base_commit": "1e26d14facab213df5009300b997481aa43df80a",
+  "version": "2.18",
+  "gold_files": [
+    "src/marshmallow/fields.py",
+    "src/marshmallow/schema.py"
+  ],
+  "changed_lines": 19,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "marshmallow_1164",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 1.736376091997954,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/marshmallow",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.7437,
+      "targeted_test_files": [
+        "tests/test_serialization.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532441]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.3827,
+      "artifact": "validation-env-v2/marshmallow_1164/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "marshmallow_1164",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.7903516450023744,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/marshmallow",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.7976,
+      "targeted_test_files": [
+        "tests/test_serialization.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532439]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.4312,
+      "artifact": "validation-env-v2/marshmallow_1164/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "marshmallow_1164",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 1.8750493930128869,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/marshmallow",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.8822,
+      "targeted_test_files": [
+        "tests/test_serialization.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532701]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.6778,
+      "artifact": "validation-env-v2/marshmallow_1164/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "marshmallow_1164",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.6722648589930031,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "marshmallow-code/marshmallow",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.6812,
+      "targeted_test_files": [
+        "tests/test_serialization.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532441]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.3314,
+      "artifact": "validation-env-v2/marshmallow_1164/empty-2"
+    }
+  ],
+  "snapshot_sha256": "bcf6fe032e52ef1955486dcdafd219d0f45dc3141fccf60e7804fcd4ac5ab2fa"
+}

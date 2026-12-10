@@ -1,0 +1,35 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261013",
+  "tasks": [
+    "sqlfluff_2419",
+    "sqlfluff_2509",
+    "sqlfluff_2573",
+    "sqlfluff_2625",
+    "sqlfluff_2641",
+    "sqlfluff_2998",
+    "sqlfluff_3354",
+    "sqlfluff_3411",
+    "sqlfluff_3435",
+    "sqlfluff_4041",
+    "sqlfluff_4051",
+    "sqlfluff_4151",
+    "sqlfluff_4753",
+    "sqlfluff_4778",
+    "sqlfluff_4834",
+    "sqlfluff_4997",
+    "sqlfluff_5074",
+    "sqlfluff_5206"
+  ],
+  "bundles": [
+    "v4-editguard-12b-day20261013"
+  ],
+  "max_bench_minutes": 78,
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "note": "Owner evening command: one missing-task completion, <=10 additional CU. Original returned results preserved; no automatic retry."
+}

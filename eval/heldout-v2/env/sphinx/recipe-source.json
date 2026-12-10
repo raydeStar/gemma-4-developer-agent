@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "repo": "sphinx-doc/sphinx",
+    "recipe_source_instance": "sphinx-doc__sphinx-13391",
+    "requirements": "alabaster==1.0.0\nbabel==2.17.0\ncertifi==2025.1.31\ncharset-normalizer==3.4.1\nCython==3.0.12\ndefusedxml==0.7.1\ndocutils==0.21.2\nexecnet==2.1.1\nidna==3.10\nimagesize==1.4.1\niniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work\nJinja2==3.1.6\nMarkupSafe==3.0.2\npackaging @ file:///croot/packaging_1734472117206/work\npluggy @ file:///croot/pluggy_1733169602837/work\npsutil==7.0.0\nPygments==2.19.1\npytest @ file:///croot/pytest_1738938843180/work\npytest-xdist==3.6.1\nrequests==2.32.3\nroman-numerals-py==3.1.0\nsnowballstemmer==2.2.0\n-e git+https://github.com/sphinx-doc/sphinx.git@13d2899666c9e492809adb690b9a66f7f7064ce6#egg=Sphinx\nsphinxcontrib-applehelp==2.0.0\nsphinxcontrib-devhelp==2.0.0\nsphinxcontrib-htmlhelp==2.1.0\nsphinxcontrib-jsmath==1.0.1\nsphinxcontrib-qthelp==2.0.0\nsphinxcontrib-serializinghtml==2.0.0\nsphinxcontrib-websupport==2.0.0\ntyping_extensions==4.13.1\nurllib3==2.3.0\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .[docs,test]",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "pytest",
+      "pip_packages": [
+        "pytest"
+      ],
+      "pre_install": null,
+      "python": "3.11",
+      "reqs_path": null,
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "8.2",
+    "target_kept": 16
+  },
+  "omitted_non_pypi_or_editable_requirements": [
+    "iniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work",
+    "packaging @ file:///croot/packaging_1734472117206/work",
+    "pluggy @ file:///croot/pluggy_1733169602837/work",
+    "pytest @ file:///croot/pytest_1738938843180/work",
+    "-e git+https://github.com/sphinx-doc/sphinx.git@13d2899666c9e492809adb690b9a66f7f7064ce6#egg=Sphinx"
+  ],
+  "harness_core_inherited": [
+    "adk-eval-core",
+    "adk-submission",
+    "annotated-types",
+    "google-adk",
+    "litellm",
+    "protobuf",
+    "pydantic",
+    "pydantic-core",
+    "swegemma",
+    "typing-inspection"
+  ],
+  "common_build_and_test_pins": {
+    "pytest": "8.3.5",
+    "pytest-mock": "3.14.0",
+    "setuptools": "75.8.0",
+    "wheel": "0.45.1",
+    "build": "1.2.2.post1",
+    "hatchling": "1.27.0",
+    "hatch-vcs": "0.4.0",
+    "setuptools-scm": "8.2.0",
+    "poetry-core": "2.1.2",
+    "flit-core": "3.11.0",
+    "typing-extensions": "4.16.0"
+  }
+}

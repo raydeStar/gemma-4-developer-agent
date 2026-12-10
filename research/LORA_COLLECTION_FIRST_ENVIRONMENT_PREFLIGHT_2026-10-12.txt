@@ -1,0 +1,19 @@
+First prospective environment preflight: 2026-10-12 22:03 UTC
+
+Outcome
+The first frozen roster task, frictionlessdata_frictionless-py_pr1047, reached image download but not container creation. The runner stopped after 78.9 seconds because its image-identity assertion was wrong for this Docker engine. Neither baseline nor reference tests ran. This is a preparation failure, not evidence about the task's repairability, source labels or LoRA quality.
+
+Cause and correction
+The bound manifest digest is sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550; its configuration digest is sha256:a567c7a6d72891ab8e61fdae7047554ac7858d89894377b811a01cf8665e752a. Docker returned the manifest digest as Id. The original runner required the configuration digest. The new collection_image_identity.py accepts either documented-in-our-observations ID representation only with the exact immutable repository digest, manifest bytes, configuration metadata, Linux/AMD64 platform, workdir and rootfs layer bindings. A manifest-style ID additionally requires a matching descriptor. Unexpected image IDs, changed content/platform/workdir/rootfs, declared volumes and invalid reported sizes are rejected.
+
+Evidence
+Three synthetic identity tests pass, including altered metadata rejection. The existing three patch-filter tests pass. The new helper also passes a read-only inspection of the downloaded image. It performs no pull or container operation. The original runner and its source bindings remain unchanged; the corrected helper is not silently substituted into the failed frozen attempt. Docker's reported size is not a physical disk bound, a distinction recorded in the checker result.
+
+Resources and scope
+One registry layer downloaded, 1,033,307,580 compressed bytes. No container was created; both scheduled control arms remain unstarted. No task-test invocation, GPU request, model call, paid API call, training or upload. No owned containers remain. C: free space at closeout was 100,663,160,832 bytes. The owner is using the local GPU; no restart or availability request is pending.
+
+Next
+Use the corrected checker in a separately frozen runner for untouched tasks already in the sixteen-task roster. Preserve this preparation failure; do not automatically retry the task or replace its slot. Environment controls, full runtime capture/restore, real serving/token agreement, teacher/provider and total collection budget remain open. The collection campaign is not ready to launch.
+
+Receipts
+eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/{plan.json,execution-start.json,failure.json,adjudication.json}

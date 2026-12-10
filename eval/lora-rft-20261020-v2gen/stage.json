@@ -1,0 +1,22 @@
+{
+ "dataset": "raydestar/gemma-lora-rft-v2gen-20261020",
+ "files": 48,
+ "bytes": 30054743,
+ "tasks": 202,
+ "attempts": {
+  "a": {
+   "label": "lora-rft-v2gen-a-vertex-20261020",
+   "bundle": "v2-a",
+   "launch_file": "launch_a.py",
+   "launch_sha256": "5cb025d331c587c07c2b51e07cddbaee659e4700c874f473f47bb00dee6b48da",
+   "evidence_dataset": "raydestar/gemma-bench-932f2eeddc"
+  },
+  "b": {
+   "label": "lora-rft-v2gen-b-vertex-20261020",
+   "bundle": "v2-b",
+   "launch_file": "launch_b.py",
+   "launch_sha256": "173cb3328395ae11e680e811fab96455212951e82484300c54470fd08595ee56",
+   "evidence_dataset": "raydestar/gemma-bench-37978f828b"
+  }
+ }
+}

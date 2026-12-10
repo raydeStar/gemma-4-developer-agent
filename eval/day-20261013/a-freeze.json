@@ -1,0 +1,236 @@
+{
+  "created_utc": "2026-10-13T13:42:06.963225+00:00",
+  "authorization": "CODEX_COMMAND_2026-10-13.md, explicitly invoked by owner",
+  "source": "submissions\\bf-locate",
+  "source_members": {
+    "agent.yaml": "e60cfbfceee3cc5a6e5f127a0fd03f960fb2ece49dea3a843154e4ebbe9afb7f",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "DERIVED_FROM.md": "aa8b1c43c0a8bb5c012f03b3243b7454a11c224b99375c059781baaf1103e8da",
+    "eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+    "prompts/system.md": "25a1cf8f3caf84e665a51bd6ef1ddfd077806779f9b435ae58c73a18bc31ab6b",
+    "skills/locate/scripts/locate.py": "99e52ea09a677ce064af85104d46cc4f670131ebd2c04d43cd5a332987b69eb0",
+    "skills/locate/SKILL.md": "b63851d15d0cb0105b5795bd5a1f59f4df34c454cd1ffc0fdc767f6acaf2b68e",
+    "skills/lookup/scripts/lookup.py": "db03e57475d987494a9df489469861dcc597e702794a34257199a9ef7693df52",
+    "skills/lookup/SKILL.md": "c6f524bd7a2f665ecc434cac109ef3d33735d31eb34aaf1f08baea5743ec1446",
+    "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+    "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+  },
+  "candidate": "submissions\\v4-locate-guard",
+  "candidate_members": {
+    "agent.yaml": "e60cfbfceee3cc5a6e5f127a0fd03f960fb2ece49dea3a843154e4ebbe9afb7f",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "DERIVED_FROM.md": "00c3f87adf1f11e13d25fb5af22d5c44f183863bd3b74a160d15cbd24029b5e0",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "91bea16b3b9764c175e7b0ac4e23ccbf6e8526d3667193f1524be0c28b949079",
+    "skills/locate/scripts/locate.py": "99e52ea09a677ce064af85104d46cc4f670131ebd2c04d43cd5a332987b69eb0",
+    "skills/locate/SKILL.md": "ca59b716133a2ccefbb8b79769a41cae8bdf5efc3f586e90f64cc19368049a59",
+    "skills/lookup/scripts/lookup.py": "db03e57475d987494a9df489469861dcc597e702794a34257199a9ef7693df52",
+    "skills/lookup/SKILL.md": "c6f524bd7a2f665ecc434cac109ef3d33735d31eb34aaf1f08baea5743ec1446",
+    "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+    "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+  },
+  "archive": "eval\\day-20261013\\v4-locate-guard.zip",
+  "archive_sha256": "4bc23efe926cb7568811c902505957af5d598d084a885b10ee6505e272136156",
+  "parser_cases": [
+    {
+      "mode": "special-token-strings",
+      "terms": [
+        "Location.get_clearsky",
+        "ValueError",
+        "irradiance.py"
+      ],
+      "status": "RETURNED",
+      "parsed": {
+        "skill_name": "locate",
+        "file_path": "scripts/locate.py",
+        "args": [
+          "Location.get_clearsky",
+          "ValueError",
+          "irradiance.py"
+        ]
+      },
+      "roundtrip": true,
+      "missing_keys": []
+    },
+    {
+      "mode": "bare-words",
+      "terms": [
+        "Location.get_clearsky",
+        "ValueError",
+        "irradiance.py"
+      ],
+      "status": "RETURNED",
+      "parsed": {
+        "skill_name": "locate",
+        "file_path": "scripts/locate.py",
+        "args": [
+          "Location.get_clearsky",
+          "ValueError",
+          "irradiance.py"
+        ]
+      },
+      "roundtrip": true,
+      "missing_keys": []
+    },
+    {
+      "mode": "special-token-strings",
+      "terms": [
+        "parse_config",
+        "missing value",
+        "output_file"
+      ],
+      "status": "RETURNED",
+      "parsed": {
+        "skill_name": "locate",
+        "file_path": "scripts/locate.py",
+        "args": [
+          "parse_config",
+          "missing value",
+          "output_file"
+        ]
+      },
+      "roundtrip": true,
+      "missing_keys": []
+    },
+    {
+      "mode": "bare-words",
+      "terms": [
+        "parse_config",
+        "missing value",
+        "output_file"
+      ],
+      "status": "RETURNED",
+      "parsed": {
+        "skill_name": "locate",
+        "file_path": "scripts/locate.py",
+        "args": [
+          "parse_config",
+          "missing value",
+          "output_file"
+        ]
+      },
+      "roundtrip": true,
+      "missing_keys": []
+    },
+    {
+      "mode": "special-token-strings",
+      "terms": [
+        "None",
+        "return_type",
+        "routing.py"
+      ],
+      "status": "RETURNED",
+      "parsed": {
+        "skill_name": "locate",
+        "file_path": "scripts/locate.py",
+        "args": [
+          "None",
+          "return_type",
+          "routing.py"
+        ]
+      },
+      "roundtrip": true,
+      "missing_keys": []
+    },
+    {
+      "mode": "bare-words",
+      "terms": [
+        "None",
+        "return_type",
+        "routing.py"
+      ],
+      "status": "RETURNED",
+      "parsed": {
+        "skill_name": "locate",
+        "file_path": "scripts/locate.py",
+        "args": [
+          null,
+          "return_type",
+          "routing.py"
+        ]
+      },
+      "roundtrip": false,
+      "missing_keys": []
+    }
+  ],
+  "parser_file_sha256": "1139bd15d8157437c3bdbf6fd011b92df311866679d4bf4ef84bfea6137e9f10",
+  "parser_limit": "Representative bounded CPU checks; prompt guidance cannot guarantee future generated syntax.",
+  "tasks": [
+    "marshmallow_1524",
+    "pvlib_1140",
+    "pydicom_1000",
+    "sqlfluff_2419",
+    "marshmallow_1702",
+    "pvlib_1154",
+    "pydicom_1033",
+    "sqlfluff_2509",
+    "marshmallow_1810",
+    "pvlib_1160",
+    "pydicom_1050",
+    "sqlfluff_2573",
+    "pvlib_1165",
+    "pydicom_1139",
+    "sqlfluff_2625",
+    "pvlib_1193",
+    "pydicom_1413",
+    "sqlfluff_2641",
+    "pvlib_1213",
+    "pydicom_793",
+    "sqlfluff_2998",
+    "pvlib_1218",
+    "pydicom_800",
+    "sqlfluff_3354",
+    "pvlib_1224",
+    "pydicom_816",
+    "sqlfluff_3411",
+    "pvlib_1349",
+    "pydicom_900",
+    "sqlfluff_3435",
+    "pvlib_1589",
+    "pydicom_901",
+    "sqlfluff_4041",
+    "pvlib_1606",
+    "pydicom_933",
+    "sqlfluff_4051",
+    "pvlib_1653",
+    "pydicom_938",
+    "sqlfluff_4151",
+    "pvlib_1707",
+    "pydicom_958",
+    "sqlfluff_4753",
+    "pvlib_1737",
+    "pydicom_965",
+    "sqlfluff_4778",
+    "pvlib_1738",
+    "pydicom_996",
+    "sqlfluff_4834",
+    "pvlib_1782",
+    "sqlfluff_4997",
+    "pvlib_1832",
+    "sqlfluff_5074",
+    "pvlib_1852",
+    "sqlfluff_5206"
+  ],
+  "routing_sha256": "b5dc9d35eae16ca705e124dfce39ea49c8d4a94c8b5c4632816a97faf67c37fb",
+  "calibration_members": {
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4",
+    "SOURCE.md": "0c508a82d16400b9d988b14b744f292541523dbe45ef4bfdae4c9e11a6a288e5"
+  },
+  "exact_engine_control_members": {
+    "agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+    "prompts/system.md": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a",
+    "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+    "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+  },
+  "local_harness": "0213live",
+  "time_scale": 2.5,
+  "colab_unit_cap": 20,
+  "upload_authorized": false,
+  "deletion_authorized": false
+}

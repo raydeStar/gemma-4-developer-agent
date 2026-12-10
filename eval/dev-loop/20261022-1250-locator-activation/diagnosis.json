@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "source": "eval/dev-loop/20261022-1102-body-relaunch/local-screen/2-click_2397-candidate-transport/calls.jsonl",
+      "sha256": "dd3f2519a9950fac40f808a2a6190ec860fed7ab872950a4bfb628d13f5cf0e2",
+      "two_call_instruction": true,
+      "framework_load_first": true,
+      "installation_path_visible_initially": false,
+      "load_skill_calls": 0,
+      "run_skill_script_calls": 0,
+      "first_three_selected_tools": [
+        "run_command",
+        "run_command",
+        "run_command"
+      ]
+    },
+    {
+      "source": "eval/dev-loop/20261022-1102-body-relaunch/local-screen/3-werkzeug_2692-candidate-transport/calls.jsonl",
+      "sha256": "948cc6af4e43aef223c6f5ebaca03721dc526d1000830488e84aec080f488225",
+      "two_call_instruction": true,
+      "framework_load_first": true,
+      "installation_path_visible_initially": false,
+      "load_skill_calls": 0,
+      "run_skill_script_calls": 0,
+      "first_three_selected_tools": [
+        "run_command",
+        "run_command",
+        "read_file"
+      ]
+    },
+    {
+      "source": "eval/dev-loop/20261022-1102-body-relaunch/local-screen/6-cfn-lint_3947-candidate-transport/calls.jsonl",
+      "sha256": "86b8954bd48cdef0ed03366a6e8e5081f7e770cc27c45a81dcedd91d3b012c70",
+      "two_call_instruction": true,
+      "framework_load_first": true,
+      "installation_path_visible_initially": false,
+      "load_skill_calls": 0,
+      "run_skill_script_calls": 0,
+      "first_three_selected_tools": [
+        "run_command",
+        "read_file",
+        "run_command"
+      ]
+    },
+    {
+      "source": "eval/dev-loop/20261022-1102-body-relaunch/local-screen/7-cfn-lint_4023-candidate-transport/calls.jsonl",
+      "sha256": "a8ea4b2dc87dcdf56aa8ae4e3b479e44aa7aaaa818052af693b9f0c86c22bfdd",
+      "two_call_instruction": true,
+      "framework_load_first": true,
+      "installation_path_visible_initially": false,
+      "load_skill_calls": 0,
+      "run_skill_script_calls": 0,
+      "first_three_selected_tools": [
+        "run_command",
+        "read_file",
+        "read_file"
+      ]
+    }
+  ],
+  "interpretation": "A contradictory two-call startup omitted the framework-required load step and hid installation details until loading. Ordinary search/reproduction won in all four traces. This supports an activation defect, not a complete causal account of model choices."
+}

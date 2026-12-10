@@ -1,0 +1,28 @@
+{
+  "ready": true,
+  "kind": "CPU_ONLY_PREFLIGHT",
+  "inference_requests": 0,
+  "archive_sha256": "07a9ecada28fa61003249d93ed201d744c7c93148a4cc4ecd13c8e33112df40c",
+  "first_panel": 12,
+  "conditional_repeat": 12,
+  "aggregate_request_seconds": 480,
+  "output": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-05-r3\\runs",
+  "new_competition_tasks": 0,
+  "gpu_execution_held_until_user_ok": true,
+  "native_cpu_transport_passed": true,
+  "live_transport_requests_planned": 24,
+  "live_transport_qualified": false
+}
+{"slot": "p1-1-b00", "valid": true, "passed": false, "tokens": 10, "seconds": 1.2675531000131741}
+{"slot": "p1-1-replay", "valid": true, "passed": true, "tokens": 28, "seconds": 1.860627599991858}
+{"slot": "p1-2-replay", "valid": true, "passed": true, "tokens": 28, "seconds": 1.151315799972508}
+{"slot": "p1-2-b00", "valid": true, "passed": false, "tokens": 10, "seconds": 1.7323597999638878}
+{"slot": "p1-3-b00", "valid": true, "passed": false, "tokens": 10, "seconds": 1.0603684000088833}
+{"slot": "p1-3-replay", "valid": true, "passed": false, "tokens": 10, "seconds": 1.7988479000050575}
+{"slot": "p1-4-replay", "valid": true, "passed": false, "tokens": 10, "seconds": 0.983165799989365}
+{"slot": "p1-4-b00", "valid": true, "passed": true, "tokens": 259, "seconds": 3.80022450000979}
+{"slot": "p1-5-b00", "valid": false, "passed": false, "tokens": 384, "seconds": 4.238376100023743}
+{"slot": "p1-5-replay", "valid": false, "passed": false, "tokens": 384, "seconds": 4.936705100000836}
+{"slot": "p1-6-replay", "valid": true, "passed": false, "tokens": 10, "seconds": 1.0061723999679089}
+{"slot": "p1-6-b00", "valid": true, "passed": true, "tokens": 316, "seconds": 4.571156300022267}
+{"decision": "INCONCLUSIVE_OUTPUT_CONTRACT", "physical_requests": 12, "completion_tokens": 1459, "panels": [{"trial": 1, "complete": true, "wins": ["ordinary-replay", "unicode-replay"], "losses": ["setup-only-failure", "fixture-api-repair"], "ties": ["escaped-string-replay", "unsupported-expectation"], "invalid": ["p1-5-b00", "p1-5-replay"], "passed": false}], "phases": {"setup_seconds": 8.095382799976505, "request_seconds": 28.41486859996803, "cleanup_seconds": 1.6301370000001043}, "quip": "The bill and the verdict travel together."}

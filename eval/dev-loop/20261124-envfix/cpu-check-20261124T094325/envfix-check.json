@@ -1,0 +1,93 @@
+{
+ "checks": {
+  "v2-reads60-envfix: v2-reads60 with only two skills lines, one SETUP block, two skill files and SOURCE.md changed": true,
+  "v2-reads60-envfix: packaged archive == bundle == package.json == bundles.json; 7 files; parser-safe": true,
+  "payloads decode to the pulled stand-ins byte for byte; hashes as printed in the public notebook": true,
+  "envfix.py parses as Python 3.8 and imports the standard library only": true,
+  "script: an unwritable site-packages gives ENVFIX_FAILED, exit 0, nothing written": true,
+  "script: a library that already imports is left alone; only the missing one is written": true,
+  "script: a clean run gives ENVFIX_DONE and adds exactly the two files, at the pulled hashes": true,
+  "script: a second run gives ENVFIX_SKIPPED and writes nothing": true,
+  "stand-ins: comparisons are strict and an option they do not implement raises": true,
+  "run: both arms in the dataset are byte-identical to their packaged archives (v2-reads60 e04d2560)": true,
+  "run: the 23 tasks of the finished v2-reads60 screen, in order; none excluded or flagged": true,
+  "run: arms [v2-reads60, v2-reads60-envfix], two concurrent; other config as the reviewed screen; cap 185/190": true,
+  "run: members.json hashes every dataset file": true,
+  "run: other dataset files equal the reviewed screen; launch.py differs only in a label and evidence slug no other run uses": true,
+  "run: kernel is the reviewed screen kernel but for line 1; metadata but for id, title and code file": true,
+  "harness: the bundle validates and compiles; skill envfix and scripts/envfix.py are discovered": true,
+  "harness: the compiled run_skill_script returns ENVFIX_DONE, then ENVFIX_SKIPPED; files land in python3's site-packages": true,
+  "harness: the workspace is left clean (no wrapper file, no stand-in in the repository)": true,
+  "v2-reads60: 28 calls execute, refusal from 29, thinking on at 4096 (the reference episode)": true,
+  "v2-reads60-envfix: 28 calls execute, refusal from 29, warning at the same call, thinking on at 4096, thoughts re-sent": true,
+  "v2-reads60-envfix: every v2-reads60 tool is present, run_skill_script is added, other request parameters are equal": true
+ },
+ "result": {
+  "v2-reads60": {
+   "state": "FAIL",
+   "agent_error": "Agent exceeded tool call budget (28 calls)",
+   "executed": 28,
+   "first_warning_call": 18,
+   "first_refused_call": 29,
+   "agent_requests": 67,
+   "thinking_seen": [
+    [
+     true,
+     4096
+    ]
+   ],
+   "other_params": [
+    "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-31b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+   ],
+   "later_requests": 64,
+   "later_requests_carrying_thoughts": 64,
+   "tools": [
+    "edit_file",
+    "get_code_neighbors",
+    "get_code_subgraph",
+    "get_status",
+    "read_file",
+    "run_command",
+    "search_similar_code",
+    "submit_patch",
+    "write_file"
+   ],
+   "system_sha256": "c28405aeb435d73c18011f7e2400cc8e196c4cea86e78f4ea1282f796aa8042c"
+  },
+  "v2-reads60-envfix": {
+   "state": "FAIL",
+   "agent_error": "Agent exceeded tool call budget (28 calls)",
+   "executed": 28,
+   "first_warning_call": 18,
+   "first_refused_call": 29,
+   "agent_requests": 67,
+   "thinking_seen": [
+    [
+     true,
+     4096
+    ]
+   ],
+   "other_params": [
+    "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-31b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+   ],
+   "later_requests": 64,
+   "later_requests_carrying_thoughts": 64,
+   "tools": [
+    "edit_file",
+    "get_code_neighbors",
+    "get_code_subgraph",
+    "get_status",
+    "list_skills",
+    "load_skill",
+    "load_skill_resource",
+    "read_file",
+    "run_command",
+    "run_skill_script",
+    "search_similar_code",
+    "submit_patch",
+    "write_file"
+   ],
+   "system_sha256": "a1d74985ce8d4c5fa6d79543f328e319d5ab0b9ecfb7ef2e520ce9ff5b87d971"
+  }
+ }
+}

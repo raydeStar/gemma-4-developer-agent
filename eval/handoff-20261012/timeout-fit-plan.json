@@ -1,0 +1,137 @@
+{
+  "frozen_utc": "2026-10-12T13:58:07.470424+00:00",
+  "status": "frozen_before_timing_run",
+  "authorization": {
+    "source": "C:\\Users\\Ayric\\.codex\\attachments\\b789bb75-9c91-4d47-8db0-fb472b3b8451\\Pasted text.txt",
+    "sha256": "b339fcc08195227c864e23732c966382c0c34e9e1c6d085fbb267ae1ecca1d45",
+    "scope": "Local timing run and package preparation; separate explicit upload approval required."
+  },
+  "candidate_choices": {
+    "guard_signal_pass": {
+      "directory": "submissions/v4-guard-fit5",
+      "members": {
+        "agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+        "DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+        "eval_config.yaml": "9398a5fac059175fbb6e3de97074ed1902e61a5f3e1cdf2f60bf55e01d97b159",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "prompts/system.md": "328ff36ef43a5e0cb959250db7f512e087c6d35036f61fcee1d7c4399bc6c8d1",
+        "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+        "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+      }
+    },
+    "otherwise": {
+      "directory": "submissions/v4-fit5",
+      "members": {
+        "agent.yaml": "d0a340b24bc5afa6b200584516621eaa7ebbaf4ed84e2eb4c5c2f0c0ff091bd3",
+        "DERIVED_FROM.md": "237ded407ec488eab5a4b5fed99135e1be55151f803ced85e72a444aa63373b1",
+        "eval_config.yaml": "9398a5fac059175fbb6e3de97074ed1902e61a5f3e1cdf2f60bf55e01d97b159",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "prompts/system.md": "834b0c8bd521bc022819cd93f822193c28579ccdb7813059ea8c63c99a6738ce",
+        "skills/verify-fix/SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647",
+        "skills/verify-fix/scripts/diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+      }
+    }
+  },
+  "fit5_source_review": "Three prompt lines and two eval lines changed; DERIVED_FROM.md also has a provenance preface. Initial preparation stopped before copying when it detected that third changed file. The provenance preface is not runtime evidence that5min is safe.",
+  "preparation_recovery": "A second CPU preparation stopped after copying due to a settings key typo (budget versus budgets). All existing candidate bytes were verified against the planned transformation before completing the plan; no inference attempt occurred.",
+  "selection_rule": "Use the completed guard readout matched_signal_passes_prepared_rule, with all54 candidate results returned and no abort; otherwise use v4-fit5. Preserve all errors and missing baseline row. No new task outcomes used to change prompts.",
+  "guard_readout": "eval/handoff-20261012/editguard-readout.json",
+  "tasks": [
+    "marshmallow_1524",
+    "marshmallow_1702",
+    "marshmallow_1810",
+    "pvlib_1140",
+    "pvlib_1154",
+    "pvlib_1160",
+    "pvlib_1165",
+    "pvlib_1193",
+    "pvlib_1213",
+    "pvlib_1218",
+    "pvlib_1224",
+    "pvlib_1349",
+    "pvlib_1589",
+    "pvlib_1606",
+    "pvlib_1653",
+    "pvlib_1707",
+    "pvlib_1737",
+    "pvlib_1738",
+    "pvlib_1782",
+    "pvlib_1832",
+    "pvlib_1852",
+    "pydicom_1000",
+    "pydicom_1033",
+    "pydicom_1050",
+    "pydicom_1139",
+    "pydicom_1413",
+    "pydicom_793",
+    "pydicom_800",
+    "pydicom_816",
+    "pydicom_900",
+    "pydicom_901",
+    "pydicom_933",
+    "pydicom_938",
+    "pydicom_958",
+    "pydicom_965",
+    "pydicom_996",
+    "sqlfluff_2419",
+    "sqlfluff_2509",
+    "sqlfluff_2573",
+    "sqlfluff_2625",
+    "sqlfluff_2641",
+    "sqlfluff_2998",
+    "sqlfluff_3354",
+    "sqlfluff_3411",
+    "sqlfluff_3435",
+    "sqlfluff_4041",
+    "sqlfluff_4051",
+    "sqlfluff_4151",
+    "sqlfluff_4753",
+    "sqlfluff_4778",
+    "sqlfluff_4834",
+    "sqlfluff_4997",
+    "sqlfluff_5074",
+    "sqlfluff_5206"
+  ],
+  "scheduled_runs": 54,
+  "settings": {
+    "harness": "0213live",
+    "budgets": {
+      "timeout_seconds": 240,
+      "max_tool_calls": 28,
+      "max_time_minutes": 2.0,
+      "max_turns": 80
+    },
+    "mtp": true,
+    "compaction": true,
+    "time_scale": 2.5,
+    "chat_template": "official",
+    "engine": "llama",
+    "concurrency": 1,
+    "thinking_budget": 4096
+  },
+  "run_label": "ts25-heldout-timefit5-r1",
+  "estimated_local_hours": [
+    2,
+    3
+  ],
+  "external_compute_cost": 0,
+  "projection": {
+    "script": "dev/loop/project_hosted_time.py",
+    "sha256": "de490903b5132c047e297753c4106e3c0d491b972a4a7fa0712e45bb71bf1629",
+    "hidden_task_count_assumption": 129,
+    "uncalibrated_overhead_minutes": 2,
+    "startup_minutes": 8,
+    "maximum_projected_hours": 10.5,
+    "fallback": "If5min fails, make the same candidate4min with matching prompt budget text and project existing timing data with --cap4. No new inference without a new request.",
+    "caveats": [
+      "duration_seconds includes local setup and verification, so multiplying all of it by time_scale then adding overhead is not a calibrated agent-time estimate.",
+      "Clipping an existing run at4min is a counterfactual timing heuristic, not observed completion or solve evidence for the4min candidate.",
+      "Unknown or missing results must not be treated as zero-cost runs; incomplete timings cannot establish upload eligibility.",
+      "No public score, task mix or end-to-end runtime equivalence is established by this projection."
+    ]
+  },
+  "next_local_job": "Frozen bf-locate after timing; one local model job at a time; daytime launch only.",
+  "automatic_retries": false,
+  "upload_authorized": false,
+  "promotion_authorized": false
+}

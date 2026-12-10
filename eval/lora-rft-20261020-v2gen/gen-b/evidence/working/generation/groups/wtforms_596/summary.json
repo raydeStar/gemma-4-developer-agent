@@ -1,0 +1,140 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-v2gen-20261020",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+   "wtforms_596"
+  ],
+  "bundles": [
+   "v2-b"
+  ],
+  "concurrency": 2,
+  "task_parallel": 3,
+  "group_parallel": 6,
+  "time_scale": 1.6,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "max_bench_minutes": 460,
+  "note": "LoRA RFT generation with ext-budgetaware-v2 (Igor Zharov, Apache 2.0, public 0.22), 2 attempts/task via byte-identical copies v2-a/v2-b. Volume run, not parity; no promotion. Each Vertex job runs one copy (launch_a.py / launch_b.py override bundles and group_parallel=6: 6 tasks x 1 arm = 6 streams). Both copies together (group_parallel 3 x 2 arms) is also 6 streams.",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1792565988.9530919,
+  "_heldout_worker": true,
+  "_external_server": {
+   "base_url": "http://127.0.0.1:8000/v1",
+   "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+  }
+ },
+ "started": 1792544223.5843785,
+ "env": {
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/content/heldout-runtime/envs/wtforms_596/bin/python",
+  "gpus": "NVIDIA A100-SXM4-40GB, 40960 MiB",
+  "packages": "vllm 0.19.1\ntorch 2.10.0+cu128\nswegemma 0.2.11\nadk-submission 0.2.13\nadk-eval-core 0.1.0\ngoogle-adk 1.36.1\nlitellm 1.82.4\ntransformers 5.13.1",
+  "package_versions": {
+   "vllm": "0.19.1",
+   "torch": "2.10.0+cu128",
+   "swegemma": "0.2.11",
+   "adk-submission": "0.2.13",
+   "adk-eval-core": "0.1.0",
+   "google-adk": "1.36.1",
+   "litellm": "1.82.4",
+   "transformers": "5.13.1"
+  },
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "model_config_sha256": "b100d85e571c25b688e82919d819253063a1defb0e6cee3b9b1c1fbad99bd0c2"
+ },
+ "server": {
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "shared": true
+ },
+ "runs": [
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 520.4167224800003,
+   "total_tokens": 0,
+   "total_llm_calls": 10,
+   "tool_calls": 8,
+   "test_exit_code": 1,
+   "error_message": null,
+   "trace_path": "/content/working/generation/groups/wtforms_596/results/v2-b/traces/trace_wtforms_596.json",
+   "patch_chars": 1461,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v2-b",
+   "task": "wtforms_596",
+   "wall_seconds": 520.5
+  }
+ ],
+ "wheels": {
+  "dir": "None",
+  "supplemental": []
+ },
+ "concurrency": 2,
+ "time_scale": 1.6,
+ "adapters": {
+  "v2-b": []
+ },
+ "task_parallel": 3,
+ "vllm_window": {
+  "vllm:num_requests_running": 1.0,
+  "vllm:kv_cache_usage_perc": 0.30096916299559473,
+  "vllm:prefix_cache_queries_total": 1200974.0,
+  "vllm:prefix_cache_hits_total": 940832.0,
+  "vllm:prompt_tokens_total": 1193539.0,
+  "vllm:prompt_tokens_by_source_total": 1193539.0,
+  "vllm:prompt_tokens_cached_total": 940896.0,
+  "vllm:generation_tokens_total": 74903.0,
+  "vllm:request_success_total": 136.0,
+  "vllm:request_prompt_tokens_bucket": 383.0,
+  "vllm:request_prompt_tokens_count": 136.0,
+  "vllm:request_prompt_tokens_sum": 1170101.0,
+  "vllm:request_generation_tokens_bucket": 1028.0,
+  "vllm:request_generation_tokens_count": 136.0,
+  "vllm:request_generation_tokens_sum": 69923.0,
+  "vllm:iteration_tokens_total_bucket": 167581.0,
+  "vllm:iteration_tokens_total_count": 13001.0,
+  "vllm:iteration_tokens_total_sum": 1268442.0,
+  "vllm:request_max_num_generation_tokens_bucket": 1028.0,
+  "vllm:request_max_num_generation_tokens_count": 136.0,
+  "vllm:request_max_num_generation_tokens_sum": 69923.0,
+  "vllm:request_params_n_bucket": 816.0,
+  "vllm:request_params_n_count": 136.0,
+  "vllm:request_params_n_sum": 136.0,
+  "vllm:request_params_max_tokens_bucket": 386.0,
+  "vllm:request_params_max_tokens_count": 136.0,
+  "vllm:request_params_max_tokens_sum": 1341225.0,
+  "vllm:time_to_first_token_seconds_bucket": 1770.0,
+  "vllm:time_to_first_token_seconds_count": 137.0,
+  "vllm:time_to_first_token_seconds_sum": 141.96670269966125,
+  "vllm:inter_token_latency_seconds_bucket": 1338431.0,
+  "vllm:inter_token_latency_seconds_count": 74766.0,
+  "vllm:inter_token_latency_seconds_sum": 2868.5103840292177,
+  "vllm:request_time_per_output_token_seconds_bucket": 2430.0,
+  "vllm:request_time_per_output_token_seconds_count": 136.0,
+  "vllm:request_time_per_output_token_seconds_sum": 5.130075728460795,
+  "vllm:e2e_request_latency_seconds_bucket": 1789.0,
+  "vllm:e2e_request_latency_seconds_count": 136.0,
+  "vllm:e2e_request_latency_seconds_sum": 2791.648043870926,
+  "vllm:request_queue_time_seconds_bucket": 2990.0,
+  "vllm:request_queue_time_seconds_count": 136.0,
+  "vllm:request_queue_time_seconds_sum": 0.7572441250003976,
+  "vllm:request_inference_time_seconds_bucket": 1793.0,
+  "vllm:request_inference_time_seconds_count": 136.0,
+  "vllm:request_inference_time_seconds_sum": 2781.8867969449893,
+  "vllm:request_prefill_time_seconds_bucket": 2700.0,
+  "vllm:request_prefill_time_seconds_count": 136.0,
+  "vllm:request_prefill_time_seconds_sum": 131.2300914780035,
+  "vllm:request_decode_time_seconds_bucket": 1838.0,
+  "vllm:request_decode_time_seconds_count": 136.0,
+  "vllm:request_decode_time_seconds_sum": 2650.6567054669904,
+  "vllm:request_prefill_kv_computed_tokens_bucket": 814.0,
+  "vllm:request_prefill_kv_computed_tokens_count": 136.0,
+  "vllm:request_prefill_kv_computed_tokens_sum": 251989.0
+ },
+ "mean_request_seconds": 20.53,
+ "finished": 1792544751.8719897
+}

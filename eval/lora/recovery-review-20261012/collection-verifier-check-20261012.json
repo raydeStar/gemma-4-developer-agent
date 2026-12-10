@@ -1,0 +1,71 @@
+{
+  "at_utc": "2026-10-12T21:42:17.213116+00:00",
+  "state": "RECOVERY_VERIFICATION_ADMISSION_IMPLEMENTED_CPU_CHECKED",
+  "previous_goal_turn": "PROGRESS: combined capture integration, 34 CPU tests, 13 image platform checks and three missing-image base trees/build inputs.",
+  "source_findings": {
+    "readme_evaluator_path_stale": true,
+    "resolved_upstream_commit": "b38414e5dc9c7c51f2ec48318b718af0c8852060",
+    "pre_commands_required_before_agent": true,
+    "future_git_refs_must_be_removed_and_verified": true,
+    "upstream_setup_failures_only_warn": true,
+    "synthetic_false_positive_paths": 3,
+    "historical_dataset_error_rate_known": false
+  },
+  "subprocess_snapshot_audit": {
+    "workspace_alone_is_insufficient": true,
+    "host_site_packages_supported": true,
+    "external_python_links_supported": true,
+    "command_process_group_cleanup_present": true,
+    "detached_process_quiescence_proven": false,
+    "live_snapshot_or_restore_completed": false,
+    "source_hashes": {
+      "swegemma/sandbox/subprocess.py": "a26e9265d93f0387dd0a820ea451d1c530884bebca41583738f3ab2cc31df1f2",
+      "adk_eval_core/sandbox/subprocess_sandbox.py": "09dc213bd71f4ad33a2a403732271efbc78bd09db2d2999817d55f4e630ac6fc"
+    }
+  },
+  "tests": {
+    "first_attempt_passed": 3,
+    "first_attempt_errors": 1,
+    "first_error": "Pinned harness runtime has no pytest; the subprocess emitted no report. No harness dependency was changed.",
+    "isolated_pytest_runtime": "/home/raydestar/gemma4-recon/.venv-recovery-cpu-20261012",
+    "isolated_dependency_versions": {
+      "pytest": "8.4.2",
+      "iniconfig": "2.3.1",
+      "packaging": "26.3",
+      "pluggy": "1.6.0",
+      "Pygments": "2.21.0"
+    },
+    "final_passed": 4,
+    "final_exit_code": 0,
+    "real_pytest_fixture_runs": 4,
+    "real_fixture_outcomes": [
+      "PASS",
+      "FAIL",
+      "INCOMPLETE_SKIP",
+      "ERROR_BAD_SELECTOR"
+    ]
+  },
+  "source_hashes": {
+    "dev/lora/recovery_verification.py": "b24c3dc055e490795334989bca0be4fb67a11cf173dc789060d4335db876197b",
+    "dev/lora/test_recovery_verification.py": "4419b90d8aa387d60c7c284067e024804fcdfbb6bf49c6ec007f05892b23b4c6",
+    "dev/lora/audit_scale_verifier.py": "e261b3a62a5f0bd5d059ad837de4e9d49a1915f388bd8ca600e1dd9fd86edbe3",
+    "eval/lora/recovery-review-20261012/scale-verifier-source-audit-20261012.json": "a743c1112945a4fb24f17fafa9bb8d54eae3a24a3dc083354f4283e9a69bb2ca",
+    "eval/lora/recovery-review-20261012/recovery-cpu-pytest-install.json": "6bee62e96ac6f18e97d5cd0eb4f2bda8a0ecb0b5c4e25a2d08cde923bcdb059c",
+    "eval/lora/recovery-review-20261012/prospective-roster/source-environment-docs/receipt.json": "dc07c3d4b7b93b2ef033942c14aa5bb41c1d17b69004139db3d3bdc351eb4f8e",
+    "eval/lora/recovery-review-20261012/prospective-roster/source-environment-docs/upstream-code-receipt.json": "cf044b4ddab05d5807736c870f242118ef22bc99d3efff790926c9260e1c70b1",
+    "eval/lora/recovery-review-20261012/prospective-roster/source-environment-docs/upstream-helper-receipt.json": "6d201ab466e70a21922e40d45aa685c6e983ca9d3688210eaf49d64fd1ddb4ab"
+  },
+  "remaining": [
+    "Real task environment controls using opaque evaluator-only test material and exact task bindings.",
+    "Container state capture or independently verified complete subprocess environment/process-state plan.",
+    "Missing image reconstruction and interpreter/dependency pins.",
+    "Teacher/provider choice, actual engine/tokenizer verification and hard all-in cost."
+  ],
+  "owner_gpu_hold": true,
+  "model_calls": 0,
+  "paid_calls": 0,
+  "task_containers_started": 0,
+  "task_or_patch_bodies_read": 0,
+  "training_admitted": false,
+  "campaign_launchable": false
+}

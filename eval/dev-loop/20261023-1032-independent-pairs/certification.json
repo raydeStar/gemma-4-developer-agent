@@ -1,0 +1,67 @@
+{
+  "state": "EIGHT_PAIRS_CERTIFIED",
+  "utc": "2026-10-23T16:54:06.335941+00:00",
+  "pairs": [
+    [
+      "docformatter_177",
+      "a"
+    ],
+    [
+      "packaging_218",
+      "b"
+    ],
+    [
+      "RDT_977",
+      "b"
+    ],
+    [
+      "jinja_1665",
+      "b"
+    ],
+    [
+      "flask_4575",
+      "a"
+    ],
+    [
+      "pystac_607",
+      "a"
+    ],
+    [
+      "packaging_73",
+      "a"
+    ],
+    [
+      "cfn-lint_3965",
+      "a"
+    ]
+  ],
+  "tasks": 8,
+  "repositories": 7,
+  "new_repositories": [
+    "PyCQA/docformatter",
+    "aws-cloudformation/cfn-lint",
+    "pallets/jinja",
+    "sdv-dev/RDT"
+  ],
+  "same_witness_pass_good_fail_bad": 8,
+  "actual_package_execution": true,
+  "behavioral_dependency_stubs": false,
+  "controlled_inputs": "packaging_218 substitutes documented sys/platform input values, executes actual package logic and mappings.",
+  "excluded_in_order": {
+    "werkzeug_2938": "Both address public wrong-413 issue; opposite grade does not establish an unambiguous defect.",
+    "markdown_1440": "One version only adds a reproduction script, with no production patch to compare.",
+    "attrs_1009": "Public issue permits rejection or mapping after schema change; label/control adequacy ambiguous.",
+    "cfn-lint_4026": "Focused wildcard check initially separated versions; added bracket-class negative found a defect in the proposed good control. Both are defective; excluded before inference.",
+    "werkzeug_2673": "Both fix the requested Response behavior; only related dump_cookie breadth distinguishes CPU results, excluded as debatable scope.",
+    "RDT_970": "Both own patches address the reported object-dtype rounding failure; no unambiguous bad label established."
+  },
+  "not_admitted": [
+    "werkzeug_2995",
+    "cfn-lint_3866",
+    "werkzeug_2692"
+  ],
+  "lookahead": "Own issue/patch for werkzeug_2995 inspected in intake batch; no CPU certification or admission after eighth pair reached at cfn-lint_3965.",
+  "cpu_infrastructure": "Initial Flask per-task environment path missing; reused existing public Flask environment. No dependency installs. Old probe receipts preserved; final certification uses current probe hash throughout.",
+  "production_projection": "Exact own production-package hunks only. Root reproduction scripts omitted to exclude solver rationale. Full own patches and omission manifest retained. No production edit or planted bug.",
+  "control_claim": "Passing a focused public-contract witness supports a control label but does not prove universal correctness. Real defects in controls are reported as control contamination and fail the study, not silently dismissed."
+}

@@ -1,0 +1,21 @@
+{
+  "at_utc": "2026-10-12T17:52:32.487651+00:00",
+  "purpose": "Predeclared descriptive locate versus guard-only comparison after the full panel finishes. Also reports first-tool locate execution coverage.",
+  "files": {
+    "read_locate_guard_comparison.py": "e74bde4b2921c746755675161b4500035c097f7eb2005ef86fe9f248b5c2d795",
+    "test_read_locate_guard_comparison.py": "7259e339b00f62aa001355429c1545e62a0f8440cbf189a8cc1eb99fe460cd4e"
+  },
+  "synthetic_tests_passed": 3,
+  "tests_cover": [
+    "Duplicate rows cannot silently replace a failure with a success.",
+    "Unfinished runs and changed runtime settings block readout.",
+    "First-locate success requires a matching unambiguous tool call and structured success observation."
+  ],
+  "compiled": true,
+  "executed_against_current_partial_panel": false,
+  "required_final_command": ".venv-kaggle/Scripts/python.exe eval/handoff-20261012/read_locate_guard_comparison.py --run ts25-heldout-locate-r1",
+  "primary_decision_rule_changed": false,
+  "candidate_or_runner_changed": false,
+  "inference_calls_added": 0,
+  "metric_caveats": "Inherited spiral count includes identical repeats, not only failures; first edit is a trace error-string proxy, not independent filesystem proof. These inherited metrics remain unchanged for comparability."
+}

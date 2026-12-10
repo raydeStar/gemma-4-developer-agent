@@ -1,0 +1,211 @@
+{
+ "run_id": "flask_4575--issue_nodes--base",
+ "pytest_exit": 1,
+ "pytest_seconds": 0.9764668150000944,
+ "reports": [
+  {
+   "node": "tests/test_testing.py::test_environbuilder_json_dumps",
+   "phase": "setup",
+   "outcome": "failed",
+   "duration": 0.0015627189999349866,
+   "failure": "[removed: competition task data]"
+  },
+  {
+   "node": "tests/test_testing.py::test_environbuilder_json_dumps",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.00027488099999573024,
+   "failure": null
+  },
+  {
+   "node": "tests/test_basic.py::test_json_dump_dataclass",
+   "phase": "setup",
+   "outcome": "failed",
+   "duration": 0.0012913799999978437,
+   "failure": "[removed: competition task data]"
+  },
+  {
+   "node": "tests/test_basic.py::test_json_dump_dataclass",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.0002591759999859278,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_blueprint_json_customization",
+   "phase": "setup",
+   "outcome": "failed",
+   "duration": 0.0010183780000261322,
+   "failure": "[removed: competition task data]"
+  },
+  {
+   "node": "tests/test_json.py::test_blueprint_json_customization",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.00023939200002587313,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_html_method",
+   "phase": "setup",
+   "outcome": "passed",
+   "duration": 0.0003110559999868201,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_html_method",
+   "phase": "call",
+   "outcome": "passed",
+   "duration": 0.00017420400001810776,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_html_method",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.00017887100000280043,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_json_as_unicode[True-\"\\\\u2603\"]",
+   "phase": "setup",
+   "outcome": "failed",
+   "duration": 0.001035939000075814,
+   "failure": "[removed: competition task data]"
+  },
+  {
+   "node": "tests/test_json.py::test_json_as_unicode[True-\"\\\\u2603\"]",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.00026339599992297735,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_json_as_unicode[False-\"\\u2603\"]",
+   "phase": "setup",
+   "outcome": "failed",
+   "duration": 0.0012451090000240583,
+   "failure": "[removed: competition task data]"
+  },
+  {
+   "node": "tests/test_json.py::test_json_as_unicode[False-\"\\u2603\"]",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.0002778659999194133,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_json_attr",
+   "phase": "setup",
+   "outcome": "failed",
+   "duration": 0.0010608540000021094,
+   "failure": "[removed: competition task data]"
+  },
+  {
+   "node": "tests/test_json.py::test_json_attr",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.0002556069999855026,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_json_customization",
+   "phase": "setup",
+   "outcome": "failed",
+   "duration": 0.0026865140000609244,
+   "failure": "[removed: competition task data]"
+  },
+  {
+   "node": "tests/test_json.py::test_json_customization",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.00025681499994334445,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_json_decimal",
+   "phase": "setup",
+   "outcome": "passed",
+   "duration": 0.00031230499996581784,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_json_decimal",
+   "phase": "call",
+   "outcome": "passed",
+   "duration": 0.00017621500001041568,
+   "failure": null
+  },
+  {
+   "node": "tests/test_json.py::test_json_decimal",
+   "phase": "teardown",
+   "outcome": "passed",
+   "duration": 0.000362722999966536,
+   "failure": null
+  }
+ ],
+ "collection_errors": [],
+ "observed_changed_functions": {
+  "tests/test_testing.py::test_environbuilder_json_dumps": [
+   "src/flask/app.py:384:__init__",
+   "src/flask/app.py:630:auto_find_instance_path"
+  ],
+  "tests/test_basic.py::test_json_dump_dataclass": [
+   "src/flask/app.py:384:__init__",
+   "src/flask/app.py:630:auto_find_instance_path"
+  ],
+  "tests/test_json.py::test_blueprint_json_customization": [
+   "src/flask/app.py:384:__init__",
+   "src/flask/app.py:630:auto_find_instance_path"
+  ],
+  "tests/test_json.py::test_json_as_unicode[True-\"\\\\u2603\"]": [
+   "src/flask/app.py:384:__init__",
+   "src/flask/app.py:630:auto_find_instance_path"
+  ],
+  "tests/test_json.py::test_json_as_unicode[False-\"\\u2603\"]": [
+   "src/flask/app.py:384:__init__",
+   "src/flask/app.py:630:auto_find_instance_path"
+  ],
+  "tests/test_json.py::test_json_attr": [
+   "src/flask/app.py:384:__init__",
+   "src/flask/app.py:630:auto_find_instance_path"
+  ],
+  "tests/test_json.py::test_json_customization": [
+   "src/flask/app.py:384:__init__",
+   "src/flask/app.py:630:auto_find_instance_path"
+  ]
+ },
+ "loaded_project_modules": {
+  "flask.globals": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/globals.py",
+  "flask.json": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/json/__init__.py",
+  "flask.signals": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/signals.py",
+  "flask.helpers": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/helpers.py",
+  "flask.cli": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/cli.py",
+  "flask.config": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/config.py",
+  "flask.typing": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/typing.py",
+  "flask.ctx": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/ctx.py",
+  "flask.logging": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/logging.py",
+  "flask.templating": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/templating.py",
+  "flask.scaffold": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/scaffold.py",
+  "flask.json.tag": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/json/tag.py",
+  "flask.sessions": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/sessions.py",
+  "flask.wrappers": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/wrappers.py",
+  "flask.app": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/app.py",
+  "flask.blueprints": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/blueprints.py",
+  "flask": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/__init__.py",
+  "flask.testing": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base/src/flask/testing.py"
+ },
+ "wrong_source_modules": {},
+ "blocked_operations": [],
+ "targets": [
+  "tests/test_testing.py::test_environbuilder_json_dumps",
+  "tests/test_basic.py::test_json_dump_dataclass",
+  "tests/test_json.py::test_blueprint_json_customization",
+  "tests/test_json.py::test_html_method",
+  "tests/test_json.py::test_json_as_unicode",
+  "tests/test_json.py::test_json_attr",
+  "tests/test_json.py::test_json_customization",
+  "tests/test_json.py::test_json_decimal"
+ ],
+ "tree": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base"
+}

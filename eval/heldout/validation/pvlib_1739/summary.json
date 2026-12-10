@@ -1,0 +1,54 @@
+{
+  "instance_id": "pvlib_1739",
+  "source_instance_id": "pvlib__pvlib-python-1739",
+  "repo": "pvlib/pvlib-python",
+  "base_commit": "909f86dc67eddc88154c9e7bff73fd9d6bfe2e4d",
+  "version": "0.9",
+  "gold_files": [
+    "pvlib/iotools/pvgis.py"
+  ],
+  "changed_lines": 28,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pvlib_1739",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 4.645483026004513,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pvlib/pvlib-python",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.6702,
+      "targeted_test_files": [
+        "pvlib/tests/iotools/test_pvgis.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.3404,
+      "artifact": "validation/pvlib_1739/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1486,
+  "snapshot_sha256": "a9bb1d5813dfa4c622c3742b369d21438b4296f6bc8a9e11305d4efc3bc7432b"
+}

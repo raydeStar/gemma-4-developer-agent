@@ -1,0 +1,74 @@
+{
+  "locked_by": "Anthropic (Claude)",
+  "locked_before": "any result of 57711443, the Friday confirm runs or v24",
+  "effect_prior_c32_7m_per_full54": {
+    "-2": 0.1,
+    "-1": 0.2,
+    "0": 0.4,
+    "1": 0.2,
+    "2": 0.1
+  },
+  "tau": 0.25,
+  "hosted_57711443": {
+    "p_finishes_wall": 0.75,
+    "p_timeout_or_error": 0.25,
+    "expected_resolution_utc": "2026-10-28 19:25 to 22:25 (24-27 h after upload)",
+    "if_scored": {
+      "v2_class_mean_solves_of_58": 8.36,
+      "mean_solves_of_58": 8.39,
+      "median_score": 0.13,
+      "interval_80pct": [
+        0.08,
+        0.2
+      ],
+      "P(score >= 0.15)": 0.465,
+      "P(score >= 0.18)": 0.191,
+      "P(score >= 0.22)": 0.052,
+      "P(score >= 0.24)": 0.023
+    },
+    "unconditional": {
+      "P(scores >= 0.18)": 0.143,
+      "P(scores >= 0.22)": 0.039
+    }
+  },
+  "friday_confirm_x2": {
+    "tasks_per_run": 54,
+    "pooled_net_mean": -0.0,
+    "pooled_net_80pct": [
+      -6,
+      6
+    ],
+    "P(CONFIRMED, >= +3)": 0.294,
+    "P(WALL-SAFE EQUIVALENT, -2..+2)": 0.41,
+    "P(PARK, <= -3)": 0.296,
+    "pooled_duration_change": {
+      "point": "-6%",
+      "interval_80pct": [
+        "-10%",
+        "-2%"
+      ],
+      "why": "swing20 screen -8.5% (one run), truncation at 7 min -4.0% [-8.8, +1.0]; shrunk toward the truncation estimate"
+    },
+    "verdict": "WALL-SAFE EQUIVALENT"
+  },
+  "friday_v24_time_check": {
+    "p_runs": 0.7,
+    "why_p_runs": "needs >= 5.05 quota-h left after two confirm runs (22 h expected, 26.6 h cap)",
+    "total_duration_vs_v2": {
+      "point": "+3%",
+      "interval_80pct": [
+        "-5%",
+        "+10%"
+      ],
+      "why": "T 1.0 / top_k 64 alone measured +6.8% (one full54); shorter prompt and no graph tools shave prompt tokens; its submit-early rule is a count-tracking rule, which v2 follows rarely (C3)"
+    },
+    "P(eligible for week 2, duration <= v2 +5%)": 0.6,
+    "net_solves_info_only": {
+      "point": 0,
+      "interval_80pct": [
+        -3,
+        3
+      ]
+    }
+  }
+}

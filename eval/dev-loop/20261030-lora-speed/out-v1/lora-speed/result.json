@@ -1,0 +1,445 @@
+{
+  "started_unix": 1793419133.2121587,
+  "conditions": {
+    "none": {
+      "rank": null,
+      "cmd": [
+        "/content/py312/bin/python",
+        "-m",
+        "vllm.entrypoints.openai.api_server",
+        "--model",
+        "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--max-model-len",
+        "32768",
+        "--dtype",
+        "bfloat16",
+        "--gpu-memory-utilization",
+        "0.9",
+        "--tensor-parallel-size",
+        "4",
+        "--enable-auto-tool-choice",
+        "--tool-call-parser",
+        "gemma4",
+        "--reasoning-parser",
+        "gemma4",
+        "--reasoning-config",
+        "{\"reasoning_start_str\": \"<|channel>\", \"reasoning_end_str\": \"<channel|>\"}",
+        "--default-chat-template-kwargs",
+        "{\"enable_thinking\": true}",
+        "--no-scheduler-reserve-full-isl"
+      ],
+      "startup_s": 311.2,
+      "served_models": [
+        "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+      ],
+      "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+      "warmup": [
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 256,
+          "ttft_s": 3.6535,
+          "total_s": 11.0283,
+          "tpot_ms": 28.9208
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 256,
+          "ttft_s": 0.9922,
+          "total_s": 7.6386,
+          "tpot_ms": 26.0644
+        }
+      ],
+      "decode": [
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 0.993,
+          "total_s": 20.998,
+          "tpot_ms": 26.0822
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 0.9904,
+          "total_s": 20.8989,
+          "tpot_ms": 25.9563
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 0.9888,
+          "total_s": 20.8725,
+          "tpot_ms": 25.924
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 0.9914,
+          "total_s": 20.9522,
+          "tpot_ms": 26.0244
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 0.9902,
+          "total_s": 20.915,
+          "tpot_ms": 25.9776
+        }
+      ],
+      "longctx": [
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.5179,
+          "total_s": 15.7098,
+          "tpot_ms": 28.2034
+        },
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.3627,
+          "total_s": 15.5427,
+          "tpot_ms": 28.157
+        },
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.3588,
+          "total_s": 15.5836,
+          "tpot_ms": 28.3327
+        }
+      ],
+      "decode_median_tpot_ms": 25.9776,
+      "decode_median_ttft_s": 0.9904,
+      "longctx_median_tpot_ms": 28.2034,
+      "longctx_median_ttft_s": 8.3627,
+      "gpu_after_stop": {
+        "used_mib": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "killed": []
+      }
+    },
+    "r8": {
+      "rank": 8,
+      "adapter": {
+        "rank": 8,
+        "source_rank": 32,
+        "lora_alpha": 16,
+        "tensors": 840,
+        "modules": [
+          "down_proj",
+          "gate_proj",
+          "k_proj",
+          "o_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "bytes": 247359400
+      },
+      "cmd": [
+        "/content/py312/bin/python",
+        "-m",
+        "vllm.entrypoints.openai.api_server",
+        "--model",
+        "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--max-model-len",
+        "32768",
+        "--dtype",
+        "bfloat16",
+        "--gpu-memory-utilization",
+        "0.9",
+        "--tensor-parallel-size",
+        "4",
+        "--enable-auto-tool-choice",
+        "--tool-call-parser",
+        "gemma4",
+        "--reasoning-parser",
+        "gemma4",
+        "--reasoning-config",
+        "{\"reasoning_start_str\": \"<|channel>\", \"reasoning_end_str\": \"<channel|>\"}",
+        "--default-chat-template-kwargs",
+        "{\"enable_thinking\": true}",
+        "--no-scheduler-reserve-full-isl",
+        "--enable-lora",
+        "--max-loras",
+        "1",
+        "--max-lora-rank",
+        "8",
+        "--lora-modules",
+        "lora_r8=/kaggle/working/lora-speed/sub_r8/adapters/lora_r8"
+      ],
+      "startup_s": 251.3,
+      "served_models": [
+        "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+        "lora_r8"
+      ],
+      "model": "lora_r8",
+      "warmup": [
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 256,
+          "ttft_s": 1.1999,
+          "total_s": 8.9527,
+          "tpot_ms": 30.4031
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 256,
+          "ttft_s": 1.0252,
+          "total_s": 8.7121,
+          "tpot_ms": 30.1446
+        }
+      ],
+      "decode": [
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0273,
+          "total_s": 23.9126,
+          "tpot_ms": 29.8374
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0267,
+          "total_s": 23.7742,
+          "tpot_ms": 29.6578
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0241,
+          "total_s": 23.8824,
+          "tpot_ms": 29.8023
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.025,
+          "total_s": 23.9002,
+          "tpot_ms": 29.8243
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0242,
+          "total_s": 23.8306,
+          "tpot_ms": 29.7345
+        }
+      ],
+      "longctx": [
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 11.2633,
+          "total_s": 19.4033,
+          "tpot_ms": 31.9217
+        },
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.635,
+          "total_s": 16.7726,
+          "tpot_ms": 31.9121
+        },
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.6327,
+          "total_s": 16.7719,
+          "tpot_ms": 31.9183
+        }
+      ],
+      "decode_median_tpot_ms": 29.8023,
+      "decode_median_ttft_s": 1.025,
+      "longctx_median_tpot_ms": 31.9183,
+      "longctx_median_ttft_s": 8.635,
+      "gpu_after_stop": {
+        "used_mib": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "killed": []
+      }
+    },
+    "r32": {
+      "rank": 32,
+      "adapter": {
+        "rank": 32,
+        "source_rank": 32,
+        "lora_alpha": 64,
+        "tensors": 840,
+        "modules": [
+          "down_proj",
+          "gate_proj",
+          "k_proj",
+          "o_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "bytes": 989064520
+      },
+      "cmd": [
+        "/content/py312/bin/python",
+        "-m",
+        "vllm.entrypoints.openai.api_server",
+        "--model",
+        "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--max-model-len",
+        "32768",
+        "--dtype",
+        "bfloat16",
+        "--gpu-memory-utilization",
+        "0.9",
+        "--tensor-parallel-size",
+        "4",
+        "--enable-auto-tool-choice",
+        "--tool-call-parser",
+        "gemma4",
+        "--reasoning-parser",
+        "gemma4",
+        "--reasoning-config",
+        "{\"reasoning_start_str\": \"<|channel>\", \"reasoning_end_str\": \"<channel|>\"}",
+        "--default-chat-template-kwargs",
+        "{\"enable_thinking\": true}",
+        "--no-scheduler-reserve-full-isl",
+        "--enable-lora",
+        "--max-loras",
+        "1",
+        "--max-lora-rank",
+        "32",
+        "--lora-modules",
+        "lora_r32=/kaggle/working/lora-speed/sub_r32/adapters/lora_r32"
+      ],
+      "startup_s": 243.3,
+      "served_models": [
+        "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+        "lora_r32"
+      ],
+      "model": "lora_r32",
+      "warmup": [
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 256,
+          "ttft_s": 1.2086,
+          "total_s": 9.2151,
+          "tpot_ms": 31.3981
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 256,
+          "ttft_s": 1.0292,
+          "total_s": 8.9809,
+          "tpot_ms": 31.1833
+        }
+      ],
+      "decode": [
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0292,
+          "total_s": 24.7032,
+          "tpot_ms": 30.8658
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0253,
+          "total_s": 24.5408,
+          "tpot_ms": 30.659
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0251,
+          "total_s": 24.6434,
+          "tpot_ms": 30.793
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0282,
+          "total_s": 24.6793,
+          "tpot_ms": 30.8359
+        },
+        {
+          "prompt_tokens": 1532,
+          "completion_tokens": 768,
+          "ttft_s": 1.0268,
+          "total_s": 24.6113,
+          "tpot_ms": 30.749
+        }
+      ],
+      "longctx": [
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.6651,
+          "total_s": 17.0679,
+          "tpot_ms": 32.952
+        },
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.6516,
+          "total_s": 17.0557,
+          "tpot_ms": 32.9572
+        },
+        {
+          "prompt_tokens": 12033,
+          "completion_tokens": 256,
+          "ttft_s": 8.6542,
+          "total_s": 17.0559,
+          "tpot_ms": 32.9479
+        }
+      ],
+      "decode_median_tpot_ms": 30.793,
+      "decode_median_ttft_s": 1.0268,
+      "longctx_median_tpot_ms": 32.952,
+      "longctx_median_ttft_s": 8.6542,
+      "gpu_after_stop": {
+        "used_mib": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "killed": []
+      }
+    }
+  },
+  "rule": {
+    "viable_at": 0.05,
+    "closed_at": 0.15
+  },
+  "verdict": {
+    "label": "CONDITIONAL",
+    "overhead": 0.1472
+  },
+  "r32_overhead": 0.1854,
+  "longctx_overhead": {
+    "r8": 0.1317,
+    "r32": 0.1684
+  },
+  "finished_unix": 1793420919.0051827
+}

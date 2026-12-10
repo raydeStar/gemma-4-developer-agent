@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-10-07T21:34:06.304873+00:00",
+  "status": "ERROR",
+  "scope": "Actual V25 compiler and real ADK, synthetic task context and deny-only IO; no dispatch.",
+  "python": "3.12.14",
+  "compute": "CPU_ONLY",
+  "model_requests": 0,
+  "graders": 0,
+  "containers": 0,
+  "installs": 0,
+  "uploads": 0,
+  "rows": [],
+  "loaded_compiler": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/adk_submission-0.2.11-py3-none-any.whl/adk_submission/compiler.py",
+  "loaded_context": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/swegemma-0.2.7-py3-none-any.whl/swegemma/context.py",
+  "versions": {
+    "adk-submission": "0.2.11",
+    "swegemma": "0.2.7",
+    "google-adk": "1.36.1",
+    "google-genai": "2.11.0",
+    "litellm": "1.102.1",
+    "pydantic": "2.13.5",
+    "pydantic-core": "2.46.5"
+  },
+  "error": {
+    "stage": "COMPILE_B00",
+    "type": "TypeError",
+    "message": "EvalConfig.__init__() missing 1 required positional argument: 'models'",
+    "frames": [
+      {
+        "file": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/scratch/v25-compile-20261007T2135-r2/compile_pair.py",
+        "line": 141,
+        "function": "main"
+      }
+    ]
+  },
+  "counters": {
+    "network_attempts": 0,
+    "subprocess_attempts": 0,
+    "sandbox_operations": 0
+  },
+  "elapsed_seconds": 6.448320980001881,
+  "script_sha256": "2db961c0f2b21c9aa3a642a8909b825acda16b9ceec1e50731a09ba8ab14792b"
+}

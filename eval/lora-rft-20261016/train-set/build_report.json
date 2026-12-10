@@ -1,0 +1,54 @@
+{
+ "gen_dirs": [
+  "eval/lora-rft-20261016/gen-a/full/working/generation",
+  "eval/lora-rft-20261016/gen-b/full/working/generation"
+ ],
+ "runs": 404,
+ "resolved_runs": 119,
+ "resolved_tasks": 73,
+ "selected_runs": 119,
+ "selected_tasks": 73,
+ "selection_skipped": {},
+ "cap": 2,
+ "val_tasks": [
+  "RDT_963",
+  "jinja_1449",
+  "narwhals_1914",
+  "polyfactory_522",
+  "pystac_1361",
+  "werkzeug_2864",
+  "wtforms_808"
+ ],
+ "examples_runs": 119,
+ "render_failures": [],
+ "train_runs": 108,
+ "val_runs": 11,
+ "train_rows": 367,
+ "dup_short": 24,
+ "val_rows": 26,
+ "masked_turns_by_reason": {
+  "budget_exceeded": 32,
+  "repeat_tool_call": 18,
+  "tool_error": 14,
+  "missing_thought": 8
+ },
+ "assistant_turns": 2825,
+ "full_tokens": {
+  "min": 10289,
+  "median": 19530,
+  "p90": 28995,
+  "max": 41677,
+  "total": 2457827
+ },
+ "over_8192": 119,
+ "over_16384": 92,
+ "over_max_len_windowed": 92,
+ "final_turn_trained": 119,
+ "last_submit_trained": 111,
+ "ends_with": {
+  "tool_call": 7,
+  "final_reply": 112
+ },
+ "no_submit_call": 7,
+ "max_len": 16384
+}

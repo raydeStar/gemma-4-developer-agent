@@ -1,0 +1,74 @@
+CPU environment remediation: all five approved checks pass
+2026-10-12 22:46 UTC
+
+The owner's explicit approval, "Run the five CPU checks", authorized one new
+attempt for each of the five prepared environments. All five completed, using
+ten sequential test invocations and ten containers. Each container was limited
+to one CPU core and 4 GiB RAM, without network or GPU devices. All ten containers
+were removed. No model calls, paid calls, training or competition uploads occurred.
+The owner's GPU hold remains active.
+
+Results (unchanged code -> independently applied reference fix):
+  frictionless1047: 496 passed, 1 failed -> 497 passed, 0 failed
+  more-itertools1095: 604 passed, 1 failed -> 605 passed, 0 failed
+  more-itertools503: 407 passed, 2 failed -> 409 passed, 0 failed
+  dbt314: 71 passed, 3 failed -> 74 passed, 0 failed
+  dbt323: 74 passed, 8 failed -> 82 passed, 0 failed
+
+The baseline failures exactly match the supplied failure identities; all supplied
+regression tests remain passing. Test counts are parent test identities. Subtest
+events remain separately counted and bound to explicit report classes and source
+hashes. They are not additional independent tasks or model repairs.
+
+What the fixes accomplished
+The manifest/config identity checker admitted the frozen frictionless image.
+The Git-based path reader admitted the dbt patches that the old header reader
+rejected. The report collector now distinguishes main test phases from subtests,
+resolving the more-itertools reporting gap. Earlier failures remain in place;
+old incomplete reports were not reinterpreted. Each new attempt binds the exact
+owner grant, plan, source inputs, image identity and verifier. The closeout
+rechecked 75 source bindings.
+
+Before these task checks, 21 distinct synthetic test methods passed across
+33 runtime executions: seven path tests, twelve report tests on each of two
+pytest runtimes, and two owner-grant/attempt-admission tests. The two report
+runtimes were pytest8.4.2 plus pytest-subtests0.14.2 and pytest9.0.2 with built-in
+subtests. This is a bounded compatibility check, not an all-version claim.
+
+Dataset readiness
+The original screen passed 6/16 tasks across four repositories. Including these
+explicit follow-ups, 11/16 frozen tasks have passing initial controls across seven
+of the eight planned repositories. There has been no cohort refill. The five
+remaining unready tasks are:
+  fetchai_cosmpy_pr1 and pr2: unavailable images
+  dbader_schedule_pr64: unavailable image and malformed reference patch
+  frictionlessdata_frictionless-py_pr806: malformed reference patch
+  livekit_python-sdks_pr163: malformed reference patch
+The original screen's 15 test invocations and 16 containers remain recorded
+separately from these ten invocations and ten containers. Initial-control success
+does not establish repeated stability, recovery-example yield, adapter lift or
+training admission. Newly admitted training examples: zero.
+
+Next collection blocker
+Static inspection of the installed harness finds that its normal entry point
+installs wheels/dependencies, extracts a snapshot and resets baseline Git state.
+Workspace tools default to /workspace, while the frozen images keep their real
+repositories in /workspace/<project>. Passing these images straight into the
+current collection hook would not preserve the verified environment or path
+semantics. The Docker command adapter also maps a missing exit code to zero;
+that code-path risk is not evidence it occurred in a historical run.
+
+A separately versioned prepared-environment adapter must bind the true root,
+strict exit status, preserved dependencies, baseline/final patch extraction,
+quiescence and whole supported filesystem/config capture. Repository-only tar
+capture is insufficient; OCI filesystem capture is not process checkpointing.
+These changes should first be tested with synthetic CPU fixtures. Teacher,
+collection engine and hard cost limits remain separate unresolved bindings.
+
+Evidence
+  eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/closeout.json
+  eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/owner-authorization.json
+  eval/lora/recovery-review-20261012/collection-remediation-tooling-check-20261012.json
+  eval/lora/recovery-review-20261012/runtime-binding-audit-20261012.json
+
+Five gates opened; the drawbridge to training remains sensibly raised.

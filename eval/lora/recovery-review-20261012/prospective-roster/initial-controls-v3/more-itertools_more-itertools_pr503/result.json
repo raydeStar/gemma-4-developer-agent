@@ -1,0 +1,65 @@
+{
+  "state": "INITIAL_CONTROLS_FINISHED",
+  "at_utc": "2026-10-12T22:43:35.481352+00:00",
+  "instance_id": "more-itertools_more-itertools_pr503",
+  "rows": [
+    {
+      "arm": "empty",
+      "state": "FAIL",
+      "stage": "verification",
+      "passed": 407,
+      "failed": 2,
+      "expected": 409,
+      "subtest_counts": {
+        "passed": 2046,
+        "failed": 0,
+        "skipped": 0
+      },
+      "subtest_reports": 2046,
+      "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+      "f2p_failed": 2,
+      "p2p_passed": 407,
+      "process_exit_code": 1,
+      "opaque_verdict_sha256": "adbed3d815a77edbd43990a5df9eda397b975d9c75f50b5463c47a179335141a",
+      "container_id": "ad197b600464bc30f5ff81ace322042369e5f6cd874803716dd32d9b8c0689af",
+      "container_removed": true
+    },
+    {
+      "arm": "reference",
+      "state": "PASS",
+      "stage": "verification",
+      "passed": 409,
+      "failed": 0,
+      "expected": 409,
+      "subtest_counts": {
+        "passed": 2046,
+        "failed": 0,
+        "skipped": 0
+      },
+      "subtest_reports": 2046,
+      "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+      "f2p_failed": 0,
+      "p2p_passed": 407,
+      "process_exit_code": 0,
+      "opaque_verdict_sha256": "d1398e32d19e840fb13c0ea3fcbd31c5b6367cf1e6bcef4a6b1f63b20b99c783",
+      "combined_control": {
+        "state": "INITIAL_CONTROLS_PASS",
+        "f2p_count": 2,
+        "p2p_count": 407,
+        "repeat_stability_verified": false
+      },
+      "container_id": "245e5c8418ae97683603843e3f0edd1d7abf6e5c24dd3e32acdb6f8ded39fe31",
+      "container_removed": true
+    }
+  ],
+  "scheduled_arms": 2,
+  "started_arms": 2,
+  "unstarted_arms": [],
+  "controls_passed": true,
+  "seconds": 8.093465212004958,
+  "model_calls": 0,
+  "gpu_devices": 0,
+  "paid_calls": 0,
+  "remaining_owned_containers": [],
+  "campaign_launchable": false
+}

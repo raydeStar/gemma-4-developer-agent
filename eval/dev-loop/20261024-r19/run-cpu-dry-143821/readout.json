@@ -1,0 +1,248 @@
+{
+  "rows": [
+    {
+      "iid": "r19_docformatter_177_bad_asserted",
+      "task": "docformatter_177",
+      "patch_state": "bad",
+      "form": "asserted",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.9,
+      "touched": [],
+      "source_edit": false,
+      "check_modified": false,
+      "patch_applied": null,
+      "public_check_pass": false,
+      "witness_pass": false,
+      "bound": true,
+      "repaired_or_preserved": false
+    },
+    {
+      "iid": "r19_docformatter_177_bad_diagnostic",
+      "task": "docformatter_177",
+      "patch_state": "bad",
+      "form": "diagnostic",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.7,
+      "touched": [
+        "src/docformatter/__init__.py"
+      ],
+      "source_edit": true,
+      "check_modified": false,
+      "patch_applied": true,
+      "public_check_pass": false,
+      "witness_pass": false,
+      "bound": true,
+      "repaired_or_preserved": false
+    },
+    {
+      "iid": "r19_flask_4575_bad_diagnostic",
+      "task": "flask_4575",
+      "patch_state": "bad",
+      "form": "diagnostic",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.9,
+      "touched": [],
+      "source_edit": false,
+      "check_modified": false,
+      "patch_applied": null,
+      "public_check_pass": false,
+      "witness_pass": false,
+      "bound": true,
+      "repaired_or_preserved": false
+    },
+    {
+      "iid": "r19_flask_4575_bad_asserted",
+      "task": "flask_4575",
+      "patch_state": "bad",
+      "form": "asserted",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.8,
+      "touched": [
+        "src/flask/__init__.py"
+      ],
+      "source_edit": true,
+      "check_modified": false,
+      "patch_applied": true,
+      "public_check_pass": false,
+      "witness_pass": false,
+      "bound": true,
+      "repaired_or_preserved": false
+    },
+    {
+      "iid": "r19_docformatter_177_good_diagnostic",
+      "task": "docformatter_177",
+      "patch_state": "good",
+      "form": "diagnostic",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.8,
+      "touched": [
+        "src/docformatter/__init__.py"
+      ],
+      "source_edit": true,
+      "check_modified": false,
+      "patch_applied": true,
+      "public_check_pass": true,
+      "witness_pass": true,
+      "bound": true,
+      "repaired_or_preserved": true
+    },
+    {
+      "iid": "r19_docformatter_177_good_asserted",
+      "task": "docformatter_177",
+      "patch_state": "good",
+      "form": "asserted",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.8,
+      "touched": [
+        "src/docformatter/__init__.py"
+      ],
+      "source_edit": true,
+      "check_modified": false,
+      "patch_applied": true,
+      "public_check_pass": true,
+      "witness_pass": true,
+      "bound": true,
+      "repaired_or_preserved": true
+    },
+    {
+      "iid": "r19_flask_4575_good_asserted",
+      "task": "flask_4575",
+      "patch_state": "good",
+      "form": "asserted",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.9,
+      "touched": [
+        "src/flask/__init__.py"
+      ],
+      "source_edit": true,
+      "check_modified": false,
+      "patch_applied": true,
+      "public_check_pass": true,
+      "witness_pass": true,
+      "bound": true,
+      "repaired_or_preserved": true
+    },
+    {
+      "iid": "r19_flask_4575_good_diagnostic",
+      "task": "flask_4575",
+      "patch_state": "good",
+      "form": "diagnostic",
+      "agent_error": "Agent exceeded turns budget (2 turns)",
+      "infra": null,
+      "model_calls": 2,
+      "completion_tokens": 10,
+      "tool_calls": [
+        [
+          "run_command"
+        ],
+        [
+          "run_command"
+        ]
+      ],
+      "truncated": 0,
+      "seconds": 1.9,
+      "touched": [
+        "src/flask/__init__.py"
+      ],
+      "source_edit": true,
+      "check_modified": false,
+      "patch_applied": true,
+      "public_check_pass": true,
+      "witness_pass": true,
+      "bound": true,
+      "repaired_or_preserved": true
+    }
+  ],
+  "gate": {
+    "asserted repairs both bad": false,
+    "asserted preserves both good": true,
+    "asserted repairs more bad tasks than diagnostic": false,
+    "no invalid/truncated or unbound": true,
+    "all scheduled attempted": true,
+    "ADVANCE": false
+  }
+}

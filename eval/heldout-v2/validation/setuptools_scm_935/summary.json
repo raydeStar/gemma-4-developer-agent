@@ -1,0 +1,56 @@
+{
+  "instance_id": "setuptools_scm_935",
+  "source_instance_id": "pypa__setuptools_scm-935",
+  "repo": "pypa/setuptools_scm",
+  "base_commit": "0b2eee6d2ffcdce2961c804c4e107b3498a038d6",
+  "created_at": "2023-09-22 18:20:17",
+  "version": "8.0",
+  "environment": "setuptools_scm",
+  "gold_files": [
+    "changelog.d/20230922_200957_ronny_fix_925_turn_write_to_absolute_to_warning.md",
+    "src/setuptools_scm/_integration/dump_version.py"
+  ],
+  "changed_lines": 20,
+  "swe_rebench_filtered": true,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "setuptools_scm_935",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 9.789607415994396,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pypa/setuptools_scm",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 9.7975,
+      "targeted_test_files": [
+        "testing/test_regressions.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532437]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 12.3407,
+      "artifact": "validation/setuptools_scm_935/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1594,
+  "snapshot_sha256": "02909f4379d79d6952d0fb53ae7418c387ba5ba06a0a7e7285fea61b3f3efd62"
+}

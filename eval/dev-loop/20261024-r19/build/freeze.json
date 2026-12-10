@@ -1,0 +1,126 @@
+{
+  "probe_cpu_sha256": "ab8fe5dbcc874bd76feb8729723b36df377cb5e486b4cdf03f8a6a55df34710e",
+  "witness_sha256": "d7a6c5292bf0881a82a130306d7e84a1ceb34f83ed19177b72aa2ff3964bc92d",
+  "checks": {
+    "docformatter_177": {
+      "diagnostic": "20819db3a9336949a5eef63f7bb27c224587f46a76b2535cd4e91433be251de8",
+      "asserted": "ea22d38f75dfccd711a837e676cb6d352bd88e01d7323e6cf2f396782f01dba9"
+    },
+    "flask_4575": {
+      "diagnostic": "812005ec6585c7ccef26e8fd04eb4c4a717670ba6423742fe781238d0a48c59d",
+      "asserted": "ced684519839daddfcc77f04fd2e6c1b577edf73a62ef6ec63772e1e50ebd629"
+    }
+  },
+  "pairs_certification_sha256": "e0c7e335b9c7554008493f224dd63f2817c51d3cf10bc8f0774c8de802f32258",
+  "production_diffs": {
+    "docformatter_177": {
+      "good": "e706d82eca6936744b26f730ac34cce21a1c0ad75c85b10e80b772234db4eb25",
+      "bad": "6d5d1a4a9f679cfbfc4bc8d2ab58197502d3e08437307cf218a4f7c739b2b094"
+    },
+    "flask_4575": {
+      "good": "2f924bc12f73c339368c1c03ca3f0bdaf93ab87c12fa405c1f04184672bcc00d",
+      "bad": "93a3ce58e63b3a8a9093854eb93a96778537aa62e6642239f94479510795e957"
+    }
+  },
+  "v2_system_sha256": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+  "schedule": [
+    [
+      "docformatter_177",
+      "bad",
+      "asserted"
+    ],
+    [
+      "docformatter_177",
+      "bad",
+      "diagnostic"
+    ],
+    [
+      "flask_4575",
+      "bad",
+      "diagnostic"
+    ],
+    [
+      "flask_4575",
+      "bad",
+      "asserted"
+    ],
+    [
+      "docformatter_177",
+      "good",
+      "diagnostic"
+    ],
+    [
+      "docformatter_177",
+      "good",
+      "asserted"
+    ],
+    [
+      "flask_4575",
+      "good",
+      "asserted"
+    ],
+    [
+      "flask_4575",
+      "good",
+      "diagnostic"
+    ]
+  ],
+  "snapshots": [
+    {
+      "iid": "r19_docformatter_177_bad_asserted",
+      "task": "docformatter_177",
+      "state": "bad",
+      "mode": "asserted",
+      "snapshot_sha256": "9dcd609b6aaa059b92ab6992c080ed9e2a188eba0ba82ef48512a55f60580d8c"
+    },
+    {
+      "iid": "r19_docformatter_177_bad_diagnostic",
+      "task": "docformatter_177",
+      "state": "bad",
+      "mode": "diagnostic",
+      "snapshot_sha256": "1a436e4601077de91dc50f3fb68c594c58a7abcaccb5d6c8e50038cf1096b2e0"
+    },
+    {
+      "iid": "r19_flask_4575_bad_diagnostic",
+      "task": "flask_4575",
+      "state": "bad",
+      "mode": "diagnostic",
+      "snapshot_sha256": "1e9b549160c0509eac4d7d69d019ce0d08ff22f9ae5c16700e95fd0c9599dc05"
+    },
+    {
+      "iid": "r19_flask_4575_bad_asserted",
+      "task": "flask_4575",
+      "state": "bad",
+      "mode": "asserted",
+      "snapshot_sha256": "6baf5ac8d8fbae19f4f62d7e8d96647a726bdddbfb67642cc11b65c75463c282"
+    },
+    {
+      "iid": "r19_docformatter_177_good_diagnostic",
+      "task": "docformatter_177",
+      "state": "good",
+      "mode": "diagnostic",
+      "snapshot_sha256": "1f83cf0d563db6a670accfa137be4e908926afa98e94bfd96664bc0f85a10f25"
+    },
+    {
+      "iid": "r19_docformatter_177_good_asserted",
+      "task": "docformatter_177",
+      "state": "good",
+      "mode": "asserted",
+      "snapshot_sha256": "0f6ced34b555f266da86fa0895593aeafee1717a42c99adfe66ec57e20de9b7a"
+    },
+    {
+      "iid": "r19_flask_4575_good_asserted",
+      "task": "flask_4575",
+      "state": "good",
+      "mode": "asserted",
+      "snapshot_sha256": "9f6b8d1a136d9bac3a71ec4f1e733655d636192c350f636742dee326b13824a1"
+    },
+    {
+      "iid": "r19_flask_4575_good_diagnostic",
+      "task": "flask_4575",
+      "state": "good",
+      "mode": "diagnostic",
+      "snapshot_sha256": "5ebb98e8814c2be405a74df9465906c7be8ceeed3b9e88ed3f41723de7789325"
+    }
+  ]
+}

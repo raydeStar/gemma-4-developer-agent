@@ -1,0 +1,103 @@
+{
+  "passed": 19,
+  "total": 19,
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "kernel embeds the current probe.py",
+      "ok": true,
+      "detail": "run build_kernel.py after editing probe.py"
+    },
+    {
+      "check": "probe.py compiles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "gemma_lora_speed_l4.py compiles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "kernel pins the reviewed offline runtime",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "kernel metadata: 4xL4, internet off, competition attached",
+      "ok": true,
+      "detail": "{'id': 'raydestar/gemma-lora-speed-l4', 'title': 'gemma-lora-speed-l4', 'code_file': 'gemma_lora_speed_l4.py', 'language': 'python', 'kernel_type': 'script', 'is_private': True, 'enable_gpu': True, 'enable_tpu': False, 'enable_internet': False, 'keywords': [], 'dataset_sources': ['metric/gemma-4-developer-agent-wheelhouse', 'raydestar/gemma-offline-wheels-20261016', 'raydestar/gemma-lora-rft-adapters-v2-20261021'], 'kernel_sources': [], 'competition_sources': ['gemma-4-developer-agent'], 'model_"
+    },
+    {
+      "check": "kernel metadata: inputs are the wheelhouse, offline wheels, RFT adapter and the 31B only",
+      "ok": true,
+      "detail": "{'id': 'raydestar/gemma-lora-speed-l4', 'title': 'gemma-lora-speed-l4', 'code_file': 'gemma_lora_speed_l4.py', 'language': 'python', 'kernel_type': 'script', 'is_private': True, 'enable_gpu': True, 'enable_tpu': False, 'enable_internet': False, 'keywords': [], 'dataset_sources': ['metric/gemma-4-developer-agent-wheelhouse', 'raydestar/gemma-offline-wheels-20261016', 'raydestar/gemma-lora-rft-adapters-v2-20261021'], 'kernel_sources': [], 'competition_sources': ['gemma-4-developer-agent'], 'model_"
+    },
+    {
+      "check": "no bench dataset, task data or held-out input",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rank-8 slice: shapes, values, config",
+      "ok": true,
+      "detail": "{'rank': 8, 'source_rank': 32, 'lora_alpha': 16, 'tensors': 28, 'modules': ['down_proj', 'gate_proj', 'k_proj', 'o_proj', 'q_proj', 'up_proj', 'v_proj'], 'bytes': 1961936}"
+    },
+    {
+      "check": "rank-32 copy is byte-identical",
+      "ok": true,
+      "detail": "{'rank': 32, 'source_rank': 32, 'lora_alpha': 64, 'tensors': 28, 'modules': ['down_proj', 'gate_proj', 'k_proj', 'o_proj', 'q_proj', 'up_proj', 'v_proj'], 'bytes': 7835648}"
+    },
+    {
+      "check": "refuses to slice upward",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scorer flags, no adapter: LoRA off",
+      "ok": true,
+      "detail": "['--model', '/m', '--host', '127.0.0.1', '--port', '8000', '--max-model-len', '32768', '--dtype', 'bfloat16', '--gpu-memory-utilization', '0.9', '--tensor-parallel-size', '4', '--enable-auto-tool-choice', '--tool-call-parser', 'gemma4', '--reasoning-parser', 'gemma4', '--reasoning-config', '{\"reasoning_start_str\": \"<|channel>\", \"reasoning_end_str\": \"<channel|>\"}', '--default-chat-template-kwargs', '{\"enable_thinking\": true}', '--no-scheduler-reserve-full-isl']"
+    },
+    {
+      "check": "scorer flags, rank 8: --max-loras 1 --max-lora-rank 8",
+      "ok": true,
+      "detail": "['--max-loras', '1', '--max-lora-rank', '8', '--lora-modules', 'lora_r8=C:\\\\Users\\\\Ayric\\\\AppData\\\\Local\\\\Temp\\\\tmps9704w88\\\\sub_r8\\\\adapters\\\\lora_r8']"
+    },
+    {
+      "check": "scorer flags, rank 32: --max-loras 1 --max-lora-rank 32",
+      "ok": true,
+      "detail": "['--max-loras', '1', '--max-lora-rank', '32', '--lora-modules', 'lora_r32=C:\\\\Users\\\\Ayric\\\\AppData\\\\Local\\\\Temp\\\\tmps9704w88\\\\sub_r32\\\\adapters\\\\lora_r32']"
+    },
+    {
+      "check": "the 10 Oct probe flags (8 / 128) are not what the scorer would use",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "stream summary: ttft, total, per-token time",
+      "ok": true,
+      "detail": "{'prompt_tokens': 2000, 'completion_tokens': 101, 'ttft_s': 1.0, 'total_s': 4.0, 'tpot_ms': 30.0}"
+    },
+    {
+      "check": "stream without usage is an error, not a number",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rule: <= 5% VIABLE, >= 15% CLOSED, else CONDITIONAL",
+      "ok": true,
+      "detail": "{'VIABLE': {'label': 'VIABLE', 'overhead': 0.05}, 'CONDITIONAL': {'label': 'CONDITIONAL', 'overhead': 0.0667}, 'CLOSED': {'label': 'CLOSED', 'overhead': 0.15}}"
+    },
+    {
+      "check": "same prompts in every condition, unique within a condition",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "GPU release: returns when freed, raises when memory stays held",
+      "ok": true,
+      "detail": "{'used_mib': [300, 310, 305, 299], 'killed': []}"
+    }
+  ],
+  "probe_sha256": "bc08e885c662ba73f7c911eaa0e8ea4bca3fef6c0af1cab148e5dd4ecc30c6f8"
+}

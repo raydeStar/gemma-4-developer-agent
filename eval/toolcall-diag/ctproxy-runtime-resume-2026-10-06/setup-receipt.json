@@ -1,0 +1,102 @@
+{
+  "label": "CT-PROXY SETUP",
+  "started_utc": "2026-10-06T20:26:05.357912+00:00",
+  "base_interpreter": "/home/raydestar/gemma4-recon/python/cpython-3.12.14-linux-x86_64-gnu/bin/python3.12",
+  "environment": "/tmp/ctproxy-runtime-resume-2026-10-06/env",
+  "commands": [
+    {
+      "name": "create-isolated-env",
+      "exit_code": 0,
+      "elapsed_seconds": 1.5024543159997847
+    },
+    {
+      "name": "starter41-install",
+      "exit_code": 0,
+      "elapsed_seconds": 30.71818901000006
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 1,
+      "elapsed_seconds": 0.32397151099939947
+    },
+    {
+      "name": "installed-package-list",
+      "exit_code": 0,
+      "elapsed_seconds": 0.17234462900159997
+    },
+    {
+      "name": "minimal-vllm-import",
+      "exit_code": 1,
+      "elapsed_seconds": 0.07017320000159089
+    },
+    {
+      "name": "minimal-transformers-import",
+      "exit_code": 1,
+      "elapsed_seconds": 0.0686242419978953
+    },
+    {
+      "name": "minimal-compressed-tensors-import",
+      "exit_code": 1,
+      "elapsed_seconds": 0.12088157499965746
+    },
+    {
+      "name": "dependency-module-presence",
+      "exit_code": 0,
+      "elapsed_seconds": 0.03551154100205167
+    }
+  ],
+  "GPU_calls": 0,
+  "all41_wheel_sha256_rechecks": "MATCH",
+  "starter_command_arguments": [
+    "/tmp/ctproxy-runtime-resume-2026-10-06/env/bin/python",
+    "-m",
+    "pip",
+    "install",
+    "-q",
+    "--no-deps",
+    "--force-reinstall",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/adk_eval_core-0.1.0-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/adk_submission-0.2.11-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/anthropic-1.4.0-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/apache_tvm_ffi-0.1.13.post3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/astor-0.8.1-py2.py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/bitsandbytes-0.46.1-py3-none-manylinux_2_24_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/cbor2-6.1.4-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/compressed_tensors-0.15.0.1-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/depyf-0.20.0-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/diskcache-5.6.3-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/flashinfer_cubin-0.6.6-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/flashinfer_python-0.6.6-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/gguf-0.19.0-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/google_adk-1.36.1-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/google_genai-2.11.0-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/ijson-3.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/interegular-0.3.3-py37-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/llguidance-1.3.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/lm_format_enforcer-0.11.3-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/loguru-0.7.3-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/mistral_common-1.11.7-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/model_hosting_container_standards-0.1.16-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/msgspec-0.21.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/nvidia_cudnn_frontend-1.18.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/openai_harmony-0.0.8-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/opentelemetry_exporter_otlp-1.44.0-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/opentelemetry_semantic_conventions_ai-0.5.1-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/outlines_core-0.2.11-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/partial_json_parser-0.2.1.1.post7-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/prometheus_fastapi_instrumentator-8.1.0-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/pybase64-1.5.0-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/pycountry-26.2.16-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/pydantic_extra_types-2.11.2-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/quack_kernels-0.6.4-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/setproctitle-1.3.7-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/swegemma-0.2.7-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/transformers-5.13.1-py3-none-any.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/vllm-0.19.1-cp38-abi3-manylinux_2_31_x86_64.whl",
+    "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-runtime-2026-10-06/wheelhouse-v25/xgrammar-0.2.5.post1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+  ],
+  "finished_utc": "2026-10-06T20:26:41.468609+00:00",
+  "status": "INSTALL_PROCEDURE_COMPLETE; DEPENDENCY_AND_IMPORT_RESULTS_RECORDED; NO_GPU_LOAD"
+}

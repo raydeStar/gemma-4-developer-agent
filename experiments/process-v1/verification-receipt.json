@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-09-28T16:41:28.978Z",
+  "runtime": "Python 3.12.7, project-local .venv-kaggle, Windows PowerShell",
+  "command": ".\\.venv-kaggle\\Scripts\\python.exe -m unittest discover -s official/probes -p test_promotion_gate.py -v",
+  "result": "PASS",
+  "tests": 45,
+  "elapsed_seconds": 13.442,
+  "exit_code": 0,
+  "evidence_kind": "Synthetic CPU-only process-contract tests, not behavioral benchmark evidence",
+  "fake_api_only": true,
+  "network_calls": 0,
+  "benchmark_inference_runs": 0,
+  "fresh_tasks_consumed": 0,
+  "uploads": 0,
+  "protected_files_verified": 15,
+  "protected_file_mismatches": 0,
+  "known_rejected_archive_decision": "BLOCKED",
+  "artifacts": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d8885330d994272b0dcbebd0a3fba706f732d483d591f07d9b2226a58452507"
+    },
+    {
+      "path": "PROMOTION_POLICY.md",
+      "sha256": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf"
+    },
+    {
+      "path": "experiments/process-v1/policy.json",
+      "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+    },
+    {
+      "path": "experiments/process-v1/candidate-status.json",
+      "sha256": "d2b2a2736b27c1656e0d855932ef9207a06d414ea107be1f828a1536e7c401b7"
+    },
+    {
+      "path": "official/probes/promotion_gate.py",
+      "sha256": "36c1cd4346e8d25138fade5a9f8a735ef08b8a29c468546903e36dc86cce9128"
+    },
+    {
+      "path": "official/probes/submit_qualified_candidate.py",
+      "sha256": "e234ef9d1ba230cfe80e35d5061034eb5ed06aa48f9bc2317cd0c416ccfd92ce"
+    },
+    {
+      "path": "official/probes/test_promotion_gate.py",
+      "sha256": "9c9e1c22aa0462dd78f58b7490fb86549ff6cf9e00a3cff23adfe64ec16b14d5"
+    },
+    {
+      "path": "experiments/process-v1/REPORT.md",
+      "sha256": "2aa1447916a77815975f00dafadfa77edd572f208edbf927ad7bc5e8628d7448"
+    },
+    {
+      "path": "experiments/process-v1/protected-integrity.json",
+      "sha256": "124971d7f73448fdab85c4ba1f58f4a2b69ce6ddac477fe7170c4c08b20a1ad8"
+    },
+    {
+      "path": "experiments/process-v1/known-rejection-check.json",
+      "sha256": "3e523dc6e5c4f387c46dc800e3d04f3d5dd87e6d26b09d224e0a61e0ac4dd56e"
+    }
+  ],
+  "limitations": [
+    "Not an end-to-end live Kaggle upload test.",
+    "Not validation of a solver candidate.",
+    "External coding-manager capture/export integration remains separate.",
+    "Human attestations still need qualified capture/review; hashes cannot establish their truth."
+  ]
+}

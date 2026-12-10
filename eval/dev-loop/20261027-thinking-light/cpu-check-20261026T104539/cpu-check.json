@@ -1,0 +1,170 @@
+{
+  "v2-k1024": {
+    "control": "ext-budgetaware-v2",
+    "bundle": {
+      "identical": {
+        "agent.yaml": true,
+        "eval_config.yaml": true,
+        "prompts/system.md": true
+      },
+      "same_file_set": true,
+      "sampling_added": [
+        "  thinking_budget: 1024"
+      ],
+      "sampling_removed": [
+        "  thinking_budget: 4096"
+      ],
+      "source_md_parent_suffix": true,
+      "source_md_lf_only": true,
+      "archive_sha256": "2db8ebc81aefd337b6b3a122e381190182bccdb10a4a2ced5c5b6e32631b8ca2",
+      "archive_matches": true
+    },
+    "parser": "parser-safe: no list-shaped tool-argument examples",
+    "result": {
+      "ext-budgetaware-v2": {
+        "state": "FAIL",
+        "agent_error": "Agent exceeded tool call budget (28 calls)",
+        "calls_seen": 34,
+        "executed": 28,
+        "first_warning_call": 18,
+        "first_refused_call": 29,
+        "requests": 35,
+        "thinking_fields": [
+          [
+            "chat_template_kwargs.enable_thinking",
+            "true"
+          ],
+          [
+            "thinking_token_budget",
+            "4096"
+          ]
+        ],
+        "thinking_budget_values": [
+          4096
+        ],
+        "requests_with_budget": 35,
+        "other_params": [
+          "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-31b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+        ]
+      },
+      "v2-k1024": {
+        "state": "FAIL",
+        "agent_error": "Agent exceeded tool call budget (28 calls)",
+        "calls_seen": 34,
+        "executed": 28,
+        "first_warning_call": 18,
+        "first_refused_call": 29,
+        "requests": 35,
+        "thinking_fields": [
+          [
+            "chat_template_kwargs.enable_thinking",
+            "true"
+          ],
+          [
+            "thinking_token_budget",
+            "1024"
+          ]
+        ],
+        "thinking_budget_values": [
+          1024
+        ],
+        "requests_with_budget": 35,
+        "other_params": [
+          "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-31b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+        ]
+      }
+    },
+    "checks": {
+      "only thinking_budget differs (agent, eval_config, prompt byte-identical; SOURCE.md = header + parent, LF)": true,
+      "packaged archive == bundle files == package.json": true,
+      "parser-safe": true,
+      "calls 28, refusal 29, warning 18 in both (unchanged from parent)": true,
+      "every request carries thinking budget 1024 (control 4096)": true,
+      "all other request parameters identical to control": true
+    }
+  },
+  "v2-c32-7m-k1024": {
+    "control": "v2-c32-7m",
+    "bundle": {
+      "identical": {
+        "agent.yaml": true,
+        "eval_config.yaml": true,
+        "prompts/system.md": true
+      },
+      "same_file_set": true,
+      "sampling_added": [
+        "  thinking_budget: 1024"
+      ],
+      "sampling_removed": [
+        "  thinking_budget: 4096"
+      ],
+      "source_md_parent_suffix": true,
+      "source_md_lf_only": true,
+      "archive_sha256": "399140cb81684729359f3b35d69df11754b1988c379ed1c40b015fbc7e54bd7a",
+      "archive_matches": true
+    },
+    "parser": "parser-safe: no list-shaped tool-argument examples",
+    "result": {
+      "v2-c32-7m": {
+        "state": "FAIL",
+        "agent_error": "Agent exceeded tool call budget (32 calls)",
+        "calls_seen": 34,
+        "executed": 32,
+        "first_warning_call": 22,
+        "first_refused_call": 33,
+        "requests": 35,
+        "thinking_fields": [
+          [
+            "chat_template_kwargs.enable_thinking",
+            "true"
+          ],
+          [
+            "thinking_token_budget",
+            "4096"
+          ]
+        ],
+        "thinking_budget_values": [
+          4096
+        ],
+        "requests_with_budget": 35,
+        "other_params": [
+          "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-31b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+        ]
+      },
+      "v2-c32-7m-k1024": {
+        "state": "FAIL",
+        "agent_error": "Agent exceeded tool call budget (32 calls)",
+        "calls_seen": 34,
+        "executed": 32,
+        "first_warning_call": 22,
+        "first_refused_call": 33,
+        "requests": 35,
+        "thinking_fields": [
+          [
+            "chat_template_kwargs.enable_thinking",
+            "true"
+          ],
+          [
+            "thinking_token_budget",
+            "1024"
+          ]
+        ],
+        "thinking_budget_values": [
+          1024
+        ],
+        "requests_with_budget": 35,
+        "other_params": [
+          "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-31b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+        ]
+      }
+    },
+    "checks": {
+      "only thinking_budget differs (agent, eval_config, prompt byte-identical; SOURCE.md = header + parent, LF)": true,
+      "packaged archive == bundle files == package.json": true,
+      "parser-safe": true,
+      "calls 32, refusal 33, warning 22 in both (unchanged from parent)": true,
+      "every request carries thinking budget 1024 (control 4096)": true,
+      "all other request parameters identical to control": true
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at_utc": "2026-10-12T18:32:25.220899+00:00",
+  "previous_goal_turn": "progress: admission audit showed recovery examples lost at length admission",
+  "this_goal_turn": "progress: recovery transition audit and synthetic conversion counterexample; verified wait on live controller24000",
+  "artifacts": [
+    {
+      "path": "eval/handoff-20261012/v9-recovery-transition-audit-20261012.json",
+      "sha256": "ac753a35cf688008fb960f0993c36eb3defee9113fec5a911a02dfe319064160"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-recovery-transition-audit-20261012-r2.json",
+      "sha256": "b37a9657052d9fb751548cb58e96634258a42b4f083ef89ecf5a1e2a0f69c06c"
+    },
+    {
+      "path": "eval/handoff-20261012/conversion-exit-code-probe-20261012.json",
+      "sha256": "13a64d6abc2a212c4bfb15e2265b81e3a179a8bcf68b8a3359e427eb1f938a53"
+    },
+    {
+      "path": "dev/lora/audit_sft_recovery.py",
+      "sha256": "3bb2839a93b0883ac0e5160d2da8633d809fc9059780adc83c39505f646de9db"
+    },
+    {
+      "path": "dev/lora/test_audit_sft_recovery.py",
+      "sha256": "77d2165f90dd77fa43862a1219b882b98ecd5514c6d4c012611484e401a29a48"
+    },
+    {
+      "path": "research/LORA_DATASET_RESEARCH_BRIEF_2026-10-12.txt",
+      "sha256": "f7c6928b5c0eb23099503ca61fb46dd1d0d99dbbc9eca09e135373f8b7a57146"
+    }
+  ],
+  "verification": {
+    "command": ".venv-kaggle/Scripts/python.exe -m unittest discover -s dev/lora -p test_audit_sft_recovery.py -v",
+    "tests": 4,
+    "observed_result": "PASS",
+    "cpu_counterexample_cases": 3
+  },
+  "scope_limits": [
+    "Standalone grep/rg only; two empty-search cases are not a global count of all search recovery.",
+    "Tool success observations are not independent execution replay.",
+    "Conversion missing-footer defect reproduced synthetically; real-data prevalence unknown.",
+    "Original report preserved; r2 excludes multiline commands and requires a nonempty filepath for same-path recovery."
+  ],
+  "running": {
+    "controller_session": 24000,
+    "live_handle_verified_at_utc": "2026-10-12T18:32:03.357346+00:00",
+    "saved": 22,
+    "scheduled": 54,
+    "last_task": "pydicom_1000",
+    "last_error": null
+  },
+  "goal_complete": false,
+  "next_action": "Continue frozen bf-locate; full readouts after completion. Future dataset release needs verified exit-code provenance and actual-cap recovery coverage."
+}

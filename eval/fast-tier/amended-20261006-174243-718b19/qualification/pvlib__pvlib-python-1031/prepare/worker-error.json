@@ -1,0 +1,40 @@
+{
+  "label": "TIER1-PROXY",
+  "status": "ERROR",
+  "operation": "prepare",
+  "error_type": "ImageNotFound",
+  "error_sha256": "0a1462f84e74fd7b0b60d177a41b8a38b8517bab0d01449153be57733f426351",
+  "error_code": "OPAQUE_EXCEPTION",
+  "frames": [
+    {
+      "file": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v2/worker.py",
+      "line": 450,
+      "function": "<module>"
+    },
+    {
+      "file": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v2/worker.py",
+      "line": 162,
+      "function": "prepare_task"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/models/images.py",
+      "line": 464,
+      "function": "pull"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/api/image.py",
+      "line": 429,
+      "function": "pull"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/api/client.py",
+      "line": 277,
+      "function": "_raise_for_status"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/errors.py",
+      "line": 39,
+      "function": "create_api_error_from_http_exception"
+    }
+  ]
+}

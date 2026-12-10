@@ -1,0 +1,21 @@
+{
+  "repositories": {
+    "briefcase": {
+      "setuptools": "78.1.0",
+      "evidence": "Exact pin in unmodified base pyproject build-system"
+    },
+    "wemake-python-styleguide": {
+      "flake8": "7.2.0",
+      "evidence": "Base declares flake8 ^7.1; selected recipe contains types-flake8 7.2 metadata but omits conda flake8 install"
+    },
+    "sentry-python": {
+      "opentelemetry-api": "1.41.1",
+      "opentelemetry-sdk": "1.41.1",
+      "opentelemetry-semantic-conventions": "0.62b1",
+      "opentelemetry-distro": "0.62b1",
+      "opentelemetry-instrumentation": "0.62b1",
+      "evidence": "Recipe old telemetry shadows scorer harness and prevents imports; core versions align with inherited harness"
+    }
+  },
+  "boundary": "Only these isolated v2 repository environments; preserve locks and initial failures; no test retry; future unattempted tasks only."
+}

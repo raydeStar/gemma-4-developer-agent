@@ -1,0 +1,699 @@
+{
+  "at_utc": "2026-10-13T23:59:20.179965+00:00",
+  "source": "raydestar/gemma-colab-bench/15",
+  "attempt_label": "editguard-12b-evening-completion-20261013",
+  "read_only_recovery": true,
+  "model_calls": 0,
+  "archive": {
+    "path": "eval\\evening-20261013\\completion-return-v15\\archive\\gemma-colab-bench.zip",
+    "sha256": "6540ac6af24c20a7fae780563d58fd207cf1f24722d75acd64c26aadd71d0fc3",
+    "bytes": 619392
+  },
+  "files": [
+    {
+      "name": "bench.log",
+      "size": 7435,
+      "sha256": "31910003903a0e597603f73969a7b58b6f6e49a311f58e69d0d2de204318cd1b"
+    },
+    {
+      "name": "day-d-attempt.json",
+      "size": 85,
+      "sha256": "3d5fa67f6134b2b112e61f293b4492ffc8da792b8b95b737ff1afdd94981616c"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_2419/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_2419/bench_config.json",
+      "size": 999,
+      "sha256": "a56634c89f9153e7ba6b576cc1d62686b5e5a977df8313b60890f9fc0e52db16"
+    },
+    {
+      "name": "groups/sqlfluff_2419/console.log",
+      "size": 16312,
+      "sha256": "ef5e851c5c9d404a703fa61b0d4d49676212f8574b5f8cc200a5e3aea9c1a24d"
+    },
+    {
+      "name": "groups/sqlfluff_2419/results/v4-editguard-12b-day20261013/logs/sqlfluff_2419.log",
+      "size": 14728,
+      "sha256": "58d937e861b37b900d72ecfc48356215190ad39579f323e7073191fa60204184"
+    },
+    {
+      "name": "groups/sqlfluff_2419/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2419.json",
+      "size": 146167,
+      "sha256": "fcbf30edbaae00339eeb6684dc29a41b716009f7d4b694ec63e41f829c408569"
+    },
+    {
+      "name": "groups/sqlfluff_2419/summary.json",
+      "size": 8254,
+      "sha256": "2203e5412f97ab3e8986d5159c70550588ffaad5489bab33c30419049c4b2761"
+    },
+    {
+      "name": "groups/sqlfluff_2509/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_2509/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_2509/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_2509/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_2509/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_2509/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_2509/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_2509/bench_config.json",
+      "size": 999,
+      "sha256": "19cb825c21cd90039e45823178a7df2ebbf37d0f4f09f79e87c51ef85c7399ab"
+    },
+    {
+      "name": "groups/sqlfluff_2509/console.log",
+      "size": 18718,
+      "sha256": "8f78e1a65bb0172a4657d5f499269d41ae5ee4fb54be7f12831d351820623974"
+    },
+    {
+      "name": "groups/sqlfluff_2509/results/v4-editguard-12b-day20261013/logs/sqlfluff_2509.log",
+      "size": 16126,
+      "sha256": "e238ad2ef6ec0a53a85ebe9a5d5b46e8544bdee3c11dfadf932a48fd92f9c415"
+    },
+    {
+      "name": "groups/sqlfluff_2509/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2509.json",
+      "size": 291392,
+      "sha256": "ff4f0043f0f30dc481228f7840099c9b1f63e0f834dc2eba065699363b110e6c"
+    },
+    {
+      "name": "groups/sqlfluff_2509/summary.json",
+      "size": 7713,
+      "sha256": "6141b6c784bb8a9d2168ec98cae4e5b4e0945eee3e380cbc9a86509955b68f88"
+    },
+    {
+      "name": "groups/sqlfluff_2573/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_2573/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_2573/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_2573/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_2573/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_2573/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_2573/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_2573/bench_config.json",
+      "size": 999,
+      "sha256": "e9c30a2f62fe13a001c4d53231ee63e608d80cd7cb3dff74d150bd31398a79e6"
+    },
+    {
+      "name": "groups/sqlfluff_2573/console.log",
+      "size": 17297,
+      "sha256": "7d94853e095938e6e109a6c8291a3b936390386f7c6fb13ff6337f8d8358acda"
+    },
+    {
+      "name": "groups/sqlfluff_2573/results/v4-editguard-12b-day20261013/logs/sqlfluff_2573.log",
+      "size": 14681,
+      "sha256": "a6abf5a2e4fa0141e1a82a03a4e6f012e7bb17a7c2e26b6ecaef0d438d9281da"
+    },
+    {
+      "name": "groups/sqlfluff_2573/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2573.json",
+      "size": 185565,
+      "sha256": "f544e14aa71c3e963b16f2713adb5f2636552abe3c0f69b5a1aa4838b297c5b3"
+    },
+    {
+      "name": "groups/sqlfluff_2573/summary.json",
+      "size": 7728,
+      "sha256": "8fa21ed434f0f4f2db07dc459f2c036a42355365fe683293cfbf614321c1aac7"
+    },
+    {
+      "name": "groups/sqlfluff_2625/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_2625/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_2625/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_2625/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_2625/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_2625/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_2625/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_2625/bench_config.json",
+      "size": 999,
+      "sha256": "ae3211c52b2d182fe1cce14d83225f0520cffc39f1760b5a5e214a5ac7ed02ce"
+    },
+    {
+      "name": "groups/sqlfluff_2625/console.log",
+      "size": 17826,
+      "sha256": "9763ab96021ac685263c3adc2380b8870b5448446ff72bd029bddf355c72e092"
+    },
+    {
+      "name": "groups/sqlfluff_2625/results/v4-editguard-12b-day20261013/logs/sqlfluff_2625.log",
+      "size": 15473,
+      "sha256": "d9e6989f1b8c4a6e967fba93efca9eda9de09eef69042fa6ba42f77b0125f279"
+    },
+    {
+      "name": "groups/sqlfluff_2625/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2625.json",
+      "size": 202056,
+      "sha256": "7df41d3c1a67d0ba12025f5b2a0e3c0cd179ecc4ef62ecf4d8d778007950673a"
+    },
+    {
+      "name": "groups/sqlfluff_2625/summary.json",
+      "size": 6598,
+      "sha256": "71a27a19af430ef50b998b8b40b5d6c87a763c09c9d4bf73a9f30e52b062daee"
+    },
+    {
+      "name": "groups/sqlfluff_2641/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_2641/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_2641/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_2641/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_2641/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_2641/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_2641/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_2641/bench_config.json",
+      "size": 999,
+      "sha256": "3a89d43a2db38ef8e14083f03f4091048cd41508d0723e0cf975353a1abb96d8"
+    },
+    {
+      "name": "groups/sqlfluff_2641/console.log",
+      "size": 18313,
+      "sha256": "b3c8dd971b95e0e49e90800b239c4286cbd5a79d12d849b60b7498f0abef82dc"
+    },
+    {
+      "name": "groups/sqlfluff_2641/results/v4-editguard-12b-day20261013/logs/sqlfluff_2641.log",
+      "size": 15897,
+      "sha256": "8506fbfba7e2803329846387ead09ca93bccfcf0cc24f5916a33bd51d41c8093"
+    },
+    {
+      "name": "groups/sqlfluff_2641/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2641.json",
+      "size": 260761,
+      "sha256": "3abbe18a85e8e3b6006d53735d6a9e8581f4ea89e8c0b03c9007c3e49a655c34"
+    },
+    {
+      "name": "groups/sqlfluff_2641/summary.json",
+      "size": 8116,
+      "sha256": "d28c69b154de3882956952af91bfe5607398834e45e06998e6e0c960b20820c3"
+    },
+    {
+      "name": "groups/sqlfluff_2998/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_2998/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_2998/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_2998/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_2998/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_2998/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_2998/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_2998/bench_config.json",
+      "size": 999,
+      "sha256": "1e400593da876073932fc62a3f3a15fc4048c11c6a24fb6a9b0331d176d8153f"
+    },
+    {
+      "name": "groups/sqlfluff_2998/console.log",
+      "size": 17436,
+      "sha256": "bb3610c0d0a3c5b6cc090b6c513eb4c9c255ab33ec74c0da0365cd239cde688d"
+    },
+    {
+      "name": "groups/sqlfluff_2998/results/v4-editguard-12b-day20261013/logs/sqlfluff_2998.log",
+      "size": 14310,
+      "sha256": "4f63e9ee34b55624e2d57cabc023e4ce175f416fe120d8f49ffffc7b4f12d71c"
+    },
+    {
+      "name": "groups/sqlfluff_2998/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2998.json",
+      "size": 174453,
+      "sha256": "0dd171a2dc0af0908569ab46aa5ff281ad419828e413cf46562779e6abe8d8af"
+    },
+    {
+      "name": "groups/sqlfluff_2998/summary.json",
+      "size": 5793,
+      "sha256": "07782404d62a8b006902e4c413ba6ab1578337b9be32050a147cb0be8495c4ec"
+    },
+    {
+      "name": "groups/sqlfluff_3354/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_3354/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_3354/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_3354/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_3354/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_3354/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_3354/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_3354/bench_config.json",
+      "size": 999,
+      "sha256": "93b69d52c08c3319bf6a2a394f8726b2982cafcb656efc1d806757fc811668c2"
+    },
+    {
+      "name": "groups/sqlfluff_3354/console.log",
+      "size": 21575,
+      "sha256": "efb466a741c49bc7761667f6f623f2589bd171076c96701406aff7edcf601498"
+    },
+    {
+      "name": "groups/sqlfluff_3354/results/v4-editguard-12b-day20261013/logs/sqlfluff_3354.log",
+      "size": 3590,
+      "sha256": "ddfcc17daa15b5a2578869d9538e4742eca3b779fe7b8226e47d9bc81b4e3aec"
+    },
+    {
+      "name": "groups/sqlfluff_3354/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_3354.json",
+      "size": 62766,
+      "sha256": "d2568e01461556cd48e9822dcf27d501dd9b61893ebf22f0952694f942c072c2"
+    },
+    {
+      "name": "groups/sqlfluff_3354/summary.json",
+      "size": 8333,
+      "sha256": "0041633a05c6d8069da3a39b0f5455423a963a8f2a17b772e3e58befb3c1523b"
+    },
+    {
+      "name": "groups/sqlfluff_3411/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_3411/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_3411/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_3411/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_3411/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_3411/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_3411/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_3411/bench_config.json",
+      "size": 999,
+      "sha256": "ba44c4d1e80cd3b4b22aeb0921f74564415a7050b5d381c438da5fd78700a5b7"
+    },
+    {
+      "name": "groups/sqlfluff_3411/console.log",
+      "size": 16871,
+      "sha256": "4b2396ef2aaf630d79fe321b6d79d54e0734b8ff2367e5242287d704e32f2db1"
+    },
+    {
+      "name": "groups/sqlfluff_3411/results/v4-editguard-12b-day20261013/logs/sqlfluff_3411.log",
+      "size": 14897,
+      "sha256": "7beea16d038577dcaf7d0bace44ec2473725c04a596105ead37012694910efae"
+    },
+    {
+      "name": "groups/sqlfluff_3411/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_3411.json",
+      "size": 167360,
+      "sha256": "6a87241708b5eb4f72c194758a4ef4ec8ea6dfdada72a8081955c71c0edc4958"
+    },
+    {
+      "name": "groups/sqlfluff_3411/summary.json",
+      "size": 8038,
+      "sha256": "303677e7f2f50aaf7f96a68811c7b81755a2bc552051975cebd13dc046383e9b"
+    },
+    {
+      "name": "groups/sqlfluff_3435/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_3435/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_3435/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_3435/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_3435/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_3435/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_3435/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_3435/bench_config.json",
+      "size": 999,
+      "sha256": "4d2e316469684abe574c26ceb4bd4d55589d850b3b0592c11e192b0c3fbc63e2"
+    },
+    {
+      "name": "groups/sqlfluff_3435/console.log",
+      "size": 18257,
+      "sha256": "be83bd10f129a89d2551b3f3e94305552863af7b9aa72cfb3536e6ffd2f12697"
+    },
+    {
+      "name": "groups/sqlfluff_3435/results/v4-editguard-12b-day20261013/logs/sqlfluff_3435.log",
+      "size": 15984,
+      "sha256": "37e9f3d54bc16ae6885b519e8458df62ceaa4a1b4af63caeef8d4616506bec93"
+    },
+    {
+      "name": "groups/sqlfluff_3435/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_3435.json",
+      "size": 245567,
+      "sha256": "a56657c192ed16aff1dbf0ffea036f2b7010105d1f2aa53b9f49aef570a74598"
+    },
+    {
+      "name": "groups/sqlfluff_3435/summary.json",
+      "size": 8940,
+      "sha256": "73bb93bdb0b1c956d2c3833e8670b8e92606e34cf8d761e0d170b3af9e9907a2"
+    },
+    {
+      "name": "groups/sqlfluff_4041/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_4041/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_4041/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_4041/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_4041/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_4041/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_4041/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_4041/bench_config.json",
+      "size": 999,
+      "sha256": "c17d25a2ec41b1d143ac2d6b6e66938b348422ec5096c808d68813f4adb573a5"
+    },
+    {
+      "name": "groups/sqlfluff_4041/console.log",
+      "size": 17290,
+      "sha256": "e4b34a5f03750c6e79c9323d96e13cc8d54b82dd58591c415ee86ad4db4364ea"
+    },
+    {
+      "name": "groups/sqlfluff_4041/results/v4-editguard-12b-day20261013/logs/sqlfluff_4041.log",
+      "size": 14846,
+      "sha256": "a1651828d5ef89449206df5513fc34b340baf87e37acab5cdfd6659ad34eaddf"
+    },
+    {
+      "name": "groups/sqlfluff_4041/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_4041.json",
+      "size": 250322,
+      "sha256": "e066c69f37d0cd810f2115cf2f3961bd5418568250d8275a21855d6290d2e998"
+    },
+    {
+      "name": "groups/sqlfluff_4041/summary.json",
+      "size": 5794,
+      "sha256": "088909af6586c5d21f6bd0e6e384ce1cd7f9b7b73b0c9ebecd8610ca5266ca29"
+    },
+    {
+      "name": "groups/sqlfluff_4051/agents/v4-editguard-12b-day20261013/DERIVED_FROM.md",
+      "size": 322,
+      "sha256": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363"
+    },
+    {
+      "name": "groups/sqlfluff_4051/agents/v4-editguard-12b-day20261013/agent.yaml",
+      "size": 360,
+      "sha256": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260"
+    },
+    {
+      "name": "groups/sqlfluff_4051/agents/v4-editguard-12b-day20261013/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+    },
+    {
+      "name": "groups/sqlfluff_4051/agents/v4-editguard-12b-day20261013/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "groups/sqlfluff_4051/agents/v4-editguard-12b-day20261013/prompts/system.md",
+      "size": 6174,
+      "sha256": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a"
+    },
+    {
+      "name": "groups/sqlfluff_4051/agents/v4-editguard-12b-day20261013/skills/verify-fix/SKILL.md",
+      "size": 1917,
+      "sha256": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+    },
+    {
+      "name": "groups/sqlfluff_4051/agents/v4-editguard-12b-day20261013/skills/verify-fix/scripts/diffcheck.py",
+      "size": 14418,
+      "sha256": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99"
+    },
+    {
+      "name": "groups/sqlfluff_4051/bench_config.json",
+      "size": 999,
+      "sha256": "2a20693f5ad1ad3ba252209b6b18f88949a59a9b15a405cd5270b1175406ee01"
+    },
+    {
+      "name": "groups/sqlfluff_4051/console.log",
+      "size": 9830,
+      "sha256": "2ae921c91f5fbd396b9ca940fe61a0e7297c8f0538acdaaffd15909b71bc2e1a"
+    },
+    {
+      "name": "groups/sqlfluff_4051/results/v4-editguard-12b-day20261013/logs/sqlfluff_4051.log",
+      "size": 10431,
+      "sha256": "629aaa8feebc68c34e2d2e1b94b6b529c4f4e60d25d0cf5f41817b36a1b4972e"
+    },
+    {
+      "name": "groups/sqlfluff_4051/summary.json",
+      "size": 2170,
+      "sha256": "f99724e380320c8135c9ce70fa2ef882b51ee13c0930430cff7c1f4073ec73c2"
+    },
+    {
+      "name": "pip_freeze.txt",
+      "size": 8322,
+      "sha256": "239f9343f82ae8de4069bce55ef749c1cf364f0566427c331ffa80922c76ed27"
+    },
+    {
+      "name": "runtime-identity.json",
+      "size": 588,
+      "sha256": "3436b00dc89a0957fb263a6e11ff3f54e0736a4ee52988004513c85cbe346153"
+    },
+    {
+      "name": "summary.json",
+      "size": 27551,
+      "sha256": "de4a523c03d383b1c95ece97dd51672248969c0181d8e97f45745e779777fb6b"
+    },
+    {
+      "name": "time-cap.json",
+      "size": 69,
+      "sha256": "12a851ca1d67a766556cb2714e87493d4c18d64e3ed23c7a408065a05db3d2f7"
+    }
+  ]
+}

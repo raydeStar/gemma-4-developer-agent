@@ -1,0 +1,67 @@
+{
+  "instance_id": "asdf_1361",
+  "source_instance_id": "asdf-format__asdf-1361",
+  "repo": "asdf-format/asdf",
+  "base_commit": "7b52d3b689a8a35ac2bf3db5be5214d752afbbb3",
+  "created_at": "2023-02-10 20:23:15",
+  "version": "3.0",
+  "environment": "asdf",
+  "gold_files": [
+    "CHANGES.rst",
+    "asdf/entry_points.py",
+    "tox.ini"
+  ],
+  "changed_lines": 62,
+  "swe_rebench_filtered": false,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "asdf_1361",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.6810786279966123,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "asdf-format/asdf",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.6949,
+      "targeted_test_files": [
+        "asdf/tests/helpers.py",
+        "asdf/tests/test_asdf.py",
+        "asdf/tests/test_deprecated.py",
+        "asdf/tests/test_entry_points.py",
+        "asdf/tests/test_types.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.5316,
+      "artifact": "validation/asdf_1361/gold-1"
+    }
+  ],
+  "selection_revision": "expansion-20261012",
+  "original_prefilter_reasons": [
+    "repository_not_in_initial_light_dependency_roster"
+  ],
+  "snapshot_commit_count": 3264,
+  "base_build_receipt": "snapshots/asdf_1361.base-build.json",
+  "base_build_receipt_sha256": "4e91472b9b5f28afddc1d1b6f551dcb1f3a7690b11c1591b2ab274afe006af60",
+  "snapshot_sha256": "b7bfd52814fbc5acb21b20a360b4a0954d165858cd04372451a040f6710b77d2"
+}

@@ -1,0 +1,78 @@
+{
+ "at_utc": "2026-10-12T14:37:52.491729+00:00",
+ "type": "orchestration_error_correction",
+ "authority": {
+  "source": "C:\\Users\\Ayric\\.codex\\attachments\\b789bb75-9c91-4d47-8db0-fb472b3b8451\\Pasted text.txt",
+  "sha256": "b339fcc08195227c864e23732c966382c0c34e9e1c6d085fbb267ae1ecca1d45",
+  "scope": "Local timing run and package preparation; separate explicit upload approval required."
+ },
+ "error": "[removed: competition task data]",
+ "owner_rule_passes": true,
+ "original_stricter_rule_passes": false,
+ "matched_counts": {
+  "baseline": {
+   "returned": 53,
+   "resolved": 11,
+   "timeouts": 7,
+   "zero_patch": 6,
+   "rejected_edits": 121,
+   "spiral_calls": 85,
+   "first_successful_edit_median_call": 7,
+   "first_successful_edit_median_seconds": 37.72671866416931,
+   "missing_traces": [],
+   "error_counts": {
+    "Sandbox execution error: Unterminated string starting at: line 1 column 41 (char 40)": 1,
+    "Agent exceeded session timeout (3.2 min)": 7,
+    "Sandbox execution error: Unterminated string starting at: line 1 column 37 (char 36)": 1,
+    "Agent exceeded tool call budget (36 calls)": 1,
+    "Sandbox execution error: Unterminated string starting at: line 1 column 1284 (char 1283)": 1
+   }
+  },
+  "guard": {
+   "returned": 53,
+   "resolved": 12,
+   "timeouts": 9,
+   "zero_patch": 3,
+   "rejected_edits": 82,
+   "spiral_calls": 25,
+   "first_successful_edit_median_call": 7,
+   "first_successful_edit_median_seconds": 46.84670829772949,
+   "missing_traces": [],
+   "error_counts": {
+    "Agent exceeded tool call budget (36 calls)": 1,
+    "Agent exceeded session timeout (3.2 min)": 9
+   }
+  }
+ },
+ "mistaken_timing_attempt": {
+  "run": "eval/dev-loop/20261012-1423-ts25-heldout-timefit5-r1",
+  "state": "INTERRUPTED_BY_ORCHESTRATOR; preserved, not valid completed timing evidence",
+  "scheduled": 54,
+  "returned_at_stop": 5,
+  "resolved_raw_returned": 2,
+  "error_counts": {
+   "Agent exceeded session timeout (2.0 min)": 2
+  },
+  "source_files": [
+   {
+    "path": "eval/dev-loop/20261012-1423-ts25-heldout-timefit5-r1/heldout-marshmallow/task_results.jsonl",
+    "sha256": "7ae9a467a342efa8d7cff0ce14a54e528d8c151bd43aef18a5f4b2a54b6308aa"
+   },
+   {
+    "path": "eval/dev-loop/20261012-1423-ts25-heldout-timefit5-r1/heldout-pvlib/task_results.jsonl",
+    "sha256": "6d1d60389cc9b04d2e2c3b4db7cddeeb1632b7c8c4143ed3e326a557bc501bb6"
+   }
+  ],
+  "run_json_sha256": "44c4b392b7643b17124086cd5155e1ecaac8b48c1fde2c54059f954b013fb24f"
+ },
+ "terminated_owned_processes": {
+  "windows_controller": 14492,
+  "windows_runner": 41204,
+  "windows_model": 18704,
+  "wsl_harness": 176884
+ },
+ "correction": "Use already frozen and CPU-compiled v4-guard-fit5, unchanged, on the full54-task timing cohort under a new run label. This is the first timing attempt of that candidate. Retain the mistaken fit5 partial separately; no outcomes from it choose or tune the corrected candidate.",
+ "new_run_label": "ts25-heldout-guard-timefit5-r1",
+ "candidate_or_threshold_tuned_from_timing_outcomes": false,
+ "competition_upload_authorized": false
+}

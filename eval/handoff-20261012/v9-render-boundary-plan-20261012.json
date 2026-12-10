@@ -1,0 +1,53 @@
+{
+  "at_utc": "2026-10-12T19:33:15.588047+00:00",
+  "state": "CPU_DIAGNOSTIC_ONLY",
+  "eligible_examples": 227,
+  "excluded": {
+    "overlength_or_unrendered_metadata_only": 72,
+    "reserved_metadata_only": 4
+  },
+  "checks": [
+    "every rendered conversation prefix is a prefix of the full conversation",
+    "all masks have valid nonoverlapping character intervals",
+    "no supervised token intersects tool-response payload/closing marker",
+    "no supervised token intersects a thought block with thought loss disabled",
+    "no supervised token lies in system/user turn text",
+    "no newly reconstructed token/label differs from saved eligible v9 record"
+  ],
+  "scope": "Existing currently eligible 16K-admitted training examples only; no new source cohort.",
+  "tool_response_opening_marker_policy": "The existing renderer includes this generation handoff marker; this audit excludes only response body and closing marker.",
+  "limitations": [
+    "Checks boundary integrity, not correctness of the desired behavior or semantic adequacy of context.",
+    "Unsupported embedded control-marker layouts are reported separately, not passed."
+  ],
+  "inputs": [
+    {
+      "path": "eval/lora/sft_v8b_train.jsonl",
+      "sha256": "19ef9cb1ed266f2ef65e7cc868d7a26a6317a0f2da2ed88137179c90c5241e0a"
+    },
+    {
+      "path": "eval/lora/rendered_sft_v9_train.jsonl",
+      "sha256": "d243d1c91181b3e9bba721f95f5d140cbb1510b3da14ef846ac22784a783ceec"
+    },
+    {
+      "path": "dev/lora/audit_render_boundaries.py",
+      "sha256": "fb1dd991582eecb0c81aaf7bcea9daadf93872d10bf0d26a5025d7df2a127c65"
+    },
+    {
+      "path": "dev/lora/render_sft.py",
+      "sha256": "7f5074f71f282063cfb1007804d0d844dbef7d7447b41d070b52b057a0ac58d0"
+    },
+    {
+      "path": "official/model/weights-v2/tokenizer.json",
+      "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+    },
+    {
+      "path": "official/model/weights-v2/tokenizer_config.json",
+      "sha256": "a284d1243b62be31faa9c13e1c28cece940c4abaa7bd9ad87b94f61b40687200"
+    },
+    {
+      "path": "official/model/weights-v2/chat_template.jinja",
+      "sha256": "94899c0f917d93f6fe81c95744d1e8ddab2d21d39228d2e4aec1fb2a25bff413"
+    }
+  ]
+}

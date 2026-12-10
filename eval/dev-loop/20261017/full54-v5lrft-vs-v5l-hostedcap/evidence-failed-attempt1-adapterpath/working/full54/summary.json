@@ -1,0 +1,1019 @@
+{
+  "config": {
+    "mode": "bench",
+    "task_source": "heldout",
+    "bench_dataset": "raydestar/gemma-day-20261014",
+    "heldout_work": "/content/heldout-runtime",
+    "concurrency": 2,
+    "task_parallel": 1,
+    "time_scale": 0.549,
+    "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "tasks": [
+      "marshmallow_1524",
+      "pvlib_1140",
+      "pydicom_1000",
+      "sqlfluff_2419",
+      "marshmallow_1702",
+      "pvlib_1154",
+      "pydicom_1033",
+      "sqlfluff_2509",
+      "marshmallow_1810",
+      "pvlib_1160",
+      "pydicom_1050",
+      "sqlfluff_2573",
+      "pvlib_1165",
+      "pydicom_1139",
+      "sqlfluff_2625",
+      "pvlib_1193",
+      "pydicom_1413",
+      "sqlfluff_2641",
+      "pvlib_1213",
+      "pydicom_793",
+      "sqlfluff_2998",
+      "pvlib_1218",
+      "pydicom_800",
+      "sqlfluff_3354",
+      "pvlib_1224",
+      "pydicom_816",
+      "sqlfluff_3411",
+      "pvlib_1349",
+      "pydicom_900",
+      "sqlfluff_3435",
+      "pvlib_1589",
+      "pydicom_901",
+      "sqlfluff_4041",
+      "pvlib_1606",
+      "pydicom_933",
+      "sqlfluff_4051",
+      "pvlib_1653",
+      "pydicom_938",
+      "sqlfluff_4151",
+      "pvlib_1707",
+      "pydicom_958",
+      "sqlfluff_4753",
+      "pvlib_1737",
+      "pydicom_965",
+      "sqlfluff_4778",
+      "pvlib_1738",
+      "pydicom_996",
+      "sqlfluff_4834",
+      "pvlib_1782",
+      "sqlfluff_4997",
+      "pvlib_1832",
+      "sqlfluff_5074",
+      "pvlib_1852",
+      "sqlfluff_5206"
+    ],
+    "bundles": [
+      "v5l-bflimits",
+      "v5l-rft"
+    ],
+    "max_bench_minutes": 490,
+    "note": "Screen (full54, 54 tasks): v5l-rft vs v5l-bflimits; 2 arms concurrent per task, task_parallel=1, time_scale {'40GB': 0.61, '80GB': 0.549} (0.61 hosted-cap emulation x N-arm latency correction 1.000, estimate). No promotion.",
+    "adapter_sources": {
+      "v5l-rft": {
+        "rft": "rft_r32_e2"
+      }
+    },
+    "adapter_sha256": {
+      "v5l-rft": {
+        "rft": {
+          "adapter_config.json": "56c92a2dee308bb44c009677d09414a958d9736b54de7f2fe76e6b2c22a3a7a4",
+          "adapter_model.safetensors": "344e8282e06c9050bbd11ba6836bc863a07257e83923b7789d99fa3179abb79f"
+        }
+      }
+    },
+    "time_scale_gpu": "80GB",
+    "vllm_extra_args": []
+  },
+  "started": 1792285578.458401,
+  "env": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "executable": "/content/py312/bin/python",
+    "gpus": "NVIDIA A100-SXM4-80GB, 81920 MiB",
+    "packages": "vllm 0.19.1\ntorch 2.10.0+cu128\nswegemma 0.2.11\nadk-submission 0.2.13\nadk-eval-core 0.1.0\ngoogle-adk 1.36.1\nlitellm 1.82.4\ntransformers 5.13.1",
+    "package_versions": {
+      "vllm": "0.19.1",
+      "torch": "2.10.0+cu128",
+      "swegemma": "0.2.11",
+      "adk-submission": "0.2.13",
+      "adk-eval-core": "0.1.0",
+      "google-adk": "1.36.1",
+      "litellm": "1.82.4",
+      "transformers": "5.13.1"
+    },
+    "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "model_config_sha256": "b100d85e571c25b688e82919d819253063a1defb0e6cee3b9b1c1fbad99bd0c2"
+  },
+  "server": {
+    "startup_seconds": 270.6,
+    "base_url": "http://127.0.0.1:8000/v1"
+  },
+  "runs": [
+    {
+      "task": "marshmallow_1524",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "marshmallow_1524",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "marshmallow_1702",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "marshmallow_1702",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "marshmallow_1810",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "marshmallow_1810",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1140",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1140",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1154",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1154",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1160",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1160",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1165",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1165",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1193",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1193",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1213",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1213",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1218",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1218",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1224",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1224",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1349",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1349",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1589",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1589",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1606",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1606",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1653",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1653",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1707",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1707",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1737",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1737",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1738",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1738",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1782",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1782",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1832",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1832",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1852",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pvlib_1852",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1000",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1000",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1033",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1033",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1050",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1050",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1139",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1139",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1413",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_1413",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_793",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_793",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_800",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_800",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_816",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_816",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_900",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_900",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_901",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_901",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_933",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_933",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_938",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_938",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_958",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_958",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_965",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_965",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_996",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "pydicom_996",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2419",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2419",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2509",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2509",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2573",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2573",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2625",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2625",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2641",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2641",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2998",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_2998",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_3354",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_3354",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_3411",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_3411",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_3435",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_3435",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4041",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4041",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4051",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4051",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4151",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4151",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4753",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4753",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4778",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4778",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4834",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4834",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4997",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_4997",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_5074",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_5074",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_5206",
+      "bundle": "v5l-bflimits",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    },
+    {
+      "task": "sqlfluff_5206",
+      "bundle": "v5l-rft",
+      "resolved": false,
+      "exception": "Group process produced no result (exit 1)"
+    }
+  ],
+  "adapter_input_sha256": {
+    "v5l-rft": {
+      "rft": {
+        "adapter_config.json": "56c92a2dee308bb44c009677d09414a958d9736b54de7f2fe76e6b2c22a3a7a4",
+        "adapter_model.safetensors": "344e8282e06c9050bbd11ba6836bc863a07257e83923b7789d99fa3179abb79f"
+      }
+    }
+  },
+  "vllm_extra_args": [],
+  "groups": {
+    "marshmallow": {
+      "repo": "marshmallow-code/marshmallow",
+      "python": "/content/heldout-runtime/envs/marshmallow/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/marshmallow/summary.json",
+      "tasks": [
+        "marshmallow_1524",
+        "marshmallow_1702",
+        "marshmallow_1810"
+      ]
+    },
+    "pvlib": {
+      "repo": "pvlib/pvlib-python",
+      "python": "/content/heldout-runtime/envs/pvlib/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/pvlib/summary.json",
+      "tasks": [
+        "pvlib_1140",
+        "pvlib_1154",
+        "pvlib_1160",
+        "pvlib_1165",
+        "pvlib_1193",
+        "pvlib_1213",
+        "pvlib_1218",
+        "pvlib_1224",
+        "pvlib_1349",
+        "pvlib_1589",
+        "pvlib_1606",
+        "pvlib_1653",
+        "pvlib_1707",
+        "pvlib_1737",
+        "pvlib_1738",
+        "pvlib_1782",
+        "pvlib_1832",
+        "pvlib_1852"
+      ]
+    },
+    "pydicom": {
+      "repo": "pydicom/pydicom",
+      "python": "/content/heldout-runtime/envs/pydicom/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/pydicom/summary.json",
+      "tasks": [
+        "pydicom_1000",
+        "pydicom_1033",
+        "pydicom_1050",
+        "pydicom_1139",
+        "pydicom_1413",
+        "pydicom_793",
+        "pydicom_800",
+        "pydicom_816",
+        "pydicom_900",
+        "pydicom_901",
+        "pydicom_933",
+        "pydicom_938",
+        "pydicom_958",
+        "pydicom_965",
+        "pydicom_996"
+      ]
+    },
+    "sqlfluff_2419": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_2419/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_2419/summary.json",
+      "tasks": [
+        "sqlfluff_2419"
+      ]
+    },
+    "sqlfluff_2509": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_2509/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_2509/summary.json",
+      "tasks": [
+        "sqlfluff_2509"
+      ]
+    },
+    "sqlfluff_2573": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_2573/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_2573/summary.json",
+      "tasks": [
+        "sqlfluff_2573"
+      ]
+    },
+    "sqlfluff_2625": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_2625/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_2625/summary.json",
+      "tasks": [
+        "sqlfluff_2625"
+      ]
+    },
+    "sqlfluff_2641": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_2641/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_2641/summary.json",
+      "tasks": [
+        "sqlfluff_2641"
+      ]
+    },
+    "sqlfluff_2998": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_2998/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_2998/summary.json",
+      "tasks": [
+        "sqlfluff_2998"
+      ]
+    },
+    "sqlfluff_3354": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_3354/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_3354/summary.json",
+      "tasks": [
+        "sqlfluff_3354"
+      ]
+    },
+    "sqlfluff_3411": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_3411/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_3411/summary.json",
+      "tasks": [
+        "sqlfluff_3411"
+      ]
+    },
+    "sqlfluff_3435": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_3435/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_3435/summary.json",
+      "tasks": [
+        "sqlfluff_3435"
+      ]
+    },
+    "sqlfluff_4041": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_4041/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_4041/summary.json",
+      "tasks": [
+        "sqlfluff_4041"
+      ]
+    },
+    "sqlfluff_4051": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_4051/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_4051/summary.json",
+      "tasks": [
+        "sqlfluff_4051"
+      ]
+    },
+    "sqlfluff_4151": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_4151/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_4151/summary.json",
+      "tasks": [
+        "sqlfluff_4151"
+      ]
+    },
+    "sqlfluff_4753": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_4753/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_4753/summary.json",
+      "tasks": [
+        "sqlfluff_4753"
+      ]
+    },
+    "sqlfluff_4778": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_4778/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_4778/summary.json",
+      "tasks": [
+        "sqlfluff_4778"
+      ]
+    },
+    "sqlfluff_4834": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_4834/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_4834/summary.json",
+      "tasks": [
+        "sqlfluff_4834"
+      ]
+    },
+    "sqlfluff_4997": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_4997/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_4997/summary.json",
+      "tasks": [
+        "sqlfluff_4997"
+      ]
+    },
+    "sqlfluff_5074": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_5074/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_5074/summary.json",
+      "tasks": [
+        "sqlfluff_5074"
+      ]
+    },
+    "sqlfluff_5206": {
+      "repo": "sqlfluff/sqlfluff",
+      "python": "/content/heldout-runtime/envs/sqlfluff_5206/bin/python",
+      "returncode": 1,
+      "summary": "/content/working/full54/groups/sqlfluff_5206/summary.json",
+      "tasks": [
+        "sqlfluff_5206"
+      ]
+    }
+  },
+  "finished": 1792286046.2715304,
+  "errors": [
+    "marshmallow: child exit 1",
+    "pvlib: child exit 1",
+    "pydicom: child exit 1",
+    "sqlfluff_2419: child exit 1",
+    "sqlfluff_2509: child exit 1",
+    "sqlfluff_2573: child exit 1",
+    "sqlfluff_2625: child exit 1",
+    "sqlfluff_2641: child exit 1",
+    "sqlfluff_2998: child exit 1",
+    "sqlfluff_3354: child exit 1",
+    "sqlfluff_3411: child exit 1",
+    "sqlfluff_3435: child exit 1",
+    "sqlfluff_4041: child exit 1",
+    "sqlfluff_4051: child exit 1",
+    "sqlfluff_4151: child exit 1",
+    "sqlfluff_4753: child exit 1",
+    "sqlfluff_4778: child exit 1",
+    "sqlfluff_4834: child exit 1",
+    "sqlfluff_4997: child exit 1",
+    "sqlfluff_5074: child exit 1",
+    "sqlfluff_5206: child exit 1"
+  ]
+}

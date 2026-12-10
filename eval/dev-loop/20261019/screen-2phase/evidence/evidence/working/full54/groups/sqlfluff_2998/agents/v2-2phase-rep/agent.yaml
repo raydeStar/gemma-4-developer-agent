@@ -1,0 +1,6 @@
+name: swe_two_phase
+agent_class: SequentialAgent
+description: Read-only scout writes an edit plan, then a fixer with a fresh context applies, tests and submits it.
+sub_agents:
+  - config_path: sub_agents/scout.yaml
+  - config_path: sub_agents/fixer.yaml

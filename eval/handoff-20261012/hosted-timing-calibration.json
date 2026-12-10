@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-10-12T14:02:24.723953+00:00",
+  "status": "NO_EXECUTION_DURATION_EXPOSED_IN_CHECKED_SURFACES",
+  "sources": [
+    "Kaggle submission detail:56967114 budget-fit0.15",
+    "Kaggle submission detail:56596078 B000.12",
+    "Kaggle submission detail:57054295 NotebookTimeout",
+    "Installed KaggleSDK ApiSubmission field definitions"
+  ],
+  "observations": "Detail panels expose upload date, score/status, archive and description, but no execution duration or start/end pair. API schema has date/status and no duration. Upload timestamps and queue time do not calibrate active runtime.",
+  "fallback_overhead_minutes": 2,
+  "task_count_assumption": 129,
+  "maximum_projected_hours": 10.5,
+  "duration_semantics": "swegemma.evaluate starts duration before agent sandbox setup; verification receives same start_time and final duration includes verification. Scaling this duration and adding overhead is a conservative-looking heuristic, not calibrated parity.",
+  "inference_calls": 0
+}

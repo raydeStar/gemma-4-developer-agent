@@ -1,0 +1,50 @@
+{
+ "task": "wtforms_592",
+ "arm": "a",
+ "original_resolved": false,
+ "state": "CPU_REPLAY_COMPLETE",
+ "model_calls": 0,
+ "steps": "[removed: competition task data]",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "adk-eval-core": "0.1.0",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ },
+ "runtime_sources": {
+  "swegemma.tools.base": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281",
+  "swegemma.tools.workspace": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6",
+  "swegemma.tools.execution": "ff4df981ae1070334665ce8ab726c231e139ac5cf34bb5ebc4660eada28a7b2d",
+  "swegemma.harness.container_setup": "3192acdce35f2d0bd0b191186851b46c251390af16b7f139a1640e16fb1d862c"
+ },
+ "recorded_patch_equal": true,
+ "mutation": {
+  "status": "ok",
+  "filepath": "src/wtforms/fields/core.py",
+  "occurrences": 1,
+  "strategy": "exact",
+  "is_truncated": false
+ },
+ "mutation_seconds": 0.0014351129999994328,
+ "patch_changed": true,
+ "verdicts": [
+  {
+   "label": "reconstructed_cutoff",
+   "resolved": false,
+   "test_exit_code": 4,
+   "has_error": false,
+   "seconds": 1.6080629009999967,
+   "test_output_sha256": "14f28412db402e2b878360070f846821c2eb297634406b5f2d520dcc1485689d"
+  },
+  {
+   "label": "first_denied_mutation",
+   "resolved": false,
+   "test_exit_code": 4,
+   "has_error": false,
+   "seconds": 1.5951690619999965,
+   "test_output_sha256": "ce4b41d4f9cd564dfef4c34635917b27bafbc7dda8ef0ee20b0099982f5c544e"
+  }
+ ],
+ "seconds": 6.534062209000005
+}

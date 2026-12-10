@@ -1,0 +1,34 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261013",
+  "tasks": [
+    "sqlfluff_2573",
+    "sqlfluff_2625",
+    "sqlfluff_2641",
+    "sqlfluff_2998",
+    "sqlfluff_3354",
+    "sqlfluff_3411",
+    "sqlfluff_3435",
+    "sqlfluff_4041",
+    "sqlfluff_4051",
+    "sqlfluff_4151",
+    "sqlfluff_4753",
+    "sqlfluff_4778",
+    "sqlfluff_4834",
+    "sqlfluff_4997",
+    "sqlfluff_5074",
+    "sqlfluff_5206"
+  ],
+  "bundles": [
+    "v4-editguard",
+    "v4-locate-guard"
+  ],
+  "max_bench_minutes": 180,
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "note": "16 remaining declared tasks, both arms paired on one A100; scorer wall budgets, unchanged evaluator, stall watchdog on. 240-minute total cell watchdog; at most 30 additional compute units after live rate check. No rerun, automatic retry, competition upload or promotion."
+}

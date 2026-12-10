@@ -1,0 +1,42 @@
+{
+  "at_utc": "2026-10-12T19:50:53.308712+00:00",
+  "state": "REPLAY_NOT_READY_FROM_RETAINED_METADATA",
+  "task": "bufbuild_protovalidate-python_pr364",
+  "run": "oswe:2b29a024-35bf-4720-8866-5da912c6b2ef",
+  "retained_top_level_fields": [
+    "exit_status",
+    "instance_id",
+    "model_patch",
+    "repo",
+    "resolved",
+    "source",
+    "trajectory",
+    "trajectory_id"
+  ],
+  "missing_explicit_replay_fields": [
+    "base_commit",
+    "environment",
+    "docker_image",
+    "verifier",
+    "verifier_result",
+    "source_revision",
+    "code_state_hash",
+    "test_command"
+  ],
+  "publisher_success_label": 1,
+  "has_model_generated_patch": true,
+  "source_cache_sha256": "5ca49d6d8b2941c53f0a2224822e25787fe4869aacc3794663695dfbc00bc545",
+  "stage1_importer_sha256": "a049b1e7a07594df11b3a8963e6bd3ae9e75d3f504ed8a4c47bdbff9d321e7ff",
+  "importer_findings": [
+    "Current importer persists model_patch and publisher resolved label but drops the rest of metadata and does not record pinned source revision/environment/base commit.",
+    "Current importer reads trajectory columns before its limited repository filters; do not rerun it for fresh collection under current metadata-first reserve rules.",
+    "Missing tool_call_id values are inferred by importer FIFO, so retained stage-one rows are not unmodified publisher records."
+  ],
+  "scope_of_prior_grounding": "Exact match to retained stage-one source events, not a recovered publisher-original payload or independently replayed repository state.",
+  "next_needed": [
+    "Recover pinned task/base-commit/environment/verifier metadata through an exclusion-safe metadata-only route.",
+    "Preserve upstream row identity/revision and tool-call ID inference history for new intake.",
+    "Only after a concrete eligible replay plan, execute the model-generated patch and verify outcomes."
+  ],
+  "no_replay_or_download_started": true
+}

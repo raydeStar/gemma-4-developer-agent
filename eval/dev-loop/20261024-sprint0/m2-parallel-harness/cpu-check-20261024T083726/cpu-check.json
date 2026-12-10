@@ -1,0 +1,107 @@
+{
+  "rows": [
+    {
+      "scenario": "C1-pair",
+      "returncode": 0,
+      "wall_s": 35.6,
+      "state": "PASS",
+      "agent_error": null,
+      "error": null,
+      "patch_nonempty": true,
+      "patch_files": [
+        "textkit/slug.py"
+      ],
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "6 passed"
+        ]
+      },
+      "agent_seconds": 6.161865817999995,
+      "requests_by_branch": {
+        "primary": 4,
+        "second": 2
+      },
+      "max_inflight": 2,
+      "overlap_s": 3.99,
+      "upstream_errors": 0,
+      "requests_after_agent_end": 0,
+      "late_branches": [],
+      "live_tasks_at_return": [
+        "<coroutine object LoggingWorker._worker_loop at 0x76bad8ba6200>"
+      ],
+      "live_tasks_after_20s": [
+        "<coroutine object LoggingWorker._worker_loop at 0x76bad8ba6200>"
+      ],
+      "trace_saved": true,
+      "steps_by_author": {
+        "primary": 4,
+        "second": 1
+      },
+      "tool_calls_by_author": {
+        "primary": 3,
+        "second": 1
+      },
+      "handover": null
+    },
+    {
+      "scenario": "C2-noedit",
+      "returncode": 0,
+      "wall_s": 88.7,
+      "state": "PASS",
+      "agent_error": "Agent exceeded session timeout (1 min)",
+      "error": null,
+      "patch_nonempty": true,
+      "patch_files": [
+        "textkit/slug.py"
+      ],
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "6 passed"
+        ]
+      },
+      "agent_seconds": 61.861972149000025,
+      "requests_by_branch": {
+        "second": 4,
+        "primary": 30
+      },
+      "max_inflight": 2,
+      "overlap_s": 4.0,
+      "upstream_errors": 0,
+      "requests_after_agent_end": 0,
+      "late_branches": [],
+      "live_tasks_at_return": [
+        "<coroutine object LoggingWorker._worker_loop at 0x702860492200>"
+      ],
+      "live_tasks_after_20s": [
+        "<coroutine object LoggingWorker._worker_loop at 0x702860492200>"
+      ],
+      "trace_saved": true,
+      "steps_by_author": {
+        "second": 4,
+        "primary": 29
+      },
+      "tool_calls_by_author": {
+        "second": 3,
+        "primary": 29
+      },
+      "handover": "APPLIED"
+    }
+  ],
+  "checks": {
+    "C1 runs without infrastructure error": true,
+    "C1 both branches called the model concurrently": true,
+    "C1 primary submit ended the task (resolved by primary patch)": true,
+    "C1 no requests after the agent returned": true,
+    "C1 no live branch tasks 20 s after return": true,
+    "C2 cap timeout recorded": true,
+    "C2 second branch handed over (APPLIED)": true,
+    "C2 handed-over patch graded and resolves": true,
+    "trace saved in both": true
+  }
+}

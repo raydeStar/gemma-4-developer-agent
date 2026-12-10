@@ -1,0 +1,140 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261013",
+  "tasks": [
+   "sqlfluff_2509"
+  ],
+  "bundles": [
+   "v4-editguard-12b-day20261013"
+  ],
+  "max_bench_minutes": 78,
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "note": "Owner evening command: one missing-task completion, <=10 additional CU. Original returned results preserved; no automatic retry.",
+  "vllm_extra_args": [
+   "--hf-overrides",
+   "{\"architectures\": [\"Gemma4ForCausalLM\"], \"model_type\": \"gemma4\"}"
+  ],
+  "_bench_deadline": 1791937127.4564939,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true,
+  "_external_server": {
+   "base_url": "http://127.0.0.1:8000/v1",
+   "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2"
+  }
+ },
+ "started": 1791932712.669661,
+ "env": {
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/content/heldout-runtime/envs/sqlfluff_2509/bin/python",
+  "gpus": "NVIDIA A100-SXM4-80GB, 81920 MiB",
+  "packages": "vllm 0.19.1\ntorch 2.10.0+cu128\nswegemma 0.2.11\nadk-submission 0.2.13\nadk-eval-core 0.1.0\ngoogle-adk 1.36.1\nlitellm 1.82.4\ntransformers 5.13.1",
+  "package_versions": {
+   "vllm": "0.19.1",
+   "torch": "2.10.0+cu128",
+   "swegemma": "0.2.11",
+   "adk-submission": "0.2.13",
+   "adk-eval-core": "0.1.0",
+   "google-adk": "1.36.1",
+   "litellm": "1.82.4",
+   "transformers": "5.13.1"
+  },
+  "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "model_config_sha256": "ba14713d084391532b285f7c252b954b7c6c0db97f427a9d8fb788edc2949168"
+ },
+ "server": {
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "shared": true
+ },
+ "runs": [
+  {
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 357.4907122139998,
+   "total_tokens": 0,
+   "total_llm_calls": 38,
+   "tool_calls": 36,
+   "test_exit_code": 4,
+   "error_message": null,
+   "trace_path": "/content/working/bench/groups/sqlfluff_2509/results/v4-editguard-12b-day20261013/traces/trace_sqlfluff_2509.json",
+   "patch_chars": 1089,
+   "patch": "[removed: competition task data]",
+   "test_output_tail": "[removed: competition task data]",
+   "bundle": "v4-editguard-12b-day20261013",
+   "task": "sqlfluff_2509",
+   "wall_seconds": 357.6
+  }
+ ],
+ "wheels": {
+  "dir": "None",
+  "supplemental": []
+ },
+ "concurrency": 2,
+ "time_scale": 1.0,
+ "adapters": {
+  "v4-editguard-12b-day20261013": []
+ },
+ "task_parallel": 3,
+ "vllm_window": {
+  "vllm:prefix_cache_queries_total": 478481.0,
+  "vllm:prefix_cache_hits_total": 371648.0,
+  "vllm:prompt_tokens_total": 478481.0,
+  "vllm:prompt_tokens_by_source_total": 478481.0,
+  "vllm:prompt_tokens_cached_total": 371648.0,
+  "vllm:generation_tokens_total": 28491.0,
+  "vllm:request_success_total": 45.0,
+  "vllm:request_prompt_tokens_bucket": 111.0,
+  "vllm:request_prompt_tokens_count": 45.0,
+  "vllm:request_prompt_tokens_sum": 478481.0,
+  "vllm:request_generation_tokens_bucket": 323.0,
+  "vllm:request_generation_tokens_count": 45.0,
+  "vllm:request_generation_tokens_sum": 28491.0,
+  "vllm:iteration_tokens_total_bucket": 398349.0,
+  "vllm:iteration_tokens_total_count": 28491.0,
+  "vllm:iteration_tokens_total_sum": 506972.0,
+  "vllm:request_max_num_generation_tokens_bucket": 323.0,
+  "vllm:request_max_num_generation_tokens_count": 45.0,
+  "vllm:request_max_num_generation_tokens_sum": 28491.0,
+  "vllm:request_params_n_bucket": 270.0,
+  "vllm:request_params_n_count": 45.0,
+  "vllm:request_params_n_sum": 45.0,
+  "vllm:request_params_max_tokens_bucket": 121.0,
+  "vllm:request_params_max_tokens_count": 45.0,
+  "vllm:request_params_max_tokens_sum": 517343.0,
+  "vllm:time_to_first_token_seconds_bucket": 618.0,
+  "vllm:time_to_first_token_seconds_count": 45.0,
+  "vllm:time_to_first_token_seconds_sum": 23.452587366104126,
+  "vllm:inter_token_latency_seconds_bucket": 548020.0,
+  "vllm:inter_token_latency_seconds_count": 28446.0,
+  "vllm:inter_token_latency_seconds_sum": 323.2808479799978,
+  "vllm:request_time_per_output_token_seconds_bucket": 861.0,
+  "vllm:request_time_per_output_token_seconds_count": 45.0,
+  "vllm:request_time_per_output_token_seconds_sum": 0.5130547093454207,
+  "vllm:e2e_request_latency_seconds_bucket": 685.0,
+  "vllm:e2e_request_latency_seconds_count": 45.0,
+  "vllm:e2e_request_latency_seconds_sum": 346.722097158432,
+  "vllm:request_queue_time_seconds_bucket": 990.0,
+  "vllm:request_queue_time_seconds_count": 45.0,
+  "vllm:request_queue_time_seconds_sum": 0.0007664759991712344,
+  "vllm:request_inference_time_seconds_bucket": 685.0,
+  "vllm:request_inference_time_seconds_count": 45.0,
+  "vllm:request_inference_time_seconds_sum": 345.27362176499764,
+  "vllm:request_prefill_time_seconds_bucket": 932.0,
+  "vllm:request_prefill_time_seconds_count": 45.0,
+  "vllm:request_prefill_time_seconds_sum": 21.992773784999827,
+  "vllm:request_decode_time_seconds_bucket": 718.0,
+  "vllm:request_decode_time_seconds_count": 45.0,
+  "vllm:request_decode_time_seconds_sum": 323.2808479799978,
+  "vllm:request_prefill_kv_computed_tokens_bucket": 224.0,
+  "vllm:request_prefill_kv_computed_tokens_count": 45.0,
+  "vllm:request_prefill_kv_computed_tokens_sum": 106833.0
+ },
+ "mean_request_seconds": 7.7,
+ "finished": 1791933077.2990217
+}

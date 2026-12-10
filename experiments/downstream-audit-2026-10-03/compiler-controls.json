@@ -1,0 +1,61 @@
+{
+ "created_at_utc": "2026-10-03T14:26:21.114175+00:00",
+ "cases": [
+  {
+   "id": "unchanged_b00",
+   "status": "PASS",
+   "compiled_class": "LlmAgent",
+   "model": "gemma-4-31b-it-qat-w4a16-ct",
+   "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+   ]
+  },
+  {
+   "id": "compile_SequentialAgent",
+   "status": "PASS",
+   "config_sha256": "c73dda9cd43c4a0af27bf6dda6087182083172bf2e074b31ecfdea641c98eae4",
+   "compiled_class": "SequentialAgent",
+   "behavioral_contract": "NOT_TESTED"
+  },
+  {
+   "id": "compile_LoopAgent",
+   "status": "PASS",
+   "config_sha256": "4859da5385d743da8730434cc339d1eb7a08123da754264c3d9f3daf568af047",
+   "compiled_class": "LoopAgent",
+   "behavioral_contract": "NOT_TESTED"
+  },
+  {
+   "id": "compile_ParallelAgent",
+   "status": "PASS",
+   "config_sha256": "49261695b5c6470a41ae08d222ffbd4e5323019587bb3507f1c93cfe7b35fd73",
+   "compiled_class": "ParallelAgent",
+   "behavioral_contract": "NOT_TESTED"
+  },
+  {
+   "id": "reject_on_tool_error_callbacks",
+   "status": "PASS",
+   "exception": "[removed: competition task data]"
+  },
+  {
+   "id": "reject_before_tool_callbacks",
+   "status": "FAIL",
+   "reason": "Unexpectedly admitted"
+  }
+ ],
+ "blocked_operations": [],
+ "source_sha256": "bfdaae327b16c4e0afecdefbc38505b1604d661707b1d0a57f1b93e80307de1a",
+ "wheel_sha256": {
+  "adk_submission-0.2.12-py3-none-any.whl": "077c438c426e625b9f722081694e1d32856e6f7e932ef625002fc4a11aabdc10",
+  "google_adk-1.36.1-py3-none-any.whl": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0",
+  "swegemma-0.2.7-py3-none-any.whl": "27a2f60f8db46c8fef5defc16df722dac0402446c9a6252e7e6b4c280e843c81"
+ },
+ "inference_calls": 0,
+ "sandbox_calls": 0,
+ "candidate_compiled": false,
+ "boundary": "Actual v28 compiler and six organizer-provided tools; toy structural configs only. No structure behavior qualification."
+}

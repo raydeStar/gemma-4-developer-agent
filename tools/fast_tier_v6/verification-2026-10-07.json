@@ -1,0 +1,93 @@
+{
+  "scope": "Prospective v6 bundle-budget implementation only; v5 and current experiment untouched",
+  "status": "PASS",
+  "tests_run": 24,
+  "budget_contract_tests": 8,
+  "inference_calls": 0,
+  "episode_runs": 0,
+  "grader_runs": 0,
+  "historical_replay_reads": 0,
+  "test_config": "Actual retained local swegemma EvalConfig instantiated from wheel; only annotation types and optional app/cache classes substituted",
+  "files": [
+    {
+      "path": "tools\\fast_tier_v6\\amended.py",
+      "sha256": "7639bdbb71712b5d5d54d196daa05a6f404cf59ead7409a1261961ffe22b80ad"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\B00\\agent.yaml",
+      "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\B00\\eval_config.yaml",
+      "sha256": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\batch3_admission.py",
+      "sha256": "3093398438ac8de28e1ca2f6fa988d9d9285b5d7b6d0d25ee25c9869f5f6b165"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\bundle_config.py",
+      "sha256": "b13a2acc830f9b558f432ecc4b23f399cde59ae34ddae8c93bc03d1f0de4fb65"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\common.py",
+      "sha256": "04f6b3962e4d2588c5e482dedab15b31ce0b070d028493705c4ce9c5160ea5e4"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\config.json",
+      "sha256": "e42d54fc635a9c5c9719710b836691f84cbed0bab3e05661ec718a8dcfa764d9"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\PROBE-tier0\\agent.yaml",
+      "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\PROBE-tier0\\eval_config.yaml",
+      "sha256": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\README.md",
+      "sha256": "907f6f7eaf31326b3b45006302c27c815eabf86905c507a128a1f88ff3bfd745"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\relay_owner.py",
+      "sha256": "8ec1373f19cba2a017ec9ad0b7db47e12c9389d19ad9f39b457057d35d09bb0e"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\runner.py",
+      "sha256": "68808004b03e20387c2bf844c740d12a25df52fd0e46c48dce39dbce4392e577"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\test_bundle_budgets.py",
+      "sha256": "723705241da2c679c490ce3bf5513c7a5211491866fff1d6e6f478f8bc8d8f02"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\test_fast_tier.py",
+      "sha256": "aae1c05d9058336a918c4b75a50d0025c439ad3b043250a8b249900a31d143bb"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\test_preparation.py",
+      "sha256": "c5fc972bb27f5fd1e39bb18d42082a3defe5008fe9f2a90cbad08c55ee7ee38d"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\tier0.py",
+      "sha256": "a72062ae10bb346dd11069c99a437df5bdc97f4e06776624ca9c938ff29eb162"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\transport.py",
+      "sha256": "3f7a9d54dce4cfc3d45aecd39177624925d007be3b7699bbf4bebacc140faafc"
+    },
+    {
+      "path": "tools\\fast_tier_v6\\worker.py",
+      "sha256": "681e8760ab6d7b31c4fb04737fc8c3f8706b81407a60570564c09e7b4c753849"
+    }
+  ],
+  "original_b00_archive_sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d",
+  "limitations": [
+    "No compiler or ADK dispatch run",
+    "No runtime/hosted equivalence established",
+    "No new v6 runtime preparation/admission evidence or execution authorization",
+    "Unknown config fields rejected; root eval_config.yaml required; local validation is not hosted allowed-range evidence"
+  ],
+  "raw_capacity_probe_scope": "ENGINE_CAPACITY_PROBE: named bundle identity recorded, no agent instruction/tools or episode budgets executed"
+}

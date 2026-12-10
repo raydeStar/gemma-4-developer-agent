@@ -1,0 +1,136 @@
+CPU CONTRACT AUDIT - 2026-10-23
+
+DECISION: PARK the simple public-test-selection approach. It added no patch
+separation over the archived name/file heuristic. This is a useful negative
+result, not a high-confidence winner and not a rejection of every possible
+semantic selection or evidence-quality method.
+
+WHAT RAN
+
+All eight previously certified pairs, across seven repositories, remained in
+the audit. Two deterministic selections ran on the unmodified public base,
+the certified working patch, and the certified defective patch: 48 pytest
+invocations total, two CPU workers, 30 seconds per invocation, zero retries.
+All 48 invocations finished within their caps. No witnesses were rerun, no
+dependencies installed, no model inference/GPU/training/uploads occurred.
+External network connections attempted by tests were blocked.
+
+The control reimplemented the archived verifier's name/file selection, with
+up to three native test files. It was not a full replay of that verifier's
+before/after reproducer, timeout, retry, or import-validation behavior.
+The alternative selected up to eight native test nodes by issue-word overlap
+with test names and bodies. It used only public issue/base-test text, not
+labels or private witnesses. It is a cheap lexical proxy, not a semantic
+model selector or an implementation of the researched papers.
+
+The initial selector inventory included production jinja2/tests.py. This was
+corrected to the archived test-path rule before any behavioral execution;
+selection.json and the executed selection-v2.json are both preserved. No
+selector was changed after outcomes. Tests themselves were unchanged.
+
+RESULTS
+
+Task             Old heuristic                 Issue-word selection
+RDT_977          No separation; fixture errors No separation; 8 passes/version
+cfn-lint_3965    No separation; 15 passes       No separation; common failure
+docformatter_177 No separation; 109 pass/1 skip No separation; 8 passes/version
+flask_4575       No separation; runtime errors No separation; fixture errors
+jinja_1665       No separation; 5 passes        No separation; 8 passes/version
+packaging_218    No separation; 94 passes       No separation; 6 passes/version
+packaging_73     Separates bad: 2 assertions    Same pair: 1 of those assertions
+pystac_607       No separation; common failures No separation; 8 passes/version
+
+Both selections flagged the same packaging_73 patch because it adds an
+environment-dictionary key that existing tests do not expect. The base and
+working patch passed those assertions. This is useful regression evidence,
+but it does not exercise the certified alias/environment-override defect.
+The alternative added zero pair separation and zero direct demonstrations
+of the certified semantic defects beyond the control.
+
+No working patch introduced a new observed test failure relative to base.
+Do not report this as a clean 0/8 false-positive rate: RDT lacks a subtests
+fixture, cfn-lint has a common graph-output failure, Flask hits runtime and
+dependency compatibility errors, and PySTAC has common failures including
+blocked network-dependent checks. Only four tasks have both selections
+without these common failures/errors. Every attempted case is retained.
+
+The replay generated 8,106 individual test-call reports across versions and
+selections, including parametrization and repeated tests. That is still eight
+pairs, not 8,106 independent examples. Function observation confirms that
+many checks reached changed functions while failing to discriminate the
+relevant behavior. Function reach is not branch or assertion coverage.
+
+WHAT THE ORIGINAL TRACES ADD
+
+The 16 original solver traces were also reviewed, using only the solver's own
+actions and observations. The first lexical extractor missed native CLI
+checks; original-commands.json preserves all own shell commands for review.
+
+Two of the five review misses already had visible failure evidence:
+  - docformatter's last recorded check printed the lost blank line with
+    #noqa, contrasted with the retained line without it, then exited zero.
+  - Flask's check caught and printed the outside-context RuntimeError and
+    exited zero; the next actions displayed the diff and submitted it.
+
+Other failures concern whether a check tests what it claims:
+  - cfn-lint ran a module that defines main but does not call it. An empty
+    successful process was not a successful linter check.
+  - PySTAC assigned an invented item.title attribute instead of using its
+    supported metadata representation, then announced all tests passed.
+  - Jinja's final successful check changed the issue's decisive branch
+    structure instead of rerunning the same failing template.
+  - RDT checked NumPy arithmetic and then repeatedly failed to construct a
+    valid post-edit package reproduction.
+  - The two packaging checks omitted the environment/implementation
+    variations needed to establish the requested behavior.
+
+contract-audit.json records all eight cases, public provenance, original
+trace step references, observed checks, and missing behavioral evidence.
+These explanations are retrospective and informed by known defects; they do
+not establish that Gemma can discover or repair them without those hints.
+
+COST AND VERIFICATION LIMITS
+
+Public snapshot extraction/hash preparation: 4.68 seconds.
+Executed deterministic selection pass:       1.37 seconds total.
+Isolated Windows-to-Linux source copying:    564.04 seconds (9.40 minutes).
+Test execution and scheduling elapsed:      46.93 seconds, two workers.
+Summed child process elapsed time:          75.27 seconds.
+Runner including source-copy setup:         610.98 seconds (10.18 minutes).
+
+Those figures are CPU audit timings, not estimates of a model's search cost.
+Source-copy setup was dominated by cfn-lint's thousands of small files. It
+belongs in this audit's cost but would not necessarily recur inside an
+already-populated competition sandbox. Manual inspection, implementation,
+the discarded pre-execution selection, and writeup are included in the
+wall-clock audit interval recorded in closeout.json, not in selector time.
+
+The 191 historical frozen inputs and all extracted public snapshot files
+matched their recorded hashes after execution; eligibility inputs also
+matched. In 42 invocations, loaded package modules had the expected source
+root. The six Jinja invocations have an empty package-module inventory due
+to the observer using jinja instead of jinja2; their changed-source function
+paths were nevertheless observed. Do not call the empty inventory a pass.
+
+The Linux scratch source trees were unavailable when post-run hashing began.
+integrity-closeout.json therefore records missing files, not proven source
+mutations. Their post-run byte identity is unverified. Persisted selection,
+runner, logs, observations, and historical source inputs remain available.
+No behavioral rerun was performed to repair these auditing limitations.
+This evidence is a bounded research audit, not a candidate qualification.
+
+NEXT DECISION
+
+Do not spend GPU time on this lexical selector or add a mandatory extra
+review phase on the strength of this result. The local evidence favors a
+narrower research question: does the solver preserve a faithful reproduction
+and act on its output within its existing verification allowance?
+
+That question must first be compared against the archived verify-fix script,
+which already attempted before/after checks and execution validation. Merely
+renaming that behavior is not a new strategy. Any later diagnostic should
+isolate whether evidence is available, valid, understood, or acted upon, and
+retain working controls. It would still need a separate frozen design; no
+model test, training, upload, promotion, or candidate edit follows this audit.
+
+An exit code of zero is a receipt, not an alibi.

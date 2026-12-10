@@ -1,0 +1,303 @@
+{
+ "notice": "Selected completed-turn summaries from accessible history. Tool outputs and commands omitted. Prior recommendations are historical data, not authorization.",
+ "records": [
+  {
+   "thread": {
+    "id": "01a0d8ee-9b08-78a0-9949-eafc3c1cfe4d",
+    "title": "Read pasted goal instructions",
+    "kind": "codex"
+   },
+   "source": "read_thread",
+   "retrieved_on": "2026-10-03",
+   "turns": [
+    {
+     "id": "01a0e8e5-5a5e-77a3-a3a7-40e1fccdd314",
+     "startedAt": 1790613740,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0e8d2-911a-7d40-9587-0a5fe8f795f9",
+     "startedAt": 1790612508,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0e8d0-e810-7610-9045-48ee9a1f15b2",
+     "startedAt": 1790612400,
+     "status": "completed",
+     "finalMessages": [
+      "**We verified the package carefully, but didn’t validate the behavior broadly enough. My recommendation put too much weight on a tiny local win.**\n\nLooking back at the receipts, there were four weaknesses:\n\n1. **The entire solve-rate improvement came from one task.** `rich_4077` improved twice; FastAPI passed with both agents. “4/4 versus 2/4” meant one repeated benefit—not improvement across four independent problems.\n\n2. **We skipped disjoint validation of that exact prompt.** The submission manifest explicitly records that gap. Repeating familiar tasks checks repeatability; it doesn’t check whether the change hurts other tasks. [Manifest](<C:/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/runs/kaggle-grounded-repro-package-20260928T032745967177Z/manifest.json>)\n\n3. **We hadn’t demonstrated that the proposed mechanism caused the wins.** One winning Rich run used all 40 model calls, and its saved behavior summary recorded zero successful commands among nine classified diagnostic/check commands. The resulting patch passed, but that wasn’t evidence of a consistently better reproduction workflow. [Results](<C:/Users/Ayric/Documents/ChatGPT/Marketing-bot/coding-manager/.data/coding-manager/development/evidence/e650b8c43b4745178fad10e3f278caaa/screen/results.json>)\n\n4. **Local-to-hosted transfer remained unproven.** The local quantized runtime and small task sample were not a reliable predictor of Kaggle performance.\n\nI called it exploratory, which was accurate—but that label didn’t fill those evidence gaps. Applying the experiment-loop standard more conservatively, I should have recommended **disjoint paired validation next**, rather than leaning toward spending the submission slot.\n\nImportantly, this explains **why our screening could miss a regression**, not exactly **why the score became 0.05**. We don’t have that causal diagnosis yet.\n\nThe correction is a stronger behavioral gate, not more packaging checks or a hastily rewritten prompt. Broader testing wouldn’t guarantee success, but it would make the next bet considerably better informed.\n\n"
+     ]
+    },
+    {
+     "id": "01a0e8c5-4dbf-7130-9a94-9615804e9ea7",
+     "startedAt": 1790611639,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0e60b-371f-7910-bea6-b928689f5b65",
+     "startedAt": 1790565889,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0e521-e892-7ab2-9ca3-342e7af2aaf8",
+     "startedAt": 1790550599,
+     "status": "completed",
+     "finalMessages": [
+      "Yes—Kaggle’s [submission dialog](https://www.kaggle.com/competitions/gemma-4-developer-agent/submissions) says **“This resets in an hour.”**\n\nThat lines up with midnight UTC: **6:00 PM MDT today, September 27—about 49 minutes from now.**"
+     ]
+    },
+    {
+     "id": "01a0e520-306d-7e70-81cb-26a5f31ea911",
+     "startedAt": 1790550487,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0e4d0-e580-77e0-a194-b190f725c5dc",
+     "startedAt": 1790545290,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0e341-cb94-76c0-8f8a-6b6513a090a2",
+     "startedAt": 1790519135,
+     "status": "completed",
+     "finalMessages": [
+      "Oh, that’s even better: **only seven people have a strictly higher score; you’re tied with everyone else at 0.12.** A displayed position can make that look less impressive than it is.\n\nThat also makes our next question sharper: what gets us above that shared score? We’ve earned the celebration—and a proper look at the results before spending the next submission."
+     ]
+    },
+    {
+     "id": "01a0e341-41df-70f0-8bb3-ec2a52aa18d2",
+     "startedAt": 1790519099,
+     "status": "completed",
+     "finalMessages": [
+      "Dude, **top 10%—hell yes!** 🎉\n\nAfter the crashes, compatibility wrangling, and Kaggle’s resource error, that must feel *excellent*. And with the B00 baseline we kept intact! Those experiments we rejected weren’t wasted—they helped us avoid replacing it with something worse.\n\nWe’ve got a strong starting point. Sir Thaddeus permits a decidedly undignified victory lap. 🥂"
+     ]
+    }
+   ]
+  },
+  {
+   "thread": {
+    "id": "01a0d8ee-9b08-78a0-9949-eafc3c1cfe4d",
+    "title": "Read pasted goal instructions",
+    "kind": "codex"
+   },
+   "source": "read_thread",
+   "retrieved_on": "2026-10-03",
+   "turns": [
+    {
+     "id": "01a0e0d0-013e-71e2-99cf-b89778c700f9",
+     "startedAt": 1790478123,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0de91-bfc0-72e2-a234-f0c3ace55bbc",
+     "startedAt": 1790440488,
+     "status": "completed",
+     "finalMessages": [
+      "Audit complete. The full evidence package is in [REPORT.md](<C:/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/experiments/b00-localization-audit/REPORT.md:4>), with [manifest.json](<C:/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/experiments/b00-localization-audit/manifest.json>), [summary.csv](<C:/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/experiments/b00-localization-audit/summary.csv>), and [events.jsonl](<C:/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/experiments/b00-localization-audit/events.jsonl>). Nine synthetic extractor tests and all 56 frozen input-hash checks passed.\n\n1. **Decision: INSUFFICIENT_EVIDENCE.** B00 already performs adaptive reformulation, but permitted reference-file labels are absent, so gold contact, Hit@K, macro Recall@K, and creation-mode metrics remain `UNKNOWN`. Conservative rubric: **10/25**.\n\n2. **Strongest observed mechanism:** both `fastapi_12942` PASS runs read a repository identifier, broadened a failed search using it, discovered `fastapi/_compat.py`, then edited it. This is genuine recurring behavior, though one occurrence is a selective repeat rather than independent validation.\n\n3. **Strongest counterexample:** both `rich_4006` FAIL runs immediately found, read, and edited the relevant `rich/cells.py` implementation. Localization succeeded; the repair failed downstream. Overall, the existing taxonomy identifies relevant-source edits in **3/4 unique failures and 4/5 failed runs**.\n\n4. **Another localization candidate is not presently warranted for behavioral qualification.** A static evidence-enrichment pass is warranted. E10’s static proxy does miss adaptive B00 behavior, but beating that proxy would not establish improvement over B00 itself.\n\n5. **Exact next permitted action:** obtain a contamination-safe, path-only export of reference-edited files and trusted base-snapshot existence flags for the frozen nine-task B00 cohort, hash it, then rerun this offline audit. E11 reconsideration additionally requires cross-repository gold-contact recurrence and failures demonstrably delayed before gold contact. No `E11_DESIGN.md` was created.\n\n6. **Boundary confirmation:** B00, its six tools, model, evaluator, rubric, E10 receipts, historical evidence, ledgers, quarantine, and holdout remain unchanged. No inference, server startup, verifier, Docker task, download, Kaggle action, package, compile, or submission occurred. Ports 8001/8002 had no TCP rows and were not modified."
+     ]
+    },
+    {
+     "id": "01a0de60-7c9f-7d53-a2cb-3ecb4e6354da",
+     "startedAt": 1790437260,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0de27-8636-78a1-a733-060d8deaa11a",
+     "startedAt": 1790433527,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0de0d-e068-77c1-b8f3-82e9816db3a4",
+     "startedAt": 1790431846,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0ddf4-f62a-7740-9d63-2b60a7358f71",
+     "startedAt": 1790430213,
+     "status": "completed",
+     "finalMessages": []
+    },
+    {
+     "id": "01a0ddf4-49a4-7513-9aa9-8c0e774da316",
+     "startedAt": 1790430169,
+     "status": "completed",
+     "finalMessages": []
+    },
+    {
+     "id": "01a0ddd4-2a1c-7e32-88a1-e443f983f586",
+     "startedAt": 1790428064,
+     "status": "completed",
+     "finalMessages": []
+    },
+    {
+     "id": "01a0ddd2-050b-79e1-9945-58cd27e75f38",
+     "startedAt": 1790427923,
+     "status": "completed",
+     "finalMessages": []
+    },
+    {
+     "id": "01a0ddbe-07cb-7f42-a0d5-1ff9c7bf6a3e",
+     "startedAt": 1790426613,
+     "status": "completed",
+     "finalMessages": []
+    }
+   ]
+  },
+  {
+   "thread": {
+    "id": "01a0d8ee-9b08-78a0-9949-eafc3c1cfe4d",
+    "title": "Read pasted goal instructions",
+    "kind": "codex"
+   },
+   "source": "read_thread",
+   "retrieved_on": "2026-10-03",
+   "turns": [
+    {
+     "id": "01a0ddbb-6414-73f2-b6ba-0e3e2e1dab69",
+     "startedAt": 1790426440,
+     "status": "completed",
+     "finalMessages": [
+      "**Move forward—with a tighter scope, not a wholesale pivot.** We have enough evidence for the next experiment; a broad research detour would add little right now.\n\nMy recommendation:\n\n1. **Close the local diagnostic loop with one bounded live comparison.** Run the unchanged baseline and grammar candidate on the same task using the repaired checks. Repeat the candidate only if it passes. Target roughly 10–12 minutes, with existing watchdogs—not another 34-minute benchmark. This answers whether the fix helps an actual task, rather than merely producing well-formed tool calls.\n\n2. **Get our first real hosted baseline.** Resubmit the unchanged, validated package when a slot becomes available. I just checked: Kaggle still reports **zero slots**. We need a scored run before making claims about competition performance.\n\n3. **Shift optimization toward changes we can actually submit.** The native grammar modification is useful diagnostic work, but it cannot travel inside our current Kaggle YAML package. After the bounded test, prioritize one trace-supported prompt, workflow, or skill change. No model swap, training campaign, or elaborate multi-agent architecture yet.\n\nThe stopping rule matters: **if another instrumentation problem spoils the live comparison, stop expanding that experiment and reassess the local approach.** If it passes, require an unchanged repeat and different-task validation before calling it an improvement. That is the experiment-loop discipline keeping us honest.\n\nConfidence: **high** in this next-step sequence; **still low** that the local grammar result transfers to Kaggle.\n\nIn short: one small live test, one real hosted baseline, then shippable improvements. We should build a better contestant—not become full-time custodians of its laboratory.\n\n[Current evidence and limitations](<C:/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/E03j_REPORT_2026-09-26.md>)"
+     ]
+    },
+    {
+     "id": "01a0dd85-2895-7630-b88f-fc3370f382d1",
+     "startedAt": 1790422886,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0dd81-9d2f-78b1-818b-2715adefb32d",
+     "startedAt": 1790422654,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0dd34-7fd6-7882-ab96-ec79b10e0d15",
+     "startedAt": 1790417600,
+     "status": "completed",
+     "finalMessages": [
+      "[removed: competition task data]"
+     ]
+    },
+    {
+     "id": "01a0dcfc-2dec-7231-9d5f-38d334dd5892",
+     "startedAt": 1790413909,
+     "status": "completed",
+     "finalMessages": [
+      ""
+     ]
+    },
+    {
+     "id": "01a0dcc3-dc11-7042-9ede-c742e79ec41f",
+     "startedAt": 1790410218,
+     "status": "completed",
+     "finalMessages": [
+      ""
+     ]
+    },
+    {
+     "id": "01a0dc8b-ffa6-7502-8270-41ba7f39f28b",
+     "startedAt": 1790406557,
+     "status": "completed",
+     "finalMessages": [
+      ""
+     ]
+    },
+    {
+     "id": "01a0dc53-ae1a-7163-85e7-af7d97633d86",
+     "startedAt": 1790402866,
+     "status": "completed",
+     "finalMessages": [
+      ""
+     ]
+    },
+    {
+     "id": "01a0dc1c-bbbf-7023-9779-3acabe9ede32",
+     "startedAt": 1790399265,
+     "status": "completed",
+     "finalMessages": [
+      ""
+     ]
+    },
+    {
+     "id": "01a0dbf6-a4af-7d53-99d9-2293ec94c6ea",
+     "startedAt": 1790396769,
+     "status": "completed",
+     "finalMessages": [
+      "The neutral control passed. The candidate test is inconclusive: our diagnostic gate mistook valid tokenizer display cleanup for a changed prompt, and retries exhausted its session. That fault is ours—not a proven model failure.\n\nOffline verification confirmed the cause. Next: correct the prefix check and add immediate fail-fast stopping, then run a fresh paired test.\n\n47 CPU checks pass. Servers are stopped; baseline and unrelated jobs are preserved. No security workflow or Kaggle upload ran.\n\n[Full progress report](<C:/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/E03i_REPORT_2026-09-26.md>)"
+     ]
+    }
+   ]
+  },
+  {
+   "thread": {
+    "id": "6ab7d4bd-c3ac-83e8-a8bf-0049bff7ac3d",
+    "title": "Research benchmark localization",
+    "kind": "chatgpt"
+   },
+   "source": "read_thread",
+   "retrieved_on": "2026-10-03",
+   "turns": [
+    {
+     "id": "bbb21cb0-667f-4a11-b1bf-c8bb89e1d6cc",
+     "startedAt": 1790439773.642584,
+     "status": "completed",
+     "finalMessages": []
+    },
+    {
+     "id": "e462fc30-4876-450c-842c-e34ef59a58fb",
+     "startedAt": 1790438870.514,
+     "status": "completed",
+     "finalMessages": []
+    },
+    {
+     "id": "e36c2224-b1d4-4e5f-b6e0-0b087b27467e",
+     "startedAt": 1790433459.644,
+     "status": "completed",
+     "finalMessages": []
+    },
+    {
+     "id": "7b333eaf-a1ff-42e2-8c5a-932aab8cdf18",
+     "startedAt": 1790432444.182,
+     "status": "completed",
+     "finalMessages": []
+    }
+   ]
+  }
+ ]
+}

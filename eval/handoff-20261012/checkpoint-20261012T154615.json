@@ -1,0 +1,81 @@
+{
+  "at_utc": "2026-10-12T15:46:15.288326+00:00",
+  "goal": "Remaining work blocked pending owner GPU availability; requested independent CPU and remote work complete",
+  "local_guard": {
+    "state": "complete",
+    "run": "eval/dev-loop/20261012-1156-ts25-heldout-editguard-r1",
+    "readout": "eval/handoff-20261012/editguard-readout.json",
+    "all_returned": 54,
+    "resolved": 13,
+    "matched_returned": 53,
+    "matched_resolved": 12,
+    "baseline_matched_resolved": 11,
+    "timeouts": 9,
+    "baseline_timeouts": 7,
+    "prepared_rule": false,
+    "selection_note": "Meets newer owner brief rule. Older no-timeout-increase criterion is reported but does not control the revised brief.",
+    "newer_owner_rule_passed": true
+  },
+  "local_controller": {
+    "session_id": 95175,
+    "script": "eval/handoff-20261012/continue_corrected_priority_sequence.py",
+    "journal": "eval/handoff-20261012/corrected-priority-sequence-events.jsonl",
+    "state": "STOPPED; no automatic launch of timing or locate; await owner GPU availability",
+    "stopped_session": 35081,
+    "exit_code": 1
+  },
+  "local_timing": {
+    "run": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+    "bundle": "submissions\\v4-guard-fit5",
+    "started_utc": "2026-10-12T14:38:51.012104+00:00",
+    "scheduled_tasks": 54,
+    "returned_so_far": 8,
+    "settings_and_21_runtime_identities_verified": true,
+    "plan": "eval/handoff-20261012/timeout-fit-owner-corrected-plan.json",
+    "selection": "eval/handoff-20261012/timeout-fit-owner-corrected-selection.json",
+    "review_command": "python eval/handoff-20261012/review_timeout_fit.py --run eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+    "state": "INTERRUPTED_FOR_OWNER_GPU_USE; not valid complete timing evidence",
+    "interrupted_task_ids": [
+      "pvlib_1213"
+    ],
+    "not_started": 45,
+    "stop_receipt": "eval/handoff-20261012/owner-gpu-release-20261012.json"
+  },
+  "colab": {
+    "state": "COMPLETE; 64 results; A100 DELETED; no active sessions confirmed",
+    "closeout": "eval/handoff-20261012/v9-closeout-20261012.json",
+    "base_resolved": 12,
+    "v9_resolved": 5,
+    "paired_wins": 0,
+    "paired_losses": 7,
+    "no_additional_v9_run_today": true,
+    "study_units_estimate": 16.1,
+    "today_units_estimate": 22.8
+  },
+  "heldout_v2": "READY82/13, no inference/upload",
+  "next": [
+    "Wait for owner GPU ping; no repeated availability question or timer restart.",
+    "On owner clearance, use separate continuation label preserving8completed,45never-started and original interrupted pvlib_1213 attempt; interpret the ping in context of the concrete continuation proposal.",
+    "Finish complete-cohort timing with segmented evidence review; preserve original unfinished run.json.",
+    "Apply frozen129-task/2min-overhead/10.5h projection gate and mechanical4min fallback if needed; no new inference retry without authorization.",
+    "Run original frozen bf-locate comparison after timing on available4090.",
+    "Any exploratory competition upload requires separate explicit approval of exact archive, missing gates, cost and learning question."
+  ],
+  "upload_authorized": false,
+  "mistaken_timing_attempt": "20261012-1423-ts25-heldout-timefit5-r1 interrupted after5returned rows; preserve all files, never resume or use as completed timing evidence. timeout-selection-correction.json.",
+  "graph_variant": "Considered and deferred: similarity top5 misses exact qualified target in4/4 existing queries; subgraph confirms target exists. ranking-adjudication-20261012.json; no new inference.",
+  "package": {
+    "path": "eval/handoff-20261012/guard-fit5-package/submission.zip",
+    "sha256": "6ba0d25fb96610d6529ff08c76bf854909ae195d21c2b589b6e876491ca42cac",
+    "state": "PROVISIONAL; timing incomplete; no upload authorization"
+  },
+  "previous_goal_turn": "GPU hold persisted; independent CPU readout and continuation draft prepared.",
+  "this_goal_turn": "GPU hold reaffirmed by owner; remote64-run study completed and recovered; A100 deleted; metadata/error adjudication and receipts complete.",
+  "v9_readout": {
+    "state": "COMPLETE; integrity_verified true",
+    "readout": "eval/handoff-20261012/v9-comparison-readout.json",
+    "error_adjudication": "eval/handoff-20261012/v9-tool-error-adjudication.json",
+    "cpu_tests_passed": 6
+  },
+  "local_continuation_draft": "eval/handoff-20261012/timeout-continuation-draft-20261012.json; unlaunched; owner explicitly says not yet and will ping when free."
+}

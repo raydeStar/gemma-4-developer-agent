@@ -1,0 +1,60 @@
+{
+  "profile": {
+    "repo": "reframe-hpc/reframe",
+    "recipe_source_instance": "reframe-hpc__reframe-3449",
+    "requirements": "archspec==0.2.5\nargcomplete==3.6.2\nattrs==25.3.0\ncertifi==2025.1.31\ncharset-normalizer==3.4.1\nexceptiongroup==1.2.2\nfilelock==3.18.0\nidna==3.10\niniconfig==2.1.0\nJinja2==3.1.6\njsonschema==3.2.0\nlxml==5.3.1\nMarkupSafe==3.0.2\npackaging==24.2\npluggy==1.5.0\npyrsistent==0.20.0\npytest==8.3.5\npytest-parallel==0.1.1\nPyYAML==6.0.2\n-e git+https://github.com/reframe-hpc/reframe.git@67cc87606d416ef4ec63acecc05e2361a5e36434#egg=ReFrame_HPC\nrequests==2.32.3\nsemver==3.0.4\nsix==1.17.0\ntabulate==0.9.0\ntblib==3.1.0\ntomli==2.2.1\nurllib3==2.3.0\nwcwidth==0.2.13\n",
+    "install_config": {
+      "env_vars": null,
+      "env_yml_path": null,
+      "install": "pip install -e .",
+      "log_parser": "parse_log_pytest",
+      "no_use_env": null,
+      "packages": "requirements.txt",
+      "pip_packages": [
+        "pytest",
+        "pytest-forked",
+        "pytest-parallel",
+        "pytest-rerunfailures"
+      ],
+      "pre_install": [
+        "apt-get update",
+        "apt-get install -y gcc"
+      ],
+      "python": "3.9",
+      "reqs_path": [
+        "requirements.txt"
+      ],
+      "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning"
+    },
+    "version": "4.8",
+    "target_kept": 16
+  },
+  "omitted_non_pypi_or_editable_requirements": [
+    "-e git+https://github.com/reframe-hpc/reframe.git@67cc87606d416ef4ec63acecc05e2361a5e36434#egg=ReFrame_HPC"
+  ],
+  "harness_core_inherited": [
+    "adk-eval-core",
+    "adk-submission",
+    "annotated-types",
+    "google-adk",
+    "litellm",
+    "protobuf",
+    "pydantic",
+    "pydantic-core",
+    "swegemma",
+    "typing-inspection"
+  ],
+  "common_build_and_test_pins": {
+    "pytest": "8.3.5",
+    "pytest-mock": "3.14.0",
+    "setuptools": "75.8.0",
+    "wheel": "0.45.1",
+    "build": "1.2.2.post1",
+    "hatchling": "1.27.0",
+    "hatch-vcs": "0.4.0",
+    "setuptools-scm": "8.2.0",
+    "poetry-core": "2.1.2",
+    "flit-core": "3.11.0",
+    "typing-extensions": "4.16.0"
+  }
+}

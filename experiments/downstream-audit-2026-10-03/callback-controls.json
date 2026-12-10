@@ -1,0 +1,23 @@
+{
+  "created_at_utc": "2026-10-03T14:28:22.393483+00:00",
+  "cases": [
+    {
+      "id": "no_registry_silently_ignores_names",
+      "status": "PASS",
+      "before_tool_callback": null,
+      "boundary": "Same absence of callback registry as public general harness"
+    },
+    {
+      "id": "empty_registry_rejects_unknown_name",
+      "status": "PASS",
+      "exception": "CallbackNotFoundError: Callback 'synthetic_unregistered' (type: before_tool) not found in registry. Available callbacks: none"
+    }
+  ],
+  "source_sha256": "5c9765aff6ca0d47595ea16bf199a71d083615e720de2a3d049c1195e04e16b7",
+  "compiler_fixture_sha256": "bfdaae327b16c4e0afecdefbc38505b1604d661707b1d0a57f1b93e80307de1a",
+  "prior_control_receipt_sha256": "97007f35d5f619c9f690ffd6fb3f6de957ca4b7935cd77304de8f608ba621fb5",
+  "interpretation": "Prior FAIL retained. A syntactically admitted callback name does not supply an active callable. No organizer callbacks were registered or changed.",
+  "inference_calls": 0,
+  "blocked_operations": [],
+  "candidate_compiled": false
+}

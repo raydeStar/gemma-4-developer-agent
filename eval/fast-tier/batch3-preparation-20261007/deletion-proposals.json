@@ -1,0 +1,44 @@
+{
+  "utc": "2026-10-07T03:10:31.313670+00:00",
+  "approval_required_by": "Owner instruction A: do not delete outside runner-created Docker artifacts without approval.",
+  "items": [
+    {
+      "path": "C:/Users/Ayric/AppData/Local/pip/Cache/http-v2",
+      "logical_bytes": 37287321698,
+      "action": "Proposed deletion; approval pending",
+      "expected_C_free_GiB_after": 41.94299325533211
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\model\\gemma-4-other-gemma-4-31b-it-qat-w4a16-ct-v2.tar.gz",
+      "logical_bytes": 19348664473,
+      "action": "Alternative proposed deletion of redundant download archive; checkpoint retained; no approval/no deletion"
+    },
+    {
+      "path": "/tmp/ctproxy-owner-resume-2026-10-06",
+      "allocated_du_bytes": 3087511552,
+      "action": "Proposed only; retains reusable V25 overlay. Deleting inside WSL may not immediately return C: bytes."
+    },
+    {
+      "path": "/home/raydestar/gemma4-recon/uv-cache",
+      "allocated_du_bytes": 11382415360,
+      "action": "Proposed only; cached runtime packages, preserve installed venvs"
+    },
+    {
+      "path": "/home/raydestar/.cache/uv",
+      "allocated_du_bytes": 10794237952,
+      "action": "Shared cache; proposed only"
+    },
+    {
+      "path": "/home/raydestar/gemma4-fast-tier/data",
+      "allocated_du_bytes": 15205269504,
+      "action": "Retain; reusable source/control bindings needed for checks"
+    },
+    {
+      "path": "82 registry image identities",
+      "action": "Proposed only; exact image IDs, tags, sizes and runner bindings in docker-prune-plan.json"
+    }
+  ],
+  "no_other_drive_observed": true,
+  "deletions_or_moves_performed": false,
+  "VHDX_compaction": "Not performed; would require separately approved Docker/WSL shutdown and exact-target maintenance."
+}

@@ -1,0 +1,112 @@
+{
+ "inputs": [
+  "eval/lora/own_clean_v8.jsonl",
+  "eval/lora/nebius_clean_v8.jsonl",
+  "eval/lora/oswe_clean_v8.jsonl",
+  "eval/lora/scale_clean_v8.jsonl",
+  "eval/lora/scale_recovery_clean.jsonl",
+  "eval/lora/oswe_recovery_clean.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl",
+  "eval/lora/judgments_public.jsonl",
+  "eval/lora/judgments_recovery.jsonl"
+ ],
+ "include_unjudged": false,
+ "public_unjudged_ok": false,
+ "public_per_repo": 1,
+ "public_max": 300,
+ "max_per_task": 3,
+ "train": {
+  "examples": 303,
+  "tasks": 283,
+  "repos": 264,
+  "by_source": {
+   "own": 41,
+   "scale": 181,
+   "oswe": 77,
+   "nebius": 4
+  },
+  "by_engine": {
+   "local": 30,
+   "kaggle": 11,
+   "public": 262
+  },
+  "est_tokens": 522339
+ },
+ "val": {
+  "examples": 43,
+  "tasks": 41,
+  "repos": 40,
+  "by_source": {
+   "own": 5,
+   "scale": 29,
+   "oswe": 9
+  },
+  "by_engine": {
+   "local": 5,
+   "public": 38
+  },
+  "est_tokens": 71833
+ },
+ "excluded": {
+  "second judge: no verdict": 10,
+  "judge overall 2": 101,
+  "second judge: rejected": 62,
+  "judge overall 1": 2,
+  "unjudged": 2285,
+  "public: too many steps without reasoning": 74,
+  "judge: missing context": 9,
+  "over per-task cap": 0,
+  "over public per-repo cap": 18,
+  "over public cap": 84
+ },
+ "val_tasks_own": [
+  "fastapi_14873",
+  "fastapi_9425",
+  "rich_3777"
+ ],
+ "val_repos_public": [
+  "PennyLaneAI/pennylane",
+  "aio-libs/aioftp",
+  "aws/aws-iot-device-sdk-python-v2",
+  "benoitc/gunicorn",
+  "bulkan/robotframework-archivelibrary",
+  "celery/celery",
+  "codemagic-ci-cd/cli-tools",
+  "cphyc/matplotlib-label-lines",
+  "davisking/dlib",
+  "doloopwhile/pyjq",
+  "dwavesystems/dimod",
+  "evergreen-ci/evergreen.py",
+  "fox-it/dissect.target",
+  "getsentry/responses",
+  "google/pyglove",
+  "greyli/bootstrap-flask",
+  "hgrecco/stringparser",
+  "hynek/argon2-cffi-bindings",
+  "iterative/scmrepo",
+  "jborean93/smbprotocol",
+  "jupyter/nbclient",
+  "kurtbrose/pyjks",
+  "mapbox/mapbox-sdk-py",
+  "maxcountryman/flask-login",
+  "milvus-io/pymilvus",
+  "mwclient/mwclient",
+  "nylas/nylas-python",
+  "orsinium/textdistance",
+  "piccolo-orm/targ",
+  "psd-tools/psd-tools",
+  "pycontribs/ansi2html",
+  "pyscaffold/configupdater",
+  "python-parsy/parsy",
+  "riga/pymitter",
+  "scikit-build/scikit-build-core",
+  "sissaschool/elementpath",
+  "trailofbits/fickling",
+  "your-tools/python-cli-ui"
+ ],
+ "unjudged_kept": []
+}

@@ -1,0 +1,217 @@
+{
+ "note": "Swing-task screen subset mined 2026-10-17 from per-task pass/fail metadata of 9 complete full54 runs (18 arms). Swing = solved in some but not all non-infra arms. Excludes marshmallow_1524 (flagged gold-patch exposure, 2026-10-16), the 32 never-solved and the 3 always-solved tasks. Infra rows (exception/skipped/exit 2/collection errors) are left out of the counts. p_v2_061 = per-task solve probability for a v2/budget-fit-class bundle at time_scale 0.61: budget-fit-family rate shrunk toward the all-arm rate (k=2), then logit-shifted so the full54 sum equals v2's observed 12/54.",
+ "sources": [
+  "eval/dev-loop/20261014-morning/full54b-return-v25 (v4-editguard, v5c-heredit; Colab A100-80, ts 1.0)",
+  "eval/dev-loop/20261014-morning/full54-v5d-return-v27 (v5c-heredit, v5d-heredit2; Colab A100-80, ts 1.0)",
+  "eval/dev-loop/full54-v5e-vs-v5d-20261015 (v5d, v5e; Colab A100-80, ts 1.0)",
+  "eval/dev-loop/full54-v5g-vs-v5d-20261015 (v5d, v5g; Colab A100-80, ts 1.0)",
+  "eval/dev-loop/full54-v5i-vs-v5d-20261015 (v5d, v5i; Colab A100-80, ts 1.0)",
+  "eval/dev-loop/full54-v5j-vs-v5d-20261015 (v5d, v5j; Colab A100-80, ts 1.0)",
+  "eval/dev-loop/full54-v5l-vs-budgetfit-20261016 (ext-budgetfit-v5, v5l-bflimits; Colab A100-80, ts 1.0)",
+  "eval/kaggle-heldout-bench/out-v5 (ext-budgetfit-v5, v5l-bflimits; Kaggle 4xL4, ts 1.0)",
+  "eval/dev-loop/20261017/full54-v2fast6-vs-v2-hostedcap (ext-budgetaware-v2, v2-fast6; Colab A100-40, ts 0.61)"
+ ],
+ "excluded_sources": [
+  "kaggle-heldout-bench out-v3/out-v4 (broken grading, see its README)",
+  "day-20261013 / evening-20261013 (pre-shim-fix import failures, 12B model, partial)",
+  "local llama.cpp ts25 held-out runs (different engine)"
+ ],
+ "budget_fit_family": [
+  "ext-budgetfit-v5",
+  "v5l-bflimits",
+  "ext-budgetaware-v2",
+  "v2-fast6"
+ ],
+ "swing20": [
+  "pydicom_1000",
+  "marshmallow_1702",
+  "pvlib_1154",
+  "marshmallow_1810",
+  "pvlib_1160",
+  "pydicom_1050",
+  "sqlfluff_2573",
+  "pvlib_1165",
+  "pvlib_1193",
+  "sqlfluff_2998",
+  "pydicom_800",
+  "pvlib_1349",
+  "pvlib_1606",
+  "sqlfluff_4151",
+  "pvlib_1707",
+  "sqlfluff_4753",
+  "pydicom_965",
+  "pvlib_1738",
+  "sqlfluff_4834",
+  "sqlfluff_5206"
+ ],
+ "canaries": [
+  "pvlib_1224",
+  "pvlib_1589",
+  "sqlfluff_2419"
+ ],
+ "flagged": [
+  "marshmallow_1524"
+ ],
+ "per_task": {
+  "pydicom_1000": {
+   "arms": 18,
+   "solved": 16,
+   "bf_arms": 6,
+   "bf_solved": 5,
+   "v2_061_solved": true,
+   "p_v2_061": 0.754
+  },
+  "marshmallow_1702": {
+   "arms": 18,
+   "solved": 5,
+   "bf_arms": 6,
+   "bf_solved": 1,
+   "v2_061_solved": false,
+   "p_v2_061": 0.118
+  },
+  "pvlib_1154": {
+   "arms": 18,
+   "solved": 17,
+   "bf_arms": 6,
+   "bf_solved": 6,
+   "v2_061_solved": true,
+   "p_v2_061": 0.964
+  },
+  "marshmallow_1810": {
+   "arms": 18,
+   "solved": 11,
+   "bf_arms": 6,
+   "bf_solved": 3,
+   "v2_061_solved": true,
+   "p_v2_061": 0.382
+  },
+  "pvlib_1160": {
+   "arms": 18,
+   "solved": 2,
+   "bf_arms": 6,
+   "bf_solved": 1,
+   "v2_061_solved": false,
+   "p_v2_061": 0.091
+  },
+  "pydicom_1050": {
+   "arms": 18,
+   "solved": 7,
+   "bf_arms": 6,
+   "bf_solved": 3,
+   "v2_061_solved": true,
+   "p_v2_061": 0.331
+  },
+  "sqlfluff_2573": {
+   "arms": 18,
+   "solved": 17,
+   "bf_arms": 6,
+   "bf_solved": 5,
+   "v2_061_solved": true,
+   "p_v2_061": 0.774
+  },
+  "pvlib_1165": {
+   "arms": 18,
+   "solved": 7,
+   "bf_arms": 6,
+   "bf_solved": 0,
+   "v2_061_solved": false,
+   "p_v2_061": 0.056
+  },
+  "pvlib_1193": {
+   "arms": 18,
+   "solved": 12,
+   "bf_arms": 6,
+   "bf_solved": 5,
+   "v2_061_solved": true,
+   "p_v2_061": 0.677
+  },
+  "sqlfluff_2998": {
+   "arms": 18,
+   "solved": 3,
+   "bf_arms": 6,
+   "bf_solved": 3,
+   "v2_061_solved": false,
+   "p_v2_061": 0.283
+  },
+  "pydicom_800": {
+   "arms": 18,
+   "solved": 13,
+   "bf_arms": 6,
+   "bf_solved": 3,
+   "v2_061_solved": false,
+   "p_v2_061": 0.408
+  },
+  "pvlib_1349": {
+   "arms": 18,
+   "solved": 16,
+   "bf_arms": 6,
+   "bf_solved": 4,
+   "v2_061_solved": false,
+   "p_v2_061": 0.589
+  },
+  "pvlib_1606": {
+   "arms": 18,
+   "solved": 13,
+   "bf_arms": 6,
+   "bf_solved": 3,
+   "v2_061_solved": false,
+   "p_v2_061": 0.408
+  },
+  "sqlfluff_4151": {
+   "arms": 18,
+   "solved": 7,
+   "bf_arms": 6,
+   "bf_solved": 3,
+   "v2_061_solved": true,
+   "p_v2_061": 0.331
+  },
+  "pvlib_1707": {
+   "arms": 18,
+   "solved": 4,
+   "bf_arms": 6,
+   "bf_solved": 1,
+   "v2_061_solved": false,
+   "p_v2_061": 0.108
+  },
+  "sqlfluff_4753": {
+   "arms": 18,
+   "solved": 17,
+   "bf_arms": 6,
+   "bf_solved": 6,
+   "v2_061_solved": true,
+   "p_v2_061": 0.964
+  },
+  "pydicom_965": {
+   "arms": 18,
+   "solved": 10,
+   "bf_arms": 6,
+   "bf_solved": 1,
+   "v2_061_solved": false,
+   "p_v2_061": 0.165
+  },
+  "pvlib_1738": {
+   "arms": 18,
+   "solved": 14,
+   "bf_arms": 6,
+   "bf_solved": 3,
+   "v2_061_solved": false,
+   "p_v2_061": 0.422
+  },
+  "sqlfluff_4834": {
+   "arms": 17,
+   "solved": 7,
+   "bf_arms": 5,
+   "bf_solved": 1,
+   "v2_061_solved": false,
+   "p_v2_061": 0.163
+  },
+  "sqlfluff_5206": {
+   "arms": 18,
+   "solved": 6,
+   "bf_arms": 6,
+   "bf_solved": 1,
+   "v2_061_solved": false,
+   "p_v2_061": 0.127
+  }
+ }
+}

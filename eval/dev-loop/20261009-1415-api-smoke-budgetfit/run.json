@@ -1,0 +1,104 @@
+{
+  "label": "api-smoke-budgetfit",
+  "bundle": "submissions\\ext-budgetfit-v5",
+  "tasks": [
+    "fastapi_14786"
+  ],
+  "budgets": {
+    "timeout_seconds": 240,
+    "max_tool_calls": 28,
+    "max_time_minutes": 24.242,
+    "max_turns": 80
+  },
+  "mtp": true,
+  "harness": "0213",
+  "compaction": true,
+  "time_scale": 0.33,
+  "chat_template": "official",
+  "engine": "gemini",
+  "concurrency": 1,
+  "hosted_max_time_minutes": 8,
+  "thinking_budget": 4096,
+  "server_cmd": [
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Scripts\\python.exe",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\dev\\loop\\api_proxy.py",
+    "--host",
+    "172.27.176.1",
+    "--port",
+    "8002",
+    "--log",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\dev-loop\\20261009-1415-api-smoke-budgetfit\\api_calls.jsonl"
+  ],
+  "started_utc": "2026-10-09T14:15:24.061200+00:00",
+  "groups": {
+    "fastapi": {
+      "exit_code": 0,
+      "wall_seconds": 697.9,
+      "cmd": [
+        "wsl.exe",
+        "-d",
+        "Ubuntu-22.04",
+        "--exec",
+        "env",
+        "TMPDIR=/tmp/gemma4-devloop-gemini-fastapi",
+        "MODEL_PROXY_URL=http://172.27.176.1:8002/v1",
+        "MODEL_PROXY_API_KEY=<redacted>",
+        "OTEL_SDK_DISABLED=true",
+        "LITELLM_LOCAL_MODEL_COST_MAP=true",
+        "NO_PROXY=172.27.176.1",
+        "no_proxy=172.27.176.1",
+        "DEVLOOP_NO_COMPACTION=0",
+        "sh",
+        "-c",
+        "mkdir -p \"$TMPDIR\" && exec \"$@\"",
+        "sh",
+        "/home/raydestar/gemma4-recon/.venv-harness-0213/bin/python",
+        "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/dev/loop/swegemma_hosted.py",
+        "eval",
+        "--tasks",
+        "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/official/local-compat-bundle/tasks.jsonl",
+        "--snapshots-dir",
+        "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/official/competition/snapshots",
+        "--submission-dir",
+        "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/submissions/ext-budgetfit-v5",
+        "--results-dir",
+        "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261009-1415-api-smoke-budgetfit/fastapi",
+        "--image",
+        "swebench-sandbox:compat-v1",
+        "--sandbox",
+        "docker",
+        "--task-ids",
+        "fastapi_14786",
+        "--concurrency",
+        "1",
+        "--display",
+        "quiet",
+        "--timeout-seconds",
+        "240",
+        "--max-tool-calls",
+        "28",
+        "--max-time-minutes",
+        "24.242",
+        "--max-turns",
+        "80"
+      ]
+    }
+  },
+  "server_startup_seconds": 0.5,
+  "leftover_containers_removed": [
+    "63b9d60bdc8e"
+  ],
+  "results": [
+    {
+      "instance_id": "fastapi_14786",
+      "resolved": true,
+      "error": null,
+      "duration_seconds": 660.47,
+      "tool_calls": 5,
+      "total_llm_calls": 7,
+      "agent_patch_size": 1971,
+      "test_exit_code": 0
+    }
+  ],
+  "finished_utc": "2026-10-09T14:27:02.776767+00:00"
+}

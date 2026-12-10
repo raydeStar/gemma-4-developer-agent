@@ -1,0 +1,15 @@
+{
+  "scope": "CPU-only parser reproduction; no model/service or replacement experiment execution",
+  "upstream_root": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-source",
+  "source_files": {
+    "common/chat.cpp": "3d28ec8d7d0d96c4b462b69026deaac3d6454327ae87ff09aeec7451c43f73f1",
+    "common/chat.h": "12b3f8a287698b1b5f3f4e020e52162f5026b06596b55946fa865a4a0b3c4abc",
+    "common/json.cpp": "d8c556445cef8e7c93b0857f6ca7ae7ebd8295f169403ac66641b72f6b0598f2",
+    "common/json.h": "a352f31307f1be2bdb34c027b876f42a1c5d1ea775cc8e4f11d703b16c40d22f",
+    "vendor/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+    "LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+  },
+  "extracted_function_sha256": "33848e5020fe61841d643117e605c061fb152a09f1c42a3d2374f1a616fc2c0a",
+  "candidate_correction": "Remove only message reasoning_content fields whose value is null. Keep content null, all non-null reasoning, tool calls, sampling and both archives unchanged.",
+  "live_qualification": false
+}

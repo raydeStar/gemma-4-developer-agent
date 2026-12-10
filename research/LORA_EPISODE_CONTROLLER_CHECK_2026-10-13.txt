@@ -1,0 +1,75 @@
+Recovery collection: ordinary and corrected episodes now share a controller
+2026-10-13 UTC
+
+Thirteen CPU tests pass for recovery_episode.py. This now connects the actual
+unchanged nine-tool bf-tools36 bundle, prepared-image runtime, capture/restore,
+graph state, one-action teacher client, continuation and canonical attempt ledger.
+Docker and model responses are simulated. Git, SQLite, both tokenizers, tool
+execution and independent pytest are real CPU operations.
+
+The ordinary fixture makes four target requests and no teacher request. It saves
+the complete base trace, raw wire bodies, patch, command journals and graph state.
+The recovery fixture makes two initial target requests, captures the next request
+without sending it, obtains one mock teacher correction, and makes three more
+target requests after the corrective edit. Original counts and remaining budget
+carry forward. It does not restart the learner from a fresh full allowance.
+
+Both fixtures build the original clean prepared image BEFORE any learner request.
+The builder is removed first. Collection removes its learner containers and
+returns a pending-verification patch; it does not invoke the final evaluator.
+The separate verifier later creates a fresh container from that original image,
+not the recovery checkpoint. Both positive fixtures pass one F2P and one P2P.
+A deliberately wrong patch completes collection but fails F2P while preserving
+P2P, demonstrating that completed collection is not a repair-success verdict.
+
+Collection accepts only the staged five-field agent input. It never receives
+the evaluator contents. Their hash is bound before the learner runs and checked
+when the separate verifier receives those inputs. Real evaluator files were not
+opened, nor were any real task attempts made.
+
+The same SQLite ledger prevents a second collection attempt or final-verification
+attempt through another output directory. A final verification claim is recorded
+before execution; an interruption does not produce a retry entitlement. Teacher
+HTTP errors and rejected edits preserve evidence without continuation. A cancelled
+teacher call retains its unknown-charge reservation, closes the restored sandbox
+and propagates cancellation. Uncertain removal is not attempted a second time.
+If the terminal receipt cannot be saved, the task remains pending in the ledger.
+
+The test history is retained, including failures:
+- First ten tests: ten configuration-serialization errors (frozenset).
+- Two core tests: two source-map rejections; the prepared runner needs exactly
+  its five modules, with verifier identity kept separately.
+- Next two core tests: ordinary passed, recovery failed. A one-test diagnostic
+  confirmed the fake Docker commit dropped earlier image layers.
+- Next full ten: six passed, four failed because the old fixture assumed a
+  dictionary for environment variables; Docker restoration supplies a list.
+- With those fixture issues corrected, ten passed. Three targeted failure cases
+  were added; the final thirteen passed. Production layer checks stayed intact.
+
+What this does NOT establish
+
+This is an executable episode controller and deferred-verification consumer, not
+the complete campaign launch driver. The caller still must prove eligibility and
+authorization, preserve one canonical ledger, bind compiled model settings, and
+confirm paid-runtime deletion before deferred verification. There is no launch
+CLI and no boolean pretending to prove GPU deletion.
+
+Live Docker lifecycle/restoration, raw generation/token/template fidelity,
+authenticated remote transport, teacher quality, paid GPU lifecycle, storage
+sizing and the five unresolved environments still need resolution. Capturing a
+filesystem is not capturing process memory or kernel state. No new examples have
+been admitted to training, and no further LoRA has been trained.
+
+Environment readiness remains 11/16 across seven repositories. The five approved
+environment checks remain closed. No real task retry, Docker container, model,
+paid or GPU call occurred. The owner GPU hold stays active.
+
+Next work: measure storage using metadata, then finish the ordered campaign and
+remote lifecycle path and prepare a concrete bounded live-fidelity proposal.
+The controller can now remember an ordinary success. An overdue social skill.
+
+Evidence:
+eval/lora/recovery-review-20261012/episode-controller-check-20261013.json
+eval/lora/recovery-review-20261012/episode-final-check-20261013.log
+dev/lora/recovery_episode.py
+dev/lora/test_recovery_episode.py

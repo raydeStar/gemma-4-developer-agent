@@ -1,0 +1,79 @@
+{
+  "state": "CPU_PREPARATION_ONLY_NOT_ADMITTED",
+  "training_target": [
+    200,
+    300
+  ],
+  "candidate_count": 250,
+  "repositories": [
+    "gitpython-developers/GitPython",
+    "ipython/ipython",
+    "pypa/pip",
+    "mesonbuild/meson",
+    "ytdl-org/youtube-dl"
+  ],
+  "selection": "50 newest eligible training rows per declared Python repository; metadata only, no outcome selection",
+  "intake_sha256": "c00cfa1f5243ade9b2b1e35379ec7bf7d5ee170c910f35e8628d2d182de78107",
+  "roster_sha256": "279f2e2b7e9e0dfe7b55a6f0373366fa10e72d86575bc96b5ed512d12edf9690",
+  "task_file_sha256": "77dce972bee9b05f7ffca90843bd901eb45e7fe497cdf948065a5351b25d7861",
+  "copied_pipeline": {
+    "bootstrap.py": {
+      "source_sha256": "9f025c60c3ba66f0fd5e00d92e97ee5e7fc80a288335dbdcc8b239a825d50bda",
+      "staged_sha256": "ea6de60eeee38b49e11e262a1bd11f1417a1df61885b60074476b94f5c539a6d"
+    },
+    "catalog.py": {
+      "source_sha256": "db6502f0779c596c93ca244db0789f5db7bb5f9e278bd6ee133ff1a1708f6dbd",
+      "staged_sha256": "db6502f0779c596c93ca244db0789f5db7bb5f9e278bd6ee133ff1a1708f6dbd"
+    },
+    "metadata_env.py": {
+      "source_sha256": "b43eee1537a63750f208094b6bff8ff7777be128d50560da647368c023b7b714",
+      "staged_sha256": "5f3676a74f1933415880c1ebb4ce4df59da6a13d440cebb625b60bfebfb6fa7b"
+    },
+    "validate.py": {
+      "source_sha256": "7e8e7f4c744f9c4f5b1f6527edef086157f820f4fdf55e075eb62c520ee88318",
+      "staged_sha256": "76944002c3cc51b43bff24637a088c90ce2aa0b8990a13b0b22d7f6818e53141"
+    },
+    "grade_one.py": {
+      "source_sha256": "68e5150d560720a376ee5b9845b566d4a9f4dd5bda7ee6af426d2072e7130b27",
+      "staged_sha256": "7717998c623ccdeb4bc31f76c376240e0d179a32945febc8d5699901310348ce"
+    },
+    "base_build_artifacts.py": {
+      "source_sha256": "8d4959df949e1809a1629d494d8f34c5ef9f119d02b0166c58bf4d2471bddb01",
+      "staged_sha256": "bba48bcaef503a5ce63b91f27951738283e03c1d99fb4c187fc22984f200981b"
+    },
+    "workspace_sitecustomize.py": {
+      "source_sha256": "8f3dd42d6d38f0e0dad6317eba9a5a61f164a80bd4a205ff9af0a6b70ccd3b76",
+      "staged_sha256": "8f3dd42d6d38f0e0dad6317eba9a5a61f164a80bd4a205ff9af0a6b70ccd3b76"
+    },
+    "test_validation.py": {
+      "source_sha256": "611e4a4ed74e639caff09027ee4486f4e9b09a69d836602db369cbf30d289f89",
+      "staged_sha256": "611e4a4ed74e639caff09027ee4486f4e9b09a69d836602db369cbf30d289f89"
+    }
+  },
+  "work": "/home/raydestar/gemma4-onpolicy-20261013",
+  "validation": "gold-1, empty-1, gold-2, empty-2; offline; each under300seconds; real assertions; infrastructure/collection errors fail admission",
+  "no_automatic_retries": true,
+  "model_calls": 0,
+  "old_teacher_pipeline": "PAUSED_NO_BUILDS_PULLS_CALLS",
+  "off_policy_sft": "STOPPED_PRESERVE_ARTIFACTS",
+  "generation": {
+    "state": "NOT_LAUNCHABLE",
+    "bundle": "v4-locate-guard",
+    "bundle_decision": "A rejected this bundle; owner generation-bundle decision needed before paid generation",
+    "engine": "vllm0.19.1 scorer settings",
+    "attempts_per_task": 3,
+    "max_kept_per_task": 2,
+    "thought_loss": true,
+    "estimated_cu": 50
+  },
+  "training": {
+    "rank": 16,
+    "learning_rate": 5e-05,
+    "epochs": 1,
+    "estimated_cu": 20
+  },
+  "evaluation": {
+    "estimated_cu": 20,
+    "gate": "beat base on heldout with no increase in timeouts"
+  }
+}

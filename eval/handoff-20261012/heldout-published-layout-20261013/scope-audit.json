@@ -1,0 +1,114 @@
+{
+  "state": "HANDOFF_REVIEW_FOUND_PUBLISHED_LAYOUT_DEFECT_FIX_IN_PROGRESS",
+  "review_date_utc": "2026-10-13",
+  "previous_goal_turn": "PROGRESS: implemented the bounded synthetic Docker probe, passed eleven CPU tests, and requested its separate execution approval.",
+  "scope": "Original 2026-10-12 handoff, owner-provided orchestration brief, and subsequent LoRA dataset refinement. This is not a goal-completion claim.",
+  "requirements": [
+    {
+      "item": "Close the corrected v4 pass-2 baseline",
+      "state": "CLOSED_WITH_MISSING_RESULT_PRESERVED",
+      "evidence": "eval/handoff-20261012/baseline-v4-pass2-readout.txt",
+      "detail": "11/53 returned from 54 scheduled; sqlfluff_4753 process failure retained. No repeat or invented 54th baseline outcome."
+    },
+    {
+      "item": "Review and publish the held-out Colab bench",
+      "state": "PUBLISHED_LAYOUT_DEFECT_REPRODUCED_LOCAL_FIX_PASSES_REMOTE_REPLACEMENT_PENDING",
+      "evidence": [
+        "eval/heldout-colab-20261011/heldout-dryrun-verification.json",
+        "eval/heldout-colab-20261011/competition-smoke-verification.json",
+        "eval/handoff-20261012/heldout-published-layout-20261013/remote-file-list.csv",
+        "eval/handoff-20261012/heldout-published-layout-20261013/first-check.log"
+      ],
+      "detail": "Original 12-task/24-grader controls and competition smoke passed. Current Kaggle metadata lists 74 files with heldout/heldout/tasks.jsonl and no heldout.tar. Downloaded remote helper matches the old archive hash. Old loader fails against this filename-only fixture; new loader and preserved legacy bench pass 13 CPU tests."
+    },
+    {
+      "item": "LoRA v9 generation probe and conditional exact-engine evaluation",
+      "state": "COMPLETED_NEGATIVE_REPAIR_RESULT",
+      "evidence": [
+        "eval/handoff-20261012/probe2-readout.json",
+        "eval/handoff-20261012/v9-closeout-20261012.json"
+      ],
+      "detail": "Generation probe passed. The subsequent 32-task/64-run comparison resolved 12 base versus 5 v9, with zero wins and seven losses. Saved closeout records runtime deletion. Optional held-out expansion was explicitly not selected. This does not establish the cause or close the owner-directed recovery research."
+    },
+    {
+      "item": "Edit guard followed by budget timing and conditional upload",
+      "state": "RUNS_CLOSED_TIMING_GATE_FAILED_NO_UPLOAD",
+      "evidence": [
+        "eval/handoff-20261012/editguard-readout.json",
+        "eval/handoff-20261012/editguard-runtime-match.json",
+        "eval/handoff-20261012/hosted-timing-calibration.json",
+        "eval/handoff-20261012/timing-closeout-20261012.json"
+      ],
+      "detail": "Guard improved retry metrics on 53 matched tasks. Timing returned 54 outcomes with one model-JSON error retained. Five-minute and clipped four-minute projections exceed 10.5 hours at the prescribed uncalibrated fallback. No successful timeout-safe candidate or upload is claimed."
+    },
+    {
+      "item": "Build and evaluate bf-locate",
+      "state": "COMPLETED_FAILED_PREDECLARED_TIMEOUT_RULE",
+      "evidence": "eval/handoff-20261012/locate-closeout-20261012.json",
+      "detail": "54 returned; on 53 matched tasks, 16 versus 11 resolved but 22 versus 7 timeouts. Conditional advance not earned."
+    },
+    {
+      "item": "12B versus 31B full-agent study",
+      "state": "PREPARED_NOT_EXECUTED",
+      "evidence": [
+        "eval/handoff-20261012/exact-engine-preparation/12b-config.json",
+        "eval/handoff-20261012/exact-engine-preparation/31b-config.json"
+      ],
+      "detail": "Separate 32-task plans exist. Current cloud allowance and launch prerequisites require refresh; no score or completion claim."
+    },
+    {
+      "item": "Rebuild the live local harness",
+      "state": "CPU_PREPARATION_COMPLETE",
+      "evidence": [
+        "eval/harness-0213live-20261011/import-wheel-verification.json",
+        "eval/harness-0213live-20261011/control-comparison.json"
+      ],
+      "detail": "Sixteen saved grading runs, eight paired verdicts, four tasks and two repositories. This is harness compatibility, not llama.cpp/vLLM generation equivalence."
+    },
+    {
+      "item": "Parser reproduction, retry-waste metrics and probe contexts",
+      "state": "CPU_DELIVERABLES_COMPLETE",
+      "evidence": [
+        "tools/parser_repro/results.json",
+        "eval/parser-repro-20261011/retry-waste.json",
+        "eval/parser-repro-20261011/probe-contexts-receipt.json"
+      ],
+      "detail": "72-case exact-wheel parser matrix, 504 archived hosted traces and 23 contexts documented. No new model probe is implied."
+    },
+    {
+      "item": "Wider held-out set",
+      "state": "CPU_RELEASE_COMPLETE_NO_INFERENCE",
+      "evidence": [
+        "eval/heldout-v2/release-readiness-20261012.json",
+        "eval/heldout-v2/release-audit-20261012T131933367592Z.json"
+      ],
+      "detail": "82 tasks across 13 repositories, largest 16/82, 328 gold/empty controls, and 21,336 exclusions. Only metadata/receipts were reviewed this turn; reserved contents were not reopened."
+    },
+    {
+      "item": "Graph tool replay",
+      "state": "CPU_REPLAY_COMPLETE_NO_REPAIR_LIFT_CLAIM",
+      "evidence": [
+        "eval/handoff-20261012/graph-recheck/summary.json",
+        "eval/handoff-20261012/graph-recheck/ranking-adjudication-20261012.json"
+      ],
+      "detail": "Tools return results, but four qualified-symbol similarity queries missed their known target in the top five. This does not justify automatically enabling a new candidate."
+    },
+    {
+      "item": "Owner-directed LoRA dataset refinement",
+      "state": "INCOMPLETE_LIVE_COLLECTION_AND_NEW_DATA_NOT_ADMITTED",
+      "evidence": [
+        "eval/handoff-20261012/corrected-lora-research-review-20261012.json",
+        "eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/closeout.json",
+        "eval/lora/recovery-review-20261012/live-cpu-probe-20261013/result.json"
+      ],
+      "detail": "Source-status and rendered-label audits plus reconstructed optimizer exposure are already complete within their stated limits. Eleven of sixteen initial environments pass; five remain unresolved. No real prepared learner images, new verified recovery examples, or new training run exist. The pending owner decision is the one real synthetic Docker lifecycle probe."
+    }
+  ],
+  "not_performed": [
+    "No real Docker lifecycle probe without its pending owner approval.",
+    "No local GPU launch while owner hold remains active.",
+    "No inference, paid model call, new task consumption, competition upload or promotion.",
+    "No repeated dataset audit merely to create activity while execution is blocked."
+  ],
+  "goal_complete": false
+}

@@ -1,0 +1,50 @@
+{
+  "at_utc": "2026-10-12T17:40:08.435796+00:00",
+  "scope": "First four completed traces only; metadata-only execution check, no candidate change.",
+  "run": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1",
+  "rows": [
+    {
+      "task": "marshmallow_1524",
+      "trace": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-marshmallow/traces/trace_marshmallow_1524.json",
+      "sha256": "7a0c5c25f74e5d8ef3b0f43b03bfa2463389daf857c75e7daab33091ef8c4860",
+      "first_tool_step": 3,
+      "first_tool": "run_skill_script",
+      "skill": "locate",
+      "file_path": "scripts/locate.py",
+      "script_status": "success"
+    },
+    {
+      "task": "marshmallow_1702",
+      "trace": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-marshmallow/traces/trace_marshmallow_1702.json",
+      "sha256": "9bf0022795bd4341314e4285a50c7c059f498132a944674f1bbe5fb5b7038938",
+      "first_tool_step": 3,
+      "first_tool": "run_skill_script",
+      "skill": "locate",
+      "file_path": "scripts/locate.py",
+      "script_status": "success"
+    },
+    {
+      "task": "marshmallow_1810",
+      "trace": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-marshmallow/traces/trace_marshmallow_1810.json",
+      "sha256": "b6832c8278edf7af9918402ad4aec6be3568461885aa50f4430779f0faaabbbc",
+      "first_tool_step": 3,
+      "first_tool": "run_skill_script",
+      "skill": "locate",
+      "file_path": "scripts/locate.py",
+      "script_status": "success"
+    },
+    {
+      "task": "pvlib_1140",
+      "trace": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-pvlib/traces/trace_pvlib_1140.json",
+      "sha256": "669519e8333dd43ed60bafd33ee1ec706ad7dd5de4686d9f51db91ddbca77da0",
+      "first_tool_step": 3,
+      "first_tool": "run_skill_script",
+      "skill": "locate",
+      "file_path": "scripts/locate.py",
+      "script_status": "success"
+    }
+  ],
+  "interpretation": "The intended first-call localization workflow ran successfully on these four tasks. This does not establish localization quality, repair lift, timing safety or promotion eligibility.",
+  "inference_calls_added": 0,
+  "candidate_edits": 0
+}

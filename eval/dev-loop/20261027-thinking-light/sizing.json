@@ -1,0 +1,79 @@
+{
+  "v2": {
+    "calls": 12429,
+    "episodes": 475,
+    "agent_s_total": 131745,
+    "completion_tokens": 3679941,
+    "thought_ub_tokens": 3332484,
+    "budget3072": {
+      "calls_over": 129,
+      "share_calls_over": 0.01,
+      "tokens_over_share_of_completion": 0.0291,
+      "ub_saved_pct_all": 0.0228,
+      "ub_saved_pct_uncapped_rows": 0.0074
+    },
+    "budget2048": {
+      "calls_over": 231,
+      "share_calls_over": 0.019,
+      "tokens_over_share_of_completion": 0.0776,
+      "ub_saved_pct_all": 0.0607,
+      "ub_saved_pct_uncapped_rows": 0.0224
+    },
+    "budget1024": {
+      "calls_over": 653,
+      "share_calls_over": 0.053,
+      "tokens_over_share_of_completion": 0.1834,
+      "ub_saved_pct_all": 0.1431,
+      "ub_saved_pct_uncapped_rows": 0.0627
+    },
+    "budget512": {
+      "calls_over": 1555,
+      "share_calls_over": 0.125,
+      "tokens_over_share_of_completion": 0.3249,
+      "ub_saved_pct_all": 0.2533,
+      "ub_saved_pct_uncapped_rows": 0.1281
+    }
+  },
+  "c32": {
+    "calls": 2014,
+    "episodes": 70,
+    "agent_s_total": 22897,
+    "completion_tokens": 564739,
+    "thought_ub_tokens": 407012,
+    "budget3072": {
+      "calls_over": 17,
+      "share_calls_over": 0.008,
+      "tokens_over_share_of_completion": 0.0273,
+      "ub_saved_pct_all": 0.0211,
+      "ub_saved_pct_uncapped_rows": 0.0074
+    },
+    "budget2048": {
+      "calls_over": 34,
+      "share_calls_over": 0.017,
+      "tokens_over_share_of_completion": 0.0705,
+      "ub_saved_pct_all": 0.0545,
+      "ub_saved_pct_uncapped_rows": 0.0215
+    },
+    "budget1024": {
+      "calls_over": 85,
+      "share_calls_over": 0.042,
+      "tokens_over_share_of_completion": 0.1725,
+      "ub_saved_pct_all": 0.1334,
+      "ub_saved_pct_uncapped_rows": 0.0551
+    },
+    "budget512": {
+      "calls_over": 193,
+      "share_calls_over": 0.096,
+      "tokens_over_share_of_completion": 0.2914,
+      "ub_saved_pct_all": 0.2253,
+      "ub_saved_pct_uncapped_rows": 0.1053
+    }
+  },
+  "reproduces_C4": true,
+  "think2048_calibration": {
+    "bound_v2_at_2048": 0.0607,
+    "measured_v2_think2048": -0.0494,
+    "same_run_v2_repeat": -0.008,
+    "n_tasks": 20
+  }
+}

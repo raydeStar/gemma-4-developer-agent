@@ -1,0 +1,164 @@
+{
+ "note": "E4B repeat draws on the 23-task panel (dev loop). out-v1 is the 11 Nov baseline (readout-e4b.json, unchanged); out-v2 and out-v3 ran 21 Nov. Metadata only.",
+ "runs": {
+  "out-v1": {
+   "e4b-v2r-c28": {
+    "episodes": 23,
+    "missing": [],
+    "infra": [],
+    "complete": true,
+    "no_edit": 1,
+    "solved": 7,
+    "duration_min": 38.1,
+    "time_cap_hits": 0,
+    "call_cap_hits": 1,
+    "median_first_edit_call": 4.0,
+    "median_seconds_to_first_edit": 38,
+    "tool_calls": 256,
+    "model_turns": 312,
+    "completion_tokens_per_turn": 436,
+    "solved_tasks": [
+     "pvlib_1154",
+     "pvlib_1224",
+     "pvlib_1606",
+     "pvlib_1738",
+     "pydicom_1050",
+     "pydicom_965",
+     "sqlfluff_4753"
+    ],
+    "seconds_per_model_turn": 7.3,
+    "time_scale": 0.75
+   },
+   "e4b-v2r-c60": {
+    "episodes": 23,
+    "missing": [],
+    "infra": [],
+    "complete": true,
+    "no_edit": 3,
+    "solved": 4,
+    "duration_min": 36.5,
+    "time_cap_hits": 0,
+    "call_cap_hits": 0,
+    "median_first_edit_call": 4.5,
+    "median_seconds_to_first_edit": 45,
+    "tool_calls": 222,
+    "model_turns": 277,
+    "completion_tokens_per_turn": 465,
+    "solved_tasks": [
+     "pvlib_1154",
+     "pvlib_1224",
+     "pydicom_965",
+     "sqlfluff_4753"
+    ],
+    "seconds_per_model_turn": 7.9,
+    "time_scale": 0.75
+   }
+  },
+  "out-v2": {
+   "e4b-v2r-c28": {
+    "episodes": 23,
+    "missing": [],
+    "infra": [],
+    "complete": true,
+    "no_edit": 1,
+    "solved": 4,
+    "duration_min": 40.3,
+    "time_cap_hits": 0,
+    "call_cap_hits": 0,
+    "median_first_edit_call": 5.0,
+    "median_seconds_to_first_edit": 42,
+    "tool_calls": 275,
+    "model_turns": 334,
+    "completion_tokens_per_turn": 413,
+    "solved_tasks": [
+     "pvlib_1154",
+     "pvlib_1224",
+     "pvlib_1606",
+     "sqlfluff_4753"
+    ],
+    "seconds_per_model_turn": 7.2,
+    "time_scale": 0.75
+   },
+   "e4b-v2r-c60": {
+    "episodes": 23,
+    "missing": [],
+    "infra": [],
+    "complete": true,
+    "no_edit": 1,
+    "solved": 8,
+    "duration_min": 42.1,
+    "time_cap_hits": 0,
+    "call_cap_hits": 0,
+    "median_first_edit_call": 4.0,
+    "median_seconds_to_first_edit": 39,
+    "tool_calls": 271,
+    "model_turns": 336,
+    "completion_tokens_per_turn": 449,
+    "solved_tasks": [
+     "pvlib_1160",
+     "pvlib_1224",
+     "pvlib_1606",
+     "pvlib_1738",
+     "pydicom_1050",
+     "pydicom_965",
+     "sqlfluff_4753",
+     "sqlfluff_5206"
+    ],
+    "seconds_per_model_turn": 7.5,
+    "time_scale": 0.75
+   }
+  },
+  "out-v3": {
+   "e4b-v2r-c28": {
+    "episodes": 23,
+    "missing": [],
+    "infra": [],
+    "complete": true,
+    "no_edit": 0,
+    "solved": 5,
+    "duration_min": 43.8,
+    "time_cap_hits": 0,
+    "call_cap_hits": 0,
+    "median_first_edit_call": 4,
+    "median_seconds_to_first_edit": 39,
+    "tool_calls": 244,
+    "model_turns": 309,
+    "completion_tokens_per_turn": 456,
+    "solved_tasks": [
+     "pvlib_1224",
+     "pvlib_1349",
+     "pvlib_1738",
+     "pydicom_965",
+     "sqlfluff_4753"
+    ],
+    "seconds_per_model_turn": 8.5,
+    "time_scale": 0.75
+   },
+   "e4b-v2r-c60": {
+    "episodes": 23,
+    "missing": [],
+    "infra": [],
+    "complete": true,
+    "no_edit": 0,
+    "solved": 5,
+    "duration_min": 51.5,
+    "time_cap_hits": 1,
+    "call_cap_hits": 0,
+    "median_first_edit_call": 5,
+    "median_seconds_to_first_edit": 48,
+    "tool_calls": 270,
+    "model_turns": 330,
+    "completion_tokens_per_turn": 536,
+    "solved_tasks": [
+     "pvlib_1349",
+     "pvlib_1606",
+     "pydicom_1050",
+     "sqlfluff_4753",
+     "sqlfluff_5206"
+    ],
+    "seconds_per_model_turn": 9.4,
+    "time_scale": 0.75
+   }
+  }
+ }
+}

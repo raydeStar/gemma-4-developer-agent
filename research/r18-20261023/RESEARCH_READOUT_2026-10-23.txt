@@ -1,0 +1,239 @@
+R18 -- Verification must cover the contract, not merely approve a patch
+2026-10-23. Research only. R16 and the proposed R17 diagnostic remain parked.
+
+DECISION
+
+The best-supported remaining lead in this review/repair lane is to replace a
+weak verification step with bounded execution of distinct, publicly supported
+behavioral requirements. A check must say which requirement it exercises and
+what actually happened. A passing example must not stand in for all required
+behavior. Existing repository tests and issue examples are preferred evidence;
+generated expectations need a source basis and working-patch controls.
+
+This is a research lead, not a high-confidence candidate. Grade: 15/25,
+research only. We have evidence that discriminating checks exist, but not that
+Gemma can obtain and use them cheaply or that this improves completed repairs.
+There is no defensible forecast of beating the imported 0.22 submission.
+
+Do not launch the earlier ten-call R17 proposal as currently written. Its
+one-test-per-packet design measures a useful capability but leaves requirement
+coverage and existing-test context largely implicit. Keep the original design
+as history. Do not replace it with another generic 'be thorough' prompt.
+
+ONE FALSIFIABLE MECHANISM
+
+For an already-created source patch, verification that exercises a distinct
+public requirement missed by the patch can supply actionable evidence while
+preserving working patches. To be useful here, it must replace work inside
+the existing verification allowance, rather than add an obligatory review
+stage to every task. This does not address runs that never make a source edit.
+
+Refutation: the requirements cannot be recovered without diagnosis/answer
+hints; available checks accept both versions or reject the working control;
+selection/setup consumes the repair budget; or valid evidence fails to improve
+source repairs under matched limits. Any of these can kill this lead.
+
+WHAT THE LOCAL RECORD ACTUALLY SUPPORTS
+
+The 64-call follow-up caught 3/8 defects with independent review versus 2/8
+with ordinary review. Both accepted 8/8 working controls; independent review
+had two truncated finals. It failed its original gate and remains failed.
+The five misses contain three incorrect approvals and two undelivered final
+verdicts. RDT's truncated response did identify the indexing problem.
+
+Eight paired CPU witnesses were certified before those model calls. Their
+existence proves separation is possible; their expert construction is not
+evidence of autonomous discovery. The five missed tasks are selected after
+outcomes and cannot establish generalization. Working controls satisfy focused
+contracts; they are not proven universally correct.
+
+Reading the public issue texts again sharpens the evidence sources:
+
+Task                 Public basis and omitted behavior
+docformatter_177      The issue itself supplies the class/docstring/#noqa
+                     example and the lost blank line. Execute formatting of
+                     that example and inspect the output. No invented edge
+                     case is needed for this defect.
+jinja_1665            The issue supplies the template, elif interaction, input
+                     context, and UndefinedError. Actual rendering can test
+                     the read-before-assignment behavior that the reviewer
+                     described with the condition reversed.
+RDT_977              The issue names BOTH timestamp encoders, null learning,
+                     and min/max enforcement, and uses a DataFrame. Source
+                     supplies the actual reverse-transform input path. A
+                     deterministic transformer-level check needs public API
+                     grounding; it is not a verbatim replay of the full SDV
+                     synthesis example or its inaccessible linked notebook.
+flask_4575           The requested app override is explicit. Outside-context
+                     and positional-call preservation also require existing
+                     API/source evidence; the short issue does not enumerate
+                     every compatibility obligation. Checking only delegation
+                     would miss the certified regression.
+packaging_73         The issue requests the legacy spelling's support. Alias
+                     behavior under an environment override requires the
+                     existing marker API/source contract. Equal default values
+                     alone do not demonstrate equivalence under override.
+
+The distinction matters: three issues contain concrete executable examples,
+while two of our separating checks also rely on compatibility semantics.
+An issue-only requirement extractor is therefore insufficient for this panel.
+No linked internal notebook, external reference patch, hidden test, reserved
+task, or quarantined task content was opened for this research.
+
+PRIMARY-SOURCE FINDINGS (AUTHOR-REPORTED, NOT REPLICATED HERE)
+
+1. SWE-Doctor, arXiv 2607.00990v1, sections II-V.
+   https://arxiv.org/html/2607.00990v1
+   Its preliminary 100-issue study reports 74 baseline solves versus 71, 71,
+   and 73 with three reproduction generators. It identifies partial behavior
+   coverage as a failure mode. Its full approach combines requirement-specific
+   probes and runtime diagnosis. Across five models on bug-fixing subsets
+   (436 Verified, 107 Python Pro), mean gains over mini-SWE-agent are 2.0 and
+   8.9 percentage points. On 50 Pro issues, removing diagnosis gives 48%
+   versus 56%; five-run means are 54.0% versus baseline 42.4%. Verified API
+   cost rises from $0.23 to $0.43 per issue. No Gemma or matched eight-minute
+   evidence. This supports investigating coverage, not importing the pipeline.
+
+2. ExecCritic, arXiv 2609.09133v1, sections 5.2.1-5.2.3.
+   https://arxiv.org/html/2609.09133v1
+   Holding its base Qwen repair agent fixed, no-test resolution is 61.2%;
+   base-Qwen tests reduce it to 57.3%, while GPT-5.6 tests yield 65.3%.
+   Results average three repair runs with fixed generated bundles. Training
+   its test agent helps, but that is outside this task. The system's added
+   generation/revision compute is not matched to baseline. The relevant
+   warning is that executable feedback can be confidently wrong, even when
+   generated independently and frozen during source revision.
+
+3. Rethinking the Value of Agent-Generated Tests, arXiv 2602.07900v1,
+   section 5, especially Table 7.
+   https://arxiv.org/html/2602.07900v1
+   Prompting GPT-5.2 to create tests leaves 359/500 solves unchanged while
+   increasing calls by 5.5%; Gemini drops from 371 to 366. Discouraging tests
+   saves calls but loses 13/500 Kimi solves and 9/500 DeepSeek solves.
+   These are prompt interventions on other models, not proof that testing
+   lacks value. They argue against test volume as the intervention itself.
+
+4. TestPrune, arXiv 2510.18270v1, sections 3-5.
+   https://arxiv.org/html/2510.18270v1
+   Coverage-guided selection reduces suites to about 9-11 tests averaging
+   52 seconds of execution; obtaining coverage and selecting tests adds work.
+   With default reproduction tests held fixed, Verified resolution rises
+   50.8->52.0% for Claude and 38.8->40.4% for GPT-4o. The larger advertised
+   gains also change reproduction-test inputs. Irrelevant test context can
+   hurt individual cases. This supports testing selection quality, not
+   assuming a ten-test suite fits our budget or catches missing new behavior.
+
+5. e-Otter++, arXiv 2508.06365v1, sections 4.2-4.3.
+   https://arxiv.org/html/2508.06365v1
+   Its test-repair ablation falls from 37.2% to 29.4% without the critic,
+   but that ablation also changes repeated repair attempts to a single fix.
+   The full loop permits ten attempts and uses multiple prompt variants.
+   Reported test-generation success is not completed-repair success and
+   cannot justify transferring its result to one bounded Gemma call.
+
+6. TDFlow, EACL 2026, section 4.2.
+   https://aclanthology.org/2026.eacl-long.70.pdf
+   The authors report 94.3% Verified resolution with supplied human tests
+   versus 68.0% with generated tests. The former has privileged test input
+   unavailable to our competition agent. It is evidence about the importance
+   of test quality, not a legal shortcut or an attainable score forecast.
+
+WHY THIS MUST NOT REPEAT AN OLD EXPERIMENT
+
+The archived v5i verify-fix script already ran the agent's check on original
+and edited code, traced repository calls/exceptions, and ran nearby tests on
+both versions. It selected up to three test FILES by symbol/module-name
+matches, not per-test execution coverage. Each subprocess defaulted to a
+90-second timeout. Merely adding execution or a trace is not new.
+
+The imported v2 prompt already requests explicit requirements, caller/test
+inspection, compatibility preservation, issue-snippet execution, and at most
+two verification calls. Merely adding a requirements checklist is not new.
+Reproducer-fidelity-v1 also already instructed preservation of triggering
+inputs and assertions; its historical hosted result is recorded as 0.06.
+That old result does not causally isolate the instruction, but rules out
+presenting faithful reproduction as an untouched idea.
+
+The distinct question is whether a small, evidence-selected check reaches a
+required behavior the current verification actually misses, with useful
+assertions and acceptable TOTAL selection/setup/execution cost. Statement
+coverage alone is insufficient; a test can execute a line without checking
+the relevant behavior. Existing tests may protect compatibility while still
+missing the new feature. Do not bundle selection, a new reviewer, training,
+larger limits, and repair policy into one trial.
+
+R11's historical v2-family audit found 77/142 unresolved runs without edits
+in the two dominant no-edit buckets, and 131/142 failures hit a cap. Those
+are repeated-run observations from that cohort, not current task prevalence.
+They make a mandatory extra verification phase a poor default. A successful
+fixed-patch diagnostic would still leave this budget problem unresolved.
+
+NEXT CHEAP RESEARCH STEP -- CPU EVIDENCE AUDIT, NOT A MODEL PANEL
+
+Use all eight already-certified pairs, including working controls and defects
+already caught, to avoid studying only the five selected misses. Before any
+additional task-source access, refresh the metadata eligibility/exclusion
+records. Use only exact base repository tests and public examples; keep
+reference/test patches and evaluator output inaccessible.
+
+For each public behavioral requirement, record:
+  - its issue/API/caller provenance;
+  - which existing check reaches and asserts it, if any;
+  - whether the original solver's check exercised the same behavior;
+  - import/fixture requirements and expected selection/execution overhead;
+  - whether the proposed route is generic or relies on knowing this defect.
+
+Then, if CPU replay is pursued, preserve identical checks across both own
+patches, record setup failures separately, and time selection plus setup plus
+execution. First compare evidence obtainable by the archived verifier with
+the proposed evidence route. Do not build a new runtime before establishing
+what is missing. Controls must remain unmodified and all attempted cases
+must remain in the record. This audit has not been executed in R18.
+
+A useful result must establish missing behavioral coverage at a bounded cost,
+not just re-demonstrate that our five private witnesses separate known pairs.
+If existing tests and public examples supply no useful extra evidence within
+the current allowance, park this direction. If they do, the next unresolved
+question is whether Gemma can select/use that evidence without answer hints.
+That would need a separately frozen model diagnostic and, later, paired repair
+evaluation. No GPU request or experiment launch follows automatically.
+
+FROZEN RUBRIC ASSESSMENT
+
+Direct evidence           3  Multiple certified public-contract failures;
+                            autonomous selection and causal repair lift absent.
+Independent corroboration 4  Several primary sources support evidence quality
+                            and coverage; none validates this exact proposal.
+Shippability/parity       3  Bounded commands are legal; automatic hooks cannot
+                            be assumed. No exact implementation qualified.
+Risk-adjusted value       2  Setup cost, activation, false requirements, and
+                            competition-time repair budget remain unresolved.
+Generalization           3  Recognizable incomplete-fix class across repos;
+                            selected cases, no disjoint target-model benefit.
+Total                   15  RESEARCH ONLY, not high confidence.
+
+No confidence grade overrides DEV_LOOP.md's owner-authorized development
+testing rules. The reason to stay at research here is the user's current
+request and the unresolved evidence, not a new permission barrier.
+
+DELIVERY AND EVIDENCE
+
+No new inference, GPU allocation, Docker job, API experiment, training,
+upload, candidate modification, or task execution occurred. Web research and
+local read-only inspection only, followed by this report and a STATUS entry.
+Earlier reports and experimental plans are preserved. Local source hashes and
+the original 64-call input freeze verification are in evidence-bindings.json.
+
+Local anchors:
+  eval/dev-loop/20261023-1032-independent-pairs/READOUT_2026-10-23.txt
+  eval/dev-loop/20261023-1032-independent-pairs/certification.json
+  research/r17-20261023/miss-audit.json
+  research/r17-20261023/MISSED_DEFECTS_AND_NEXT_TEST_2026-10-23.txt
+  research/r11-v2-failure-taxonomy-20261018.md
+  research/r3-fix-precision-20261015.md
+  research/candidate-grades-20261017.md
+  submissions/ext-budgetaware-v2/prompts/system.md
+  eval/dev-loop/full54-v5i-vs-v5d-20261015/dataset/
+    v5i-verify__skills-SLASH-verify-fix-SLASH-scripts-SLASH-diffcheck.py
+
+An executable check is a witness, not a certificate of perfection.

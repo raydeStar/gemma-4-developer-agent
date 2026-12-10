@@ -1,0 +1,151 @@
+{
+  "version": 2,
+  "kind": "engineering-handoff",
+  "observed_utc": "2026-10-05T13:55:22.618556+00:00",
+  "snapshot": {
+    "root": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp",
+    "project": "gemma-competition",
+    "head": null,
+    "branch": "master",
+    "config_sha256": "ba2aa2df115d4324fe2da9bf33190b288669b8e8e1657b04aa965985adb1b416",
+    "files": {
+      "AGENTS.md": {
+        "sha256": "6d8885330d994272b0dcbebd0a3fba706f732d483d591f07d9b2226a58452507",
+        "index": "",
+        "status": "?? AGENTS.md"
+      },
+      "PROMOTION_POLICY.md": {
+        "sha256": "b6421fae084746f22f717598763ef2f394a09ad5c8abf7c6e1a6f87a0b9e4caf",
+        "index": "",
+        "status": "?? PROMOTION_POLICY.md"
+      },
+      "CONFIDENCE_RUBRIC.md": {
+        "sha256": "7a9219d616884509440f47a70a0613fcff3de9b9a9f3ef1cb7c8bc425d2ce5ee",
+        "index": "",
+        "status": "?? CONFIDENCE_RUBRIC.md"
+      },
+      "experiments/process-v1/policy.json": {
+        "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+        "index": "",
+        "status": "?? experiments/process-v1/policy.json"
+      },
+      "official/probes/promotion_gate.py": {
+        "sha256": "36c1cd4346e8d25138fade5a9f8a735ef08b8a29c468546903e36dc86cce9128",
+        "index": "",
+        "status": "?? official/probes/promotion_gate.py"
+      },
+      "official/probes/submit_qualified_candidate.py": {
+        "sha256": "e234ef9d1ba230cfe80e35d5061034eb5ed06aa48f9bc2317cd0c416ccfd92ce",
+        "index": "",
+        "status": "?? official/probes/submit_qualified_candidate.py"
+      },
+      "dev/workflow.ps1": {
+        "sha256": "413683bf98bb82c38ceba423b03aa1a08b822b62254f78f597d82f0937a2b769",
+        "index": "",
+        "status": "?? dev/workflow.ps1"
+      },
+      "dev/workflow.json": {
+        "sha256": "ba2aa2df115d4324fe2da9bf33190b288669b8e8e1657b04aa965985adb1b416",
+        "index": "",
+        "status": "?? dev/workflow.json"
+      },
+      "DEVELOPMENT_WORKFLOW.md": {
+        "sha256": "c85d29c5e26a6bfc6aa25ec36bcbd7847bbed5d63ba0a6fe9088b95de3ce8a1e",
+        "index": "",
+        "status": "?? DEVELOPMENT_WORKFLOW.md"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/launch.py": {
+        "sha256": "5e0b3b8300f2c2483193f72bca6b6ea389e59ae766ab3cd1758a90fb41054a4e",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/launch.py"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/runbook.json": {
+        "sha256": "4494386ab0a4d384f13587ceafba0adbcc4a1e0ed47eec0cc48e0424185447f7",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/runbook.json"
+      },
+      "experiments/replay-adherence-2026-10-03-r2/seal.json": {
+        "sha256": "f221218f9db959f63c4b895260dfc10b5c500b0e44d9df19f0d5abe1378a373b",
+        "index": "",
+        "status": "?? experiments/replay-adherence-2026-10-03-r2/seal.json"
+      }
+    },
+    "dirty": true,
+    "status_sha256": "9e68084bc8c9598e17e028e83c484fecc223fb62ee481f42c7ff458c7ff2fc6f"
+  },
+  "brief": {
+    "objective": "Continue Gemma research from the preserved R2 transport failure without an automatic retry",
+    "completed": [
+      {
+        "summary": "Fresh preflight and GPU guard passed; R2 stopped before any generation because native parsing rejected null reasoning_content",
+        "evidence": "experiments/replay-adherence-2026-10-03-r2/results.json and runs/capture/0001-meta.json"
+      },
+      {
+        "summary": "CPU extracted-parser canary verified 26 expected outcomes and a narrow inactive wire correction",
+        "evidence": "experiments/replay-transport-audit-2026-10-05/cpu-receipt.json"
+      }
+    ],
+    "unresolved": [
+      "Full template/tokenizer/live-generation qualification of corrected bodies remains unproven",
+      "No adherence/repair or leaderboard gain observed; rubric remains 14/25",
+      "The old prepared-preflight command must reject R2 reuse because an attempt now exists"
+    ],
+    "rejected": [
+      "Automatic rerun of the frozen R2 directory",
+      "Treating instrument repair as candidate uplift"
+    ],
+    "next_action": "Read the dated report; separately freeze a full-panel continuation with corrected request identities and transport canary before any further GPU execution.",
+    "authoritative_refs": [
+      "AGENTS.md",
+      "PROMOTION_POLICY.md",
+      "CONFIDENCE_RUBRIC.md",
+      "experiments/replay-adherence-2026-10-03-r2/runbook.json"
+    ],
+    "data_boundaries": {
+      "consumed": [
+        "Previously invented synthetic continuation requests and local runtime/parser source"
+      ],
+      "untouched": [
+        "All real competition task bodies, hidden tests, quarantined and holdout content"
+      ]
+    },
+    "artifacts": [
+      {
+        "path": "experiments/replay-adherence-2026-10-03-r2/results.json",
+        "sha256": "58e955f9e0b3422da77e8683b158b53e70ba5e558039752d049b59f140e3640a"
+      },
+      {
+        "path": "experiments/replay-adherence-2026-10-03-r2/runs/capture/0001-meta.json",
+        "sha256": "424a585d1a1dcae8cf64c807ac510496e89b6c8954d9c765defd53598627e0e0"
+      },
+      {
+        "path": "experiments/replay-transport-audit-2026-10-05/plan.json",
+        "sha256": "88a9b38fc0a8d66ebe2c9b64b69d9cd6ea76afe89721882689aa4dae03b639e9"
+      },
+      {
+        "path": "experiments/replay-transport-audit-2026-10-05/cpu-receipt.json",
+        "sha256": "2a4b0a3ace8d3835333c12d85409c98e2e1ba06440b0e66f40177fc1a292d7c4"
+      },
+      {
+        "path": "experiments/replay-transport-audit-2026-10-05/adjudication.json",
+        "sha256": "9399993a73a059ffeb8f55f8ec6d2ac6fce78c9e3a393dee93166251af8cf108"
+      },
+      {
+        "path": "experiments/replay-transport-audit-2026-10-05/REPORT.md",
+        "sha256": "e69c3749f43fa79d949f8aa06ec265fafffaa027974a5494b71a826ea037d8ff"
+      },
+      {
+        "path": "experiments/replay-transport-audit-2026-10-05/normalize.py",
+        "sha256": "0168f33cf069e565cad9d8d441907eda952009ce5fded41f4ecb4b515aa86887"
+      },
+      {
+        "path": "artifacts/replay-resume-2026-10-05/cleanup.json",
+        "sha256": "23bb849fa57977a8caed59189aec9230240473161fc8c516179b94031a751795"
+      },
+      {
+        "path": "experiments/replay-transport-audit-2026-10-05/inventory.json",
+        "sha256": "be7dbcfded1aaf18faf668608d3b5a4b9ebd2c85378d71e5bc890b4d886397df"
+      }
+    ]
+  }
+}

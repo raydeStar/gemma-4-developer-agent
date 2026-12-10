@@ -1,0 +1,76 @@
+{
+  "at_utc": "2026-10-12T22:13:51.835805+00:00",
+  "state": "FROZEN_CPU_INITIAL_CONTROL_PLAN",
+  "instance_id": "more-itertools_more-itertools_pr1095",
+  "repository": "more-itertools/more-itertools",
+  "base_commit": "130d1ac88eff33084b14759402a4f8ba1d02c6d7",
+  "workdir": "/workspace/more-itertools",
+  "image": "aweaiteam/scaleswe@sha256:e1813e16b2d42139d896d4eb45aa28eac9e7a3fa16f343d669e9a7db6e15cc73",
+  "config_digest": "sha256:dd3eded554c973e4d790fa5dbe93481353b70c825613648a25db04ae471897c6",
+  "source_hashes": {
+    "dev/lora/collection_environment_control_v2.py": "b2bbfb36bc02f5580face8f9680e490c2bec3577664f0255bd3a6f4553951ce1",
+    "dev/lora/recovery_verification.py": "b24c3dc055e490795334989bca0be4fb67a11cf173dc789060d4335db876197b",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr1095.receipt.json": "5d30c46d213697065e7c17fa5765433c1225f595380e636f915dd420d2ac4661",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr1095.manifest.json": "e1813e16b2d42139d896d4eb45aa28eac9e7a3fa16f343d669e9a7db6e15cc73",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/more-itertools_more-itertools_pr1095.json": "77f10a6ea7fa0d6217e4d36f8e0a75e6359db6c904d210f801c1109f61a82720"
+  },
+  "opaque_inputs": {
+    "evaluator-only.json": {
+      "sha256": "ede510f5230d6a67a0fbd087652870538e6bbc37ec8c612009801d3bdf2f862e",
+      "bytes": 46503
+    },
+    "setup.json": {
+      "sha256": "8a096b5e40c495d7c995f3a61fe0d69ea9383660855ccce7c68f75874f48a1da",
+      "bytes": 868
+    },
+    "source.json": {
+      "sha256": "962c9fb50eebd18455223a599e6bdf30df768f8691cc8178e250a9dcbd91ce99",
+      "bytes": 48886
+    },
+    "agent-input.json": {
+      "sha256": "805d8fb3ead452776b99aa5aef090c910b3c99beccddbc7ec6df3a91fd2ea57c",
+      "bytes": 1700
+    }
+  },
+  "opaque_directory": "/home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012/more-itertools_more-itertools_pr1095/initial-controls-v2",
+  "reference_filter": {
+    "reference_sections": 5,
+    "excluded_test_sections": 1,
+    "retained_reference_sections": 4,
+    "protected_paths_count": 3
+  },
+  "reference_source_only_sha256": "8b941e0d3c24e890576975b3b27c79ad2083a9cab2cadc5956d718319c42e895",
+  "f2p_count": 1,
+  "p2p_count": 604,
+  "schedule": [
+    "empty",
+    "reference"
+  ],
+  "reference_condition": "Run only if empty has all declared F2P failed and all P2P passed, without infrastructure errors.",
+  "cpu_cores": 1,
+  "memory_bytes": 4294967296,
+  "pids_limit": 512,
+  "network": "none",
+  "gpu_devices": 0,
+  "container_runtime": "runc",
+  "setup_timeout_seconds": 300,
+  "verification_timeout_seconds": 300,
+  "max_containers": 2,
+  "minimum_free_disk_before_pull": 32212254720,
+  "maximum_reported_image_bytes": 8589934592,
+  "automatic_retry": false,
+  "model_calls": 0,
+  "runner_version": 2,
+  "image_identity_policy": "Require frozen registry digest, manifest/config relation, platform, workdir and rootfs; Docker Id may be the bound manifest or configuration digest.",
+  "test_identity_policy": "Exact node IDs and all phases; no summary or marker fallback.",
+  "setup_policy": "Reviewed source setup only in a newly owned no-mount task container. Every failure stops the attempt.",
+  "output_policy": "Raw patch/test/output data stays outside workspace. User-facing receipts contain counts and hashes only."
+}

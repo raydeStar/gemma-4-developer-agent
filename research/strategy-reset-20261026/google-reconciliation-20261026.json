@@ -1,0 +1,579 @@
+{
+  "at_utc": "2026-10-26T16:46:14.022679+00:00",
+  "scope": "CPU-only metadata reconciliation (Questions 1, 2, 3). No patch text, test output, thoughts, hidden tests, gold patches, or fastapi_14482 opened.",
+  "q1_c32_7m_late_solved_episodes": [
+    {
+      "run": "c32_r3",
+      "task": "marshmallow_1524",
+      "exposure_flagged": true,
+      "cutoff_s": 357.0,
+      "episode_end_s": 390.9,
+      "google_last_source_edit_s": 371.68,
+      "rule_c_last_mut_s": 377.51,
+      "calls_after_cutoff": [
+        {
+          "call": "#27 (363.58s)",
+          "tool": "write_file",
+          "cat_skel": "write_file (st=ok)",
+          "rule_c_mut": true,
+          "diff_changing": "Yes (writes file after 357s)"
+        },
+        {
+          "call": "#28 (365.33s)",
+          "tool": "run_command",
+          "cat_skel": "python_script: python3 <path> && python3 <path> (st=error)",
+          "rule_c_mut": true,
+          "diff_changing": "No (CommandError)"
+        },
+        {
+          "call": "#29 (371.68s)",
+          "tool": "write_file",
+          "cat_skel": "write_file (st=ok)",
+          "rule_c_mut": true,
+          "diff_changing": "Yes (final source write_file)"
+        },
+        {
+          "call": "#30 (373.39s)",
+          "tool": "read_file",
+          "cat_skel": "read_file (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only)"
+        },
+        {
+          "call": "#31 (375.62s)",
+          "tool": "run_command",
+          "cat_skel": "python_script: python3 <path> && python3 <path> (st=ok)",
+          "rule_c_mut": true,
+          "diff_changing": "No (test script execution)"
+        },
+        {
+          "call": "#32 (377.51s)",
+          "tool": "run_command",
+          "cat_skel": "other: <x> <path> <path> <path> (st=ok)",
+          "rule_c_mut": true,
+          "diff_changing": "Yes (removes untracked repro files before git add -N .)"
+        },
+        {
+          "call": "uncounted (378.68s)",
+          "tool": "run_command",
+          "cat_skel": "git: git diff (BudgetExceeded)",
+          "rule_c_mut": false,
+          "diff_changing": "No (refused)"
+        },
+        {
+          "call": "uncounted x8 (379.83-390.90s)",
+          "tool": "submit_patch",
+          "cat_skel": "submit_patch x8 (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (captures diff)"
+        }
+      ],
+      "reconciled_status": "at_risk (exposure-flagged, excluded from clean count)"
+    },
+    {
+      "run": "c32_r3",
+      "task": "marshmallow_1810",
+      "exposure_flagged": false,
+      "cutoff_s": 357.0,
+      "episode_end_s": 381.55,
+      "google_last_source_edit_s": 302.75,
+      "rule_c_last_mut_s": 311.25,
+      "calls_after_cutoff": [
+        {
+          "call": "uncounted (363.02s)",
+          "tool": "run_command",
+          "cat_skel": "search: grep -n <x> <path> (BudgetExceeded)",
+          "rule_c_mut": false,
+          "diff_changing": "No (refused BudgetExceeded)"
+        },
+        {
+          "call": "uncounted (381.55s)",
+          "tool": "submit_patch",
+          "cat_skel": "submit_patch (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (timeout fallback captures identical diff)"
+        }
+      ],
+      "reconciled_status": "safe"
+    },
+    {
+      "run": "c32_r3",
+      "task": "pvlib_1193",
+      "exposure_flagged": false,
+      "cutoff_s": 357.0,
+      "episode_end_s": 390.71,
+      "google_last_source_edit_s": 315.21,
+      "rule_c_last_mut_s": 390.71,
+      "calls_after_cutoff": [
+        {
+          "call": "#21 (360.64s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=error, CommandError)",
+          "rule_c_mut": true,
+          "diff_changing": "No (failed inline check, no file-write primitives)"
+        },
+        {
+          "call": "#22 (376.25s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=error, CommandError)",
+          "rule_c_mut": true,
+          "diff_changing": "No (failed inline check, no file-write primitives)"
+        },
+        {
+          "call": "#23 (390.71s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=error, CommandError)",
+          "rule_c_mut": true,
+          "diff_changing": "No (failed inline check, no file-write primitives)"
+        }
+      ],
+      "reconciled_status": "safe"
+    },
+    {
+      "run": "c32_r3",
+      "task": "pvlib_1589",
+      "exposure_flagged": false,
+      "cutoff_s": 357.0,
+      "episode_end_s": 382.88,
+      "google_last_source_edit_s": 371.45,
+      "rule_c_last_mut_s": 371.45,
+      "calls_after_cutoff": [
+        {
+          "call": "#12 (360.81s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "Yes (python3 -c writes tracked source file after 56 ADK error turns)"
+        },
+        {
+          "call": "#13 (371.45s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "Yes (python3 -c writes tracked source file)"
+        },
+        {
+          "call": "#14 (372.95s)",
+          "tool": "read_file",
+          "cat_skel": "read_file (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only)"
+        },
+        {
+          "call": "#15 (382.88s)",
+          "tool": "read_file",
+          "cat_skel": "read_file (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only)"
+        }
+      ],
+      "reconciled_status": "at_risk"
+    },
+    {
+      "run": "c32_r3",
+      "task": "pydicom_965",
+      "exposure_flagged": false,
+      "cutoff_s": 357.0,
+      "episode_end_s": 383.61,
+      "google_last_source_edit_s": 333.53,
+      "rule_c_last_mut_s": 362.6,
+      "calls_after_cutoff": [
+        {
+          "call": "#31 (362.60s)",
+          "tool": "run_command",
+          "cat_skel": "python_script: python <path> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "Unknown from command skeleton alone (executes existing script <path>; no inline write in command string)"
+        },
+        {
+          "call": "#32 (366.50s)",
+          "tool": "run_command",
+          "cat_skel": "git: git diff (st=ok, ec=0)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only)"
+        },
+        {
+          "call": "uncounted (368.50s)",
+          "tool": "submit_patch",
+          "cat_skel": "submit_patch (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (captures diff)"
+        }
+      ],
+      "reconciled_status": "genuinely_unknown"
+    },
+    {
+      "run": "c32_r3",
+      "task": "sqlfluff_4834",
+      "exposure_flagged": false,
+      "cutoff_s": 357.0,
+      "episode_end_s": 376.64,
+      "google_last_source_edit_s": 322.0,
+      "rule_c_last_mut_s": 322.0,
+      "calls_after_cutoff": [
+        {
+          "call": "#26 (361.51s)",
+          "tool": "run_command",
+          "cat_skel": "read: cat <path> | python3 -m <x> --dialect <x> (st=ok, ec=0)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only pipe to CLI stdout)"
+        },
+        {
+          "call": "#27 (367.16s)",
+          "tool": "run_command",
+          "cat_skel": "search: grep -r <x> <path> (st=ok, ec=0)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only search)"
+        },
+        {
+          "call": "uncounted (370.04s)",
+          "tool": "submit_patch",
+          "cat_skel": "submit_patch (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (captures diff)"
+        }
+      ],
+      "reconciled_status": "safe"
+    },
+    {
+      "run": "c32_r4",
+      "task": "marshmallow_1810",
+      "exposure_flagged": false,
+      "cutoff_s": 315.0,
+      "episode_end_s": 329.97,
+      "google_last_source_edit_s": 329.97,
+      "rule_c_last_mut_s": 329.97,
+      "calls_after_cutoff": [
+        {
+          "call": "#25 (315.95s)",
+          "tool": "edit_file",
+          "cat_skel": "edit_file (st=error, FileEditError)",
+          "rule_c_mut": false,
+          "diff_changing": "No (failed edit)"
+        },
+        {
+          "call": "#26 (318.72s)",
+          "tool": "read_file",
+          "cat_skel": "read_file (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only)"
+        },
+        {
+          "call": "#27 (329.97s)",
+          "tool": "edit_file",
+          "cat_skel": "edit_file (st=ok)",
+          "rule_c_mut": true,
+          "diff_changing": "Yes (final source edit_file at 329.97s > 315.0s)"
+        }
+      ],
+      "reconciled_status": "at_risk"
+    },
+    {
+      "run": "c32_r4",
+      "task": "pvlib_1154",
+      "exposure_flagged": false,
+      "cutoff_s": 315.0,
+      "episode_end_s": 359.64,
+      "google_last_source_edit_s": 315.64,
+      "rule_c_last_mut_s": 341.8,
+      "calls_after_cutoff": [
+        {
+          "call": "#21 (315.64s)",
+          "tool": "edit_file",
+          "cat_skel": "edit_file (st=ok)",
+          "rule_c_mut": true,
+          "diff_changing": "Yes (final source edit_file 0.64s past 315.0s)"
+        },
+        {
+          "call": "#22 (326.46s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "No (inline verification, no file-write primitives)"
+        },
+        {
+          "call": "#23 (341.80s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "No (inline verification, no file-write primitives)"
+        },
+        {
+          "call": "#24 (354.59s)",
+          "tool": "run_command",
+          "cat_skel": "search: grep <x> <path> <x> <path> (st=error)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only search)"
+        },
+        {
+          "call": "#25 (357.39s)",
+          "tool": "run_command",
+          "cat_skel": "search: grep <x> <path> (st=ok, ec=0)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only search)"
+        },
+        {
+          "call": "uncounted (358.63s)",
+          "tool": "submit_patch",
+          "cat_skel": "submit_patch (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (captures diff)"
+        },
+        {
+          "call": "#26 (359.64s)",
+          "tool": "run_command",
+          "cat_skel": "git: git diff (st=ok, ec=0)",
+          "rule_c_mut": false,
+          "diff_changing": "No (read-only)"
+        }
+      ],
+      "reconciled_status": "at_risk"
+    },
+    {
+      "run": "c32_r4",
+      "task": "pvlib_1193",
+      "exposure_flagged": false,
+      "cutoff_s": 315.0,
+      "episode_end_s": 345.2,
+      "google_last_source_edit_s": 194.82,
+      "rule_c_last_mut_s": 229.02,
+      "calls_after_cutoff": [
+        {
+          "call": "uncounted (338.17s)",
+          "tool": "submit_patch",
+          "cat_skel": "submit_patch (st=ok)",
+          "rule_c_mut": false,
+          "diff_changing": "No (captures diff; all 28 counted calls finished <=309.59s)"
+        }
+      ],
+      "reconciled_status": "safe"
+    },
+    {
+      "run": "c32_r4",
+      "task": "sqlfluff_2998",
+      "exposure_flagged": false,
+      "cutoff_s": 315.0,
+      "episode_end_s": 346.69,
+      "google_last_source_edit_s": 270.94,
+      "rule_c_last_mut_s": 346.69,
+      "calls_after_cutoff": [
+        {
+          "call": "#18 (315.94s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=error, CommandError)",
+          "rule_c_mut": true,
+          "diff_changing": "No (failed inline check, no file-write primitives)"
+        },
+        {
+          "call": "#19 (319.66s)",
+          "tool": "run_command",
+          "cat_skel": "other: <x> --dialect <x> -c <x> (st=error, CommandError)",
+          "rule_c_mut": true,
+          "diff_changing": "No (failed sqlfluff CLI invocation)"
+        },
+        {
+          "call": "#20 (323.66s)",
+          "tool": "run_command",
+          "cat_skel": "other: python3 -m <x> --dialect <x> -c <x> (st=error, CommandError)",
+          "rule_c_mut": true,
+          "diff_changing": "No (failed sqlfluff CLI invocation)"
+        },
+        {
+          "call": "#21 (331.39s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "No (inline verification, no file-write primitives)"
+        },
+        {
+          "call": "#22 (340.33s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "No (inline verification, no file-write primitives)"
+        },
+        {
+          "call": "#23 (346.69s)",
+          "tool": "run_command",
+          "cat_skel": "python_inline: python3 -c <x> (st=ok, ec=0)",
+          "rule_c_mut": true,
+          "diff_changing": "No (inline verification, no file-write primitives)"
+        }
+      ],
+      "reconciled_status": "safe"
+    }
+  ],
+  "q1_reconciled_counts": {
+    "late_ending_episodes_clean_9": {
+      "safe": 5,
+      "at_risk": 3,
+      "genuinely_unknown": 1
+    },
+    "late_ending_episodes_raw_10": {
+      "safe": 5,
+      "at_risk": 4,
+      "genuinely_unknown": 1
+    },
+    "all_c32_r3_r4_solved_clean_20": {
+      "safe": 16,
+      "at_risk": 3,
+      "genuinely_unknown": 1
+    },
+    "all_c32_r3_r4_solved_raw_21": {
+      "safe": 16,
+      "at_risk": 4,
+      "genuinely_unknown": 1
+    },
+    "pooled_net_vs_v2_8m_reconciled": "+1 to +2 (16-17 vs 15), vs Rule C -1 (14 vs 15)"
+  },
+  "q2_max_turns_reconciliation": {
+    "why_counts_differed": "Google excluded episodes with 11-56 uncounted ADK missing-old_string schema error turns as 'abnormal loops', assuming a turn cap would only cut dead loops. Anthropic evaluated all 134 solved v2 episodes (475 traced) and 21 solved c32 episodes as actually run.",
+    "which_count_is_right": "Anthropic's count is right for evaluating a hard max_turns cap (M=38 or M=40), because in all affected solved episodes the uncounted ADK errors occurred mid-episode BEFORE the final fix, and the agent recovered on turns 38-69. A hard turn cap kills those episodes before the recovery edit.",
+    "v2_episodes_lost_at_M38_M40": [
+      {
+        "run": "v2fast6",
+        "bundle": "ext-budgetaware-v2",
+        "task": "marshmallow_1524",
+        "llm_turns": 45,
+        "tool_calls": 28,
+        "adk_error_turns": 17,
+        "last_cnt_turn": 45,
+        "last_mut_turn": 45,
+        "final_mut_call": "Turn 44 write_file (ok), Turn 45 python_script (error)",
+        "lost_M40_B": true,
+        "lost_M40_C": true,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      },
+      {
+        "run": "v2act_r2",
+        "bundle": "ext-budgetaware-v2",
+        "task": "marshmallow_1524",
+        "llm_turns": 46,
+        "tool_calls": 27,
+        "adk_error_turns": 19,
+        "last_cnt_turn": 45,
+        "last_mut_turn": 44,
+        "final_mut_call": "Turn 43 write_file (ok), Turn 44 python_script (ok)",
+        "lost_M40_B": true,
+        "lost_M40_C": true,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      },
+      {
+        "run": "twophase",
+        "bundle": "ext-budgetaware-v2-rep",
+        "task": "sqlfluff_4753",
+        "llm_turns": 51,
+        "tool_calls": 27,
+        "adk_error_turns": 21,
+        "last_cnt_turn": 50,
+        "last_mut_turn": 40,
+        "final_mut_call": "Turn 40 sed -i <path> <path> (ok)",
+        "lost_M40_B": true,
+        "lost_M40_C": true,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      },
+      {
+        "run": "c32_r3",
+        "bundle": "ext-budgetaware-v2",
+        "task": "sqlfluff_2419",
+        "llm_turns": 42,
+        "tool_calls": 26,
+        "adk_error_turns": 14,
+        "last_cnt_turn": 40,
+        "last_mut_turn": 39,
+        "final_mut_call": "Turn 36 edit_file (ok); Turn 39 python3 -c <x> (ok); Turn 40 git diff",
+        "lost_M40_B": true,
+        "lost_M40_C": false,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      },
+      {
+        "run": "locator",
+        "bundle": "ext-budgetaware-v2",
+        "task": "marshmallow_1524",
+        "llm_turns": 40,
+        "tool_calls": 17,
+        "adk_error_turns": 23,
+        "last_cnt_turn": 40,
+        "last_mut_turn": 40,
+        "final_mut_call": "Turn 37 & Turn 40 python3 -c <x> (ok)",
+        "lost_M40_B": false,
+        "lost_M40_C": false,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      },
+      {
+        "run": "v2act_r2",
+        "bundle": "ext-budgetaware-v2",
+        "task": "pvlib_1589",
+        "llm_turns": 42,
+        "tool_calls": 28,
+        "adk_error_turns": 11,
+        "last_cnt_turn": 39,
+        "last_mut_turn": 33,
+        "final_mut_call": "Turn 33 edit_file (ok); Turns 36-39 read_file (ok)",
+        "lost_M40_B": false,
+        "lost_M40_C": false,
+        "lost_M38_B": true,
+        "lost_M38_C": false
+      }
+    ],
+    "c32_episodes_lost_at_M38_M40": [
+      {
+        "run": "c32_r3",
+        "bundle": "v2-c32",
+        "task": "pvlib_1589",
+        "llm_turns": 71,
+        "tool_calls": 15,
+        "adk_error_turns": 56,
+        "last_cnt_turn": 71,
+        "last_mut_turn": 69,
+        "final_mut_call": "Turns 68-69 python3 -c <x> source write (ok)",
+        "lost_M40_B": true,
+        "lost_M40_C": true,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      },
+      {
+        "run": "c32_r3",
+        "bundle": "v2-c32",
+        "task": "marshmallow_1524",
+        "llm_turns": 53,
+        "tool_calls": 32,
+        "adk_error_turns": 12,
+        "last_cnt_turn": 44,
+        "last_mut_turn": 44,
+        "final_mut_call": "Turn 41 write_file (ok), Turn 44 other cleanup (ok)",
+        "lost_M40_B": true,
+        "lost_M40_C": true,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      },
+      {
+        "run": "c32_r3",
+        "bundle": "v2-c32",
+        "task": "pvlib_1154",
+        "llm_turns": 41,
+        "tool_calls": 28,
+        "adk_error_turns": 11,
+        "last_cnt_turn": 39,
+        "last_mut_turn": 39,
+        "final_mut_call": "Turn 35 edit_file (ok); Turns 36-39 python3 -c <x> (ok)",
+        "lost_M40_B": false,
+        "lost_M40_C": false,
+        "lost_M38_B": true,
+        "lost_M38_C": true
+      }
+    ]
+  },
+  "q3_screen_prediction_panel20": {
+    "panel": "20 tasks (swing15 + 5 v2-stable: pvlib_1224, pvlib_1589, sqlfluff_2419, sqlfluff_2573, sqlfluff_4753)",
+    "predicted_net_solves_vs_v2": "+1 (central range 0 to +1)",
+    "predicted_summed_agent_time_change_vs_v2": "-4.0% (central range -1.5% to -6.5%; note c32_r3 panel20 was -1.08% and c32_r4 swing15 was -12.46%)",
+    "predicted_stable5_losses": 0,
+    "predicted_rule_verdict": "ADVANCE (point prediction; ~45% ADVANCE / ~30% INCONCLUSIVE if time lands in (-3%, 0] due to 5 fast stable tasks diluting cap savings / ~25% PARK if net < 0 or ADK error loop hits a stable task)"
+  }
+}

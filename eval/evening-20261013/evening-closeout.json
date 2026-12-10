@@ -1,0 +1,73 @@
+{
+  "at_utc": "2026-10-14T01:11:16.091316+00:00",
+  "state": "AUTHORIZED_EVENING_WORK_COMPLETE_WITH_OWNER_PIVOTS",
+  "owner_pivot": {
+    "path": "eval\\evening-20261013\\owner-park-12b-decision.json",
+    "sha256": "ebc158d95478dcb520d1338701beb214b5f551866b99f90610ac08a8847ce6e3"
+  },
+  "twelve_b": {
+    "state": "PARKED_BY_OWNER",
+    "completed_pairs": 46,
+    "scheduled_pairs": 54,
+    "candidate_solves": 6,
+    "paired_31b_solves": 9,
+    "candidate_timeouts": 15,
+    "paired_31b_timeouts": 13,
+    "total_observed_cu": 21.41,
+    "timing_gate_unreachable": true,
+    "full_solve_comparison_incomplete": true
+  },
+  "repeatguard": {
+    "path": "eval\\evening-20261013\\repeat-session-closeout.json",
+    "sha256": "3280864258372534852896e57039ad5b71c171453ff7367fb52cd3860a28f707"
+  },
+  "lora": {
+    "deploy_draft": "v4-guard-fit5",
+    "qualified_tasks": 202,
+    "repositories": 20,
+    "planned_three_attempt_cu_range": [
+      72.14,
+      140.9
+    ],
+    "paid_generation": false,
+    "training": false,
+    "binding": {
+      "path": "eval\\evening-20261013\\deploy-decision\\lora-manifest.json",
+      "sha256": "324a1484ff7fade6da086286b75a90b25b7366e76d5910c3cd93f28cbf77f322"
+    },
+    "decision": {
+      "path": "eval\\evening-20261013\\deploy-decision\\decision.json",
+      "sha256": "555cbdc6872740d6134590afe5c5067ff058e4c2a1dfc971828668f8031c4cd8"
+    },
+    "future_work": [
+      "Bounded campaign integration and remote collector fidelity",
+      "Remote environment rechecks and owner generation-cost decision"
+    ]
+  },
+  "upload": {
+    "recommendation": "Do not upload the fallback: marginal local timing and 11/54 local solves versus budget-fit 13/54 do not establish exact-engine improvement.",
+    "competition_uploads": 0,
+    "promotion": false
+  },
+  "bf_locate": "PARKED; any future redesign is separately scoped to one call and roughly 1500 output characters.",
+  "docker": {
+    "state": "PARKED_ENGINE_UNAVAILABLE",
+    "repairs_this_evening": 0,
+    "fastapi_rich_sandbox_runs": "Unavailable pending Docker restoration; no test launch."
+  },
+  "local_resources": {
+    "path": "eval\\evening-20261013\\local-resource-closeout.json",
+    "sha256": "83272cd73d1e854bd1be5a8f6296f632edcd36b0a20c9c2339b48956f083ac9e"
+  },
+  "research_source_checks": {
+    "path": "eval\\evening-20261013\\harness-budget-compaction-source-check.json",
+    "sha256": "9f3bdf0851a30e51a124703cc7afd86e552b76c013ddd1bae05410e63d5f3ad6"
+  },
+  "colab": {
+    "active_sessions": 0,
+    "observed_rate_cu_hour": 0,
+    "balance_after": 833.6,
+    "repeat_screen_observed_cu": 7.25
+  },
+  "next_action": "No further compute queued. Review negative screen and fallback-bound LoRA prep before any new paid campaign."
+}

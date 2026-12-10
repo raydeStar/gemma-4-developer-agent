@@ -1,0 +1,52 @@
+{
+  "task": "synthetic_compaction_ranges_20261022",
+  "arm": "compacted",
+  "state": "FAIL",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 2.2303475460000044,
+  "agent_error": null,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_nonempty": false,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+      "5 failed",
+      "1 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "0b05457d9724c569cb87a67517a5bdb20eb67d05b79d9cef97cfa1bc1db6331b"
+  },
+  "seconds": 3.765218361999999,
+  "condition": "control",
+  "scripted_backend_requests": 3,
+  "actual_compaction_requests": 1,
+  "setup_calls": 20,
+  "source_tool_ids_in_first_request": [],
+  "visible_source_paths": [
+    "notes/compat_10.txt",
+    "notes/compat_11.txt",
+    "notes/compat_12.txt",
+    "notes/compat_13.txt"
+  ],
+  "first_carry_paths": [],
+  "first_carry_ranges": [],
+  "max_carry_chars": 0,
+  "max_blocks_per_request": 0,
+  "stale_carry_absent_after_mutation": true,
+  "transport_errors": 0,
+  "fake_errors": [],
+  "inference_calls": 0,
+  "gpu_minutes": 0,
+  "api_usd": 0,
+  "vertex_usd": 0,
+  "process_exit_code": 0
+}

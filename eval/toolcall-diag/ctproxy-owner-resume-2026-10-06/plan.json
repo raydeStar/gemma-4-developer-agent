@@ -1,0 +1,59 @@
+{
+  "label": "CT-PROXY",
+  "started_utc_conservative": "2026-10-06T21:47:00+00:00",
+  "evaluation_stop_utc": "2026-10-06T22:27:00+00:00",
+  "inclusive_stop_utc": "2026-10-06T22:32:00+00:00",
+  "window_minutes_cap": 45,
+  "cleanup_reporting_reserve_minutes": 5,
+  "authorization": "Direct human owner request in current chat, subject to normal execution review. Prior denial retained. Stop on renewed denial; no alternative route.",
+  "lane": "model-capacity diagnostic; no candidate promotion",
+  "hypothesis": "The installed zero image/video limits omit vision weights and allow the retained compressed text checkpoint to become ready on Hope, optionally with bounded CPU weight offload after verified memory failure.",
+  "GPU_only_attempts": 1,
+  "A2_offload_GiB_order": [
+    4,
+    8
+  ],
+  "A2_trigger": "Actual CUDA OutOfMemoryError or explicit insufficient KV-cache memory error; no timeout/bootstrap inference.",
+  "stop_rule": "First readiness success; any non-memory failure, review denial, unexpected multimodal profiling, missing text weights, or deadline stops the load search.",
+  "load_limit_seconds_per_attempt": 300,
+  "context": 17408,
+  "groups": {
+    "failure_originals": 7,
+    "derived_C01_system_substitutions": 5,
+    "clean_controls": 5
+  },
+  "context_origin": "LOCAL-ONLY retained contexts; no hosted failure-frequency inference",
+  "deviations": [
+    "RTX4090 TP1 local base parity UNKNOWN",
+    "zero image/video limits text-only",
+    "eager execution",
+    "context 17408 versus starter 32768",
+    "offline one-token raw logprob observations versus starter served harness",
+    "prefix caching disabled for throughput isolation",
+    "A2 CPU weight offload only if invoked",
+    "Diagnostic worker wraps unchanged Gemma4 loader to record text-weight coverage before postprocessing; no package file changes or worker receipt files"
+  ],
+  "dtype_note": "bfloat16 is W4A16 activation dtype; checkpoint remains compressed-tensors W4A16, no uncompressed BF16 fallback",
+  "prior_artifact_sha256": {
+    "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-execution-2026-10-06\\execution-report.md": "d6ae6fb48afedbb36f3329f35e36764550f0f93f306e5f9e65169aa2466b01a5",
+    "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-execution-2026-10-06\\bounded-task-clock.json": "39e3359c42e3545b8357ea974cc390797c0f9cedf7a93e7761dc949c8905cb41",
+    "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-execution-2026-10-06\\A1-bootstrap-warning-receipt.json": "7d0e72ea0bd36a732dd5e0f35c1f6ea4d4314ab999c3d8b0eed1d5d1a2e422ef",
+    "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-textonly-guarded-2026-10-06\\report.md": "f65aa2a663896886642130e71d4e95526b9616c35c5b67c82a30ed12417ed417",
+    "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-textonly-guarded-2026-10-06\\launch-denial-receipt.json": "f908bad7d87e40963d5695566d88b478f1208242ab833612c49aa85b47750203",
+    "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-textonly-guarded-2026-10-06\\bounded-task-clock.json": "4ad987d1bd1d769071607cae0a12a07aa3e088a5e12b22b7fc59fb4126970b7b",
+    "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-06\\task\\ctproxy-textonly-guarded-2026-10-06\\cumulative-cost-ledger.json": "07c8a9d5fae2bbfa15e63b90ca0d5af9c2dd80109981bd261ad1400cd8d8fffe"
+  },
+  "forbidden": [
+    "GGUF",
+    "llama.cpp",
+    "MTP/speculation",
+    "FP8 KV",
+    "BF16 checkpoint fallback",
+    "task tool dispatch",
+    "graders",
+    "production edits",
+    "submissions",
+    "fingerprint execution"
+  ],
+  "cleanup": "Stop only owned process groups. Retain isolated overlay/cache/scripts/checkpoint/wheels for reuse."
+}

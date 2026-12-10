@@ -1,0 +1,348 @@
+{
+  "rows": [
+    {
+      "task": "click_2397",
+      "arm": "control",
+      "grade": "FAIL",
+      "first_four_tools": [
+        "run_command",
+        "read_file",
+        "run_command",
+        "read_file"
+      ],
+      "startup_at_calls_1_to_3": false,
+      "lookup_events": [],
+      "first_edit_frozen_metric": null,
+      "first_edit_trace_review": null,
+      "metric_correction": null,
+      "locator_before_edit_trace_review": false,
+      "edited_source_paths": [],
+      "locator_paths_overlapping_patch": [],
+      "read_file_calls_after_lookup_before_edit": 0,
+      "skill_metadata_loads": 0,
+      "agent_error": null,
+      "trace_sha256": "5ecc8f4636d96d6d17b7e9abf9319b06aaba0066cdd203690a32b19018549b3b",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "task": "click_2397",
+      "arm": "candidate",
+      "grade": "FAIL",
+      "first_four_tools": [
+        "load_skill",
+        "run_skill_script",
+        "run_command",
+        "read_file"
+      ],
+      "startup_at_calls_1_to_3": true,
+      "lookup_events": [
+        {
+          "call": 3,
+          "status": "ok",
+          "contains_complete_body": true,
+          "returned_python_paths": [
+            "src/click/core.py"
+          ],
+          "complete_body_paths": [
+            "src/click/core.py"
+          ],
+          "output_characters": 3875
+        }
+      ],
+      "first_edit_frozen_metric": 29,
+      "first_edit_trace_review": 29,
+      "metric_correction": null,
+      "locator_before_edit_trace_review": true,
+      "edited_source_paths": [
+        "src/click/core.py"
+      ],
+      "locator_paths_overlapping_patch": [
+        "src/click/core.py"
+      ],
+      "read_file_calls_after_lookup_before_edit": 16,
+      "skill_metadata_loads": 1,
+      "agent_error": null,
+      "trace_sha256": "44edeb9674f9f8b3018c7568a77ba38481cf45205abca667325c19c81187d4f2",
+      "patch_sha256": "97644fb850f780c315e71e342f9d935d1707491e30aa6d5089568f4defd746cc"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "candidate",
+      "grade": "PASS",
+      "first_four_tools": [
+        "run_command",
+        "load_skill",
+        "run_skill_script",
+        "run_command"
+      ],
+      "startup_at_calls_1_to_3": false,
+      "lookup_events": [
+        {
+          "call": 4,
+          "status": "ok",
+          "contains_complete_body": true,
+          "returned_python_paths": [
+            "src/werkzeug/urls.py",
+            "src/werkzeug/wsgi.py"
+          ],
+          "complete_body_paths": [
+            "src/werkzeug/urls.py"
+          ],
+          "output_characters": 4599
+        }
+      ],
+      "first_edit_frozen_metric": null,
+      "first_edit_trace_review": 29,
+      "metric_correction": {
+        "reason": "Successful Python writelines source mutation missed by the frozen regex",
+        "call": 29,
+        "command_sha256": "d6eb998f79867c2b0cae8924d491e7728c52c14216c9b74071b778e96cd87b23"
+      },
+      "locator_before_edit_trace_review": true,
+      "edited_source_paths": [
+        "src/werkzeug/urls.py",
+        "src/werkzeug/wsgi.py"
+      ],
+      "locator_paths_overlapping_patch": [
+        "src/werkzeug/urls.py"
+      ],
+      "read_file_calls_after_lookup_before_edit": 18,
+      "skill_metadata_loads": 1,
+      "agent_error": null,
+      "trace_sha256": "2987555dd13f44a06a6c2e2076eabbe75286272578b928065ba3d0a697f526fa",
+      "patch_sha256": "42cad58de83ce42ed54a497c8112549bdf9cb42ac593f1f83308c4e2ba0dfbf7"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "control",
+      "grade": "FAIL",
+      "first_four_tools": [
+        "run_command",
+        "run_command",
+        "read_file",
+        "run_command"
+      ],
+      "startup_at_calls_1_to_3": false,
+      "lookup_events": [],
+      "first_edit_frozen_metric": null,
+      "first_edit_trace_review": null,
+      "metric_correction": null,
+      "locator_before_edit_trace_review": false,
+      "edited_source_paths": [],
+      "locator_paths_overlapping_patch": [],
+      "read_file_calls_after_lookup_before_edit": 0,
+      "skill_metadata_loads": 0,
+      "agent_error": null,
+      "trace_sha256": "521b9fa59458adc0409ecbdc681024a91f1f9860c96b23fc7432c09cc8939987",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "control",
+      "grade": "FAIL",
+      "first_four_tools": [
+        "run_command",
+        "read_file",
+        "run_command",
+        "read_file"
+      ],
+      "startup_at_calls_1_to_3": false,
+      "lookup_events": [],
+      "first_edit_frozen_metric": 7,
+      "first_edit_trace_review": 7,
+      "metric_correction": null,
+      "locator_before_edit_trace_review": false,
+      "edited_source_paths": [
+        "repro.yaml",
+        "src/cfnlint/rules/resources/properties/StringLength.py"
+      ],
+      "locator_paths_overlapping_patch": [],
+      "read_file_calls_after_lookup_before_edit": 0,
+      "skill_metadata_loads": 0,
+      "agent_error": null,
+      "trace_sha256": "0fa1dad1a6effd3c1beab2311f4a7c4fd9ed9dd5676e7f4b369467c3ada5c5bd",
+      "patch_sha256": "5fc4f67faa13872354db32f704c7cf39d85b65e69f829b00fad2ce323b68f4fc"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "candidate",
+      "grade": "FAIL",
+      "first_four_tools": [
+        "load_skill",
+        "run_skill_script",
+        "run_command",
+        "read_file"
+      ],
+      "startup_at_calls_1_to_3": true,
+      "lookup_events": [
+        {
+          "call": 3,
+          "status": "ok",
+          "contains_complete_body": true,
+          "returned_python_paths": [
+            "src/cfnlint/rules/resources/properties/Properties.py",
+            "src/cfnlint/rules/resources/properties/StringLength.py"
+          ],
+          "complete_body_paths": [
+            "src/cfnlint/rules/resources/properties/Properties.py"
+          ],
+          "output_characters": 2713
+        }
+      ],
+      "first_edit_frozen_metric": 8,
+      "first_edit_trace_review": 8,
+      "metric_correction": null,
+      "locator_before_edit_trace_review": true,
+      "edited_source_paths": [
+        "repro.yaml",
+        "src/cfnlint/rules/resources/properties/StringLength.py"
+      ],
+      "locator_paths_overlapping_patch": [],
+      "read_file_calls_after_lookup_before_edit": 3,
+      "skill_metadata_loads": 1,
+      "agent_error": null,
+      "trace_sha256": "83b55bb305c49aac9031fb2ee350759058e5022597636f3f6450c667b77e4c56",
+      "patch_sha256": "748f88d45d60990407d0fedca2df2f858ec29ee2e3bb91446e03d4e5acc35603"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "candidate",
+      "grade": "PASS",
+      "first_four_tools": [
+        "load_skill",
+        "run_skill_script",
+        "run_command",
+        "write_file"
+      ],
+      "startup_at_calls_1_to_3": true,
+      "lookup_events": [
+        {
+          "call": 3,
+          "status": "ok",
+          "contains_complete_body": true,
+          "returned_python_paths": [
+            "src/cfnlint/rules/resources/iam/Permissions.py"
+          ],
+          "complete_body_paths": [
+            "src/cfnlint/rules/resources/iam/Permissions.py"
+          ],
+          "output_characters": 4155
+        }
+      ],
+      "first_edit_frozen_metric": 4,
+      "first_edit_trace_review": 4,
+      "metric_correction": null,
+      "locator_before_edit_trace_review": true,
+      "edited_source_paths": [
+        "src/cfnlint/rules/resources/iam/Permissions.py"
+      ],
+      "locator_paths_overlapping_patch": [
+        "src/cfnlint/rules/resources/iam/Permissions.py"
+      ],
+      "read_file_calls_after_lookup_before_edit": 0,
+      "skill_metadata_loads": 1,
+      "agent_error": null,
+      "trace_sha256": "ad93a265304f6c7c5da7f31a903b4e03cc8cd2d2fbf4e4e9e1635d99b969ddcd",
+      "patch_sha256": "845b6b99ac6c1be07360b1f54d847ba6b3707bfa95cd2b991d38e28952c636e3"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "control",
+      "grade": "PASS",
+      "first_four_tools": [
+        "run_command",
+        "read_file",
+        "run_command",
+        "run_command"
+      ],
+      "startup_at_calls_1_to_3": false,
+      "lookup_events": [],
+      "first_edit_frozen_metric": 11,
+      "first_edit_trace_review": 11,
+      "metric_correction": null,
+      "locator_before_edit_trace_review": false,
+      "edited_source_paths": [
+        "src/cfnlint/rules/resources/iam/Permissions.py"
+      ],
+      "locator_paths_overlapping_patch": [],
+      "read_file_calls_after_lookup_before_edit": 0,
+      "skill_metadata_loads": 0,
+      "agent_error": null,
+      "trace_sha256": "e416a8b1ea25d7d792b42fe988e0271fdc8b653d9a963ea39fcddbe76343cd47",
+      "patch_sha256": "845b6b99ac6c1be07360b1f54d847ba6b3707bfa95cd2b991d38e28952c636e3"
+    }
+  ],
+  "original_gate_unchanged": {
+    "pass": false,
+    "scheduled_attempts": 8,
+    "recorded_attempts": 8,
+    "distinct_tasks": 4,
+    "repositories": 3,
+    "complete": true,
+    "wins": [
+      "werkzeug_2692"
+    ],
+    "losses": [],
+    "ties": [
+      "click_2397",
+      "cfn-lint_3947",
+      "cfn-lint_4023"
+    ],
+    "incomplete_pairs": [],
+    "both_solved_controls_preserved": false,
+    "joint_solve_cost_ratios": {
+      "agent_seconds": 0.6873478049532931,
+      "physical_model_calls": 0.6666666666666666,
+      "output_tokens": 0.717025940811107
+    },
+    "per_pair_cost_ratios": {
+      "cfn-lint_4023": {
+        "agent_seconds": 0.6873478049532931,
+        "physical_model_calls": 0.6666666666666666,
+        "output_tokens": 0.717025940811107
+      }
+    },
+    "within_cost": true,
+    "candidate_protocol_clean": true,
+    "locator_before_winning_edit": false,
+    "decision": "PARK"
+  },
+  "gate_with_writelines_detection": {
+    "pass": false,
+    "scheduled_attempts": 8,
+    "recorded_attempts": 8,
+    "distinct_tasks": 4,
+    "repositories": 3,
+    "complete": true,
+    "wins": [
+      "werkzeug_2692"
+    ],
+    "losses": [],
+    "ties": [
+      "click_2397",
+      "cfn-lint_3947",
+      "cfn-lint_4023"
+    ],
+    "incomplete_pairs": [],
+    "both_solved_controls_preserved": false,
+    "joint_solve_cost_ratios": {
+      "agent_seconds": 0.6873478049532931,
+      "physical_model_calls": 0.6666666666666666,
+      "output_tokens": 0.717025940811107
+    },
+    "per_pair_cost_ratios": {
+      "cfn-lint_4023": {
+        "agent_seconds": 0.6873478049532931,
+        "physical_model_calls": 0.6666666666666666,
+        "output_tokens": 0.717025940811107
+      }
+    },
+    "within_cost": true,
+    "candidate_protocol_clean": true,
+    "locator_before_winning_edit": true,
+    "decision": "PARK"
+  },
+  "frozen_readout_or_execution_changed": false,
+  "budget_note": "Trace call indices include skill metadata loading and submission. The preserved official harness charges installation and lookup against its configured 28-action budget; metadata loads are additional model/tool exchanges, retained in physical-request totals.",
+  "interpretation": "Activation and useful localization are separate. A lookup before an eventual patch does not by itself establish causal solve lift. This audit does not relax any gate or trigger inference."
+}

@@ -1,0 +1,46 @@
+# Keep the evidence scripts, not model weights or gated competition data, in Git.
+official/*
+!official/probes/
+official/probes/__pycache__/
+.venv*/
+runs/
+submissions/
+benchmarks/
+experiments/ledger.jsonl
+experiments/adjudications.jsonl
+experiments/campaign-v1/
+trajectories/
+diagnostics/truncated-tool-output/
+
+# Added 2026-10-26 for the first GitHub push (private backup).
+# Large binaries and archives stay local (GitHub: 100 MB per file, 2 GB per push).
+# A machine-local size cutoff (>1 MB data files) lives in .git/info/exclude.
+*.tgz
+*.tar
+*.tar.gz
+*.gz
+*.safetensors
+*.parquet
+*.whl
+*.wheelbin
+*.bin
+*.part[0-9]*
+*.pyc
+__pycache__/
+*.exe
+*.obj
+*.zip
+!eval/packages/**/submission.zip
+!submissions/**/submission.zip
+# Gated task records (carry reference patches): keep local only.
+**/tasks.jsonl
+# Secrets, if any ever land here.
+.env
+*.env
+kaggle.json
+*credentials*.json
+*.pem
+# Extracted task repositories (task-snapshot content): keep local only.
+eval/dev-loop/20261023-1032-independent-pairs/intake/
+eval/dev-loop/20261023-1400-contract-audit/public/
+**/snapshots/

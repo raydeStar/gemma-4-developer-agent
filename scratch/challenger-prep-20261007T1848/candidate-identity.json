@@ -1,0 +1,30 @@
+{
+  "candidate": "reproducer-fidelity-v1",
+  "changed_fields": [
+    "instruction"
+  ],
+  "instruction_added": "For any reproduction you choose to write, preserve the issue-relevant triggering input and assert the expected behavior when checking the repair; a zero exit code or success message alone is insufficient.",
+  "archive_sha256": "50a4eacfaf871c387dce317b13510cb41757d1d6e209be618ab384b97208c417",
+  "member_sha256": {
+    "agent.yaml": "f220c956a83ccb621734197f5a3892b3ad26eb6c43d8d95f6437fd9d984faeb5",
+    "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+  },
+  "baseline_archive_sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d",
+  "baseline_member_sha256": {
+    "agent.yaml": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+    "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+  },
+  "historical_grounded_member_sha256": {
+    "agent.yaml": "310b2bc8dfd34c74e6cb8754885814a5b2cf7656bdfe77330f1f5d36aa415eeb",
+    "eval_config.yaml": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+  },
+  "evaluation": {
+    "timeout_seconds": 60,
+    "max_tool_calls": 60,
+    "max_time_minutes": 4,
+    "max_turns": 40
+  },
+  "repair_benefit": "UNMEASURED",
+  "promotion": "NOT_AUTHORIZED",
+  "new_cpu_verification": "Original archive hashes, exact member identities, one changed YAML field and identical evaluation bytes verified. No existing test rerun."
+}

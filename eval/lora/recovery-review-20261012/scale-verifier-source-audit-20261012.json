@@ -1,0 +1,52 @@
+{
+  "at_utc": "2026-10-12T21:40:53.241366+00:00",
+  "state": "PINNED_UPSTREAM_FALSE_POSITIVE_PATHS_REPRODUCED",
+  "scope": "Three synthetic fake-session cases against the unmodified pinned run_tests_with_runner. No real task, test patch or container.",
+  "source_url": "https://raw.githubusercontent.com/AweAI-Team/AweAgent/b38414e5dc9c7c51f2ec48318b718af0c8852060/aweagent/core/eval/utils.py",
+  "source_commit": "b38414e5dc9c7c51f2ec48318b718af0c8852060",
+  "source_sha256": "46c2019c56e5441f549198970b3dc76e4b6472c7f020beca93a34c966bed4731",
+  "cases": [
+    {
+      "name": "success_marker_despite_timeout_exit",
+      "exit_code": 124,
+      "stdout": "<pytest>true</pytest>",
+      "our_required_classification": "ERROR",
+      "expected_tests": 2,
+      "upstream_accepted": true,
+      "upstream_details": {
+        "marker": "pytest_true",
+        "exit_code": 124
+      }
+    },
+    {
+      "name": "one_pass_for_two_expected_tests_without_xml",
+      "exit_code": 0,
+      "stdout": "1 passed in 0.01s",
+      "our_required_classification": "INCOMPLETE",
+      "expected_tests": 2,
+      "upstream_accepted": true,
+      "upstream_details": {
+        "source": "pytest_summary",
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "success_marker_with_one_skipped_test",
+      "exit_code": 0,
+      "stdout": "1 passed, 1 skipped\n<pytest>true</pytest>",
+      "our_required_classification": "INCOMPLETE",
+      "expected_tests": 2,
+      "upstream_accepted": true,
+      "upstream_details": {
+        "marker": "pytest_true",
+        "exit_code": 0
+      }
+    }
+  ],
+  "historical_dataset_error_rate_established": false,
+  "inference_calls": 0,
+  "container_calls": 0
+}

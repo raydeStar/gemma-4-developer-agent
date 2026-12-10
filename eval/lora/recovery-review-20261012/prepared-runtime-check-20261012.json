@@ -1,0 +1,141 @@
+{
+  "at_utc": "2026-10-12T22:57:45.488272+00:00",
+  "state": "PREPARED_RUNTIME_INTEGRATION_SYNTHETICALLY_VERIFIED",
+  "previous_goal_turn": "PROGRESS: all five approved CPU follow-ups passed and closed; 11/16 environments now have passing initial controls.",
+  "test_history": [
+    {
+      "tests": 11,
+      "passed": 10,
+      "failed": 1,
+      "exit_code": 1,
+      "cause": "Fixture stopped after submit_patch, but installed ADK requests the final textual response. Submission itself succeeded."
+    },
+    {
+      "tests": 11,
+      "passed": 11,
+      "exit_code": 0
+    },
+    {
+      "tests": 15,
+      "passed": 13,
+      "errors": 2,
+      "exit_code": 1,
+      "cause": "Two new fixtures tried to mutate frozen EvaluationBudget.turns. Fixed by replacing the budget value; no task execution occurred."
+    },
+    {
+      "tests": 15,
+      "passed": 15,
+      "exit_code": 0
+    }
+  ],
+  "final_distinct_test_methods_passed": 15,
+  "scope": "Installed swegemma/ADK loop, scripted BaseLlm and compiler fixture, fake Docker API backed by real POSIX subprocesses, files and Git. No Docker daemon task or real model.",
+  "verified": [
+    "Local function copies bypass all seven normal setup mutations and validate the prepared manager lifecycle.",
+    "Read/write/edit/run/status/submit tools, workspace tree, built-in path guidance and fallback diff use the declared repository root.",
+    "User problem text and arbitrary command strings are not rewritten.",
+    "Explicit and fallback patches use the pinned initial commit; no new baseline commit or tag is created.",
+    "Missing, boolean, string or out-of-range exit codes stop the episode; no success inference or automatic retry.",
+    "Failed fallback indexing does not produce a valid patch.",
+    "Unknown execution and failed boundary save still clean up the owned fixture and do not ask the model again.",
+    "Changed config, writable layers, dirty Git and device access are rejected before agent execution.",
+    "Unowned containers are neither executed nor removed.",
+    "Path traversal and external symlinks are rejected; internal symlinks, newline paths and opaque bytes transfer correctly."
+  ],
+  "supported_collection_registry": [
+    "run_command",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "semantic_differences": [
+    "Dedicated prepared image instead of normal harness environment installation/extraction.",
+    "Explicit task repository root rather than hardcoded /workspace.",
+    "Pinned baseline commit instead of creating _swegemma_baseline or falling back to mutable HEAD.",
+    "Unknown command state aborts rather than becoming exit zero; file transfers have explicit byte caps.",
+    "Graph tools and submission skills are not covered by this six-tool adapter test."
+  ],
+  "remaining": [
+    "Whole-container filesystem/config capture and restore, supported quiescence, ephemeral mounts and host-runtime identity.",
+    "Durable export of exact command byte observations and capture receipts with the wire/context evidence.",
+    "Prepared-image creation from an admitted task initial state, with no evaluator-only patches/files included.",
+    "Actual frozen bundle compilation, complete transport/tokenizer integration and live serving parity.",
+    "Five unready roster tasks; teacher/provider/engine choice, one-action continuation and hard cost limits."
+  ],
+  "historical_source_bindings_reverified": 83,
+  "installed_source_identities": {
+    "swegemma.harness.agent_runner": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/harness/agent_runner.py",
+      "sha256": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18"
+    },
+    "swegemma.context": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/context.py",
+      "sha256": "97f06280c50df3132d1af7ef6126884b66b48887a1cf94b293af01e5907dc2a7"
+    },
+    "swegemma.tools.workspace": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/tools/workspace.py",
+      "sha256": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6"
+    },
+    "swegemma.tools.execution": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/tools/execution.py",
+      "sha256": "ff4df981ae1070334665ce8ab726c231e139ac5cf34bb5ebc4660eada28a7b2d"
+    },
+    "swegemma.tools.base": {
+      "path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/tools/base.py",
+      "sha256": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281"
+    }
+  },
+  "source_hashes": {
+    "eval/lora/recovery-review-20261012/collection-combined-check-20261012.json": "55ec74d8e19779d6c18e60ea8b45eec8b45c2493149de938aab35bc0f165c22a",
+    "dev/lora/recovery_provider.py": "52adcb7c0b9c616c36e185c9a23ef00179908c72e8e169565d1118b59dc89df3",
+    "dev/lora/recovery_runner.py": "a44bd91789b72758d62b31bfa78e5130c67bfa449ebca5fab99300ae526caa18",
+    "dev/lora/recovery_wire.py": "2c2d16413a465ef8833405e13ee116d6287db3a3851915102803925130bdde2e",
+    "dev/lora/recovery_capsule.py": "7902caa0a47a3e0f6baff94e7bd28cfb2cb9c3ec1cffa14713479c2f309da902",
+    "dev/lora/test_recovery_collection.py": "12170d7374780687d81f86f6c99ca0c39b5fb7a49da254268c509ccd758a4fad",
+    "dev/lora/check_collection_environment_metadata.py": "82141e7c3555326e4ee197b436ce9825e8c5d9bae2deb1d5932961ad8ddf05fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/result.json": "fd5bf11aec8d7a6057c1c857b6612024385a931a211dc94a91d9ace00868646a",
+    "eval/lora/recovery-review-20261012/prospective-roster/missing-image-build-inputs/receipt.json": "05b2074f82f8063095ff0f883ac74391ab78f973cdf2a4a40ef5b204aa2f5063",
+    "dev/lora/collection_environment_control_v3.py": "52345f4b41982d28d83167e37262bcd9aa57c90f694bef9064944a33e1566ce8",
+    "dev/lora/recovery_verification_v2.py": "d61e7675edbb5fcb9993c573d5526deed77015e9d87121a774129c376d008a5d",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "dev/lora/collection_patch_paths.py": "596d312f82e1409fa3c6939bac4d773ce53658e088d00707437bbeaef0f772fe",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/proposal.json": "ebaacbd22e69468080b88e91294eda50f2dd0f7f4006fb36c59d7d79ac47c7c5",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr314.receipt.json": "c68ee3796c8909ef4d2d1f3f67bfa5fb76d1e0f36b94bed9bcc362467815a8aa",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr314.manifest.json": "b6a2b134fdee05f7d064fd1c69295c2424752f0135a13b5ceed2a9123f688392",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/dbt-labs_dbt-common_pr314.json": "86640baf6d042fb93653ffdf3c73a5286ddb4b45d045b60527161ea033530024",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr323.receipt.json": "889d6b75ec6f3865d6ccb8405dd7d4081114f7c7adb9831b1320affc5a99a9d6",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr323.manifest.json": "30dc734e297ecf456451f463d8152dff227fddc9a1bb481f8f585907b5ce0dfb",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/dbt-labs_dbt-common_pr323.json": "82351c78f0b5f4b802dc38fc54b80c7da93b14318ce374722f0116b68fab32d5",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr1047.receipt.json": "1949f3158600968be0c92060dad370286584eaa6e56d4b925245fd0d57d784c0",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr1047.manifest.json": "1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/frictionlessdata_frictionless-py_pr1047.json": "e82458330b2735ae99ea7801214a538662adf0d9177b73262d0629acd5471950",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr1095.receipt.json": "5d30c46d213697065e7c17fa5765433c1225f595380e636f915dd420d2ac4661",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr1095.manifest.json": "e1813e16b2d42139d896d4eb45aa28eac9e7a3fa16f343d669e9a7db6e15cc73",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/more-itertools_more-itertools_pr1095.json": "77f10a6ea7fa0d6217e4d36f8e0a75e6359db6c904d210f801c1109f61a82720",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr503.receipt.json": "ed3d1fdadb1e6af609a1456778531b933e3fdc3e5eb7f0749d64e2f470e0da54",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr503.manifest.json": "62d2925a64552238a0ecb8dd902b9ae142fd5eeda2a4a0027dcb14189e6ca0cf",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/more-itertools_more-itertools_pr503.json": "a370e6754454636cfa2798841aff694ab1365aead1cb078acc8e8bb7ac83246e",
+    "dev/lora/recovery_prepared_runtime.py": "e84a6508d3ce0f43cff10de927b54a4dbd96f8df448e53e894b28e52a9f27d70",
+    "dev/lora/recovery_runner_v2.py": "c39647120fe1fcaaed27b4b7dc26f28aa5bc684edf3aa41986f17657b11a65a0",
+    "dev/lora/test_recovery_prepared_runtime.py": "b299299d8741174b2696ebc128f5cb21ce0aee2d862c9314c0b2fd3fae734eb6",
+    "dev/lora/record_prepared_runtime_check.py": "a306361105eb2cc1791c0bb3b854a284c3f29ff7d9258eb23b5e6c08cd4051fe"
+  },
+  "real_task_test_invocations": 0,
+  "new_containers": 0,
+  "inference_calls": 0,
+  "paid_calls": 0,
+  "gpu_calls": 0,
+  "training_examples_admitted": 0,
+  "whole_runtime_restore_verified": false,
+  "campaign_launchable": false,
+  "owner_gpu_hold": "Active; no local GPU job or timer restart."
+}

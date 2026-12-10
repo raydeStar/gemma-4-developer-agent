@@ -1,0 +1,50 @@
+{
+  "label": "TIER1-PROXY",
+  "status": "ERROR",
+  "operation": "prepare",
+  "error_type": "ReadTimeoutError",
+  "error_sha256": "d1abca52671437df01e85752e3be73ca73f73807bfe24e660b0518544864c563",
+  "error_code": "OPAQUE_EXCEPTION",
+  "frames": [
+    {
+      "file": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v2/worker.py",
+      "line": 450,
+      "function": "<module>"
+    },
+    {
+      "file": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v2/worker.py",
+      "line": 162,
+      "function": "prepare_task"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/models/images.py",
+      "line": 467,
+      "function": "pull"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/docker/api/client.py",
+      "line": 365,
+      "function": "_stream_helper"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/urllib3/response.py",
+      "line": 1134,
+      "function": "read"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/urllib3/response.py",
+      "line": 1045,
+      "function": "_raw_read"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/contextlib.py",
+      "line": 158,
+      "function": "__exit__"
+    },
+    {
+      "file": "/home/raydestar/gemma4-recon/.venv-harness/lib/python3.12/site-packages/urllib3/response.py",
+      "line": 934,
+      "function": "_error_catcher"
+    }
+  ]
+}

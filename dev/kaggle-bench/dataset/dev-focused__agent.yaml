@@ -1,0 +1,25 @@
+agent_class: LlmAgent
+name: baseline
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: |-
+  Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch.
+
+  You have a limited number of turns and a 32k-token context, so work economically:
+  - Locate code with `grep -n` through run_command, then read only the relevant region with read_file start_line/end_line, about 60 lines at a time. Do not re-read lines you have already seen.
+  - Make small, targeted changes with edit_file. Do not rewrite whole files.
+  - Put any scratch or reproduction scripts under /tmp, not in the repository.
+  - Once the fix is in place, run the most relevant existing tests, then call submit_patch.
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config:
+  temperature: 0.2
+  top_p: 0.95
+  top_k: 64
+  max_output_tokens: 16384
+  thinking_config:
+    include_thoughts: true

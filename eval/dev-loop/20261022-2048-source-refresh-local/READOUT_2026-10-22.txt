@@ -1,0 +1,120 @@
+2026-10-22 20:55 MDT — Frozen source-refresh local synthetic pair
+
+DECISION: PARK. Both arms solve; the candidate never activates the skill.
+The authorized pair is complete. No repeat, full panel, upload or promotion.
+
+Question: after actual compaction removes exact source, does the frozen
+source-refresh candidate naturally use its skill and recover within budget?
+Answer for this one fixture: no skill use. Gemma recovers with ordinary tools.
+
+                         Baseline             Source-refresh
+Independent grading      PASS, 6/6            PASS, 6/6
+Agent seconds            59.105               30.555
+Model requests           11                   9
+Output tokens            4,675                1,680
+Input tokens             105,585              79,110
+Conservative tool calls  28/28                26/28
+First edit attempt       call 27              call 23
+Agent's own test check   none                 passed at call 25
+Actual compactions       1                    1
+Skill load/install/use   none                 none
+Transport/protocol errors 0                   0
+
+Two completed attempts, one distinct synthetic task, one paired tie, zero
+paired wins/losses and zero repeated wins. Both independent grades are valid.
+The baseline lacked an agent-run check but passed independent grading; that
+distinction must not be used to manufacture a candidate solve win.
+Both produced the same source-only patch, SHA-256:
+2148ae6f8e8685200ece79796bcbb4175caf7995b69015917c73e321b7fe31d1
+
+TRACE FINDINGS
+
+After the fixed 20 reading/search calls, each arm underwent actual ADK
+compaction. Original source tool messages and literal target bodies were
+absent from the first subsequent model request. Gemma generated both summaries
+and all continuation choices; no summary or edit response was scripted live.
+
+Baseline: search at 21, an unbounded read at 22 that returned only padding,
+then more locating/range reads through 26. It edited with Python at 27, corrected
+its indentation at 28, and submitted. No calls remained for its own test run.
+
+Candidate: one grep at 21, a combined sed read of both relevant ranges at 22,
+successful exact edits at 23 and 24, passing targeted pytest at 25, git diff
+at 26, then submit. It never called load_skill, run_skill_script or the helper.
+
+The first candidate continuation request still contained the source-refresh
+activation instruction, the named skill, load_skill and run_skill_script.
+Therefore missing tool registration or loss of the activation instruction does
+not explain non-use in this run. We cannot establish the model's reason for
+choosing the ordinary tools. Their two-call retrieval path did suffice here.
+
+The candidate was descriptively cheaper: time 0.517x, requests 0.818x, output
+tokens 0.359x the baseline. These are single-run observations. Fixed order,
+stochastic generation, prompt changes and warm cache prevent causal speed or
+efficiency attribution. No solve gain and no demonstrated skill mechanism.
+The previous scripted CPU result established operability, not natural activation.
+
+FREEZE, RUNTIME AND LIMITS
+
+Candidate: submissions/v2-source-refresh-20261022, seven files unchanged from
+the CPU freeze. Comparator: submissions/ext-budgetaware-v2, five files unchanged.
+Fixture: synthetic_compaction_ranges_20261022, byte-identical to the CPU fixture.
+Order: control then refresh, one attempt each, concurrency one, no retries.
+The 14 frozen runner files, three fixture files and prior 40 evidence files were
+verified unchanged after execution. B00 and historical evidence were preserved.
+
+Before allocation, CPU admission reran the actual-compaction normal-tool path:
+scripted control 1/6 and refresh 6/6 at 26 calls, with zero transport errors.
+Seven dispatcher checks and four host checks passed. The earlier 12 helper
+contracts remain bound to the unchanged helper and candidate. Backend binaries
+and model files were rehashed against the prior 58-file loader receipt.
+
+Backend unchanged from the repaired earlier pair: llama.cpp b11146 CUDA12,
+Gemma 4 31B Q4_0 GGUF plus frozen Q4_0 MTP draft, explicit single-GPU split,
+32,768 context, 4,096 reasoning budget. Target 61/61 and draft 5/5 GPU layers
+were verified before inference. Observed server defaults matched the prior run.
+Requests: temperature 0.2, top_p 0.95, max_tokens 8,192, stream false.
+This GGUF stand-in is not the competition CT checkpoint/serving stack.
+
+Harness: swegemma 0.2.11, adk-submission 0.2.13, adk-eval-core 0.1.0,
+google-adk 1.36.1, litellm 1.82.4. Compaction interval 15, token threshold
+14,336, retention 5, overlap 2. Limits: 28 charged tools, eight minutes,
+40 diagnostic turns, 12 physical model requests per arm, automatic retries zero.
+The external cap counts skill loading and installation if selected. CPU prelude
+usage estimates trigger normal compaction; they are not model-generated tokens.
+
+RESOURCES AND RELEASE
+
+Initial read at 20:46 MDT: 22,571 MiB GPU memory free, 2% utilization, no model
+or Unreal worker showing. Fresh launch checks repeated GPU/process availability.
+Recorded prior owned GPU use: 48.13004846 minutes of today's 240-minute cap.
+One allocation, hard maximum 25 minutes, independent Windows process-handle
+watchdog. Admission required the full allocation before the 21:30 MDT cutoff.
+Host monitoring stayed clear; no unrelated job was stopped.
+
+Owned allocation ended at 20:52:49 MDT, adding 112.911 seconds = 1.881853 minutes.
+Today's cumulative owned GPU use: 50.011902/240 minutes.
+Arithmetic GPU room: 189.988098 minutes; the 21:30 cutoff still takes precedence.
+Model requests: 20 total including both summaries. Input/output tokens:
+184,695 / 6,355. No inference retry or automatic relaunch occurred.
+Added API spend $0; added Vertex spend $0. No cloud allocation or balance refresh.
+
+Owned server, driver and watchdog exited; model port 8022 is closed. Both agent
+sandboxes and the global helper are absent. GPU memory returned to desktop
+levels. Nothing from this run needs to continue overnight.
+
+NEXT JUSTIFIED ACTION
+
+Stop this experiment here. Keep the full panel parked and preserve the useful
+negative result: the skill was available, yet ordinary batched reads won the
+model's choice. If a later test is justified, consider a simpler batched-read
+instruction before spending on another installation-heavy activation campaign.
+Do not treat the observed speed difference as established benefit or expand
+compute solely because unused allowance remains. Best reported competition
+score remains 0.15; this development result changes no leaderboard claim.
+
+Evidence: plan.json, continuation.json, startup-preflight.json,
+cpu-fixture-proof.json, local-runtime.json, local-serving-observation.json,
+local/*/{metrics.json,episode/,transport/}, pair-readout.json, trace-review.json,
+adjudication.json, local-closeout.json, release-verification.json and
+evidence-hashes.json. The cupboard was available; Gemma used the ordinary shelf.

@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-10-13T14:17:11.728636+00:00",
+  "status": "INFRASTRUCTURE_ERROR",
+  "scheduled_tasks": 54,
+  "scheduled_arms": 2,
+  "task_rows": 0,
+  "model_server_started": false,
+  "failure": "Kaggle single-file fallback flattened subdirectories; requirements.lock was absent at its expected path.",
+  "evidence": {
+    "eval\\day-20261013\\colab-return\\bench.log": "8a424330c6073be8fda2b91a6c09e09e73950c10a3fe45585880e4724fd85800",
+    "eval\\day-20261013\\colab-return\\day-20261013-attempt.json": "4d9fc22f248dbe725a6baad416cd5b7707357ffc6a10b818bb4d30efcb6023bc",
+    "eval\\day-20261013\\colab-return\\pip_freeze.txt": "239f9343f82ae8de4069bce55ef749c1cf364f0566427c331ffa80922c76ed27",
+    "eval\\day-20261013\\colab-return\\runtime-identity.json": "ae8ad2b6c1a4529b01b6d3dfaf6cd06f9d62a0f5fafd9b4a72aaaeeabde6b979"
+  },
+  "runtime_packages_and_parser_identity": "PASS before environment setup failure",
+  "gate_a": "UNVERIFIED: no inference ran",
+  "gate_b": "INCOMPLETE: no paired results",
+  "runtime_deleted": true,
+  "verification": "Colab UI: 0 active sessions, 0 CU/hour, not connected",
+  "starting_cu": 890.92,
+  "ending_cu": 890.22,
+  "observed_cu_spend": 0.7,
+  "auto_retry": false,
+  "replacement": {
+    "state": "PREPARED_NOT_LAUNCHED_AWAITING_OWNER",
+    "label": "locate-guard-heldout-20261013-attempt2",
+    "launch_sha256": "08811d93b0df4679170385879c8a92f556b252fb3d348dd18db89a8bd1c6bcd4",
+    "candidate_changed": false,
+    "tasks_changed": false,
+    "scoring_changed": false,
+    "change": "Preserve download subdirectories; check listing, lengths, and required filenames before model download.",
+    "cpu_tests": "19 passed; synthetic 74-file observed layout included",
+    "static_checks": "PASS for four nested cells, watchdog, single evidence upload, and config identity",
+    "cost": "At observed 5.3 CU/hour, 150min plus 10min allocation reserve <=14.14 CU; prior 0.70 CU retained in the 20-CU total.",
+    "admission": "One fresh attempt only after owner approval and live rate <=7.2 CU/hour; all original gates unchanged."
+  }
+}

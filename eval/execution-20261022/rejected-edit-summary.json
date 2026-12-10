@@ -1,0 +1,831 @@
+{
+  "scope": "Existing v2 generation traces on eligible, already exposed public training tasks; no inference or replay",
+  "eligible_tasks": 202,
+  "excluded_tasks": [],
+  "tasks_audited": 202,
+  "task_runs_audited": 404,
+  "repositories": 20,
+  "missing": [],
+  "summary_sources": [
+    {
+      "path": "eval\\lora-rft-20261020-v2gen\\gen-a\\evidence\\working\\generation\\summary.json",
+      "sha256": "8d49378ccdcf14f4ceec0e89352d546f30022a81596fe6d16fd2bfc20aa74a6b",
+      "time_scale": 1.6,
+      "group_parallel": 6
+    },
+    {
+      "path": "eval\\lora-rft-20261020-v2gen\\gen-b\\evidence\\working\\generation\\summary.json",
+      "sha256": "ad73f7b0f32e0c0c4e570fa8020186c02c9f072ed750b9214def3337b98c4d9a",
+      "time_scale": 1.6,
+      "group_parallel": 6
+    }
+  ],
+  "denied_events": 176,
+  "denied_categories": {
+    "read": 22,
+    "read_or_other_command": 43,
+    "verification_or_python": 12,
+    "mutation": 94,
+    "shell_mutation_unverified": 5
+  },
+  "runs_with_denials": 121,
+  "first_denied_mutation_runs": 79,
+  "first_denied_mutation_distinct_tasks": 61,
+  "first_denied_mutation_repositories": 15,
+  "first_denied_mutation_outcomes": {
+    "unresolved": 75,
+    "resolved": 4
+  },
+  "cases": [
+    {
+      "task": "attrs_760",
+      "arm": "a",
+      "repo": "python-attrs/attrs",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 248.58,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3854",
+      "arm": "a",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 430.7,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3875",
+      "arm": "a",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 639.57,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3908",
+      "arm": "a",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 503.76,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3965",
+      "arm": "a",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": true,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 436.54,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_4045",
+      "arm": "a",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 371.95,
+      "category": "mutation"
+    },
+    {
+      "task": "click_1916",
+      "arm": "a",
+      "repo": "pallets/click",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 293.44,
+      "category": "mutation"
+    },
+    {
+      "task": "click_2333",
+      "arm": "a",
+      "repo": "pallets/click",
+      "resolved": true,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 740.45,
+      "category": "mutation"
+    },
+    {
+      "task": "click_2365",
+      "arm": "a",
+      "repo": "pallets/click",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 271.36,
+      "category": "mutation"
+    },
+    {
+      "task": "click_2397",
+      "arm": "a",
+      "repo": "pallets/click",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 466.34,
+      "category": "mutation"
+    },
+    {
+      "task": "docformatter_213",
+      "arm": "a",
+      "repo": "PyCQA/docformatter",
+      "resolved": false,
+      "step": 34,
+      "tool": "run_command",
+      "elapsed_s": 481.05,
+      "category": "shell_mutation_unverified"
+    },
+    {
+      "task": "docformatter_284",
+      "arm": "a",
+      "repo": "PyCQA/docformatter",
+      "resolved": false,
+      "step": 37,
+      "tool": "edit_file",
+      "elapsed_s": 678.31,
+      "category": "mutation"
+    },
+    {
+      "task": "jinja_1511",
+      "arm": "a",
+      "repo": "pallets/jinja",
+      "resolved": false,
+      "step": 36,
+      "tool": "edit_file",
+      "elapsed_s": 466.55,
+      "category": "mutation"
+    },
+    {
+      "task": "markdown_1359",
+      "arm": "a",
+      "repo": "Python-Markdown/markdown",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 434.61,
+      "category": "mutation"
+    },
+    {
+      "task": "markdown_1414",
+      "arm": "a",
+      "repo": "Python-Markdown/markdown",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 605.82,
+      "category": "mutation"
+    },
+    {
+      "task": "mpmath_922",
+      "arm": "a",
+      "repo": "mpmath/mpmath",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 464.17,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1625",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "run_command",
+      "elapsed_s": 564.89,
+      "category": "shell_mutation_unverified"
+    },
+    {
+      "task": "narwhals_1803",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "run_command",
+      "elapsed_s": 276.37,
+      "category": "shell_mutation_unverified"
+    },
+    {
+      "task": "narwhals_1814",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 299.46,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1869",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 622.69,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1914",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 288.42,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1924",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 34,
+      "tool": "edit_file",
+      "elapsed_s": 603.59,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_2062",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 642.33,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_2106",
+      "arm": "a",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 328.96,
+      "category": "mutation"
+    },
+    {
+      "task": "polyfactory_405",
+      "arm": "a",
+      "repo": "litestar-org/polyfactory",
+      "resolved": false,
+      "step": 34,
+      "tool": "edit_file",
+      "elapsed_s": 691.78,
+      "category": "mutation"
+    },
+    {
+      "task": "polyfactory_472",
+      "arm": "a",
+      "repo": "litestar-org/polyfactory",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 291.81,
+      "category": "mutation"
+    },
+    {
+      "task": "pyfakefs_1011",
+      "arm": "a",
+      "repo": "pytest-dev/pyfakefs",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 394.53,
+      "category": "mutation"
+    },
+    {
+      "task": "pyfakefs_1015",
+      "arm": "a",
+      "repo": "pytest-dev/pyfakefs",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 318.7,
+      "category": "mutation"
+    },
+    {
+      "task": "pystac_1222",
+      "arm": "a",
+      "repo": "stac-utils/pystac",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 238.28,
+      "category": "mutation"
+    },
+    {
+      "task": "pystac_984",
+      "arm": "a",
+      "repo": "stac-utils/pystac",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 490.92,
+      "category": "mutation"
+    },
+    {
+      "task": "seaborn_3216",
+      "arm": "a",
+      "repo": "mwaskom/seaborn",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 289.51,
+      "category": "mutation"
+    },
+    {
+      "task": "seaborn_3217",
+      "arm": "a",
+      "repo": "mwaskom/seaborn",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 500.87,
+      "category": "mutation"
+    },
+    {
+      "task": "seaborn_3394",
+      "arm": "a",
+      "repo": "mwaskom/seaborn",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 482.53,
+      "category": "mutation"
+    },
+    {
+      "task": "werkzeug_2614",
+      "arm": "a",
+      "repo": "pallets/werkzeug",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 502.35,
+      "category": "mutation"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "a",
+      "repo": "pallets/werkzeug",
+      "resolved": true,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 341.44,
+      "category": "mutation"
+    },
+    {
+      "task": "wtforms_551",
+      "arm": "a",
+      "repo": "wtforms/wtforms",
+      "resolved": false,
+      "step": 31,
+      "tool": "run_command",
+      "elapsed_s": 431.96,
+      "category": "shell_mutation_unverified"
+    },
+    {
+      "task": "wtforms_592",
+      "arm": "a",
+      "repo": "wtforms/wtforms",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 362.94,
+      "category": "mutation"
+    },
+    {
+      "task": "wtforms_615",
+      "arm": "a",
+      "repo": "wtforms/wtforms",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 366.61,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3854",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 440.16,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3875",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 633.46,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3908",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 610.51,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3937",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 37,
+      "tool": "edit_file",
+      "elapsed_s": 424.22,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 610.77,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_4009",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 660.45,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": true,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 644.18,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_4051",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 311.72,
+      "category": "mutation"
+    },
+    {
+      "task": "cfn-lint_4116",
+      "arm": "b",
+      "repo": "aws-cloudformation/cfn-lint",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 424.3,
+      "category": "mutation"
+    },
+    {
+      "task": "click_1916",
+      "arm": "b",
+      "repo": "pallets/click",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 470.77,
+      "category": "mutation"
+    },
+    {
+      "task": "click_2271",
+      "arm": "b",
+      "repo": "pallets/click",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 344.26,
+      "category": "mutation"
+    },
+    {
+      "task": "click_2555",
+      "arm": "b",
+      "repo": "pallets/click",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 257.45,
+      "category": "mutation"
+    },
+    {
+      "task": "docformatter_213",
+      "arm": "b",
+      "repo": "PyCQA/docformatter",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 341.79,
+      "category": "mutation"
+    },
+    {
+      "task": "docformatter_284",
+      "arm": "b",
+      "repo": "PyCQA/docformatter",
+      "resolved": false,
+      "step": 33,
+      "tool": "edit_file",
+      "elapsed_s": 564.84,
+      "category": "mutation"
+    },
+    {
+      "task": "jinja_1511",
+      "arm": "b",
+      "repo": "pallets/jinja",
+      "resolved": false,
+      "step": 33,
+      "tool": "edit_file",
+      "elapsed_s": 388.75,
+      "category": "mutation"
+    },
+    {
+      "task": "jinja_2026",
+      "arm": "b",
+      "repo": "pallets/jinja",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 497.03,
+      "category": "mutation"
+    },
+    {
+      "task": "markdown_1359",
+      "arm": "b",
+      "repo": "Python-Markdown/markdown",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 359.84,
+      "category": "mutation"
+    },
+    {
+      "task": "markdown_1494",
+      "arm": "b",
+      "repo": "Python-Markdown/markdown",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 436.55,
+      "category": "mutation"
+    },
+    {
+      "task": "mpmath_881",
+      "arm": "b",
+      "repo": "mpmath/mpmath",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 315.17,
+      "category": "mutation"
+    },
+    {
+      "task": "mpmath_902",
+      "arm": "b",
+      "repo": "mpmath/mpmath",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 424.5,
+      "category": "mutation"
+    },
+    {
+      "task": "mpmath_903",
+      "arm": "b",
+      "repo": "mpmath/mpmath",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 545.21,
+      "category": "mutation"
+    },
+    {
+      "task": "mpmath_916",
+      "arm": "b",
+      "repo": "mpmath/mpmath",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 339.4,
+      "category": "mutation"
+    },
+    {
+      "task": "mpmath_922",
+      "arm": "b",
+      "repo": "mpmath/mpmath",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 569.57,
+      "category": "mutation"
+    },
+    {
+      "task": "mpmath_944",
+      "arm": "b",
+      "repo": "mpmath/mpmath",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 228.7,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1803",
+      "arm": "b",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 160.29,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1869",
+      "arm": "b",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 440.53,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1914",
+      "arm": "b",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 336.52,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_1924",
+      "arm": "b",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 33,
+      "tool": "edit_file",
+      "elapsed_s": 312.14,
+      "category": "mutation"
+    },
+    {
+      "task": "narwhals_2106",
+      "arm": "b",
+      "repo": "narwhals-dev/narwhals",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 261.71,
+      "category": "mutation"
+    },
+    {
+      "task": "packaging_674",
+      "arm": "b",
+      "repo": "pypa/packaging",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 646.14,
+      "category": "mutation"
+    },
+    {
+      "task": "packaging_734",
+      "arm": "b",
+      "repo": "pypa/packaging",
+      "resolved": false,
+      "step": 32,
+      "tool": "run_command",
+      "elapsed_s": 734.89,
+      "category": "shell_mutation_unverified"
+    },
+    {
+      "task": "polyfactory_436",
+      "arm": "b",
+      "repo": "litestar-org/polyfactory",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 485.98,
+      "category": "mutation"
+    },
+    {
+      "task": "pyfakefs_1011",
+      "arm": "b",
+      "repo": "pytest-dev/pyfakefs",
+      "resolved": false,
+      "step": 33,
+      "tool": "edit_file",
+      "elapsed_s": 536.72,
+      "category": "mutation"
+    },
+    {
+      "task": "pyfakefs_1015",
+      "arm": "b",
+      "repo": "pytest-dev/pyfakefs",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 493.54,
+      "category": "mutation"
+    },
+    {
+      "task": "pyfakefs_1170",
+      "arm": "b",
+      "repo": "pytest-dev/pyfakefs",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 539.26,
+      "category": "mutation"
+    },
+    {
+      "task": "pyfakefs_1181",
+      "arm": "b",
+      "repo": "pytest-dev/pyfakefs",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 520.9,
+      "category": "mutation"
+    },
+    {
+      "task": "pystac_984",
+      "arm": "b",
+      "repo": "stac-utils/pystac",
+      "resolved": false,
+      "step": 32,
+      "tool": "edit_file",
+      "elapsed_s": 648.04,
+      "category": "mutation"
+    },
+    {
+      "task": "seaborn_2813",
+      "arm": "b",
+      "repo": "mwaskom/seaborn",
+      "resolved": false,
+      "step": 39,
+      "tool": "edit_file",
+      "elapsed_s": 510.94,
+      "category": "mutation"
+    },
+    {
+      "task": "werkzeug_2673",
+      "arm": "b",
+      "repo": "pallets/werkzeug",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 304.16,
+      "category": "mutation"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "b",
+      "repo": "pallets/werkzeug",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 394.94,
+      "category": "mutation"
+    },
+    {
+      "task": "wtforms_688",
+      "arm": "b",
+      "repo": "wtforms/wtforms",
+      "resolved": false,
+      "step": 31,
+      "tool": "edit_file",
+      "elapsed_s": 265.83,
+      "category": "mutation"
+    }
+  ]
+}

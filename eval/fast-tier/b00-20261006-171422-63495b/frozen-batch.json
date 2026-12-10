@@ -1,0 +1,2570 @@
+{
+  "label": "TIER1-PROXY",
+  "created_utc": "2026-10-06T23:14:44.823986+00:00",
+  "files": [
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\common.py",
+      "sha256": "eac3b28cc7aa7caf456c1061da5c3800c5663165e554d0b75d92c0e32a4b1c3b",
+      "bytes": 7547
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\runner.py",
+      "sha256": "bee67ff90b8d746772d400f0c4b7b8204ce525fc296ab7b39d7f2b51431f6d33",
+      "bytes": 28071
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\test_fast_tier.py",
+      "sha256": "ab61a4983c2b96fca9fe7029a2ea53e3bde60d053d1ea45eb7a389be7b58821f",
+      "bytes": 3049
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\tier0.py",
+      "sha256": "1f85340f1056dc573eb1cffa70781c64982bcc012528a2ef337d3e9ae1b603f7",
+      "bytes": 13156
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\worker.py",
+      "sha256": "9976dea1121e082796e8d1e630e99b85b019cbb1fb88f337f587c1e5fa82bfaa",
+      "bytes": 24683
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\config.json",
+      "sha256": "1f1aeca3c8761b0249b98ba8478b3a18206f444470526ce5d5e299cd951c3667",
+      "bytes": 1097
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\fixtures\\C01-C02.json",
+      "sha256": "c35d319b5a63d6fae668e959d93995c10a33797f2c7c63f4a1761e8cc2e0a4b2",
+      "bytes": 235530
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\tools\\fast_tier\\B00\\agent.yaml",
+      "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+      "bytes": 422
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-server.exe",
+      "sha256": "7b886298b688509ced3e92b420edd57dd3d665da72c1fc207d7a537be5870352",
+      "bytes": 9216
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf",
+      "sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b",
+      "bytes": 17651001568
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf",
+      "sha256": "53c6d04fd0d2add103ec63c4122a98e0be57fbf1995038689236481805b4a970",
+      "bytes": 349162176
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\cublas64_12.dll",
+      "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "bytes": 100033536
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\cublasLt64_12.dll",
+      "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "bytes": 473551360
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\cudart64_12.dll",
+      "sha256": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "bytes": 553984
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-base.dll",
+      "sha256": "be315e18c795d15658f5d13b4a6e0b4cd534b7d69f6d4093db60ea74b0ada159",
+      "bytes": 795648
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-alderlake.dll",
+      "sha256": "ccd9f3c469b360afd285a2a96c84474483e0be728046f4fdd5b1a71ed735648a",
+      "bytes": 1256448
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-cannonlake.dll",
+      "sha256": "e90b05f511dcc5df41f1a893c2e0aa9d5d20cc1ee41a064b1f85e7ed3c76da5e",
+      "bytes": 1474560
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-cascadelake.dll",
+      "sha256": "d30b718b83994b5fb582486145cbda054d5431f3699da9e938930132777b2530",
+      "bytes": 1459712
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-cooperlake.dll",
+      "sha256": "7c31b2439675d8c4be74a6a84d4d7747805ba9c51253ec4d87e7a3f767048877",
+      "bytes": 1460224
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-haswell.dll",
+      "sha256": "18c5489f5ef7260f198d18ba53056a63bfec625d7f91a9bee1a5226baea167bd",
+      "bytes": 1262592
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-icelake.dll",
+      "sha256": "55a4dde89c6e27142c7f7157b3eca2cbec15ae2ba6bc14172e4d73bb97bca3de",
+      "bytes": 1465856
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-ivybridge.dll",
+      "sha256": "bdca4d6649f1776f74d20698dab32f52d7cce4fd3e216facf6d27a461e7d31c6",
+      "bytes": 1153024
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-piledriver.dll",
+      "sha256": "2daf851d57d4556acafc01cb69626603ce13b7bbbe147ebaa471f67d96b65a8c",
+      "bytes": 1157120
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-sandybridge.dll",
+      "sha256": "6c6edc12155f798bdb6e82bdf905179f921dc250a8bd81f5a494cdeafa3ceb68",
+      "bytes": 1133056
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-sapphirerapids.dll",
+      "sha256": "dd05f6c9dfb65141c8532994d0a55014cbf8f1a0400fe83f8ebded6bef3c46e1",
+      "bytes": 1737216
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-skylakex.dll",
+      "sha256": "8a0b58839ac30b5d72c58808604e33e6f3262a43bd78167e0782f9945357700e",
+      "bytes": 1467904
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-sse42.dll",
+      "sha256": "9f824721d0df4bd8ec6849b1ff550b4d02dcc5d53a016ec41237ffbbd0417f03",
+      "bytes": 958464
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-x64.dll",
+      "sha256": "ff312c4aa238d96ff6297384469235e37dde22a82df442d5b903546cf997b9c2",
+      "bytes": 949248
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cpu-zen4.dll",
+      "sha256": "06660a9ef42529bd49ee9f0fbc517a966c8b188097157c0eff0bbda256bdf75b",
+      "bytes": 1466880
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-cuda.dll",
+      "sha256": "a5a5e1e6c4a7cf9575ad7929dd1b5aca08dfbcbea2002e02b554a4895e03c679",
+      "bytes": 545604608
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml-rpc.dll",
+      "sha256": "a0ce8dca03a4c7dce8c666a908f99ee7ae8ae83ceb410c27d93e9f16cd7d136f",
+      "bytes": 168448
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\ggml.dll",
+      "sha256": "da454325a1cdb658c469983ef78bc7c23a2729394607c2583446db4c19f7bcda",
+      "bytes": 79872
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\libomp.dll",
+      "sha256": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "bytes": 768000
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-batched-bench-impl.dll",
+      "sha256": "492bbe1f6e56159a2b62976f2e56127d4a4cc70b0f605df07bed0528d1660167",
+      "bytes": 61952
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-bench-impl.dll",
+      "sha256": "7516b65ad8499d4a2022f6069bb6b9c164ae3da0b510a28beef4b6b8b27ef28e",
+      "bytes": 398336
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-cli-impl.dll",
+      "sha256": "86ecca1c6ec6fffe31ea10a6632c091b974d0f503cbf1d4ac173b5063688d10c",
+      "bytes": 3296768
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-common.dll",
+      "sha256": "5a07bd8dfb7626476a47b4931e278c82518991b4faf85ce42cde82eb0ce6bb50",
+      "bytes": 7824896
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-completion-impl.dll",
+      "sha256": "0b2d4bff0a64ca77359d186849b725333b2f359b7e85b649cff171758b38e967",
+      "bytes": 134144
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-fit-params-impl.dll",
+      "sha256": "2e5d8f907e6abc792cd8e9b53dfda437db0e8f09f1422e7dd0fbb485d6f5560f",
+      "bytes": 41984
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-perplexity-impl.dll",
+      "sha256": "6a317e19a995deab3407baa4ba483c63e84240b5596ba3c3ae304b80eb9dcadf",
+      "bytes": 194560
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-quantize-impl.dll",
+      "sha256": "338aa3636cf4061f52ba7c2ef61821a01942804e0a06a01c637fb51676a8b214",
+      "bytes": 137216
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-server-impl.dll",
+      "sha256": "64dacf4aa57ae009cba347a4c03ecd9c17d4dc677bec279b507c849a8b351c9e",
+      "bytes": 3284992
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama.dll",
+      "sha256": "8bc4713fde3b48a35c06c6d503c9fd128d349275e6fad6b48d235796c9d9739f",
+      "bytes": 3175936
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\mtmd.dll",
+      "sha256": "592ed18ee70d874c9d80ec0c9eb014258c10d9087462e03f8fc00b9acfb47b9a",
+      "bytes": 1773568
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\isolated_b00_runtime.py",
+      "sha256": "a4acf9841f32f6e088b7541ee4032d3a6f54398733208f73f9d1f0ca958138fe",
+      "bytes": 11221
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\source_binding.py",
+      "sha256": "03b66402abf3036fd3123bd1b249b2d514faf173b5eef6056e87c25961c17d92",
+      "bytes": 1315
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\pinned\\wheels\\swegemma-0.2.7-py3-none-any.whl",
+      "sha256": "27a2f60f8db46c8fef5defc16df722dac0402446c9a6252e7e6b4c280e843c81",
+      "bytes": 117587
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\Codex\\2026-10-05\\task-2\\gemma-eval-contract-2026-10-05\\pinned\\runtime-assets\\adk_submission-0.2.12-py3-none-any.whl",
+      "sha256": "077c438c426e625b9f722081694e1d32856e6f7e932ef625002fc4a11aabdc10",
+      "bytes": 65642
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\competition\\sample_submission\\eval_config.yaml",
+      "sha256": "adb486b67535fa59b427b79d44dafc131176f1f1964d184e16046ed520ede02d",
+      "bytes": 232
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\competition\\sample_submission\\configs\\sampling.yaml",
+      "sha256": "3dab0b2506dae34ce92fef7b380d6073729104b23fe2cf66d44ac1d2f213aa6a",
+      "bytes": 120
+    }
+  ],
+  "config": {
+    "label": "TIER1-PROXY",
+    "contract_root": "C:/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05",
+    "linux_python": "/home/raydestar/gemma4-recon/.venv-harness/bin/python",
+    "data_dir": "/home/raydestar/gemma4-fast-tier/data",
+    "dataset": "SWE-bench/SWE-bench",
+    "dataset_revision": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+    "dataset_sha256": "7812438935be9cbe36049b93c73412d523fb07251bd255813168c38c5fc92454",
+    "expected_tasks": 225,
+    "server": "official/local-compat-bundle/e03i-live-key-runtime/llama-server.exe",
+    "model": "official/gguf-standin/gemma-4-31B_q4_0-it.gguf",
+    "draft": "official/gguf-standin/qat-assistant-q4_0.gguf",
+    "context_per_slot": 32768,
+    "capacity_slot_ceiling": 8,
+    "port": 18341,
+    "seeds": [
+      17,
+      29
+    ],
+    "budget_hours": 12,
+    "halfway_deficit_margin": 0.1,
+    "evaluation": {
+      "timeout_seconds": 60,
+      "max_tool_calls": 10,
+      "max_time_minutes": 1,
+      "max_turns": 50
+    },
+    "sampling": {
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "top_k": 64,
+      "max_output_tokens": 16384,
+      "thinking_budget": 4096
+    }
+  },
+  "panel": {
+    "label": "TIER1-PROXY",
+    "dataset": "SWE-bench/SWE-bench",
+    "revision": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+    "dataset_sha256": "7812438935be9cbe36049b93c73412d523fb07251bd255813168c38c5fc92454",
+    "count": 225,
+    "burned": [
+      "marshmallow-code__marshmallow-1343",
+      "pydicom__pydicom-1256",
+      "pydicom__pydicom-1694",
+      "pylint-dev__astroid-1196"
+    ],
+    "eligible_before_qualification": 221,
+    "source_url": "https://huggingface.co/datasets/SWE-bench/SWE-bench/resolve/c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2/data/dev-00000-of-00001.parquet",
+    "tasks": [
+      {
+        "instance_id": "marshmallow-code__marshmallow-1164",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "1e26d14facab213df5009300b997481aa43df80a",
+        "version": "2.18",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1164:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-1229",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "456bacbbead4fa30a1a82892c9446ac9efb8055b",
+        "version": "3.0",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1229:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-1252",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "b063a103ae5222a5953cd7453a1eb0d161dc5b52",
+        "version": "2.19",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1252:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-1343",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "2be2d83a1a9a6d3d9b85804f3ab545cecc409bb0",
+        "version": "2.20",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1343:latest",
+        "validation_eligible": false,
+        "exclusion_reason": "PRIOR_SOLVER_EXPOSURE",
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-1359",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "b40a0f4e33823e6d0f341f7e8684e359a99060d1",
+        "version": "3.0",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1359:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-1524",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "7015fc4333a2f32cd58c3465296e834acd4496ff",
+        "version": "2.20",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1524:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-1702",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "fa6c7379468f59d4568e29cbbeb06b797d656215",
+        "version": "3.9",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1702:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-1810",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "23d0551569d748460c504af85996451edd685371",
+        "version": "3.12",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1810:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "marshmallow-code__marshmallow-2123",
+        "repo": "marshmallow-code/marshmallow",
+        "base_commit": "5a10e83c557d2ee97799c2b85bec49fc90381656",
+        "version": "3.19",
+        "image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-2123:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1026",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "27872b83b0932cc419116f79e442963cced935bb",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1026:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1031",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "27872b83b0932cc419116f79e442963cced935bb",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1031:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1033",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "a7edb8b582174ed45f2d3859f29261908f5e0ab5",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1033:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1048",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "7fc595a13bcd42e3269c0806f5505ac907af9730",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1048:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1053",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "bc3a9c8efcedd4b686f60ed0e3d3d7548189bb27",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1053:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1072",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "04a523fafbd61bc2e49420963b84ed8e2bd1b3cf",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1072:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1073",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "b105021f7c1a47f888363af5585083fc27aefd4c",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1073:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1089",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "d5d1d66aae4913f0e23b9a79c655efa1bdafe5f4",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1089:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1093",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "11c356f9a89fc88b4d3ff368ce1aae170a97ebd7",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1093:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1138",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "56971c614e7faea3c24013445f1bf6ffe9943305",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1138:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1140",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "6b92d218653633e366241c31e8836c0072739ece",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1140:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1154",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "0b8f24c265d76320067a5ee908a57d475cd1bb24",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1154:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1157",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "0b8f24c265d76320067a5ee908a57d475cd1bb24",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1157:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1160",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "47654a073e0eb2b48b2ccdadb5cade9be0484b73",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1160:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1165",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "b40df75ddbc467a113b87643c1faef073cc37b3e",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1165:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1176",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "f80068c86b9fc14c9395b52fac39a8e9fae5ef27",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1176:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1181",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "8b98768818ee5ad85d9479877533651a2e9dc2cd",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1181:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1186",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "d5d8ffaa9d1201fc943bb0b3e29f7179a65ed995",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1186:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1191",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "0415365031ca8d0b2867f2a2877e0ad9d7098ffc",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1191:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1193",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "684b2478e4e174c5eeb10d49a709bbe947921abc",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1193:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1213",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "40ba4bd5c8b91754aa73e638ed984ab9657847cd",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1213:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1216",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "01a23e31bcb9e4f844c5877a48cd7681406c6696",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1216:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1218",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "40ba4bd5c8b91754aa73e638ed984ab9657847cd",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1218:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1224",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "50dcc7fe412d9e27fe06670b8057e3d8e9ce5b19",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1224:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1225",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "0415365031ca8d0b2867f2a2877e0ad9d7098ffc",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1225:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1239",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "276a30de72a392ff59f798b8850229e9527ff03e",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1239:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1273",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "0e6fea6219618c0da944e6ed686c10f5b1e244a2",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1273:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1296",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "bc0f0ff4e8580797af6672ff7c590caa1c78d6ed",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1296:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1349",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "aba071f707f9025882e57f3e55cc9e3e90e869b2",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1349:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1368",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "93e84041387c80bf8738fe96409a0cfd5852c29a",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1368:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1395",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "26579bec7e65296223503b9e05da4af914af6777",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1395:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1426",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "1893b20a7b755004f561037161c242db24e2870c",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1426:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1448",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "8d0f863da92739669e01ac4da4145e4547638b50",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1448:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1458",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "a0812b12584cfd5e662fa5aeb8972090763a671f",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1458:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1469",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "04e3ffd5ed2b8504e45ee0dc6bc7194d2440012d",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1469:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1478",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "3f397ed44075b01f4ba535750356859195a51b2d",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1478:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1480",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "35af84e9a7bede8dfe86d6d6c73002393544ab5a",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1480:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1518",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "6a94e35ffae279468d59577a1d2fbefdcbf768d9",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1518:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1589",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "bd86597f62013f576670a452869ea88a47c58c01",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1589:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1606",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "c78b50f4337ecbe536a961336ca91a1176efc0e8",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1606:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1616",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "25af86599845f23b0ce57dc1cbe743b3a1e68d1a",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1616:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1623",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "30c62e368529df01faa609d6b38456a7b0db9b53",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1623:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1653",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "faf27fee1fcbae3b7056bd02f9e98b7d6e5cb42d",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1653:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1666",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "209376e288fe7c928fa2e0a1178ffa44612112f7",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1666:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1682",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "ef8ad2fee9840a77d14b0dfd17fc489dd85c9b91",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1682:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1707",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "40e9e978c170bdde4eeee1547729417665dbc34c",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1707:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1719",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "30c62e368529df01faa609d6b38456a7b0db9b53",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1719:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1737",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "5119b4281fa9de8a4dc97002b5c10a6d73c25a4f",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1737:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1738",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "275e6718caf7486cb5b7dcf29acd59499ad51f7f",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1738:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1739",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "909f86dc67eddc88154c9e7bff73fd9d6bfe2e4d",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1739:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1740",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "275e6718caf7486cb5b7dcf29acd59499ad51f7f",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1740:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1764",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "964dc435ca117d47c74da47345ace976b70a471f",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1764:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1782",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "0bc5a53dedd8aa9e553c732a31003ce020bc2f54",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1782:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1822",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "d2fbfb247979282ba1fba6794dec451c0b1e8d57",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1822:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1832",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "80edabe7b37ac798a9202b1424777c0cefbac0fe",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1832:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1852",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "f8b129418025b47ad669ba4802d03348a275e329",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1852:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-1854",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "27a3a07ebc84b11014d3753e4923902adf9a38c0",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1854:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-718",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "3c84edd644fa4db54955e2225a183fa3e0405eb0",
+        "version": "0.5",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-718:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-763",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "0a14b273517a082603cc157faa88a5ab0ac4cac9",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-763:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-807",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "e326fa53038f616d949e4f981dab6187d2ca9470",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-807:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-823",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "a5c24f01e9b420968f5fda0d5c46ce2a4cf2c867",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-823:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-907",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "113917b780d4c7a249b09b197c16568f6212c119",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-907:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pvlib__pvlib-python-980",
+        "repo": "pvlib/pvlib-python",
+        "base_commit": "75369dcabacb6c6c38790cc23825f33f155ad1a9",
+        "version": "0.7",
+        "image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-980:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1000",
+        "repo": "pydicom/pydicom",
+        "base_commit": "14acdd4d767ee55e8e84daeb6f80f81ef4748fee",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1000:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1017",
+        "repo": "pydicom/pydicom",
+        "base_commit": "7241f5d9db0de589b230bb84212fbb643a7c86c3",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1017:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1031",
+        "repo": "pydicom/pydicom",
+        "base_commit": "64f5b8daaa798836579c56912244b7732ab073be",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1031:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1033",
+        "repo": "pydicom/pydicom",
+        "base_commit": "701c1062bf66de2b29df68fa5540be6009943885",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1033:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1048",
+        "repo": "pydicom/pydicom",
+        "base_commit": "00c248441ffb8b7d46c6d855b723e696a8f5aada",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1048:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1050",
+        "repo": "pydicom/pydicom",
+        "base_commit": "00c248441ffb8b7d46c6d855b723e696a8f5aada",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1050:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1069",
+        "repo": "pydicom/pydicom",
+        "base_commit": "30ac743bcaedbc06f0e0d5cef590cb173756eb2d",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1069:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1076",
+        "repo": "pydicom/pydicom",
+        "base_commit": "caf0db105ddf389ff5025937fd5f3aa1e61e85e7",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1076:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1090",
+        "repo": "pydicom/pydicom",
+        "base_commit": "5098c9147fadcb3e5918487036867931435adeb8",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1090:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1139",
+        "repo": "pydicom/pydicom",
+        "base_commit": "b9fb05c177b685bf683f7f57b2d57374eb7d882d",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1139:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1192",
+        "repo": "pydicom/pydicom",
+        "base_commit": "1f099ae0f75f0e2ed402a21702e584aac54a30ef",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1192:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1194",
+        "repo": "pydicom/pydicom",
+        "base_commit": "5e70c1dfe09820023fec519dac4c51bebcb7f60d",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1194:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1228",
+        "repo": "pydicom/pydicom",
+        "base_commit": "8112bb69bfc0423c3a08cb89e7960defbe7237bf",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1228:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1236",
+        "repo": "pydicom/pydicom",
+        "base_commit": "c2c6145d679adc97924d6c8a761a50b8e2819e3f",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1236:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1241",
+        "repo": "pydicom/pydicom",
+        "base_commit": "9d69811e539774f296c2f289839147e741251716",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1241:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1255",
+        "repo": "pydicom/pydicom",
+        "base_commit": "59be4993000cc8af2cd9a4176f15398b6a7875d7",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1255:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1256",
+        "repo": "pydicom/pydicom",
+        "base_commit": "49a3da4a3d9c24d7e8427a25048a1c7d5c4f7724",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1256:latest",
+        "validation_eligible": false,
+        "exclusion_reason": "PRIOR_SOLVER_EXPOSURE",
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1334",
+        "repo": "pydicom/pydicom",
+        "base_commit": "24a86b316441ac3a46e569779627e24482786a8a",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1334:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1365",
+        "repo": "pydicom/pydicom",
+        "base_commit": "bd82f01faf4212f6e43f55a1cc6da17956122d8f",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1365:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1375",
+        "repo": "pydicom/pydicom",
+        "base_commit": "c14bf96040e4cc930db890638b9f190d4ede0a21",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1375:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1413",
+        "repo": "pydicom/pydicom",
+        "base_commit": "f909c76e31f759246cec3708dadd173c5d6e84b1",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1413:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1416",
+        "repo": "pydicom/pydicom",
+        "base_commit": "699c9f0a8e190d463dd828822106250523d38154",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1416:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1428",
+        "repo": "pydicom/pydicom",
+        "base_commit": "674da68db47a71ee6929288a047b56cf31cf8168",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1428:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1439",
+        "repo": "pydicom/pydicom",
+        "base_commit": "506ecea8f378dc687d5c504788fc78810a190b7a",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1439:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1458",
+        "repo": "pydicom/pydicom",
+        "base_commit": "8da0b9b215ebfad5756051c891def88e426787e7",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1458:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1539",
+        "repo": "pydicom/pydicom",
+        "base_commit": "a125a02132c2db5ff5cad445e4722802dd5a8d55",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1539:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1555",
+        "repo": "pydicom/pydicom",
+        "base_commit": "9db89e1d8f5e82dc617f9c8cbf303fe23a0632b9",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1555:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1562",
+        "repo": "pydicom/pydicom",
+        "base_commit": "e1a035a88fe36d466579b2f3940bde5b8b1bc84d",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1562:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1598",
+        "repo": "pydicom/pydicom",
+        "base_commit": "e9fc645cd8e75d71f7835c0d6e3c0b94b22c2808",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1598:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1608",
+        "repo": "pydicom/pydicom",
+        "base_commit": "37dd49e2754a10db22e7cde2ac18aa8afc1f3af6",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1608:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1633",
+        "repo": "pydicom/pydicom",
+        "base_commit": "98ac88706e7ab17cd279c94949ac6af4e87f341d",
+        "version": "2.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1633:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1674",
+        "repo": "pydicom/pydicom",
+        "base_commit": "e77e6586fa38e6f7e98efca80d560d0fea8a9669",
+        "version": "2.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1674:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1694",
+        "repo": "pydicom/pydicom",
+        "base_commit": "f8cf45b6c121e5a4bf4a43f71aba3bc64af3db9c",
+        "version": "2.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1694:latest",
+        "validation_eligible": false,
+        "exclusion_reason": "PRIOR_SOLVER_EXPOSURE",
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-1720",
+        "repo": "pydicom/pydicom",
+        "base_commit": "a8be738418dee0a2b93c241fbd5e0bc82f4b8680",
+        "version": "2.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1720:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-793",
+        "repo": "pydicom/pydicom",
+        "base_commit": "897fe092ae3ef282a21c894b47134233bdd5cdd0",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-793:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-800",
+        "repo": "pydicom/pydicom",
+        "base_commit": "2f3586b6f67383b1ec0c24c4772e65119c3f5261",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-800:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-809",
+        "repo": "pydicom/pydicom",
+        "base_commit": "356a51ab4bc54fd18950041ebc44dbfa1a425a10",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-809:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-811",
+        "repo": "pydicom/pydicom",
+        "base_commit": "7d0889e7143f5d4773fa74606efa816ed4e54c9f",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-816",
+        "repo": "pydicom/pydicom",
+        "base_commit": "3551f5b5a5f8d4de3ed92e5e479ac8c74a8c893a",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-816:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-839",
+        "repo": "pydicom/pydicom",
+        "base_commit": "da9e0df8da28a35596f830379341a379de8ac439",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-839:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-863",
+        "repo": "pydicom/pydicom",
+        "base_commit": "b4b44acbf1ddcaf03df16210aac46cb3a8acd6b9",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-863:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-866",
+        "repo": "pydicom/pydicom",
+        "base_commit": "b4b44acbf1ddcaf03df16210aac46cb3a8acd6b9",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-866:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-897",
+        "repo": "pydicom/pydicom",
+        "base_commit": "b682e1dc71eda183786ad724da25f2fb30b5a621",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-897:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-900",
+        "repo": "pydicom/pydicom",
+        "base_commit": "3746878d8edf1cbda6fbcf35eec69f9ba79301ca",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-900:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-901",
+        "repo": "pydicom/pydicom",
+        "base_commit": "3746878d8edf1cbda6fbcf35eec69f9ba79301ca",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-901:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-903",
+        "repo": "pydicom/pydicom",
+        "base_commit": "88ca0bff105c75a632d7351acb6895b70230fa12",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-903:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-916",
+        "repo": "pydicom/pydicom",
+        "base_commit": "a94cc9996d2c716298c846f2dbba84f9f901e0a7",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-916:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-933",
+        "repo": "pydicom/pydicom",
+        "base_commit": "38436b6824c079564b8760ea6acfa4c0fd3ee9c3",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-933:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-938",
+        "repo": "pydicom/pydicom",
+        "base_commit": "6d8ef0bfcec983e5f8bd8a2e359ff318fe9fcf65",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-938:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-944",
+        "repo": "pydicom/pydicom",
+        "base_commit": "a0300a69a1da1626caef0d9738cff29b17ce79cc",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-944:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-955",
+        "repo": "pydicom/pydicom",
+        "base_commit": "fdd4fc8098920b1cda6127bdc05ff1e542b519fb",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-955:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-958",
+        "repo": "pydicom/pydicom",
+        "base_commit": "40652fc0a18fd9f1204cb3d4b9829e3a8be5cbe0",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-958:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-965",
+        "repo": "pydicom/pydicom",
+        "base_commit": "ee775c8a137cd8e0b69b46dc24c23648c31fe34c",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-965:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-995",
+        "repo": "pydicom/pydicom",
+        "base_commit": "29be72498a4f4131808a45843b15692234ae7652",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-995:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-996",
+        "repo": "pydicom/pydicom",
+        "base_commit": "d21e97c9a35b5c225dc3340faaa7c293e7c8ee9b",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-996:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pydicom__pydicom-997",
+        "repo": "pydicom/pydicom",
+        "base_commit": "41e984c8df5533805ae13cbcf419e6c5f63da30c",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-997:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1030",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "d2ae3940a1a374253cc95d8fe83cb96f7a57e843",
+        "version": "2.5",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1030:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1092",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "c9c498348174b38ce35bfe001353c8ebea262802",
+        "version": "2.6",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1092:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1164",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "40ea1a3b8e52bbfed43deb1725cde461f4bd8a96",
+        "version": "2.7",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1164:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1196",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "39c2a9805970ca57093d32bbaf0e6a63e05041d8",
+        "version": "2.12",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1196:latest",
+        "validation_eligible": false,
+        "exclusion_reason": "PRIOR_SOLVER_EXPOSURE",
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1262",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "e840a7c54d3d8b5be2db1e66f34a5368c64fc3f7",
+        "version": "2.9",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1262:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1268",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "ce5cbce5ba11cdc2f8139ade66feea1e181a7944",
+        "version": "2.9",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1268:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1333",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "d2a5b3c7b1e203fec3c7ca73c30eb1785d3d4d0a",
+        "version": "2.10",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1333:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1351",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "cfd9e74f7b4cbac08357cadec03c736501368afa",
+        "version": "2.10",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1351:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1364",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "9363c34934f94124f4867caf1bdf8f6755201ccd",
+        "version": "2.10",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1364:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1417",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "da745538c7236028a22cdf0405f6829fcf6886bc",
+        "version": "2.10",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1417:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1614",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "aa5a0d92e640ee5f3fa9a8ba3ba058a7b594ca44",
+        "version": "2.12",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1614:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1616",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "6280a758733434cba32b719519908314a5c2955b",
+        "version": "2.12",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1616:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1719",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "5bb3ddef43b35c07485a84f90b6a453fc649e31d",
+        "version": "2.13",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1719:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1741",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "bcaecce5634a30313e574deae101ee017ffeff17",
+        "version": "2.15",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1866",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "6cf238d089cf4b6753c94cfc089b4a47487711e5",
+        "version": "2.13",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1866:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1903",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "344454c8ee25d41a4ce12980bc85ba604b7835dd",
+        "version": "2.13",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1903:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1959",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "49691cc04f2d38b174787280f7ed38f818c828bd",
+        "version": "2.14",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1959:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1962",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "fe058bff95745371df5796286d33677c21137847",
+        "version": "2.13",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1962:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-1978",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "0c9ab0fe56703fa83c73e514a1020d398d23fa7f",
+        "version": "2.14",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1978:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-2015",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "56a65daf1ba391cc85d1a32a8802cfd0c7b7b2ab",
+        "version": "2.15",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-2015:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-2023",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "2108ae51b516458243c249cf67301cb387e33afa",
+        "version": "2.15",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-2023:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-2219",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "efb34f2b84c9f019ffceacef3448d8351563b6a2",
+        "version": "3.0",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-2219:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-2240",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "514991036806e9cda2b12cef8ab3184ac373bd6c",
+        "version": "3.0",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-2240:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-2307",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "1113d490ec4a94cdc1b35f45abfdaca9f19fa31e",
+        "version": "3.0",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-2307:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-2309",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "29b42e5e9745b172d5980511d14efeac745a5a82",
+        "version": "2.15",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-2309:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-927",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "cd8b6a43192724128af68605ef22aabf3254f495",
+        "version": "2.5",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-927:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-934",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "4cfd9b6d1003b9912ab94538e1dfa5d734f55251",
+        "version": "2.5",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-934:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-941",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "962becc0ae86c16f7b33140f43cd6ed8f1e8a045",
+        "version": "2.5",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-941:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-946",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "2c109eec6fe3f972c6e8c637fe956431a0d7685c",
+        "version": "2.5",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-946:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-983",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "53a20335357bbd734d74c3bfe22e3518f74f4d11",
+        "version": "2.5",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-983:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pylint-dev__astroid-984",
+        "repo": "pylint-dev/astroid",
+        "base_commit": "d2394a3e24236106355418e102b1bb0f1bef879c",
+        "version": "2.5",
+        "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-984:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-3675",
+        "repo": "pyvista/pyvista",
+        "base_commit": "905044f26df65188c6c612695c3370fcc2d007f0",
+        "version": "0.38",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-3675:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-3710",
+        "repo": "pyvista/pyvista",
+        "base_commit": "846f1834f7428acff9395ef4b8a3bd39b42c99e6",
+        "version": "0.38",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-3710:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-3747",
+        "repo": "pyvista/pyvista",
+        "base_commit": "0f800862380f60efb1841e5e0b116e945a3079a9",
+        "version": "0.38",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-3747:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-3750",
+        "repo": "pyvista/pyvista",
+        "base_commit": "3db44d72070ccd6e8fc5c7f708500424011bcc47",
+        "version": "0.38",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-3750:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4225",
+        "repo": "pyvista/pyvista",
+        "base_commit": "18694fa1a4e95027a055a958fef61ffdc5dba4d7",
+        "version": "0.39",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4225:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4226",
+        "repo": "pyvista/pyvista",
+        "base_commit": "1f28aadcb39b5be2f955feae9d462eadb0dfc5c1",
+        "version": "0.39",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4226:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4311",
+        "repo": "pyvista/pyvista",
+        "base_commit": "db6ee8dd4a747b8864caae36c5d05883976a3ae5",
+        "version": "0.39",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4311:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4315",
+        "repo": "pyvista/pyvista",
+        "base_commit": "db6ee8dd4a747b8864caae36c5d05883976a3ae5",
+        "version": "0.39",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4315:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-432",
+        "repo": "pyvista/pyvista",
+        "base_commit": "e1bac62d2f3df7bcba25d58ed5e83d89f9a6be98",
+        "version": "0.22",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-432:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4329",
+        "repo": "pyvista/pyvista",
+        "base_commit": "b9ee9b9c0625d737dfd4a60e9ed10609e7e0b7fd",
+        "version": "0.39",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4329:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4406",
+        "repo": "pyvista/pyvista",
+        "base_commit": "461bb5ed5be8c9dda6e9ed765fab3224149d9c62",
+        "version": "0.40",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4406:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4414",
+        "repo": "pyvista/pyvista",
+        "base_commit": "438dd0d6ea2ebee73ecccdba878837af8fd83d7d",
+        "version": "0.40",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4414:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4417",
+        "repo": "pyvista/pyvista",
+        "base_commit": "a8921b94b91a7d9809c9b5ac2ef9c981b5f71ea1",
+        "version": "0.40",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4648",
+        "repo": "pyvista/pyvista",
+        "base_commit": "d804a93a3bcae250c74a9f0f7c37fbc8bf002011",
+        "version": "0.41",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4648:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4808",
+        "repo": "pyvista/pyvista",
+        "base_commit": "d0c2e12cac39af1872b00907f9526dbfb59ec69e",
+        "version": "0.42",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4808:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "pyvista__pyvista-4853",
+        "repo": "pyvista/pyvista",
+        "base_commit": "4a44e4c63c6b8d6a3f1db0aa193f4ccb631ed698",
+        "version": "0.43",
+        "image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4853:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-1517",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "304a197829f98e7425a46d872ada73176137e5ae",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-1517:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-1577",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "500505877769ab02504427284e4efdf832d299ea",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-1577:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-1625",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "14e1a23a3166b9a645a16de96f694c77a5d4abb7",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-1625:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-1733",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "a1579a16b1d8913d9d7c7d12add374a290bcc78c",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-1733:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-1763",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "a10057635e5b2559293a676486f0b730981f037a",
+        "version": "0.6",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-1763:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2326",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "38cff664d9505999fb7473a4a7b29ba36aba7883",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2326:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2336",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "37a993f7ad841ab3035d1db5ce6525f2e5584fd5",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2336:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2386",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "23d698607b45b8469c766b521d27e9a6e92e8739",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2386:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2419",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "f1dba0e1dd764ae72d67c3d5e1471cf14d3db030",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2419:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2509",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "5c104a71c54ce4ed83401d62dfaaa86be38e5aff",
+        "version": "0.8",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2509:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2573",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "8822bf4d831ccbf6bc63a44b34978daf6939d996",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2573:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2625",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "d44c83e7cee923869e3ca6149da4e6d1ad0286eb",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2625:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2641",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "b0ad239095b3cefb294c1b12c73c41e9f229aa81",
+        "version": "0.9",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2641:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2846",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "f37dc1410cefc4e08ed8110f820c9071bc4b0c7d",
+        "version": "0.10",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2846:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2849",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "0bbd70f38a3318b9a488d988d06e8005e222d6ac",
+        "version": "0.10",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2849:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2862",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "447ecf862a4d2b977d0add9f444655357b9c4f1f",
+        "version": "0.10",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2862:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2907",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "305159ea643baf6b4744b98c3566613754b2f659",
+        "version": "0.10",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-2998",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "47c8bb29104761474e455ef2e6fdaa7a8cc20a56",
+        "version": "0.11",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2998:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3066",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "2b93a26e6f15129fd1846bee52f51077eef7ca0c",
+        "version": "0.12",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3066:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3109",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "38c31c99f6be6c2ffcc9e4132387edb7af8c5d06",
+        "version": "0.12",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3109:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3170",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "6c026c76aa8b13eae54cd7e18d62b0a57fc71dce",
+        "version": "0.12",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3170:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3220",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "262010b91cf5616de242dad504c788e9cd33ac58",
+        "version": "0.12",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3220:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3330",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "c2b1ec442131a70ac5b1560396ce1bbe636e4864",
+        "version": "0.12",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3330:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3354",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "36e89cbf2d13d5d95d2430f905a2fd122cf103c7",
+        "version": "0.12",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3354:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3411",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "e60272a859e37e335088ae79a7ad59ea771545a1",
+        "version": "0.13",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3411:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3435",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "8e724ef8906eecce7179f4b7c52d4fc0672e4bd9",
+        "version": "0.13",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3435:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3436",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "23cd31e77a712a210c734e38488d7a34afd83a25",
+        "version": "0.13",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3436:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3608",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "d783e421b714ed989d9e641977ea9b3b6ffaf807",
+        "version": "1.1",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3608:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3648",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "e56fc6002dac0fb7eb446d58bd8aa7a839908535",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3648:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3662",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "f9a3fe8f639d279226f16bdc51326dfa5c142c3e",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3662:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3700",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "1000cf1beae75186cadf3a586c87e86e9f30ecb2",
+        "version": "1.2",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3700:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-3904",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "2ac8e125604aa1f19d9811f7dc5bd56eefa654ac",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-3904:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4041",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "66fd602d0824138f212082c8fdf381266a9edad3",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4041:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4043",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "5f639444ddf4afe8b4f0d2c7f0d4ac0b976930de",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4043:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4051",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "c3defb095b1aa7fe23c4bd430fdff2ce6ed6161d",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4051:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4084",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "181918e9c2840dc3f5ff1c713bf6b5a00d0725b5",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4084:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4151",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "dc59c2a5672aacedaf91f0e6129b467eefad331b",
+        "version": "1.3",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4151:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4753",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "24178a589c279220c6605324c446122d15ebc3fb",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4753:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4764",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "a820c139ccbe6d1865d73c4a459945cd69899f8f",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4764:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4777",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "0243d4a1ba29e6cc3dc96bd9ea178d0f8a576a8f",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4777:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4778",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "e3f77d58f56149f9c8db3b790ef263b9853a9cb5",
+        "version": "1.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4778:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4834",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "e884df2d00473a6ab166cb92a68d0b500a89d159",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4834:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-4997",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "50bbffd4672aa17af2651f40d533cf55048b7524",
+        "version": "2.0",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4997:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-5074",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "7b7fd603a19755a9f3707ebbf95d18ee635716d8",
+        "version": "2.1",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-5074:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-5170",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "d5a0ba0838b9058d815e5376241c96b0eb48e889",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-5170:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-5206",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "895e668a0047bd31fb87865fcab50d846bfb88ce",
+        "version": "2.2",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-5206:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-880",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "12f272627cd263f2acadf2ad976aec4819ee98c3",
+        "version": "0.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-880:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-884",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "c0bad78f3fa9549591738c77f869724f721e6830",
+        "version": "0.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-884:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-891",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "bcc986e7d217f017130385b89cbda837f3e650ac",
+        "version": "0.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-891:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      },
+      {
+        "instance_id": "sqlfluff__sqlfluff-905",
+        "repo": "sqlfluff/sqlfluff",
+        "base_commit": "62e8dc3a148c40c0c28f62b23e943692a3198846",
+        "version": "0.4",
+        "image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-905:latest",
+        "validation_eligible": true,
+        "exclusion_reason": null,
+        "qualification": "NOT_RUN"
+      }
+    ]
+  },
+  "variants": [],
+  "freeze_scope": "ONE_BATCH",
+  "deviations": [
+    "Q4_0 GGUF instead of hosted CT W4A16",
+    "llama.cpp instead of hosted vLLM",
+    "draft-MTP speculative decoding ON",
+    "prefix prompt caching ON",
+    "local isolated task containers",
+    "B00 six-tool retained control, sample evaluation limits 1min/10 counted tools/50 turns"
+  ],
+  "halfway_policy": "Once at half the core panel, reject if paired resolved rate trails B00 by >=10 percentage points; performance stop is user-requested exception",
+  "no_kaggle_submission": true
+}

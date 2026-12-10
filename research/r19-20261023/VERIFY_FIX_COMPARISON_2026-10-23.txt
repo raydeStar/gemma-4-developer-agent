@@ -1,0 +1,193 @@
+VERIFY-FIX COMPARISON AND CHEAPEST ACTION TEST
+2026-10-23 -- CPU/static research only
+
+RECOMMENDATION
+
+Keep the existing verifier as the comparison, not a proposed new architecture.
+The cheapest useful new model test is eight fixed-state repair continuations,
+with at most two model turns each: a 16-call ceiling. Compare diagnostic output
+against the same public check with assertions, retaining both bad and working
+patch controls. Score executed source repairs on CPU, not reviewer prose.
+
+Before that, the zero-model-call comparison is now complete: 32 archived own
+traces inspected, and nine synthetic probes of the archived verdict policy.
+There is already a clean historical example of the solver acting on valid
+regression evidence. The unresolved question is whether the current v2 setup
+benefits from explicit assertion feedback on its selected missed defects.
+
+WHAT VERIFY-FIX ALREADY DOES
+
+The archived v5i, v5l generation-agent, current v5i and v5m verifier scripts
+have the same SHA-256:
+c15ca3d09d0c24733b812e482957a30b56b01a844188467dc9faa94e0b8a7275
+
+- The prompt asks for an exact public-behavior assertion and one nearby edge.
+- The helper runs the same saved check on original and edited sources.
+- It compares nearby native tests before/after and reports new failures.
+- It returns WEAK, FAIL, REGRESSION and other labels with explicit advice.
+- It records repository function calls and exception frames for diagnostics.
+- The prompt already says to inspect relevant failures, repair source or a
+  broken check as appropriate, and rerun. It also caps verification attempts
+  and then permits submission; it is advice, not a semantic completion gate.
+
+Therefore, adding generic instructions to verify, inspect failures, assert
+expected results, or try a different repair would repeat existing work.
+
+What it does not establish:
+- Whether the check represents the actual public contract and input shape.
+- Whether a failing check is broken or its dependencies are absent. Only
+  SyntaxError, IndentationError and NameError get the narrow BROKEN_CHECK test.
+- Whether a passing check actually exercised repository functions. The call
+  trace is collected, but a nonempty/meaningful trace is not a PASS condition.
+- Whether the solver performed a functional repair rather than a diagnostic
+  print, a weakened check, or an unrelated edit.
+
+The current v2 prompt uses ordinary shell/test checks, allows at most two
+verification calls, and has no verify-fix skill in these traces. Its instruction
+to ignore unrelated fixture/import errors is not a substitute for before/after
+comparison. Older v5l versus newer v2 is not a controlled effectiveness trial:
+the bundles, limits, source trajectories and execution settings differ.
+
+ZERO-COST ARCHIVE FINDINGS
+
+We restricted content access to the same eight already-exposed eligible tasks.
+All ten eligibility-source hashes and the original 191-file freeze matched.
+The historical full54 summary had no overlap with this admitted task set;
+none of its task traces was opened for this audit.
+
+Older v5l: 16 traces, 14 using the verifier, 30 correctly-addressed calls:
+  14 FAIL, 3 WEAK, 9 PASS, 4 REGRESSION.
+One additional malformed Flask verify-fix attempt is recorded separately.
+Newer v2: 16 traces, zero verify-fix invocations.
+These are repeated runs on eight tasks/seven repositories, not 32 independent
+tasks. Verifier labels are tool observations, not final correctness labels.
+
+Strongest observed response, packaging_73 version a:
+  step 14: REGRESSION; the check passes but two native tests newly fail.
+  steps 15-18: solver reads the failing tests and related implementation.
+  step 19: successfully removes the duplicate environment key.
+  step 20: successfully adds alias resolution in _get_env.
+  step 21: PASS with the same check written at step 13; all 2,120 compared
+           native tests pass again (two skips).
+The saved check-write hash is unchanged across those verifier calls. This
+shows concrete source repair following useful evidence, not just agreement.
+Version b also repairs the native regression, then corrects an overconstrained
+check. It is a second trajectory on the same task, not a second-task win.
+
+Why the 14 FAIL labels cannot become an ignored-evidence rate:
+- RDT includes missing sdv, an omitted fit argument, and an ambiguous Series
+  assertion. Its eventual public-API assertion failure arrives very late;
+  the following actions are one read and submission.
+- Flask initially asserts an absolute redirect location where the operation
+  returns a relative location; it then repairs the check.
+- PySTAC failures include missing constructor parameters and an unsupported
+  argument. These are not clean opportunities to repair production behavior.
+- Packaging checks include wrong expected abbreviation/case or a requirement
+  that a new environment key must exist, rather than just accepting an alias.
+- The linter's late E1041 failure is followed by a debug-print edit, which is
+  not a functional fix. Docformatter's empty-output assertion is attached to
+  a subprocess check that does not inspect stderr or the subprocess status.
+
+Nominal remaining-call fields in the extracted audit are descriptive counts
+against the prompt's 28-call allowance, not verified runtime budget state.
+Do not infer a clean opportunity to repair from those numbers. The archive
+does not establish that all failures were valid, actionable and early enough.
+
+NINE SYNTHETIC CPU POLICY PROBES
+
+We ran the archived main decision logic with process execution, worktree
+creation/removal, state writes and test execution mocked. No repository task
+or model ran. The archived script hash was unchanged.
+
+Synthetic receipt pattern                         Actual archived verdict
+Printed/swallowed failure, both processes exit 0   WEAK
+Assertion still fails before and after             FAIL
+Compatibility check passes before, fails after     WEAK
+Missing dependency before and after                FAIL
+Syntax error in the check                          BROKEN_CHECK
+Fail-before/pass-after, no repo calls/native tests PASS
+Original check times out, edited check exits 0     PASS
+New native regression after own check passes       REGRESSION
+Native comparison unavailable                      UNVERIFIED_TESTS
+
+The compatibility row matters for Flask: its old standalone API can already
+work before a patch. A new break is valid failure evidence even though this
+helper's own-check classification calls a base-passing probe WEAK.
+The timeout and empty-trace cases are limitations of the decision rule,
+not claims that those particular outcomes occurred on the audited tasks.
+No verifier source or candidate was modified.
+
+THE PROPOSED 16-CALL CEILING
+
+Use docformatter_177 and flask_4575, each with its existing certified bad and
+working patch. These are selected mechanism cases, not fresh validation.
+Four source states x two feedback forms = eight short continuations.
+
+A: diagnostic-only check; prints actual behavior and exits zero when the
+   diagnostic itself runs successfully.
+B: same behavior check, with assertions enforcing its public expectations;
+   an actual mismatch produces nonzero status and assertion detail.
+
+Keep the public issue, source, diff, diagnostic payload, model, prompt, tool
+surface and remaining budget the same. The only treatment is the assertion
+and its resulting failure signal. Neither arm receives the working counterpart,
+private certification witness, patch label or an analyst's repair suggestion.
+Both arms receive useful public check code: this measures response to explicit
+assertions, not autonomous discovery or evidence versus no evidence.
+
+Give each continuation at most two model turns and four tool calls. Execute
+actual source edits with the existing six-tool surface. Grade the resulting
+source on CPU with the unchanged feedback check and retained certification
+checks. A diagnosis, proposed patch, debug print or changed test is not a win.
+Record inspection, useful edit, check tampering, submission, harm to working
+controls, invalid output, truncation, wall time and tokens separately.
+
+CPU admission first: twelve probe replays (two tasks x three source versions
+x two feedback forms), exact source/check/import bindings, and a synthetic
+tool-execution/state-reset check. Use persistent scratch storage and save
+hashes before the owning process exits. No dependency-install campaign and
+no new checkpoint-resumption system. Stop if preparation becomes substantial.
+
+This is an intentionally constructed fixed-state repair microtask, not an
+exact continuation of the original conversation. Two turns may be too short
+for some repairs. That limitation bounds a negative result; it must not be
+relabelled as proof the model cannot use feedback or deliberately ignores it.
+
+Suggested operational go/no-go rule, to freeze before inference:
+  - asserted arm repairs both bad states and preserves both working states;
+  - at least one additional repaired task over diagnostic-only output;
+  - zero invalid/truncated responses or unverified source/check bindings.
+If both arms repair, there is no headroom for this representation change.
+If either working control is damaged, reject the formulation. Do not tune
+the prompt, enlarge the budget or repeat automatically after seeing outcomes.
+Passing buys a reason for a later realistic-budget comparison, not promotion.
+
+COST AND READINESS
+
+Proposed maximum: 16 generations, 2,048 output tokens per call, 32,768 total
+completion-token ceiling, 512 reasoning budget, fixed sampling, and a single
+10-minute local GPU allocation cap including startup. This is a cap, not a
+measured runtime forecast. Use the existing Q4_0/MTP backend only as a stand-in;
+freeze exact artifacts and confirm GPU availability before any launch.
+
+The 64-call review runner provides serving and resource teardown, but only
+generates text reviews. The existing fast-tier worker exposes the six tools;
+its adaptation to these fixed states is not yet implemented or CPU-qualified.
+Do not describe this test as ready to run. If tool/state binding needs a new
+infrastructure project, stop before spending the GPU allocation.
+
+The comparison and design are complete. No new inference, GPU allocation,
+training, upload, Docker job, task replay, candidate edit, or protected task
+inspection occurred. Nine synthetic verifier-policy scenarios ran on CPU;
+all new evidence is in this directory. STATUS carries the short conclusion.
+
+Relevant source anchors:
+  submissions/v5i-verify/prompts/system.md:34-62
+  submissions/ext-budgetaware-v2/prompts/system.md (Verify section)
+  archived diffcheck.py:311-422, especially 387-403
+  archived-verifier-audit.json (32 trace hashes and own-tool evidence)
+  synthetic-verdict-policy.json (nine mocked-policy receipts)
+  ACTION_TEST_DESIGN.json (proposed caps, controls and interpretation)
+
+The useful novelty would be a measured improvement in behavior. The instruction
+to pay attention to a failure has already been printed on the silverware.

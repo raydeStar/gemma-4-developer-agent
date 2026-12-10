@@ -1,0 +1,68 @@
+{
+  "at_utc": "2026-10-12T19:44:00.123808+00:00",
+  "state": "LOCAL_TRANSITION_GROUNDING_CONFIRMED_NOT_FINAL_REPAIR",
+  "task": "bufbuild_protovalidate-python_pr364",
+  "run": "oswe:2b29a024-35bf-4720-8866-5da912c6b2ef",
+  "clean_message_indices": [
+    24,
+    26,
+    28
+  ],
+  "matched_source_events": [
+    {
+      "raw_assistant_message_index": 24,
+      "raw_tool_call_ordinal": 12,
+      "raw_call_sha256": "59af90584125c96fdd4e37e1fe7bfe60a9432ea3425635e94df86ca1ca499c6e",
+      "raw_reply_sha256": "9bdaf98e6478aab5a77662e980b40ec0a366523af7b974da5783565247b6c38a"
+    },
+    {
+      "raw_assistant_message_index": 26,
+      "raw_tool_call_ordinal": 13,
+      "raw_call_sha256": "fff3bb1dcb23373b1a0e1e643ebcb7f1877d1954e65c810f6e73b080ce61b000",
+      "raw_reply_sha256": "2084b37eafef70a0633857e42888895d2ebf5134c86fa159910ed1a578482f5a"
+    },
+    {
+      "raw_assistant_message_index": 28,
+      "raw_tool_call_ordinal": 14,
+      "raw_call_sha256": "491dd71de6fc03789da2366df54e665ad96e4b63656be34ca2308bb52dde7977",
+      "raw_reply_sha256": "4ff2274021e307e74497bc5e97accce5e70cf0a873a7f974b710ec65eefe5444"
+    }
+  ],
+  "consecutive_raw_tool_actions": true,
+  "reread_via": "run_command: sed lines1-30",
+  "reread_exit_code": 0,
+  "target_old_string_matches_in_observed_excerpt": 1,
+  "observed_excerpt_sha256": "afc76e6e31e49e17facab4de641cf0b184f5cd3e6a0421c854dfe248effb14d0",
+  "target_old_string_sha256": "9278c93a45e73a2ced0f0579290da3e5f1be323da755dfbb7f0a7998832a79fc",
+  "replacement_excerpt_sha256": "dfd37a15d9bd108cc083ef51270a080c7a891f6ef2739b42b49486de4a00234a",
+  "source_sha256": "5ca49d6d8b2941c53f0a2224822e25787fe4869aacc3794663695dfbc00bc545",
+  "training_admission": false,
+  "limits": [
+    "This establishes a contiguous authentic source failure/read/correction and copying from an observed excerpt.",
+    "Matching once in a30-line excerpt does not prove uniqueness in the complete file.",
+    "No repository checkout/state hash or independent execution was recovered by this audit.",
+    "Earlier full-context causal integrity and final repair correctness remain unverified."
+  ],
+  "inputs": [
+    {
+      "path": "eval/lora/recovery-review-20261012/decision-prefix-review/review.json",
+      "sha256": "8934d15112a68edba86304a03bf6cf7e4e7c1d796517de650ab3b4ebfdde3110"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/candidates.jsonl",
+      "sha256": "a72d2e66c823bf90abee3006df2e8cc8618b97ce746c0b362a287e2db8fb2a92"
+    },
+    {
+      "path": "dev/lora/audit_prefix_grounding.py",
+      "sha256": "c3200a71e214d9e11269524424a37220364364efb12d032a7828fbcf74ab7a52"
+    },
+    {
+      "path": "dev/lora/convert_openhands.py",
+      "sha256": "8a59b887c23805f62d6428c47337622b0ffc90afe47a772baa566447cb39d37c"
+    },
+    {
+      "path": "dev/lora/sanitize_sft.py",
+      "sha256": "fc367a18564282221c7fe71c5644aad19d817c428c3a4e4699322b2972d3583b"
+    }
+  ]
+}

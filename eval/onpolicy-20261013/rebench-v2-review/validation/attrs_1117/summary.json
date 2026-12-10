@@ -1,0 +1,50 @@
+{
+  "instance_id": "attrs_1117",
+  "source_instance_id": "python-attrs__attrs-1117",
+  "repo": "python-attrs/attrs",
+  "base_commit": "22ae8473fb88d6e585b05c709e81e1a46398a649",
+  "created_at": "2023-04-03 16:19:29",
+  "version": "unspecified",
+  "environment": "attrs",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "attrs_1117",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 5.715906538000013,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "python-attrs/attrs",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.7243,
+      "targeted_test_files": [
+        "tests/test_funcs.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532294]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.5005,
+      "artifact": "validation/attrs_1117/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1277,
+  "snapshot_sha256": "6f7d3f3684a153fffe4b533882357b40930f1dde1e147b888c9e92f71564e67d"
+}

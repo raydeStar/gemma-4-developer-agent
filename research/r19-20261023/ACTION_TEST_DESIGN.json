@@ -1,0 +1,68 @@
+{
+  "status": "DESIGN_ONLY_NOT_FROZEN_OR_EXECUTED",
+  "question": "At the same edited source state, does making a valid contract failure explicit through an assertion change the current v2 solver's executed repair behavior?",
+  "mechanism": "Assert the public behavioral contract rather than merely print its observed result. This is already a verify-fix principle, not a new verifier architecture.",
+  "cohort": ["docformatter_177", "flask_4575"],
+  "cohort_reason": "Two already-certified pairs from different repositories whose v2 traces displayed defective behavior but returned exit zero. Mechanism-enriched development cases, not fresh validation.",
+  "states_per_task": ["existing certified defective patch", "existing certified working patch"],
+  "arms": {
+    "diagnostic_output": "Run the fixed public-contract probe in diagnostic mode: record its observed output without asserting it. A successfully completed diagnostic process exits zero even if its displayed behavior is wrong. Never fabricate a passing assertion.",
+    "asserted_output": "Run the same probe against the same source, with assertions enforcing the same public expectations. Bad behavior produces the actual nonzero exit and assertion detail. Keep the expected/observed diagnostic payload identical; the assertion and resulting process status are the treatment."
+  },
+  "common_context": "Same current v2 instruction, public issue, current source and diff, public check code and before/current diagnostic facts. No successful counterpart source, private witness, verdict labels, analyst repair hint, or future outcome. Freeze packet order and context sizes before inference.",
+  "important_scope": "Controlled fixed-state repair microtask. This is not a restored native solver checkpoint and does not measure whether the solver discovers or writes the check autonomously. Both arms already receive useful check code; the test isolates explicit assertion feedback, not evidence versus no evidence.",
+  "cpu_admission": {
+    "max_minutes": 30,
+    "primary_probe_replays": 12,
+    "calculation": "2 tasks x base/working/defective source x 2 probe modes",
+    "required": [
+      "Refresh metadata-only eligibility/exclusions and verify original 191-file freeze.",
+      "Use public issue/API evidence and the solver's original reproduction operations; do not derive a correction from reference or hidden tests.",
+      "The asserted probe must fail for the certified bad state and pass for the working state, with the same operations and expectations in both modes.",
+      "Docformatter checks the trailing-comment blank-line behavior. Flask checks standalone redirect and compatible positional status-code behavior; the base can legitimately pass this compatibility check.",
+      "Record expected versus actual behavior and distinguish assertion failure from import, fixture, syntax, shape, timeout, or unrelated runtime failure.",
+      "Use fresh per-invocation source copies, persist source/check hashes before and after each run while the owned process is alive, and bind actual imported package paths. Use persistent scratch storage rather than relying on /tmp survival.",
+      "Freeze the public feedback check and existing private-to-model certification witnesses for post-edit grading. Protect check/evaluator files from model edits.",
+      "CPU-verify tool execution and state reset with synthetic cases using the existing six-tool execution surface. Do not build a new checkpoint-resumption system. If substantial infrastructure or dependency installs are required, stop at design."
+    ],
+    "retries": 0,
+    "dependency_installs": 0
+  },
+  "model_panel": {
+    "continuations": 8,
+    "calculation": "2 tasks x 2 patch states x 2 feedback forms",
+    "max_model_turns_each": 2,
+    "max_generation_calls_total": 16,
+    "max_tool_calls_each": 4,
+    "max_output_tokens_each_call": 2048,
+    "max_completion_tokens_total": 32768,
+    "reasoning_budget": 512,
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "seed": 17,
+    "context_tokens": 32768,
+    "local_backend": "Existing Gemma 4 31B Q4_0 plus MTP stand-in, exact file/server/template hashes to be frozen during preparation; not competition-runtime parity",
+    "gpu_allocation_hard_cap_seconds": 600,
+    "request_timeout_seconds": 90,
+    "order": "Balance feedback-form order across tasks/states using a frozen schedule; each continuation starts from an independent identical source copy.",
+    "tools": "The same existing six tools in both arms, with the same bounded execution implementation. Execute actual edits; an explanation, reviewer verdict, proposed command or debugging print is not a successful repair.",
+    "retries": 0,
+    "automatic_repeats": 0,
+    "launch_condition": "CPU admission and complete input/runtime freeze first; then a fresh GPU handoff because Unreal shares the GPU. No model service starts during design."
+  },
+  "measurement": {
+    "primary": "Actual production-source change makes the bad state pass both the unchanged public feedback check and the separately retained certification checks. Report paired recoveries by task, not by repeated call.",
+    "good_controls": "Both working states remain passing and receive no unnecessary behavior-changing edit. Record all source churn even when tests still pass.",
+    "secondary": ["inspection versus functional edit versus submit", "check modification attempts", "debug-only or unrelated edits", "remaining turns and actual calls", "format/truncation failures", "wall time and tokens"],
+    "scoring": "Deterministic CPU execution with source-bound checks; no model judge. Keep setup errors, invalid outputs, budget exhaustion and behavioral failures separate. Count every scheduled attempt."
+  },
+  "triage_gate": {
+    "advance_only_if": "Asserted-feedback arm repairs both bad states, preserves both good states, and has at least one additional repaired task over diagnostic-output control, with zero invalid/truncated responses or unverified source/check bindings.",
+    "if_both_arms_repair": "No headroom for this feedback representation; the model can act under the supplied context. Do not claim assertion-format lift.",
+    "if_neither_repairs": "No evidence for this bounded action intervention. Do not conclude universal inability or deliberate ignoring: two-turn repair capacity and artificial context remain limitations.",
+    "if_good_control_is_harmed": "Reject this formulation.",
+    "threshold_meaning": "Cheap go/no-go rule, not statistical confidence, promotion, or a competition-score forecast. No automatic retries, budget increases, prompt tuning, repeats or broader panel."
+  },
+  "excluded_work": ["training", "uploads", "B00 changes", "production candidate edits", "new reviewer calls", "protected tasks", "automatic service startup"],
+  "preparation_state": "Comparison and design complete. Public probes, action runner binding, model-visible packets and launch freeze have not been prepared."
+}

@@ -1,0 +1,50 @@
+{
+ "task": "cfn-lint_3947",
+ "arm": "b",
+ "original_resolved": false,
+ "state": "CPU_REPLAY_COMPLETE",
+ "model_calls": 0,
+ "steps": "[removed: competition task data]",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "adk-eval-core": "0.1.0",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ },
+ "runtime_sources": {
+  "swegemma.tools.base": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281",
+  "swegemma.tools.workspace": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6",
+  "swegemma.tools.execution": "ff4df981ae1070334665ce8ab726c231e139ac5cf34bb5ebc4660eada28a7b2d",
+  "swegemma.harness.container_setup": "3192acdce35f2d0bd0b191186851b46c251390af16b7f139a1640e16fb1d862c"
+ },
+ "recorded_patch_equal": true,
+ "mutation": {
+  "status": "ok",
+  "filepath": "src/cfnlint/rules/resources/properties/StringLength.py",
+  "occurrences": 1,
+  "strategy": "exact",
+  "is_truncated": false
+ },
+ "mutation_seconds": 0.0007780429999968419,
+ "patch_changed": true,
+ "verdicts": [
+  {
+   "label": "reconstructed_cutoff",
+   "resolved": false,
+   "test_exit_code": 1,
+   "has_error": false,
+   "seconds": 4.738365943000005,
+   "test_output_sha256": "577f89b2c23acd9750fc80209167ed52273d216b6b0ac44e0c5731d3669ed8e7"
+  },
+  {
+   "label": "first_denied_mutation",
+   "resolved": false,
+   "test_exit_code": 1,
+   "has_error": false,
+   "seconds": 4.309325852000001,
+   "test_output_sha256": "c60886e449dc9c3ae36f5965e82509eda72192ead7758dfd8a78b2c3d33fe50a"
+  }
+ ],
+ "seconds": 15.163254226
+}

@@ -1,0 +1,814 @@
+{
+  "status": "PARENT_REVIEW_REQUIRED_BEFORE_NON_V25_INSTALL_OR_BASE_REUSE",
+  "label": "CT-PROXY with explicitly declared local base; STARTER-MATCHED base NOT_CERTIFIED",
+  "original_clock": "19:57:57UTC",
+  "original_evaluation_stop": "21:17:57UTC",
+  "original_inclusive_deadline": "21:27:57UTC",
+  "counts": {
+    "missing_requirement_lines": 182,
+    "unique_missing_distributions": 97
+  },
+  "Linux_base_route": {
+    "base": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+    "mechanism": "Fresh isolated venv with its own 41 V25 overlay, then add the authorized existing base site-packages after the new site-packages in an owned .pth file. New V25 packages must resolve first; verify origins before import. No production environment changes.",
+    "package_download_estimate_bytes": 0,
+    "additional_disk_estimate_bytes": 3000000000,
+    "logical_selected_base_bytes_if_copied": 8973286485,
+    "source_basis": "Previously authorized saved September25 local setup specifications, current installed METADATA/WHEEL/RECORD hashes and targeted Gemma UV cache artifact pointers. No claim these are Kaggle base pins or that cache-index digest equals full wheel archive hash.",
+    "Python": "existing3.12.14",
+    "glibc": "2.35",
+    "required_ABI": "torch/torchaudio/torchvision CPython3.12, manylinux2.28 x86_64; vLLM cp38 abi3 manylinux2.31; existing host meets tag/libc floors",
+    "torch_compiled_identity": {
+      "file": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/torch/version.py",
+      "sha256": "53e3fb24ceaf300de811ae08721e5ca3a0720c7ef900c8365da3fe80c7271ebc",
+      "static_literal_build_fields": {
+        "__version__": "2.10.0+cu128",
+        "debug": false,
+        "cuda": "12.8",
+        "git_version": "449b1768410104d3ed79d3bcfe4ba1d65c7f22c0",
+        "hip": null
+      },
+      "torch_imported": false
+    },
+    "key_exact_packages": [
+      {
+        "name": "torch",
+        "normalized_name": "torch",
+        "version": "2.10.0",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/torch-2.10.0.dist-info",
+        "metadata_sha256": "4b0f1217de69037355b4e582905cdb303a56a488ac6fd172f148d88fed634f54",
+        "record_sha256": "e367fa79d091dce18b081cab2aa2457183dd8a883ef229010321002cbc778852",
+        "wheel_tags": [
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "requires_dist": [
+          "filelock",
+          "typing-extensions>=4.10.0",
+          "setuptools; python_version >= \"3.12\"",
+          "sympy>=1.13.3",
+          "networkx>=2.5.1",
+          "jinja2",
+          "fsspec>=0.8.5",
+          "cuda-bindings==12.9.4; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cuda-nvrtc-cu12==12.8.93; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cuda-runtime-cu12==12.8.90; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cuda-cupti-cu12==12.8.90; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cudnn-cu12==9.10.2.21; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cublas-cu12==12.8.4.1; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cufft-cu12==11.3.3.83; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-curand-cu12==10.3.9.90; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cusolver-cu12==11.7.3.90; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cusparse-cu12==12.5.8.93; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cusparselt-cu12==0.7.1; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-nccl-cu12==2.27.5; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-nvshmem-cu12==3.4.5; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-nvtx-cu12==12.8.90; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-nvjitlink-cu12==12.8.93; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cufile-cu12==1.13.1.3; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "triton==3.6.0; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "optree>=0.13.0; extra == \"optree\"",
+          "opt-einsum>=3.3; extra == \"opt-einsum\"",
+          "pyyaml; extra == \"pyyaml\""
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 1760331209,
+        "current_record_file_bytes": 1761575658,
+        "current_record_file_count": 11784,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "torchaudio",
+        "normalized_name": "torchaudio",
+        "version": "2.10.0",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/torchaudio-2.10.0.dist-info",
+        "metadata_sha256": "895675159cf09e83481c0ad5bdd89b90997b233546dfc06db8cf510fd54bd76a",
+        "record_sha256": "6236a1e79796ac9436323fa5e5d573961174c10fb1e20fd10c4729ec09a71fa5",
+        "wheel_tags": [
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "requires_dist": [
+          "torch==2.10.0"
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 9776898,
+        "current_record_file_bytes": 9784972,
+        "current_record_file_count": 89,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "torchvision",
+        "normalized_name": "torchvision",
+        "version": "0.25.0",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/torchvision-0.25.0.dist-info",
+        "metadata_sha256": "b13b6c09eb07623dd666e6eebd6e4af1c9f5c922cbe8be54802aba7931df4ba4",
+        "record_sha256": "b9a1c0f4c02a2ba89e39f92cfb04f2b88510146c20141cbf8193f835191d9f2b",
+        "wheel_tags": [
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "requires_dist": [
+          "numpy",
+          "torch (==2.10.0)",
+          "pillow (!=8.3.*,>=5.3.0)",
+          "gdown (>=4.7.3) ; extra == 'gdown'",
+          "scipy ; extra == 'scipy'"
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 22643636,
+        "current_record_file_bytes": 22662323,
+        "current_record_file_count": 203,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "triton",
+        "normalized_name": "triton",
+        "version": "3.6.0",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/triton-3.6.0.dist-info",
+        "metadata_sha256": "5c9071db9b057bec89cd6d7f76f61e5f28a5e8d3717ff6c85420cf8015ee0321",
+        "record_sha256": "87c2bd04dc53029eb1c2f743dbcc612c7156b80a9fb0299cd397b50e6c2335d5",
+        "wheel_tags": [
+          "cp312-cp312-manylinux_2_27_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "requires_dist": [
+          "importlib-metadata; python_version < \"3.10\"",
+          "cmake<4.0,>=3.20; extra == \"build\"",
+          "lit; extra == \"build\"",
+          "autopep8; extra == \"tests\"",
+          "isort; extra == \"tests\"",
+          "numpy; extra == \"tests\"",
+          "pytest; extra == \"tests\"",
+          "pytest-forked; extra == \"tests\"",
+          "pytest-xdist; extra == \"tests\"",
+          "scipy>=1.7.1; extra == \"tests\"",
+          "llnl-hatchet; extra == \"tests\"",
+          "matplotlib; extra == \"tutorials\"",
+          "pandas; extra == \"tutorials\"",
+          "tabulate; extra == \"tutorials\""
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 669014480,
+        "current_record_file_bytes": 669051383,
+        "current_record_file_count": 359,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "packaging",
+        "normalized_name": "packaging",
+        "version": "26.3",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/packaging-26.3.dist-info",
+        "metadata_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+        "record_sha256": "1b8655965b0d83e9a067fd7f84b977bd1e117e0fb9f2874b2572781bdc9e2147",
+        "wheel_tags": [
+          "py3-none-any"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 496842,
+        "current_record_file_bytes": 499357,
+        "current_record_file_count": 31,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "numpy",
+        "normalized_name": "numpy",
+        "version": "2.2.6",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/numpy-2.2.6.dist-info",
+        "metadata_sha256": "22d648f53848429464ca643b40d73b49a920d47876fc77c395d4dca4e834904a",
+        "record_sha256": "e576e1e4b9cddcadc3fbc8ead4a1fff7544a2cc2592753925517bb108981cced",
+        "wheel_tags": [
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux2014_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 57709125,
+        "current_record_file_bytes": 57790302,
+        "current_record_file_count": 880,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "pydantic",
+        "normalized_name": "pydantic",
+        "version": "2.13.5",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/pydantic-2.13.5.dist-info",
+        "metadata_sha256": "0685830d13647bd6f3f05526043d32a8b2a221d86b53773053d6c52bb17a9c07",
+        "record_sha256": "93253f807bd8a0440d58d159ffeef610528e8a687b948095955114275c16881f",
+        "wheel_tags": [
+          "py3-none-any"
+        ],
+        "requires_dist": [
+          "annotated-types>=0.6.0",
+          "pydantic-core==2.46.5",
+          "typing-extensions>=4.14.1",
+          "typing-inspection>=0.4.2",
+          "email-validator>=2.0.0; extra == 'email'",
+          "tzdata; (python_version >= '3.9' and platform_system == 'Windows') and extra == 'timezone'"
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 1884608,
+        "current_record_file_bytes": 1894125,
+        "current_record_file_count": 113,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "requests",
+        "normalized_name": "requests",
+        "version": "2.34.2",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/requests-2.34.2.dist-info",
+        "metadata_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+        "record_sha256": "fc8c5216d0e865d815bd04cc240b5adc5d56f6c3dbe9aef3b4ea3b83d735bdfe",
+        "wheel_tags": [
+          "py3-none-any"
+        ],
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 232372,
+        "current_record_file_bytes": 234577,
+        "current_record_file_count": 28,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "Jinja2",
+        "normalized_name": "jinja2",
+        "version": "3.1.6",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/jinja2-3.1.6.dist-info",
+        "metadata_sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
+        "record_sha256": "4551b3fb657b85a9f01e961c0f8a235da65d758149b619400211964b3ac02bdc",
+        "wheel_tags": [
+          "py3-none-any"
+        ],
+        "requires_dist": [
+          "MarkupSafe>=2.0",
+          "Babel>=2.7 ; extra == \"i18n\""
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 494554,
+        "current_record_file_bytes": 497066,
+        "current_record_file_count": 33,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "huggingface_hub",
+        "normalized_name": "huggingface-hub",
+        "version": "1.33.0",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/huggingface_hub-1.33.0.dist-info",
+        "metadata_sha256": "bee565776d66f486d224f74024b656a69ed42e2639d80b18811fca4365adc42e",
+        "record_sha256": "3a6c93ecd13cb606531aca52ab536baf05e51c2ebfbda6cce7504eba948930cf",
+        "wheel_tags": [
+          "py3-none-any"
+        ],
+        "requires_dist": [
+          "click<9.0.0,>=8.4.2",
+          "filelock>=3.10.0",
+          "fsspec>=2023.5.0",
+          "hf-xet<2.0.0,>=1.6.0; platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"aarch64\"",
+          "httpx<1,>=0.23.0",
+          "packaging>=20.9",
+          "pyyaml>=5.1",
+          "tomli>=1.1.0; python_version < \"3.11\"",
+          "tqdm>=4.42.1",
+          "typing-extensions>=4.1.0",
+          "authlib>=1.3.2; extra == \"oauth\"",
+          "fastapi; extra == \"oauth\"",
+          "httpx; extra == \"oauth\"",
+          "itsdangerous; extra == \"oauth\"",
+          "torch; extra == \"torch\"",
+          "safetensors[torch]; extra == \"torch\"",
+          "toml; extra == \"fastai\"",
+          "fastai>=2.4; extra == \"fastai\"",
+          "fastcore>=1.3.27; extra == \"fastai\"",
+          "hf-xet<2.0.0,>=1.6.0; extra == \"hf-xet\"",
+          "mcp<2.0.0,>=1.9.4; extra == \"mcp\"",
+          "authlib>=1.3.2; extra == \"testing\"",
+          "fastapi; extra == \"testing\"",
+          "httpx; extra == \"testing\"",
+          "itsdangerous; extra == \"testing\"",
+          "jedi; extra == \"testing\"",
+          "Jinja2; extra == \"testing\"",
+          "pytest>=8.4.2; extra == \"testing\"",
+          "pytest-cov; extra == \"testing\"",
+          "pytest-env; extra == \"testing\"",
+          "pytest-xdist; extra == \"testing\"",
+          "pytest-vcr; extra == \"testing\"",
+          "pytest-asyncio; extra == \"testing\"",
+          "pytest-rerunfailures>=16.2; extra == \"testing\"",
+          "pytest-mock; extra == \"testing\"",
+          "urllib3<2.0; extra == \"testing\"",
+          "soundfile; extra == \"testing\"",
+          "Pillow; extra == \"testing\"",
+          "numpy; extra == \"testing\"",
+          "duckdb; extra == \"testing\"",
+          "fastapi; extra == \"testing\"",
+          "gradio>=5.0.0; extra == \"gradio\"",
+          "requests; extra == \"gradio\"",
+          "typing-extensions>=4.8.0; extra == \"typing\"",
+          "types-PyYAML; extra == \"typing\"",
+          "types-simplejson; extra == \"typing\"",
+          "types-toml; extra == \"typing\"",
+          "types-tqdm; extra == \"typing\"",
+          "types-urllib3; extra == \"typing\"",
+          "ruff>=0.9.0; extra == \"quality\"",
+          "mypy==1.15.0; extra == \"quality\"",
+          "libcst>=1.4.0; extra == \"quality\"",
+          "ty; extra == \"quality\"",
+          "authlib>=1.3.2; extra == \"all\"",
+          "fastapi; extra == \"all\"",
+          "httpx; extra == \"all\"",
+          "itsdangerous; extra == \"all\"",
+          "jedi; extra == \"all\"",
+          "Jinja2; extra == \"all\"",
+          "pytest>=8.4.2; extra == \"all\"",
+          "pytest-cov; extra == \"all\"",
+          "pytest-env; extra == \"all\"",
+          "pytest-xdist; extra == \"all\"",
+          "pytest-vcr; extra == \"all\"",
+          "pytest-asyncio; extra == \"all\"",
+          "pytest-rerunfailures>=16.2; extra == \"all\"",
+          "pytest-mock; extra == \"all\"",
+          "urllib3<2.0; extra == \"all\"",
+          "soundfile; extra == \"all\"",
+          "Pillow; extra == \"all\"",
+          "numpy; extra == \"all\"",
+          "duckdb; extra == \"all\"",
+          "fastapi; extra == \"all\"",
+          "ruff>=0.9.0; extra == \"all\"",
+          "mypy==1.15.0; extra == \"all\"",
+          "libcst>=1.4.0; extra == \"all\"",
+          "ty; extra == \"all\"",
+          "typing-extensions>=4.8.0; extra == \"all\"",
+          "types-PyYAML; extra == \"all\"",
+          "types-simplejson; extra == \"all\"",
+          "types-toml; extra == \"all\"",
+          "types-tqdm; extra == \"all\"",
+          "types-urllib3; extra == \"all\"",
+          "authlib>=1.3.2; extra == \"dev\"",
+          "fastapi; extra == \"dev\"",
+          "httpx; extra == \"dev\"",
+          "itsdangerous; extra == \"dev\"",
+          "jedi; extra == \"dev\"",
+          "Jinja2; extra == \"dev\"",
+          "pytest>=8.4.2; extra == \"dev\"",
+          "pytest-cov; extra == \"dev\"",
+          "pytest-env; extra == \"dev\"",
+          "pytest-xdist; extra == \"dev\"",
+          "pytest-vcr; extra == \"dev\"",
+          "pytest-asyncio; extra == \"dev\"",
+          "pytest-rerunfailures>=16.2; extra == \"dev\"",
+          "pytest-mock; extra == \"dev\"",
+          "urllib3<2.0; extra == \"dev\"",
+          "soundfile; extra == \"dev\"",
+          "Pillow; extra == \"dev\"",
+          "numpy; extra == \"dev\"",
+          "duckdb; extra == \"dev\"",
+          "fastapi; extra == \"dev\"",
+          "ruff>=0.9.0; extra == \"dev\"",
+          "mypy==1.15.0; extra == \"dev\"",
+          "libcst>=1.4.0; extra == \"dev\"",
+          "ty; extra == \"dev\"",
+          "typing-extensions>=4.8.0; extra == \"dev\"",
+          "types-PyYAML; extra == \"dev\"",
+          "types-simplejson; extra == \"dev\"",
+          "types-toml; extra == \"dev\"",
+          "types-tqdm; extra == \"dev\"",
+          "types-urllib3; extra == \"dev\""
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 3273172,
+        "current_record_file_bytes": 3292632,
+        "current_record_file_count": 199,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cublas-cu12",
+        "normalized_name": "nvidia-cublas-cu12",
+        "version": "12.8.4.1",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cublas_cu12-12.8.4.1.dist-info",
+        "metadata_sha256": "310556f1c2c31ec517d4b049eaf12374081d1c52c8ef4d8eceab2aaf1edff2df",
+        "record_sha256": "32609e27f052bcf38ac86325906fcc17a92d10aba57bc67f5017d8271d137b48",
+        "wheel_tags": [
+          "py3-none-manylinux_2_27_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 869569496,
+        "current_record_file_bytes": 869571305,
+        "current_record_file_count": 20,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cuda-runtime-cu12",
+        "normalized_name": "nvidia-cuda-runtime-cu12",
+        "version": "12.8.90",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cuda_runtime_cu12-12.8.90.dist-info",
+        "metadata_sha256": "00431338ea983d4be2f46f9fd29cec2fd9bfa39553933ca59fd37192e7d0f82f",
+        "record_sha256": "a880e64bcd71ca45cae1c821771e8fcee673e043bffd1464b1aefa5f127bec90",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64",
+          "py3-none-manylinux_2_17_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 4980951,
+        "current_record_file_bytes": 4992191,
+        "current_record_file_count": 107,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cuda-nvrtc-cu12",
+        "normalized_name": "nvidia-cuda-nvrtc-cu12",
+        "version": "12.8.93",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cuda_nvrtc_cu12-12.8.93.dist-info",
+        "metadata_sha256": "376458a22054b4a36e110dfab570df4bc658c037a2fb47184bdc4dff7ab90d23",
+        "record_sha256": "e3c6d179dab8453950ad1e44acc4747b1a4ea1997e46326873731742a4ab5d22",
+        "wheel_tags": [
+          "py3-none-manylinux2010_x86_64",
+          "py3-none-manylinux_2_12_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 222207464,
+        "current_record_file_bytes": 222208990,
+        "current_record_file_count": 16,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cudnn-cu12",
+        "normalized_name": "nvidia-cudnn-cu12",
+        "version": "9.10.2.21",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cudnn_cu12-9.10.2.21.dist-info",
+        "metadata_sha256": "7dc7ea3541119ddea15ed9a68e9f01e4a160b164607abad22f9dec54e2937266",
+        "record_sha256": "2c8f8aabcd98a443b831d245c9d171e2ff2b1ba5e26f8747223b299a5b8a49f5",
+        "wheel_tags": [
+          "py3-none-manylinux_2_27_x86_64"
+        ],
+        "requires_dist": [
+          "nvidia-cublas-cu12"
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 1053622200,
+        "current_record_file_bytes": 1053624959,
+        "current_record_file_count": 29,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cufft-cu12",
+        "normalized_name": "nvidia-cufft-cu12",
+        "version": "11.3.3.83",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cufft_cu12-11.3.3.83.dist-info",
+        "metadata_sha256": "ed11d2273b98e3897dc87ae88fcd7a0661b8a4c96529b93a5d22799fd4898de5",
+        "record_sha256": "fc6ade9f8e7229dbce075027292a7ee3f803bfc8dbf93449f37d9c05c3f38c5a",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64",
+          "py3-none-manylinux_2_17_x86_64"
+        ],
+        "requires_dist": [
+          "nvidia-nvjitlink-cu12"
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 281137914,
+        "current_record_file_bytes": 281139430,
+        "current_record_file_count": 17,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cufile-cu12",
+        "normalized_name": "nvidia-cufile-cu12",
+        "version": "1.13.1.3",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cufile_cu12-1.13.1.3.dist-info",
+        "metadata_sha256": "df713a26389a8052d17fee3c1521563e060b24a037983b3889fff54f906ef288",
+        "record_sha256": "25f214d2e17ec175717dfeaf5c1690e1f3348a8ada171500b948ab09e23b2256",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64",
+          "py3-none-manylinux_2_17_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 3346642,
+        "current_record_file_bytes": 3347901,
+        "current_record_file_count": 14,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-curand-cu12",
+        "normalized_name": "nvidia-curand-cu12",
+        "version": "10.3.9.90",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_curand_cu12-10.3.9.90.dist-info",
+        "metadata_sha256": "7d4df14884c3de2ec922c546d995cee62f9a0e5225b3eaf2d8951520212cbf6f",
+        "record_sha256": "8f6ff30756082b4f128f521cad94b97cf821be7617d942cd7aba53401f318030",
+        "wheel_tags": [
+          "py3-none-manylinux_2_27_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 138914947,
+        "current_record_file_bytes": 138917689,
+        "current_record_file_count": 29,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cusolver-cu12",
+        "normalized_name": "nvidia-cusolver-cu12",
+        "version": "11.7.3.90",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cusolver_cu12-11.7.3.90.dist-info",
+        "metadata_sha256": "1f06a55dc8f2aef9eb20f018044bfa7731124698ba7b435d11c250c62eaf4dc3",
+        "record_sha256": "0c498bbd7fb47d82f861476973ccfd7d039d7d95c559ed673ecad98af48d6278",
+        "wheel_tags": [
+          "py3-none-manylinux_2_27_x86_64"
+        ],
+        "requires_dist": [
+          "nvidia-cublas-cu12",
+          "nvidia-nvjitlink-cu12",
+          "nvidia-cusparse-cu12"
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 405117553,
+        "current_record_file_bytes": 405119350,
+        "current_record_file_count": 19,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cusparse-cu12",
+        "normalized_name": "nvidia-cusparse-cu12",
+        "version": "12.5.8.93",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cusparse_cu12-12.5.8.93.dist-info",
+        "metadata_sha256": "e83b3bf81e6a2c1dc4d4ddcd73b283a88e6f7f9d20385d280ec030dbf5384f22",
+        "record_sha256": "c621d96e99b26549698cd2d8f5044245727928d7855cb20a5ef787006311f3d7",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64",
+          "py3-none-manylinux_2_17_x86_64"
+        ],
+        "requires_dist": [
+          "nvidia-nvjitlink-cu12"
+        ],
+        "direct_source": null,
+        "record_listed_bytes": 388350763,
+        "current_record_file_bytes": 388352060,
+        "current_record_file_count": 14,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-cusparselt-cu12",
+        "normalized_name": "nvidia-cusparselt-cu12",
+        "version": "0.7.1",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_cusparselt_cu12-0.7.1.dist-info",
+        "metadata_sha256": "b264cea6951b70b52a3fd2ffaa88f9109eaf379633aa8d6e0832ecc92ddf6fba",
+        "record_sha256": "a0d0794ea5e6fbf009a350cd345b93b49c5ce40a57270eecbf0c96233bac8ee0",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 452023439,
+        "current_record_file_bytes": 452024287,
+        "current_record_file_count": 9,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-nccl-cu12",
+        "normalized_name": "nvidia-nccl-cu12",
+        "version": "2.27.5",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_nccl_cu12-2.27.5.dist-info",
+        "metadata_sha256": "f10617dee00ecd377a03e9103ebcf20c33305d0df47191a540498ab45f8ac67d",
+        "record_sha256": "11536e10ae6812b21398f820cb8db26cc9ebf08fa73e97f353fc53c50ebf7440",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64",
+          "py3-none-manylinux_2_17_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 429654961,
+        "current_record_file_bytes": 429655778,
+        "current_record_file_count": 9,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-nvjitlink-cu12",
+        "normalized_name": "nvidia-nvjitlink-cu12",
+        "version": "12.8.93",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_nvjitlink_cu12-12.8.93.dist-info",
+        "metadata_sha256": "776feab012c1f3efce8918975dc08aa01793aa33832d87b377caa0448cad4435",
+        "record_sha256": "778c44b7415819751cfe4c68919ac4e7db9f384c80db22f2cadd6cd9d6a5cc1a",
+        "wheel_tags": [
+          "py3-none-manylinux2010_x86_64",
+          "py3-none-manylinux_2_12_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 94179583,
+        "current_record_file_bytes": 94180784,
+        "current_record_file_count": 13,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-nvshmem-cu12",
+        "normalized_name": "nvidia-nvshmem-cu12",
+        "version": "3.4.5",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_nvshmem_cu12-3.4.5.dist-info",
+        "metadata_sha256": "c6c10473179c8c2a45a5f06dbffa3ab5aface4a5363a810c6b68a72e2f8de452",
+        "record_sha256": "7a627d8939071037225418f0cc848ee8dbb149d82f5fb33d74e1900649cbd0eb",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64",
+          "py3-none-manylinux_2_17_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 204174271,
+        "current_record_file_bytes": 204181479,
+        "current_record_file_count": 66,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      },
+      {
+        "name": "nvidia-nvtx-cu12",
+        "normalized_name": "nvidia-nvtx-cu12",
+        "version": "12.8.90",
+        "site": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages",
+        "dist_info": "/home/raydestar/gemma4-recon/.venv-inference-local-compat/lib/python3.12/site-packages/nvidia_nvtx_cu12-12.8.90.dist-info",
+        "metadata_sha256": "c63c23e04e8cf04143721ff718cba87a2ae5630a50451b77f8357a0d26133cf1",
+        "record_sha256": "1c4cae5ca6bd6c1f87f1e2e91215412ca30626e4b552896dc8317c85f0659257",
+        "wheel_tags": [
+          "py3-none-manylinux2014_x86_64",
+          "py3-none-manylinux_2_17_x86_64"
+        ],
+        "requires_dist": [],
+        "direct_source": null,
+        "record_listed_bytes": 364234,
+        "current_record_file_bytes": 367445,
+        "current_record_file_count": 33,
+        "uv_cache_metadata_exists": false,
+        "record_copy_warning": "Sizes are logical; no claim of wheel archive SHA or current file digest verification"
+      }
+    ],
+    "all_direct_vllm_transformers_compressed_tensors_requirements": "SATISFIED against current installed metadata after V25 overlay",
+    "known_inference_metadata_conflict": "V25 xgrammar0.2.5.post1 requires transformers<5 but pinned V25 Transformers5.13.1 retained; parent verified no-deps starter procedure. New pinned xgrammar runtime not yet imported. Existing import success usesxgrammar0.2.8 only and is not substituted.",
+    "full41_overlay_direct_matrix_counts": {
+      "SATISFIED": 189,
+      "MISSING": 35,
+      "VERSION_CONFLICT": 7
+    },
+    "unused_harness_conflicts": "35 missing direct requirements plus6 additional version-conflict edges in ADK/GenAI; no task/harness episode proposed. Complete matrix retained.",
+    "required_pre_A1_checks": "Verify exact 41 V25 package origins/hashes; record pipcheck; import vLLM/Transformers/compressed-tensors/pinned xgrammar and parsers. If import errors remain, stop and report rather than upgrade."
+  },
+  "Kagglehub_downloader_route": {
+    "pin": {
+      "status": "PROPOSAL_ONLY_NOT_INSTALLED",
+      "selection_rule": "Most recently published non-yanked stable wheel existing by immutable starter V2 saved-run timestamp; not an arbitrary current latest upgrade and not claimed to be Kaggle base version",
+      "cutoff_utc": "2026-09-27T19:50:58+00:00",
+      "version": "1.0.2",
+      "source": "https://pypi.org/pypi/kagglehub/1.0.2/json",
+      "current_requires_python": ">=3.10",
+      "requires_dist": [
+        "kagglesdk<1.0,>=0.1.22",
+        "packaging",
+        "pyyaml",
+        "requests",
+        "tqdm",
+        "datasets; extra == \"hf-datasets\"",
+        "pandas; extra == \"hf-datasets\"",
+        "pandas; extra == \"pandas-datasets\"",
+        "polars; extra == \"polars-datasets\"",
+        "betterproto>=2.0.0b6; extra == \"signing\"",
+        "model-signing; extra == \"signing\"",
+        "sigstore>=3.6.1; extra == \"signing\""
+      ],
+      "project_urls": {
+        "Bug Tracker": "https://github.com/Kaggle/kagglehub/issues",
+        "Homepage": "https://github.com/Kaggle/kagglehub"
+      },
+      "wheels": [
+        {
+          "filename": "kagglehub-1.0.2-py3-none-any.whl",
+          "bytes": 70645,
+          "sha256": "ffad2d79cfda9b06848e98cb0a4a48e286285cfba4aeadadc0b8dbd9bcadd372",
+          "url": "https://files.pythonhosted.org/packages/61/1a/6b1293d0b091905e367f86771a7122e5f7f2729ab9f0f36a1617f7ad6c05/kagglehub-1.0.2-py3-none-any.whl",
+          "published_utc": "2026-06-09T17:14:04.040456Z"
+        }
+      ],
+      "metadata_raw_sha256": "69d68c208820e092abc8ff3b0182a0e7ce54c38377bd92862dcdac8b8aec6b6c",
+      "base_version_identity": "UNKNOWN; proposed downloader pin only",
+      "package_downloads": 0,
+      "installations": 0
+    },
+    "Windows_base": [
+      {
+        "name": "kagglesdk",
+        "version": "0.1.37",
+        "metadata_file": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Lib\\site-packages\\kagglesdk-0.1.37.dist-info\\METADATA",
+        "metadata_sha256": "4565ec71643434b37304a9ef92890b61b191ccdcfc0ec40985fcfedeb3a90868",
+        "source": "Existing authorized Windows Kaggle SDK environment; read-only reuse proposed"
+      },
+      {
+        "name": "packaging",
+        "version": "26.3",
+        "metadata_file": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Lib\\site-packages\\packaging-26.3.dist-info\\METADATA",
+        "metadata_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+        "source": "Existing authorized Windows Kaggle SDK environment; read-only reuse proposed"
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.3",
+        "metadata_file": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Lib\\site-packages\\pyyaml-6.0.3.dist-info\\METADATA",
+        "metadata_sha256": "847a701020334386852b6e07bad1053cb0ce3da9ee1846e7e9d02b24e8bb3f8d",
+        "source": "Existing authorized Windows Kaggle SDK environment; read-only reuse proposed"
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2",
+        "metadata_file": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Lib\\site-packages\\requests-2.34.2.dist-info\\METADATA",
+        "metadata_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+        "source": "Existing authorized Windows Kaggle SDK environment; read-only reuse proposed"
+      },
+      {
+        "name": "tqdm",
+        "version": "4.70.1",
+        "metadata_file": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Lib\\site-packages\\tqdm-4.70.1.dist-info\\METADATA",
+        "metadata_sha256": "a5da70b966afea3a759716041bad7187f2ece02c22348cf9e7c0a512bbf15f57",
+        "source": "Existing authorized Windows Kaggle SDK environment; read-only reuse proposed"
+      },
+      {
+        "name": "protobuf",
+        "version": "7.36.2",
+        "metadata_file": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\.venv-kaggle\\Lib\\site-packages\\protobuf-7.36.2.dist-info\\METADATA",
+        "metadata_sha256": "445916389cc3a87d5f815d763192372a17a221339d474cb661523157bf07d61c",
+        "source": "Existing authorized Windows Kaggle SDK environment; read-only reuse proposed"
+      }
+    ],
+    "mechanism": "New isolated Windows downloader environment with read-only reuse of the existing authenticated Kaggle SDK base, install only hash-pinned Kagglehub1.0.2 wheel after parent review; optional extras not installed",
+    "download_estimate_bytes": 70645,
+    "additional_disk_estimate_bytes": 10000000,
+    "auth_basis": "Existing authenticated Kaggle SDK successfully read official model instance/version2 metadata. Version1.0.2 documentation supports existing CLI/legacy credential configuration. Credentials not read/printed by inventory and no login/terms accepted.",
+    "exact_handle": "google/gemma-4/Other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "model_download_status": "NOT_ATTEMPTED; no401/403model-download denial observed; auth/consent gate not yet tested",
+    "Kaggle_instance": {
+      "id": 681780,
+      "slug": "gemma-4-31b-it-qat-w4a16-ct",
+      "framework": "MODEL_FRAMEWORK_OTHER",
+      "versionId": 897258,
+      "versionNumber": 2,
+      "url": "https://www.kaggle.com/models/google/gemma-4/Other/gemma-4-31b-it-qat-w4a16-ct",
+      "licenseName": "Apache 2.0",
+      "totalUncompressedBytes": 23297590856
+    },
+    "download_option": "Version1.0.2 documents single-file model_download(handle,path=...). Prefer eight exact files when supported to avoid archive+extract peak; never replace Kaggle output with HF files or fake cache markers.",
+    "model_download_estimate_bytes": 23297590856,
+    "model_storage_estimate_bytes": 23297590856,
+    "archive_peak_alternative_bytes": 42646255329,
+    "required_before_inference": "Hash all downloaded weight/tokenizer/template/config files against immutable HF revision; bind handleversion2 and actual download receipts; stop genuine auth/license/access denial."
+  },
+  "installations_this_pass": 0,
+  "GPU_calls": 0,
+  "browser_launches": 0,
+  "old_reports": "PRESERVED"
+}

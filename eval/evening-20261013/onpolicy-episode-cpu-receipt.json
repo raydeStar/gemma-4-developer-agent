@@ -1,0 +1,30 @@
+{
+  "at_utc": "2026-10-13T22:44:27.468872+00:00",
+  "state": "OFFICIAL_EPISODE_INTEGRATION_CPU_CHECKED",
+  "new_checks_passed": 4,
+  "checks": [
+    "Actual official runner captures two mocked provider requests and cleans up",
+    "Changed compiled identity rejected before request",
+    "Official evaluator invokes a separate final verifier sandbox",
+    "Failed final verifier remains failed despite complete capture"
+  ],
+  "actual_model_calls": 0,
+  "paid_compute_for_checks": 0,
+  "mocked_provider_requests": 6,
+  "real_tasks_consumed": 0,
+  "live_fidelity_verified": false,
+  "training_admission": false,
+  "test_fixture_corrections": [
+    "Added explicit synthetic generation config",
+    "Captured context at Evaluator creation for full-flow fixture"
+  ],
+  "remaining": [
+    "Persist final-verifier command/JUnit artifacts for training admission",
+    "Verify declared/served model and request capture on remote exact engine",
+    "Port qualified environments and report cost before generation"
+  ],
+  "code_hashes": {
+    "onpolicy_episode.py": "9820078fb2242f80bb30934136e32b20f69a1a5102c43a2d3f0e25ff7bc3d2f1",
+    "test_onpolicy_episode.py": "27037e4759cc73e87628d08e7a9f5009cdda6cb79dbc4e1d48531f6c0fe32fbd"
+  }
+}

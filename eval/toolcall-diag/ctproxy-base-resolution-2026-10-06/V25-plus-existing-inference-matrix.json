@@ -1,0 +1,1435 @@
+{
+  "label": "CT-PROXY PROPOSAL ONLY",
+  "overlay": "Exact41V25 versions over existing inference dependency versions; no installation performed",
+  "direct_requirement_checks": [
+    {
+      "requester": "adk-eval-core",
+      "requires_dist": "pydantic~=2.0",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "adk-eval-core",
+      "requires_dist": "google-adk>=1.34.0",
+      "proposed_version": "1.36.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "adk-eval-core",
+      "requires_dist": "docker>=7.0.0",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "adk-eval-core",
+      "requires_dist": "pyyaml>=6.0",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "adk-eval-core",
+      "requires_dist": "rich>=13.0",
+      "proposed_version": "15.0.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "adk-eval-core",
+      "requires_dist": "numpy>=2.0.0",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "adk-submission",
+      "requires_dist": "google-adk<2.0,>=1.34.0",
+      "proposed_version": "1.36.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "adk-submission",
+      "requires_dist": "pyyaml>=6.0",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "adk-submission",
+      "requires_dist": "pydantic>=2.0",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "anthropic",
+      "requires_dist": "anyio<5,>=3.5.0",
+      "proposed_version": "4.15.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "anthropic",
+      "requires_dist": "docstring-parser<1,>=0.15",
+      "proposed_version": "0.18.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "anthropic",
+      "requires_dist": "httpx2<3,>=2.0.0",
+      "proposed_version": "2.13.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "anthropic",
+      "requires_dist": "jiter<1,>=0.4.0",
+      "proposed_version": "0.17.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "anthropic",
+      "requires_dist": "pydantic<3,>=1.9.0",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "anthropic",
+      "requires_dist": "sniffio<2,>=1",
+      "proposed_version": "1.3.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "anthropic",
+      "requires_dist": "typing-extensions<5,>=4.14",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "apache-tvm-ffi",
+      "requires_dist": "typing-extensions>=4.5",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "bitsandbytes",
+      "requires_dist": "torch<3,>=2.2",
+      "proposed_version": "2.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "bitsandbytes",
+      "requires_dist": "numpy>=1.17",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "compressed-tensors",
+      "requires_dist": "torch>=1.7.0",
+      "proposed_version": "2.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "compressed-tensors",
+      "requires_dist": "transformers>=4.45.0",
+      "proposed_version": "5.13.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "compressed-tensors",
+      "requires_dist": "pydantic>=2.0",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "compressed-tensors",
+      "requires_dist": "loguru",
+      "proposed_version": "0.7.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "depyf",
+      "requires_dist": "astor",
+      "proposed_version": "0.8.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "depyf",
+      "requires_dist": "dill",
+      "proposed_version": "0.4.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "apache-tvm-ffi!=0.1.8,!=0.1.8.post0,<0.2,>=0.1.6",
+      "proposed_version": "0.1.13.post3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "click",
+      "proposed_version": "8.5.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "einops",
+      "proposed_version": "0.8.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "ninja",
+      "proposed_version": "1.13.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "numpy",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "nvidia-cudnn-frontend>=1.13.0",
+      "proposed_version": "1.18.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "nvidia-cutlass-dsl>=4.3.4",
+      "proposed_version": "4.6.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "nvidia-ml-py",
+      "proposed_version": "13.615.71",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "packaging>=24.2",
+      "proposed_version": "26.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "requests",
+      "proposed_version": "2.34.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "tabulate",
+      "proposed_version": "0.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "torch",
+      "proposed_version": "2.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "flashinfer-python",
+      "requires_dist": "tqdm",
+      "proposed_version": "4.70.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "gguf",
+      "requires_dist": "numpy (>=1.17)",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "gguf",
+      "requires_dist": "pyyaml (>=5.1)",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "gguf",
+      "requires_dist": "requests (>=2.25)",
+      "proposed_version": "2.34.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "gguf",
+      "requires_dist": "tqdm (>=4.27)",
+      "proposed_version": "4.70.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "aiosqlite>=0.21",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "anyio>=4.9,<5",
+      "proposed_version": "4.15.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "authlib>=1.6.6,<2",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "click>=8.1.8,<9",
+      "proposed_version": "8.5.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "fastapi>=0.124.1,<1",
+      "proposed_version": "0.141.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-api-python-client>=2.157,<3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-auth[pyopenssl]>=2.47",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-aiplatform[agent-engines]>=1.148.1,<2",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-bigquery>=2.2",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-bigquery-storage>=2",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-bigtable>=2.32",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-dataplex>=1.7,<3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-discoveryengine>=0.13.12,<0.14",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-pubsub>=2,<3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-secret-manager>=2.22,<3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-spanner>=3.56,<4",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-speech>=2.30,<3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-cloud-storage>=2.18,<4",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "google-genai>=2.9,<3",
+      "proposed_version": "2.11.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "graphviz>=0.20.2,<1",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "httpx>=0.27,<1",
+      "proposed_version": "0.28.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "jsonschema>=4.23,<5",
+      "proposed_version": "4.26.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "mcp>=1.24,<2",
+      "proposed_version": "2.2.0",
+      "status": "VERSION_CONFLICT"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "opentelemetry-api>=1.36,<=1.41.1",
+      "proposed_version": "1.44.0",
+      "status": "VERSION_CONFLICT"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "opentelemetry-exporter-gcp-logging>=1.9.0a0,<=1.12.0a0",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "opentelemetry-exporter-gcp-monitoring>=1.9.0a0,<2",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "opentelemetry-exporter-gcp-trace>=1.9,<2",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "opentelemetry-exporter-otlp-proto-http>=1.36",
+      "proposed_version": "1.44.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "opentelemetry-resourcedetector-gcp>=1.9.0a0,<2",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "opentelemetry-sdk>=1.36,<=1.41.1",
+      "proposed_version": "1.44.0",
+      "status": "VERSION_CONFLICT"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "pyarrow>=14",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "pydantic>=2.12,<3",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "python-dateutil>=2.9.0.post0,<3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "python-dotenv>=1,<2",
+      "proposed_version": "1.2.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "pyyaml>=6.0.2,<7",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "requests>=2.32.4,<3",
+      "proposed_version": "2.34.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "sqlalchemy>=2,<3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "sqlalchemy-spanner>=1.14",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "starlette>=0.49.1,<1",
+      "proposed_version": "1.7.0",
+      "status": "VERSION_CONFLICT"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "tenacity>=9,<10",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "typing-extensions>=4.5,<5",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "tzlocal>=5.3,<6",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "uvicorn>=0.34,<1",
+      "proposed_version": "0.54.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "watchdog>=6,<7",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-adk",
+      "requires_dist": "websockets>=15.0.1,<16",
+      "proposed_version": "17.1",
+      "status": "VERSION_CONFLICT"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "anyio<5.0.0,>=4.8.0",
+      "proposed_version": "4.15.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "google-auth[requests]<3.0.0,>=2.48.1",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "httpx<1.0.0,>=0.28.1",
+      "proposed_version": "0.28.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "pydantic<3.0.0,>=2.12.5",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "requests<3.0.0,>=2.28.1",
+      "proposed_version": "2.34.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "tenacity<9.2.0,>=8.2.3",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "websockets<17.0,>=13.0.0",
+      "proposed_version": "17.1",
+      "status": "VERSION_CONFLICT"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "typing-extensions<5.0.0,>=4.14.0",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "distro<2,>=1.7.0",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "google-genai",
+      "requires_dist": "sniffio",
+      "proposed_version": "1.3.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "lm-format-enforcer",
+      "requires_dist": "interegular (>=0.3.2)",
+      "proposed_version": "0.3.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "lm-format-enforcer",
+      "requires_dist": "packaging",
+      "proposed_version": "26.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "lm-format-enforcer",
+      "requires_dist": "pydantic (>=1.10.8)",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "lm-format-enforcer",
+      "requires_dist": "pyyaml",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "pydantic<3.0,>=2.7; python_version <= \"3.13\"",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "jsonschema>=4.21.1",
+      "proposed_version": "4.26.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "typing-extensions>=4.11.0",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "tiktoken>=0.7.0; python_version <= \"3.13\"",
+      "proposed_version": "0.14.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "pillow>=10.3.0",
+      "proposed_version": "12.3.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "requests>=2.0.0",
+      "proposed_version": "2.34.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "numpy<2.4,>=1.25; python_version <= \"3.12\"",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "mistral_common",
+      "requires_dist": "pydantic-extra-types[pycountry]>=2.10.5",
+      "proposed_version": "2.11.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "model-hosting-container-standards",
+      "requires_dist": "fastapi",
+      "proposed_version": "0.141.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "model-hosting-container-standards",
+      "requires_dist": "httpx",
+      "proposed_version": "0.28.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "model-hosting-container-standards",
+      "requires_dist": "jmespath",
+      "proposed_version": "1.1.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "model-hosting-container-standards",
+      "requires_dist": "pydantic",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "model-hosting-container-standards",
+      "requires_dist": "setuptools",
+      "proposed_version": "80.10.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "model-hosting-container-standards",
+      "requires_dist": "starlette (>=0.49.1)",
+      "proposed_version": "1.7.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "model-hosting-container-standards",
+      "requires_dist": "supervisor (>=4.2.0)",
+      "proposed_version": "4.3.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "openai-harmony",
+      "requires_dist": "pydantic>=2.11.7",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "opentelemetry-exporter-otlp",
+      "requires_dist": "opentelemetry-exporter-otlp-proto-grpc==1.44.0",
+      "proposed_version": "1.44.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "opentelemetry-exporter-otlp",
+      "requires_dist": "opentelemetry-exporter-otlp-proto-http==1.44.0",
+      "proposed_version": "1.44.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "opentelemetry-semantic-conventions-ai",
+      "requires_dist": "opentelemetry-sdk<2,>=1.38.0",
+      "proposed_version": "1.44.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "opentelemetry-semantic-conventions-ai",
+      "requires_dist": "opentelemetry-semantic-conventions>=0.59b0",
+      "proposed_version": "0.65b0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "prometheus-fastapi-instrumentator",
+      "requires_dist": "prometheus-client (>=0.8.0,<1.0.0)",
+      "proposed_version": "0.26.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "prometheus-fastapi-instrumentator",
+      "requires_dist": "starlette (>=1.0.0,<2.0.0)",
+      "proposed_version": "1.7.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "pydantic-extra-types",
+      "requires_dist": "pydantic>=2.5.2",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "pydantic-extra-types",
+      "requires_dist": "typing-extensions",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "quack-kernels",
+      "requires_dist": "nvidia-cutlass-dsl==4.6.2",
+      "proposed_version": "4.6.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "quack-kernels",
+      "requires_dist": "torch",
+      "proposed_version": "2.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "quack-kernels",
+      "requires_dist": "apache-tvm-ffi<0.2,>=0.1.6",
+      "proposed_version": "0.1.13.post3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "quack-kernels",
+      "requires_dist": "torch-c-dlpack-ext",
+      "proposed_version": "0.1.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "quack-kernels",
+      "requires_dist": "einops",
+      "proposed_version": "0.8.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "adk-submission",
+      "proposed_version": "0.2.11",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "cachetools>=5.0.0",
+      "proposed_version": "7.2.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "docker>=7.0.0",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "google-adk>=1.34.0",
+      "proposed_version": "1.36.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "google-genai>=1.0.0",
+      "proposed_version": "2.11.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "networkx>=3.0",
+      "proposed_version": "3.7",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "numpy>=1.26.0",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "pydantic>=2.0.0",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "python-dotenv>=1.0.0",
+      "proposed_version": "1.2.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "pyyaml>=6.0.0",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "rich>=13.0.0",
+      "proposed_version": "15.0.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "adk-eval-core",
+      "proposed_version": "0.1.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "litellm>=1.0.0",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "pandas>=2.0.0",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "tokenizers>=0.20.0",
+      "proposed_version": "0.22.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "torchvision",
+      "proposed_version": "0.25.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "transformers>=4.40.0",
+      "proposed_version": "5.13.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "safetensors",
+      "proposed_version": "0.8.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "swegemma",
+      "requires_dist": "accelerate",
+      "proposed_version": null,
+      "status": "MISSING"
+    },
+    {
+      "requester": "tokenizers",
+      "requires_dist": "huggingface-hub>=0.16.4,<2.0",
+      "proposed_version": "1.33.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "huggingface-hub<2.0,>=1.5.0",
+      "proposed_version": "1.33.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "numpy>=1.17",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "packaging>=20.0",
+      "proposed_version": "26.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "pyyaml>=5.1",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "regex>=2025.10.22",
+      "proposed_version": "2026.9.10",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "tokenizers<=0.23.0,>=0.22.0",
+      "proposed_version": "0.22.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "typer",
+      "proposed_version": "0.27.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "safetensors>=0.8.0",
+      "proposed_version": "0.8.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "transformers",
+      "requires_dist": "tqdm>=4.60",
+      "proposed_version": "4.70.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "regex",
+      "proposed_version": "2026.9.10",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "cachetools",
+      "proposed_version": "7.2.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "psutil",
+      "proposed_version": "7.2.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "sentencepiece",
+      "proposed_version": "0.2.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "numpy",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "requests>=2.26.0",
+      "proposed_version": "2.34.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "tqdm",
+      "proposed_version": "4.70.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "blake3",
+      "proposed_version": "1.0.9",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "py-cpuinfo",
+      "proposed_version": "9.0.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "transformers!=5.0.*,!=5.1.*,!=5.2.*,!=5.3.*,!=5.4.*,!=5.5.0,>=4.56.0",
+      "proposed_version": "5.13.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "tokenizers>=0.21.1",
+      "proposed_version": "0.22.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "protobuf!=6.30.*,!=6.31.*,!=6.32.*,!=6.33.0.*,!=6.33.1.*,!=6.33.2.*,!=6.33.3.*,!=6.33.4.*,>=5.29.6",
+      "proposed_version": "6.33.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "fastapi[standard]>=0.115.0",
+      "proposed_version": "0.141.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "aiohttp>=3.13.3",
+      "proposed_version": "3.14.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "openai>=2.0.0",
+      "proposed_version": "3.19.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "pydantic>=2.12.0",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "prometheus_client>=0.18.0",
+      "proposed_version": "0.26.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "pillow",
+      "proposed_version": "12.3.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "prometheus-fastapi-instrumentator>=7.0.0",
+      "proposed_version": "8.1.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "tiktoken>=0.6.0",
+      "proposed_version": "0.14.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "lm-format-enforcer==0.11.3",
+      "proposed_version": "0.11.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "llguidance<1.4.0,>=1.3.0; platform_machine == \"x86_64\" or platform_machine == \"arm64\" or platform_machine == \"aarch64\" or platform_machine == \"s390x\" or platform_machine == \"ppc64le\"",
+      "proposed_version": "1.3.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "outlines_core==0.2.11",
+      "proposed_version": "0.2.11",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "diskcache==5.6.3",
+      "proposed_version": "5.6.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "lark==1.2.2",
+      "proposed_version": "1.2.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "xgrammar<1.0.0,>=0.1.32; platform_machine == \"x86_64\" or platform_machine == \"aarch64\" or platform_machine == \"arm64\" or platform_machine == \"s390x\" or platform_machine == \"ppc64le\"",
+      "proposed_version": "0.2.5.post1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "typing_extensions>=4.10",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "filelock>=3.16.1",
+      "proposed_version": "4.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "partial-json-parser",
+      "proposed_version": "0.2.1.1.post7",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "pyzmq>=25.0.0",
+      "proposed_version": "27.2.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "msgspec",
+      "proposed_version": "0.21.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "gguf>=0.17.0",
+      "proposed_version": "0.19.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "mistral_common[image]>=1.10.0",
+      "proposed_version": "1.11.7",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "opencv-python-headless>=4.13.0",
+      "proposed_version": "5.0.0.93",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "pyyaml",
+      "proposed_version": "6.0.3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "six>=1.16.0; python_version > \"3.11\"",
+      "proposed_version": "1.17.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "setuptools<81.0.0,>=77.0.3; python_version > \"3.11\"",
+      "proposed_version": "80.10.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "einops",
+      "proposed_version": "0.8.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "compressed-tensors==0.15.0.1",
+      "proposed_version": "0.15.0.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "depyf==0.20.0",
+      "proposed_version": "0.20.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "cloudpickle",
+      "proposed_version": "3.1.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "watchfiles",
+      "proposed_version": "1.3.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "python-json-logger",
+      "proposed_version": "4.2.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "ninja",
+      "proposed_version": "1.13.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "pybase64",
+      "proposed_version": "1.5.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "cbor2",
+      "proposed_version": "6.1.4",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "ijson",
+      "proposed_version": "3.5.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "setproctitle",
+      "proposed_version": "1.3.7",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "openai-harmony>=0.0.3",
+      "proposed_version": "0.0.8",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "anthropic>=0.71.0",
+      "proposed_version": "1.4.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "model-hosting-container-standards<1.0.0,>=0.1.13",
+      "proposed_version": "0.1.16",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "mcp",
+      "proposed_version": "2.2.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "opentelemetry-sdk>=1.27.0",
+      "proposed_version": "1.44.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "opentelemetry-api>=1.27.0",
+      "proposed_version": "1.44.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "opentelemetry-exporter-otlp>=1.27.0",
+      "proposed_version": "1.44.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "opentelemetry-semantic-conventions-ai>=0.4.1",
+      "proposed_version": "0.5.1",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "numba==0.61.2",
+      "proposed_version": "0.61.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "torch==2.10.0",
+      "proposed_version": "2.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "torchaudio==2.10.0",
+      "proposed_version": "2.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "torchvision==0.25.0",
+      "proposed_version": "0.25.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "flashinfer-python==0.6.6",
+      "proposed_version": "0.6.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "flashinfer-cubin==0.6.6",
+      "proposed_version": "0.6.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "nvidia-cudnn-frontend<1.19.0,>=1.13.0",
+      "proposed_version": "1.18.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "nvidia-cutlass-dsl>=4.4.0.dev1",
+      "proposed_version": "4.6.2",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "vllm",
+      "requires_dist": "quack-kernels>=0.2.7",
+      "proposed_version": "0.6.4",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "xgrammar",
+      "requires_dist": "apache-tvm-ffi>=0.1.9",
+      "proposed_version": "0.1.13.post3",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "xgrammar",
+      "requires_dist": "pydantic",
+      "proposed_version": "2.13.5",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "xgrammar",
+      "requires_dist": "torch>=1.10.0",
+      "proposed_version": "2.10.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "xgrammar",
+      "requires_dist": "transformers<5,>=4.38.0",
+      "proposed_version": "5.13.1",
+      "status": "VERSION_CONFLICT"
+    },
+    {
+      "requester": "xgrammar",
+      "requires_dist": "triton; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+      "proposed_version": "3.6.0",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "xgrammar",
+      "requires_dist": "numpy",
+      "proposed_version": "2.2.6",
+      "status": "SATISFIED"
+    },
+    {
+      "requester": "xgrammar",
+      "requires_dist": "typing-extensions>=4.9.0",
+      "proposed_version": "4.16.0",
+      "status": "SATISFIED"
+    }
+  ],
+  "status_counts": {
+    "SATISFIED": 189,
+    "MISSING": 35,
+    "VERSION_CONFLICT": 7
+  },
+  "coverage_of_previous97": {
+    "available_in_existing_inference": 65,
+    "not_available": [
+      "accelerate",
+      "aiosqlite",
+      "authlib",
+      "distro",
+      "docker",
+      "google-api-python-client",
+      "google-auth",
+      "google-cloud-aiplatform",
+      "google-cloud-bigquery",
+      "google-cloud-bigquery-storage",
+      "google-cloud-bigtable",
+      "google-cloud-dataplex",
+      "google-cloud-discoveryengine",
+      "google-cloud-pubsub",
+      "google-cloud-secret-manager",
+      "google-cloud-spanner",
+      "google-cloud-speech",
+      "google-cloud-storage",
+      "graphviz",
+      "litellm",
+      "opentelemetry-exporter-gcp-logging",
+      "opentelemetry-exporter-gcp-monitoring",
+      "opentelemetry-exporter-gcp-trace",
+      "opentelemetry-resourcedetector-gcp",
+      "pandas",
+      "pyarrow",
+      "python-dateutil",
+      "sqlalchemy",
+      "sqlalchemy-spanner",
+      "tenacity",
+      "tzlocal",
+      "watchdog"
+    ]
+  },
+  "Kaggle_base_version_identity": "UNKNOWN; this is saved local September25 profile, not immutable Kaggle base"
+}

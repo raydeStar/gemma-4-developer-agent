@@ -1,0 +1,29 @@
+{
+  "base_sites": [
+    "/usr/local/lib/python3.12/dist-packages",
+    "/usr/lib/python3/dist-packages"
+  ],
+  "routes": 54,
+  "interpreters": 21,
+  "failed": [],
+  "expected": {
+    "vllm": "0.19.1",
+    "torch": "2.10.0+cu128",
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4",
+    "transformers": "5.13.1"
+  },
+  "imports": [
+    "vllm",
+    "swegemma.evaluate",
+    "adk_submission",
+    "google.adk",
+    "litellm",
+    "wrapt",
+    "torch",
+    "yaml"
+  ]
+}

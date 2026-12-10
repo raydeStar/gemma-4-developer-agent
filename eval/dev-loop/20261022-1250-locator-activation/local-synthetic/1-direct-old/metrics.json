@@ -1,0 +1,85 @@
+{
+  "task": "synthetic_activation_direct",
+  "arm": "old",
+  "state": "PASS",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 18.237811459,
+  "agent_error": "Agent exceeded turns budget (8 turns)",
+  "patch_sha256": "09bda653bdce59599de833d5ae4506d41b859ffacebd7937e9b556b6e1584b0d",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "2 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "0b213251f15c41b8009a15dac13d78e0394812290f07655f1a465521d7f41690"
+  },
+  "seconds": 19.958890034000007,
+  "physical_model_calls": 8,
+  "output_tokens": 922,
+  "input_tokens": 36818,
+  "cost_usd": 0.0,
+  "transport_errors": 0,
+  "protocol_errors": 0,
+  "tool_calls": 8,
+  "first_edit_call": 6,
+  "locator_call": null,
+  "locator_before_edit": false,
+  "first_three": [
+    {
+      "name": "read_file",
+      "args": {
+        "filepath": "widget.py"
+      },
+      "observation": {
+        "status": "ok",
+        "filepath": "widget.py",
+        "content": "def clamp_widget(value):\n    return value",
+        "start_line": 1,
+        "end_line": 2,
+        "total_lines": 2,
+        "is_truncated": false
+      }
+    },
+    {
+      "name": "run_command",
+      "args": {
+        "command": "find tests -name \"*widget*\""
+      },
+      "observation": {
+        "status": "ok",
+        "stdout": "",
+        "stderr": "",
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "run_command",
+      "args": {
+        "command": "ls tests"
+      },
+      "observation": {
+        "status": "ok",
+        "stdout": "test_bounds.py\n",
+        "stderr": "",
+        "exit_code": 0
+      }
+    }
+  ],
+  "startup_sequence": false,
+  "locator_install_success": false,
+  "fixture": "direct",
+  "exitcode": 0,
+  "transport_failure": null,
+  "activation_pass": false
+}

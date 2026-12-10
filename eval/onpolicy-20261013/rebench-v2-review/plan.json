@@ -1,0 +1,102 @@
+{
+  "state": "CPU_PREPARATION_ONLY_NOT_ADMITTED",
+  "training_target": [
+    200,
+    300
+  ],
+  "candidate_count": 276,
+  "repositories": [
+    "python-attrs/attrs",
+    "pallets/werkzeug",
+    "Python-Markdown/markdown",
+    "mpmath/mpmath",
+    "pallets/click",
+    "pypa/packaging",
+    "pallets/jinja",
+    "pytest-dev/pluggy",
+    "stac-utils/pystac",
+    "narwhals-dev/narwhals"
+  ],
+  "selection": "Newest eligible rows up to the frozen per-repository counts; metadata only, no outcome selection",
+  "intake_sha256": "55e57a7a91e20942e097bb35aa6e9bb1538e331b03929890abeea7dbb551d1c0",
+  "roster_sha256": "a1e87538ba6ac41f6fa469a45bbfd45adf50e637dff49d66918357305633807c",
+  "task_file_sha256": "6fccf07664ac91a88b94d3ef269f54e91d7fa13c0e60f5b09bbdafb4baad0350",
+  "copied_pipeline": {
+    "bootstrap.py": {
+      "source_sha256": "9f025c60c3ba66f0fd5e00d92e97ee5e7fc80a288335dbdcc8b239a825d50bda",
+      "staged_sha256": "2c428627869eb0df32bb38f837872cc282aa687e5859895a2cc6a0378c676931"
+    },
+    "catalog.py": {
+      "source_sha256": "db6502f0779c596c93ca244db0789f5db7bb5f9e278bd6ee133ff1a1708f6dbd",
+      "staged_sha256": "db6502f0779c596c93ca244db0789f5db7bb5f9e278bd6ee133ff1a1708f6dbd"
+    },
+    "metadata_env.py": {
+      "source_sha256": "b43eee1537a63750f208094b6bff8ff7777be128d50560da647368c023b7b714",
+      "staged_sha256": "591c17154c60b4b635f2d06a077b8e69421131c30ee3172d2bb68b1d8be8bac2"
+    },
+    "validate.py": {
+      "source_sha256": "7e8e7f4c744f9c4f5b1f6527edef086157f820f4fdf55e075eb62c520ee88318",
+      "staged_sha256": "ce4a58dd5fee0179fbf319a48fa0b5e68c4bfb99377d92ca31facb528c331c7a"
+    },
+    "grade_one.py": {
+      "source_sha256": "68e5150d560720a376ee5b9845b566d4a9f4dd5bda7ee6af426d2072e7130b27",
+      "staged_sha256": "ab70975d7320b0aa416e13a492db7f9e183c78b4656df024f6c06803c6805ca8"
+    },
+    "base_build_artifacts.py": {
+      "source_sha256": "8d4959df949e1809a1629d494d8f34c5ef9f119d02b0166c58bf4d2471bddb01",
+      "staged_sha256": "297fbeb6b08dbde73239850210bec1f60f07086dc7b490e1dbddffc147a6694f"
+    },
+    "workspace_sitecustomize.py": {
+      "source_sha256": "8f3dd42d6d38f0e0dad6317eba9a5a61f164a80bd4a205ff9af0a6b70ccd3b76",
+      "staged_sha256": "8f3dd42d6d38f0e0dad6317eba9a5a61f164a80bd4a205ff9af0a6b70ccd3b76"
+    },
+    "test_validation.py": {
+      "source_sha256": "611e4a4ed74e639caff09027ee4486f4e9b09a69d836602db369cbf30d289f89",
+      "staged_sha256": "611e4a4ed74e639caff09027ee4486f4e9b09a69d836602db369cbf30d289f89"
+    }
+  },
+  "work": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013",
+  "validation": "gold-1, empty-1, gold-2, empty-2; offline; each under300seconds; real assertions; infrastructure/collection errors fail admission",
+  "no_automatic_retries": true,
+  "model_calls": 0,
+  "old_teacher_pipeline": "PAUSED_NO_BUILDS_PULLS_CALLS",
+  "off_policy_sft": "STOPPED_PRESERVE_ARTIFACTS",
+  "generation": {
+    "state": "NOT_LAUNCHABLE",
+    "bundle": "v4-locate-guard",
+    "bundle_decision": "A rejected this bundle; owner generation-bundle decision needed before paid generation",
+    "engine": "vllm0.19.1 scorer settings",
+    "attempts_per_task": 3,
+    "max_kept_per_task": 2,
+    "thought_loss": true,
+    "estimated_cu": 50
+  },
+  "training": {
+    "rank": 16,
+    "learning_rate": 5e-05,
+    "epochs": 1,
+    "estimated_cu": 20
+  },
+  "evaluation": {
+    "estimated_cu": 20,
+    "gate": "beat base on heldout with no increase in timeouts"
+  },
+  "counts_by_repository": {
+    "python-attrs/attrs": 38,
+    "pallets/werkzeug": 32,
+    "Python-Markdown/markdown": 29,
+    "mpmath/mpmath": 34,
+    "pallets/click": 27,
+    "pypa/packaging": 18,
+    "pallets/jinja": 9,
+    "pytest-dev/pluggy": 5,
+    "stac-utils/pystac": 48,
+    "narwhals-dev/narwhals": 36
+  },
+  "forward_preflight": {
+    "validator_sha256": "2d7e00884d982c4f3c4e0dae3444f6fc6f8ab3b95f076d31b3178f5f4320e164",
+    "change": "Stop repository on missing test observations or any test errors, even exit 1.",
+    "canonical_repositories_sha256": "5f224c18a564786dc023c812f78504720f56a1babb2b3cafd90a96eef9412b4a",
+    "source": "nebius/SWE-rebench-V2 public training split; no teacher trajectories used"
+  }
+}

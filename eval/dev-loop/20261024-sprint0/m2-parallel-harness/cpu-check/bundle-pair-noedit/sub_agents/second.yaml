@@ -1,0 +1,8 @@
+name: second
+description: Second engineer; drafts a fix in a private copy and hands it over only if the repository is unedited.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/second.md
+tools:
+  - run_command
+  - get_status
+generate_content_config: !include ../configs/sampling.yaml

@@ -1,0 +1,28 @@
+254:             self.mm_encoder_tp_mode,
+255:         ]
+256:         hash_str = safe_hash(str(factors).encode(), usedforsecurity=False).hexdigest()
+257:         return hash_str
+258: 
+259:     def get_limit_per_prompt(self, modality: str) -> int:
+260:         """
+261:         Get the maximum number of input items allowed per prompt
+262:         for the given modality (backward compatible).
+263:         """
+264:         if self.language_model_only:
+265:             return 0
+266: 
+267:         limit_data = self.limit_per_prompt.get(modality)
+268: 
+269:         if limit_data is None:
+270:             # Unspecified modality is set to 999 by default
+271:             return 999
+272: 
+273:         return limit_data.count
+274: 
+275:     def merge_mm_processor_kwargs(
+276:         self,
+277:         inference_kwargs: Mapping[str, object],
+278:     ) -> dict[str, object]:
+279:         """
+280:         Get the keyword arguments to pass to the multi-modal processor
+281:         according to the extra arguments passed during inference.

@@ -1,0 +1,71 @@
+{
+  "checked_at_utc": "2026-10-03T17:22:38.281856+00:00",
+  "previous_goal_turn": "PROGRESS_DIAGNOSED_AND_PRESERVED_BLOCKER",
+  "current_goal_turn": "BLOCKER_REVALIDATED_NO_NEW_EXECUTION_AUTHORIZATION",
+  "blocker_key": "DOCKER_ENGINE_UNAVAILABLE_SCOPED_REPAIR_APPROVAL_PENDING",
+  "consecutive_goal_turns_with_this_blocker": 2,
+  "docker_socket_available": false,
+  "docker_error_type": "DockerException",
+  "runs_directory_exists": false,
+  "real_model_requests": 0,
+  "real_task_attempts": 0,
+  "formal_tests_passed": 37,
+  "runtime_contract_cases": 17,
+  "cpu_contract_decisions": {
+    "time6": "PASS",
+    "turns80": "REJECTED_NEWLY_EXPOSED_TOOL_BUDGET_TERMINATION"
+  },
+  "requirements": [
+    {
+      "requirement": "exact B00 and two independent one-limit archives",
+      "state": "PROVEN",
+      "source": "discovery-plan.json and compile receipt"
+    },
+    {
+      "requirement": "CPU limit, termination, patch and request contracts",
+      "state": "PROVEN_WITH_TURNS_REJECTION",
+      "source": "cpu-receipt-r2.json"
+    },
+    {
+      "requirement": "conditional target/control and full-repeat schedule",
+      "state": "IMPLEMENTED_UNRUN",
+      "source": "discovery-plan.json and decision tests"
+    },
+    {
+      "requirement": "measured real TIME target pair",
+      "state": "MISSING",
+      "source": "no runs directory; Docker engine unavailable"
+    },
+    {
+      "requirement": "strict repeated development gain or both ideas rejected",
+      "state": "NOT_ACHIEVED",
+      "source": "TIME is unrun; TURNS CPU-rejected"
+    },
+    {
+      "requirement": "cost, requests, tokens and event-linked real repair behavior",
+      "state": "MISSING_FOR_TIME",
+      "source": "zero real model/task attempts"
+    },
+    {
+      "requirement": "process value and quality false-rejection rate boundaries",
+      "state": "PROVEN_AS_UNKNOWN",
+      "source": "process-value.json"
+    },
+    {
+      "requirement": "unchanged promotion interfaces and no promotion/upload",
+      "state": "PROVEN",
+      "source": "promotion-gate-time6.json and preservation hashes"
+    },
+    {
+      "requirement": "survivor validation, timing forecast and hosted decisions",
+      "state": "CONDITIONAL_LATER_STAGE_NOT_ADMITTED",
+      "source": "no survivor or qualification authorization"
+    }
+  ],
+  "protected_checked": 91,
+  "prior_refs_checked": 137,
+  "mismatches": [],
+  "goal_complete": false,
+  "goal_blocked_threshold_met": false,
+  "repair_permission_request": "already pending; not duplicated"
+}

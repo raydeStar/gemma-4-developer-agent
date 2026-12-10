@@ -1,0 +1,16 @@
+{
+  "label": "TIER1-PROXY",
+  "status": "STOPPED_ON_RUNTIME_CRASH",
+  "raw_receipt": "capacity/capacity.json",
+  "raw_receipt_preserved": true,
+  "max_measured_ready_slots": 1,
+  "memory_ceiling_established": false,
+  "maximum_established": false,
+  "two_slot_failure_class": "SERVER_CRASH",
+  "exact_failure": "llama_model_load: error loading model: invalid vector subscript",
+  "OOM_verified": false,
+  "raw_maximum_established_field": "INVALID: true was set for a non-memory terminal error",
+  "new_launches_after_crash": 0,
+  "frozen_code_edited_after_snapshot": false,
+  "proposal_for_next_version": "Set maximum_established only when the terminal capacity failure is verified CAPACITY_MEMORY; preserve SERVER_CRASH as an unresolved bound and stop."
+}

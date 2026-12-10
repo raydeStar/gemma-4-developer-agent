@@ -1,0 +1,305 @@
+{
+ "kind": "envfix-pair",
+ "root": "eval/dev-loop/20261124-envfix/run/out-v1/kaggle-l4-v2-reads60-vs-v2-reads60-envfix/working/full54",
+ "anchor": "v2-reads60",
+ "candidate": "v2-reads60-envfix",
+ "solved": {
+  "v2-reads60": {
+   "solved": 12,
+   "time_capped": 5,
+   "call_capped": 0
+  },
+  "v2-reads60-envfix": {
+   "solved": 9,
+   "time_capped": 6,
+   "call_capped": 0
+  }
+ },
+ "wins": [
+  "pydicom_1000",
+  "pydicom_800"
+ ],
+ "losses": [
+  "marshmallow_1810",
+  "pvlib_1349",
+  "pvlib_1606",
+  "sqlfluff_4834",
+  "sqlfluff_2573"
+ ],
+ "net": -3,
+ "duration_seconds": {
+  "v2-reads60": 5688.8,
+  "v2-reads60-envfix": 5722.9
+ },
+ "duration_ratio_vs_anchor": 1.006,
+ "missing_rows": [],
+ "infrastructure_rows": [],
+ "skill": {
+  "candidate_episodes": 23,
+  "first_call_is_envfix": 9,
+  "bad_or_missing_status": [],
+  "statuses": {
+   "ENVFIX_DONE": 14,
+   "ENVFIX_SKIPPED": 0,
+   "ENVFIX_FAILED": 0
+  },
+  "episodes_calling_it_more_than_once": [],
+  "episodes_using_list_or_load_skill": [],
+  "episodes_not_calling_it_first": {
+   "pvlib_1154": "run_command",
+   "pvlib_1160": "run_command",
+   "pvlib_1193": "run_command",
+   "pvlib_1224": "run_command",
+   "pvlib_1349": "run_command",
+   "pvlib_1707": "run_command",
+   "pvlib_1738": "run_command",
+   "pydicom_1000": "run_command",
+   "pydicom_800": "run_command",
+   "pydicom_965": "run_command",
+   "sqlfluff_2419": "run_command",
+   "sqlfluff_4151": "run_command",
+   "sqlfluff_4753": "run_command",
+   "sqlfluff_4834": "run_command"
+  },
+  "anchor_skill_calls": 0
+ },
+ "lines": {
+  "1 complete: 23 of 23 episodes per arm, no infrastructure rows": true,
+  "2 call made: first tool call is the envfix skill in at least 20 of 23 candidate episodes, each returning DONE or SKIPPED": false,
+  "3 no harm: candidate minus anchor is -2 or better": false,
+  "4 time: candidate duration at most 1.05 x the anchor": true
+ },
+ "verdict": "NOT FIT",
+ "missed": [
+  "2 call made: first tool call is the envfix skill in at least 20 of 23 candidate episodes, each returning DONE or SKIPPED",
+  "3 no harm: candidate minus anchor is -2 or better"
+ ],
+ "note": "This pair cannot show the claimed hosted gain; see README.md. The upload is a separate owner decision.",
+ "screen_readout": {
+  "kind": "envfix-pair",
+  "control": "v2-reads60",
+  "candidate": "v2-reads60-envfix",
+  "attempts": 1,
+  "complete": [
+   true
+  ],
+  "pooled_net": -3,
+  "pooled_duration_ratio": 1.006,
+  "duration_at_or_under_wall_line": false,
+  "verdict": "PARK (stopped after pair 1)"
+ },
+ "per_episode": {
+  "marshmallow_1702": {
+   "tool_calls": 29,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "marshmallow_1810": {
+   "tool_calls": 31,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pvlib_1154": {
+   "tool_calls": 25,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "pvlib_1160": {
+   "tool_calls": 30,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "pvlib_1165": {
+   "tool_calls": 30,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pvlib_1193": {
+   "tool_calls": 27,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "pvlib_1224": {
+   "tool_calls": 18,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pvlib_1349": {
+   "tool_calls": 21,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pvlib_1589": {
+   "tool_calls": 30,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pvlib_1606": {
+   "tool_calls": 13,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pvlib_1707": {
+   "tool_calls": 19,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "pvlib_1738": {
+   "tool_calls": 26,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "pydicom_1000": {
+   "tool_calls": 32,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pydicom_1050": {
+   "tool_calls": 30,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "pydicom_800": {
+   "tool_calls": 17,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "pydicom_965": {
+   "tool_calls": 29,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "sqlfluff_2419": {
+   "tool_calls": 22,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "sqlfluff_2573": {
+   "tool_calls": 13,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "sqlfluff_2998": {
+   "tool_calls": 28,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "sqlfluff_4151": {
+   "tool_calls": 26,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "sqlfluff_4753": {
+   "tool_calls": 25,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  },
+  "sqlfluff_4834": {
+   "tool_calls": 30,
+   "first_call": "run_command",
+   "first_is_envfix": false,
+   "skill_calls": 0,
+   "statuses": [],
+   "other_skill_tools": []
+  },
+  "sqlfluff_5206": {
+   "tool_calls": 32,
+   "first_call": "run_skill_script",
+   "first_is_envfix": true,
+   "skill_calls": 1,
+   "statuses": [
+    "ENVFIX_DONE"
+   ],
+   "other_skill_tools": []
+  }
+ }
+}

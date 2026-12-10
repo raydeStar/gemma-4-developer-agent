@@ -1,0 +1,138 @@
+{
+  "instance_id": "pydicom__pydicom-1256",
+  "repo": "pydicom/pydicom",
+  "base_commit": "49a3da4a3d9c24d7e8427a25048a1c7d5c4f7724",
+  "version": "2.1",
+  "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1256:latest",
+  "validation_eligible": false,
+  "exclusion_reason": "PRIOR_SOLVER_EXPOSURE",
+  "qualification": "QUALIFIED",
+  "preparation_error": null,
+  "conditions": {
+    "gold": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pydicom__pydicom-1256",
+      "condition": "gold",
+      "status": "PASS",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T02:04:04.584420+00:00",
+      "image_id": "sha256:6443432fb247833fa2a2158e751ef62817e36d0a0219aa89ada44bfe7129a3fd",
+      "root_causes": [],
+      "resolved": true,
+      "test_exit_code": 0,
+      "executed_cases": 23,
+      "missing_required_count": 0,
+      "required_f2p_statuses": [
+        "PASSED"
+      ],
+      "required_p2p_statuses": [
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED"
+      ],
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "failure_class": null,
+      "framework_formatter_sha256": "d37f635e80d83ad5dff096a66daebdf737b0c2e7bf09839526fa90d1afe1c119",
+      "failure_details": {
+        "test_exit_code": 0,
+        "pytest_events": [
+          {
+            "exit_code": 0,
+            "status": "ok"
+          }
+        ],
+        "junit_present": true,
+        "missing_required": 0
+      },
+      "verifier_sha256": "5602f33acb49062de8e99073199745679d86445297be9dd075ccec60c41b60dd",
+      "cleanup_verified": true
+    },
+    "empty": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pydicom__pydicom-1256",
+      "condition": "empty",
+      "status": "FAIL",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T02:04:18.239252+00:00",
+      "image_id": "sha256:6443432fb247833fa2a2158e751ef62817e36d0a0219aa89ada44bfe7129a3fd",
+      "root_causes": [],
+      "resolved": false,
+      "test_exit_code": 1,
+      "executed_cases": 23,
+      "missing_required_count": 0,
+      "required_f2p_statuses": [
+        "FAILED"
+      ],
+      "required_p2p_statuses": [
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED",
+        "PASSED"
+      ],
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "failure_class": null,
+      "framework_formatter_sha256": "d37f635e80d83ad5dff096a66daebdf737b0c2e7bf09839526fa90d1afe1c119",
+      "failure_details": {
+        "test_exit_code": 1,
+        "pytest_events": [
+          {
+            "exit_code": 1,
+            "status": "error"
+          }
+        ],
+        "junit_present": true,
+        "missing_required": 0
+      },
+      "verifier_sha256": "5602f33acb49062de8e99073199745679d86445297be9dd075ccec60c41b60dd",
+      "cleanup_verified": true
+    }
+  },
+  "binding": {
+    "image_id": "sha256:6443432fb247833fa2a2158e751ef62817e36d0a0219aa89ada44bfe7129a3fd",
+    "registry_digests": [
+      "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1256@sha256:6443432fb247833fa2a2158e751ef62817e36d0a0219aa89ada44bfe7129a3fd"
+    ],
+    "source_sha256": "8d4b62da1e790dc454e275482fd8620167840b94e0a8e189acce056764c64f55",
+    "control_sha256": "1cc1384a95096e2b6cea6d115e1af9423941168ca3a03566211f92a302caa5da",
+    "source_tree": "cf3db18aad86130fd3a87b22af2ac3d8a82f6350",
+    "error_code": null,
+    "error_type": null
+  }
+}

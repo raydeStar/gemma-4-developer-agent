@@ -1,0 +1,46 @@
+{
+  "adapter_tag": "rft_v2_r32",
+  "trainer_args": {
+    "base": "w4a16",
+    "base_name": "google/gemma-4-31b-it-qat-w4a16-ct",
+    "rank": 32,
+    "alpha": 64,
+    "lr": 0.0001,
+    "epochs": 2,
+    "grad_accum": 8,
+    "warmup": 0.1,
+    "max_len": 16384,
+    "attention": "banded",
+    "seed": 0
+  },
+  "expect": {
+    "train_rows": 303,
+    "val_rows": 22,
+    "base_linears": 410,
+    "adapter_tensors": 840,
+    "k_eq_v_layers": [
+      5,
+      11,
+      17,
+      23,
+      29,
+      35,
+      41,
+      47,
+      53,
+      59
+    ]
+  },
+  "val_pass_seconds_est": 600,
+  "train_cap_minutes": 840,
+  "probe_cap_minutes": 25,
+  "hard_cap_minutes": 960,
+  "vllm": {
+    "port": 8001,
+    "max_model_len": 32768,
+    "gpu_memory_utilization": 0.9,
+    "max_loras": 8,
+    "max_lora_rank": 128,
+    "extra_args": []
+  }
+}

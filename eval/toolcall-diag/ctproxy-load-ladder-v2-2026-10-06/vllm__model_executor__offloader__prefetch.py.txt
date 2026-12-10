@@ -1,0 +1,160 @@
+312: 
+313:         Note: Parameters have already been offloaded to CPU during wrap_modules()
+314:         (in _CpuParamOffloader.__init__), so GPU memory is available for the
+315:         static buffer pool.
+316:         """
+317:         # Sync CPU storage with current param.data BEFORE collecting param info.
+318:         # This is needed because process_weights_after_loading may have:
+319:         # 1. Transformed weights (quantization, transpose, etc.)
+320:         # 2. Created new CPU tensors via device_loading_context
+321:         # Our _cpu_storage would be stale otherwise.
+322:         for offloader in self.module_offloaders:
+323:             offloader.sync_cpu_storage()
+324: 
+325:         # Collect parameter info (now using synced CPU storage)
+326:         param_infos: list[ParamInfo] = []
+327:         device: torch.device | None = None
+328: 
+329:         for offloader in self.module_offloaders:
+330:             param_infos.extend(offloader.get_param_infos())
+331:             if device is None:
+332:                 device = offloader.device
+333: 
+334:         if device is None:
+335:             # No modules to offload
+336:             return
+337: 
+338:         # Allocate static buffer pool
+339:         self.buffer_pool = StaticBufferPool(
+340:             param_infos=param_infos,
+341:             slot_capacity=self.prefetch_step,
+342:             device=device,
+343:         )
+614:         self._gpu_buffer: torch.Tensor | None = None  # Store reference to GPU buffer
+615:         # Set to True if the underlying nn.Parameter was deleted by
+616:         # process_weights_after_loading (e.g. transient KV-cache scale params
+617:         # such as k_scale/v_scale created by BaseKVCacheMethod.create_weights
+618:         # and deleted after copying into permanent _k_scale buffers).
+619:         self._param_deleted: bool = False
+620: 
+621:         # Offload to CPU immediately to free GPU memory during model loading
+622:         self._offload_to_cpu_internal()
+623: 
+624:     def _offload_to_cpu_internal(self):
+625:         """Copy parameter data to pinned CPU storage and free GPU memory.
+626: 
+627:         This replaces param.data with CPU storage, allowing weight loading
+628:         to continue writing to CPU memory. GPU memory is freed when the
+629:         original GPU tensor is garbage collected.
+630:         """
+631:         param = self._param
+632:         pin_memory = is_pin_memory_available()
+633: 
+634:         # Create pinned CPU storage and copy current GPU data
+635:         self._cpu_storage = torch.empty_strided(
+636:             size=param.data.size(),
+637:             stride=param.data.stride(),
+638:             dtype=param.data.dtype,
+639:             layout=param.data.layout,
+640:             device="cpu",
+641:             pin_memory=pin_memory,
+642:         )
+643:         self._cpu_storage.copy_(param.data)
+644: 
+645:         self.offloaded_bytes = (
+646:             self._cpu_storage.numel() * self._cpu_storage.element_size()
+647:         )
+648: 
+649:         # Point param.data to CPU storage - this allows weight loading to work
+650:         # and frees GPU memory when the original GPU tensor is garbage collected
+651:         param.data = self._cpu_storage
+652: 
+653:     def _update_cpu_storage_from_param(self) -> None:
+654:         """Update _cpu_storage from current param.data, ensuring pinned memory.
+655: 
+656:         After process_weights_after_loading, device_loading_context creates
+657:         non-pinned CPU tensors via `p.data = p.data.to("cpu")`. Using
+658:         non-pinned memory with `copy_(src, non_blocking=True)` causes CUDA to
+659:         perform a stream synchronization before the copy, breaking the
+660:         event-based fork synchronization and potentially allowing the copy
+661:         to overwrite the GPU buffer while the compute stream still reads it.
+662: 
+663:         This method ensures _cpu_storage always uses pinned memory when
+664:         available, re-pinning if necessary.
+665:         """
+666:         param = self._param
+667: 
+668:         if param.data.device.type == "cpu":
+669:             if is_pin_memory_available() and not param.data.is_pinned():
+670:                 pinned = torch.empty_strided(
+671:                     size=param.data.size(),
+672:                     stride=param.data.stride(),
+673:                     dtype=param.data.dtype,
+674:                     layout=param.data.layout,
+675:                     device="cpu",
+676:                     pin_memory=True,
+677:                 )
+678:                 pinned.copy_(param.data)
+679:                 self._cpu_storage = pinned
+684:             assert self._cpu_storage is not None
+685:             self._cpu_storage.copy_(param.data)
+686: 
+687:     def assign_static_buffer(self, gpu_buffer: torch.Tensor) -> None:
+688:         """Point parameter data to GPU static buffer.
+689: 
+690:         This is called after weight loading AND process_weights_after_loading
+691:         complete. At this point:
+692:         - param.data may have been replaced by device_loading_context
+693:           (which creates new CPU tensors after quantization processing)
+694:         - We need to update _cpu_storage to point to current param.data
+695:           so that prefetch copies the processed weights, not stale data
+696:         - Then point param.data to the GPU buffer for torch.compile
+697:         """
+698:         assert self._cpu_storage is not None, (
+699:             "_offload_to_cpu_internal() must be called before assign_static_buffer()"
+700:         )
+701: 
+702:         # Get current parameter (may have been replaced by
+703:         # process_weights_after_loading)
+704:         param = self._param
+705: 
+706:         # Update _cpu_storage to current param.data. This is critical because:
+707:         # 1. process_weights_after_loading may transform weights (quantization)
+708:         # 2. device_loading_context creates NEW CPU tensors when moving back
+709:         # 3. Our old _cpu_storage would have pre-processed or stale data
+710:         self._update_cpu_storage_from_param()
+711: 
+712:         # Store reference to GPU buffer for use in start_onload
+713:         self._gpu_buffer = gpu_buffer
+714: 
+715:         # Point parameter to static GPU buffer - this is what torch.compile sees
+716:         param.data = gpu_buffer
+717: 
+718:     def sync_cpu_storage(self) -> None:
+719:         """Sync CPU storage with current param.data.
+720: 
+721:         Called after process_weights_after_loading to update _cpu_storage
+722:         with the final processed weights. This is critical because:
+723:         1. process_weights_after_loading may transform weights (quantization)
+724:         2. device_loading_context creates NEW CPU tensors when moving back
+725:         3. Our old _cpu_storage would have pre-processed or stale data
+726: 
+727:         If the parameter no longer exists on the module (e.g. transient
+728:         KV-cache scale parameters such as k_scale/v_scale that are created
+729:         by BaseKVCacheMethod.create_weights() and then deleted by
+730:         process_weights_after_loading() after copying their values into
+731:         permanent _k_scale buffers), the offloader marks itself as deleted
+732:         and skips the sync.  The caller (_ModuleOffloader.sync_cpu_storage)
+733:         is responsible for removing these stale entries.
+734:         """
+735:         try:
+736:             self._update_cpu_storage_from_param()
+737:         except AttributeError:
+738:             # The parameter was deleted by process_weights_after_loading.
+739:             # Drop the now-stale CPU storage so this offloader can be pruned.
+740:             self._param_deleted = True
+741:             self._cpu_storage = None
+742: 
+743:     def post_init(self):
+744:         """No-op: offloading done in offload_to_cpu/assign_static_buffer."""
+745:         pass

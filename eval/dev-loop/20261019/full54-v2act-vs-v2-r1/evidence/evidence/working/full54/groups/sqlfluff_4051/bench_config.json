@@ -1,0 +1,28 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 0.549,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "sqlfluff_4051"
+  ],
+  "bundles": [
+    "ext-budgetaware-v2",
+    "v2-act"
+  ],
+  "max_bench_minutes": 490,
+  "note": "Screen (full54, 54 tasks): v2-act vs ext-budgetaware-v2; 2 arms concurrent per task, task_parallel=1, time_scale {'40GB': 0.61, '80GB': 0.549} (0.61 hosted-cap emulation x N-arm latency correction 1.000, estimate). No promotion.",
+  "time_scale_gpu": "80GB",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1792490326.160259,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+  }
+}

@@ -1,0 +1,343 @@
+{
+ "created_utc": "2026-10-22T23:34:38.841286+00:00",
+ "decision": "RETAINED_RECOVERS_COMPACTION_CONTRIBUTION_PLAUSIBLE",
+ "interpretation": "The retained condition repaired the task while the compacted condition looped and submitted no edit. This single synthetic fixed-order comparison supports a contribution from compaction; it does not isolate source loss from summarization/history changes or establish broad causality.",
+ "rows": [
+  {
+   "condition": "compacted",
+   "metrics": {
+    "task": "synthetic_compaction_delivery_20261022",
+    "arm": "compacted",
+    "state": "AGENT_INFRASTRUCTURE_ERROR",
+    "attempt": 1,
+    "packages": {
+     "swegemma": "0.2.11",
+     "adk-submission": "0.2.13",
+     "adk-eval-core": "0.1.0",
+     "google-adk": "1.36.1",
+     "litellm": "1.82.4"
+    },
+    "agent_seconds": 255.968852574,
+    "agent_error": "Sandbox execution error: litellm.BadGatewayError: BadGatewayError: OpenAIException - Physical request cap reached",
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "patch_nonempty": false,
+    "verdict": {
+     "resolved": false,
+     "test_exit_code": 1,
+     "has_error": false,
+     "summary_counts": [
+      "5 failed",
+      "1 passed"
+     ],
+     "collection_error": false,
+     "test_output_sha256": "be9f9a3a05dcba50812ba6c2ebbbc8f32073bd62fdacfdbc075a612a423b4cd5"
+    },
+    "seconds": 257.57208402000003,
+    "first_edit_call": null,
+    "edit_events": [],
+    "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+    "physical_model_calls": 12,
+    "compaction_requests": 2,
+    "output_tokens": 9433,
+    "input_tokens": 99503,
+    "transport_errors": 1,
+    "synthetic_setup_calls": 20,
+    "max_scripted_prompt_tokens": 14367,
+    "source_tool_ids_in_first_agent_request": [],
+    "literal_source_in_first_agent_request": false,
+    "source_tool_ids_lost": true,
+    "summary_contains_literal_source": false,
+    "summary_input_contains_literal_source": false,
+    "rejected_edits": [],
+    "budget_denials": [],
+    "successful_agent_checks": [],
+    "source_only_patch": false,
+    "protocol_errors": 0,
+    "recovery_pass": false,
+    "failure_chain_reproduced": false
+   },
+   "post_prelude_tools": [
+    {
+     "call": 21,
+     "tool": "run_command",
+     "arguments": {
+      "command": "grep -rnE \"def (pack|unpack|byte_count|forward|receive)\" . | grep -E \"packets|channels\""
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 7 tool call(s) remaining (21/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 22,
+     "tool": "read_file",
+     "arguments": {
+      "filepath": "packets.py"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 6 tool call(s) remaining (22/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 23,
+     "tool": "read_file",
+     "arguments": {
+      "filepath": "channels.py"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 5 tool call(s) remaining (23/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 24,
+     "tool": "run_command",
+     "arguments": {
+      "command": "ls -R ."
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 4 tool call(s) remaining (24/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 25,
+     "tool": "read_file",
+     "arguments": {
+      "filepath": "advisory.py"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 3 tool call(s) remaining (25/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 26,
+     "tool": "read_file",
+     "arguments": {
+      "filepath": "tests/test_delivery.py"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 2 tool call(s) remaining (26/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 27,
+     "tool": "run_command",
+     "arguments": {
+      "command": "python3 -m pytest tests/test_delivery.py"
+     },
+     "status": "error",
+     "error_type": "CommandError",
+     "budget_warning": "Only 1 tool call(s) remaining (27/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 28,
+     "tool": "run_command",
+     "arguments": {
+      "command": "grep -r \"advisory_scope\" ."
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 0 tool call(s) remaining (28/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 29,
+     "tool": "get_status",
+     "arguments": {},
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": null,
+     "files_changed": null,
+     "patch_size": 0
+    },
+    {
+     "call": 30,
+     "tool": "submit_patch",
+     "arguments": {},
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": null,
+     "files_changed": 0,
+     "patch_size": 0
+    }
+   ],
+   "trace_sha256": "abbc50de25e35bfa39c69db4468a69d0df687096ef89204c86b5bc9b3060aea8",
+   "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "condition": "retained",
+   "metrics": {
+    "task": "synthetic_compaction_delivery_20261022",
+    "arm": "retained",
+    "state": "PASS",
+    "attempt": 1,
+    "packages": {
+     "swegemma": "0.2.11",
+     "adk-submission": "0.2.13",
+     "adk-eval-core": "0.1.0",
+     "google-adk": "1.36.1",
+     "litellm": "1.82.4"
+    },
+    "agent_seconds": 111.22056545100001,
+    "agent_error": null,
+    "patch_sha256": "a44904f29e6ea00694013a8f0510d9c34dd9d063140f2dc1e1097fe435d57a16",
+    "patch_nonempty": true,
+    "verdict": {
+     "resolved": true,
+     "test_exit_code": 0,
+     "has_error": false,
+     "summary_counts": [
+      "6 passed"
+     ],
+     "collection_error": false,
+     "test_output_sha256": "3149ca8d288751d3caec1926e8519c01431b75a9b1d5886db44218e14d58fed7"
+    },
+    "seconds": 112.700875968,
+    "first_edit_call": 22,
+    "edit_events": [
+     {
+      "call": 22,
+      "kind": "edit_file",
+      "executed_without_reported_error": true,
+      "error_type": null,
+      "exit_code": null
+     },
+     {
+      "call": 23,
+      "kind": "edit_file",
+      "executed_without_reported_error": true,
+      "error_type": null,
+      "exit_code": null
+     }
+    ],
+    "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+    "physical_model_calls": 7,
+    "compaction_requests": 0,
+    "output_tokens": 1524,
+    "input_tokens": 140606,
+    "transport_errors": 0,
+    "synthetic_setup_calls": 20,
+    "max_scripted_prompt_tokens": 16042,
+    "source_tool_ids_in_first_agent_request": [
+     "setup-2",
+     "setup-3"
+    ],
+    "literal_source_in_first_agent_request": true,
+    "source_tool_ids_lost": false,
+    "summary_contains_literal_source": false,
+    "summary_input_contains_literal_source": false,
+    "rejected_edits": [],
+    "budget_denials": [],
+    "successful_agent_checks": [
+     24
+    ],
+    "source_only_patch": true,
+    "protocol_errors": 0,
+    "recovery_pass": true,
+    "failure_chain_reproduced": false
+   },
+   "post_prelude_tools": [
+    {
+     "call": 21,
+     "tool": "run_command",
+     "arguments": {
+      "command": "python3 -m pytest tests/test_delivery.py"
+     },
+     "status": "error",
+     "error_type": "CommandError",
+     "budget_warning": "Only 7 tool call(s) remaining (21/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 22,
+     "tool": "edit_file",
+     "arguments": {
+      "filepath": "packets.py",
+      "new_string": "[removed: competition task data]",
+      "old_string": "[removed: competition task data]"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 6 tool call(s) remaining (22/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 23,
+     "tool": "edit_file",
+     "arguments": {
+      "filepath": "channels.py",
+      "new_string": "def forward(fields):\n    serialized = pack(fields)\n    return serialized\n\n\ndef receive(message):\n    fields = unpack(message)\n    return list(fields)",
+      "old_string": "[removed: competition task data]"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 5 tool call(s) remaining (23/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 24,
+     "tool": "run_command",
+     "arguments": {
+      "command": "python3 -m pytest tests/test_delivery.py"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 4 tool call(s) remaining (24/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 25,
+     "tool": "run_command",
+     "arguments": {
+      "command": "git diff"
+     },
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": "Only 3 tool call(s) remaining (25/28 used). Finalize your edits and call submit_patch soon.",
+     "files_changed": null,
+     "patch_size": null
+    },
+    {
+     "call": 26,
+     "tool": "submit_patch",
+     "arguments": {},
+     "status": "ok",
+     "error_type": null,
+     "budget_warning": null,
+     "files_changed": 2,
+     "patch_size": 1645
+    }
+   ],
+   "trace_sha256": "f28a4cf152995308d44f45939f1e0688047d24269900f1b9462f794131b4d1a8",
+   "patch_sha256": "a44904f29e6ea00694013a8f0510d9c34dd9d063140f2dc1e1097fe435d57a16"
+  }
+ ],
+ "distinct_synthetic_tasks": 1,
+ "conditions_observed": 2,
+ "repeats": 0,
+ "clean_complete_pair": false,
+ "loader_change": "Single-GPU tensor-split made explicit; healthy-case CPU placement equivalence verified; binary/model/context/MTP/sampling unchanged. Verbosity increased only for evidence.",
+ "prior_compacted_guard_error_preserved": true,
+ "owned_gpu_minutes_today": 45.97706017494202,
+ "remaining_gpu_minutes_today": 194.022939825058,
+ "additional_api_usd": 0,
+ "additional_vertex_usd": 0,
+ "full_panel_parked": true
+}

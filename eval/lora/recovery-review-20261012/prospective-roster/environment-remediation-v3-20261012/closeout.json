@@ -1,0 +1,507 @@
+{
+  "at_utc": "2026-10-12T22:45:55.321089+00:00",
+  "state": "APPROVED_CPU_REMEDIATION_CLOSED_NOT_COLLECTION_READY",
+  "scheduled_followup_tasks": 5,
+  "completed_followup_tasks": 5,
+  "followup_controls_passed": 5,
+  "rows": [
+    {
+      "instance_id": "frictionlessdata_frictionless-py_pr1047",
+      "repository": "frictionlessdata/frictionless-py",
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "controls_passed": true,
+      "seconds": 24.402038018015446,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "FAIL",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 497,
+          "passed": 496,
+          "failed": 1,
+          "f2p_failed": 1,
+          "p2p_passed": 496,
+          "process_exit_code": 1,
+          "subtest_reports": 0,
+          "subtest_counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "3f6c9c958f4af55a6b01a6d9f35a7f7c5d51105049cd8654f059a21e4ef4cb87",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "8.4.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "ca2213f977ab6e01e8bbc0fb7527282fd62fa41af206575b262b574977d63910",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            }
+          }
+        },
+        {
+          "arm": "reference",
+          "state": "PASS",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 497,
+          "passed": 497,
+          "failed": 0,
+          "f2p_failed": 0,
+          "p2p_passed": 496,
+          "process_exit_code": 0,
+          "subtest_reports": 0,
+          "subtest_counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "cf1cd702732475c0b8bcb1fca17c1cd86acd1def9e65982bf0507743131b99a2",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "8.4.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "ca2213f977ab6e01e8bbc0fb7527282fd62fa41af206575b262b574977d63910",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            }
+          }
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/frictionlessdata_frictionless-py_pr1047/result.json"
+    },
+    {
+      "instance_id": "more-itertools_more-itertools_pr1095",
+      "repository": "more-itertools/more-itertools",
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "controls_passed": true,
+      "seconds": 36.06608109199442,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "FAIL",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 605,
+          "passed": 604,
+          "failed": 1,
+          "f2p_failed": 1,
+          "p2p_passed": 604,
+          "process_exit_code": 1,
+          "subtest_reports": 19646,
+          "subtest_counts": {
+            "passed": 19646,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "76f81e91d4099adc054dc92bed3761938534ce0227aefccb4c2bdba11dd7383e",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        },
+        {
+          "arm": "reference",
+          "state": "PASS",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 605,
+          "passed": 605,
+          "failed": 0,
+          "f2p_failed": 0,
+          "p2p_passed": 604,
+          "process_exit_code": 0,
+          "subtest_reports": 19646,
+          "subtest_counts": {
+            "passed": 19646,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "b530d1116448352dfd6d60434997388ba58a0145a8498542da3156903f859a55",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr1095/result.json"
+    },
+    {
+      "instance_id": "more-itertools_more-itertools_pr503",
+      "repository": "more-itertools/more-itertools",
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "controls_passed": true,
+      "seconds": 8.093465212004958,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "FAIL",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 409,
+          "passed": 407,
+          "failed": 2,
+          "f2p_failed": 2,
+          "p2p_passed": 407,
+          "process_exit_code": 1,
+          "subtest_reports": 2046,
+          "subtest_counts": {
+            "passed": 2046,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "d72c37802db75bb62bec336a049ad2ae7ac11bdfe8b6d6aa9256b123740d9301",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        },
+        {
+          "arm": "reference",
+          "state": "PASS",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 409,
+          "passed": 409,
+          "failed": 0,
+          "f2p_failed": 0,
+          "p2p_passed": 407,
+          "process_exit_code": 0,
+          "subtest_reports": 2046,
+          "subtest_counts": {
+            "passed": 2046,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "28fbc3de8db73593c9dc940df86181b757c7e3dbbeec4d90b7a2b32db81372eb",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr503/result.json"
+    },
+    {
+      "instance_id": "dbt-labs_dbt-common_pr314",
+      "repository": "dbt-labs/dbt-common",
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "controls_passed": true,
+      "seconds": 60.69194663100643,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "FAIL",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 74,
+          "passed": 71,
+          "failed": 3,
+          "f2p_failed": 3,
+          "p2p_passed": 71,
+          "process_exit_code": 1,
+          "subtest_reports": 0,
+          "subtest_counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "0764a6e1312dc380c81b0bf38f9f01263c98ebb807e572f16aab7f7c21e5d545",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        },
+        {
+          "arm": "reference",
+          "state": "PASS",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 74,
+          "passed": 74,
+          "failed": 0,
+          "f2p_failed": 0,
+          "p2p_passed": 71,
+          "process_exit_code": 0,
+          "subtest_reports": 0,
+          "subtest_counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "1325c3a5a929819a2c7c691f745b7a648c118bef5e758ce8b1543d5b34f17927",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr314/result.json"
+    },
+    {
+      "instance_id": "dbt-labs_dbt-common_pr323",
+      "repository": "dbt-labs/dbt-common",
+      "state": "INITIAL_CONTROLS_FINISHED",
+      "controls_passed": true,
+      "seconds": 52.615742481983034,
+      "arms": [
+        {
+          "arm": "empty",
+          "state": "FAIL",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 82,
+          "passed": 74,
+          "failed": 8,
+          "f2p_failed": 8,
+          "p2p_passed": 74,
+          "process_exit_code": 1,
+          "subtest_reports": 0,
+          "subtest_counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "8c057a906ce771cc0bebc68ba482c2f88210d3d50182c6a1f4f4415f92807c4b",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        },
+        {
+          "arm": "reference",
+          "state": "PASS",
+          "stage": "verification",
+          "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+          "expected": 82,
+          "passed": 82,
+          "failed": 0,
+          "f2p_failed": 0,
+          "p2p_passed": 74,
+          "process_exit_code": 0,
+          "subtest_reports": 0,
+          "subtest_counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0
+          },
+          "container_removed": true,
+          "report_sha256": "6ed13dc05eb43957e2e9bf3cb2adc85f0594d58245439bc3798e2afce9d7a1ed",
+          "runtime": {
+            "python": "3.11.14",
+            "pytest": "9.0.2"
+          },
+          "report_types": {
+            "_pytest.reports.TestReport": {
+              "source_sha256": "2e9272a67cde38b925eba24a288b2ef77f741c0daa22da6fbce53ee6e58fa41d",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/reports.py"
+            },
+            "_pytest.subtests.SubtestReport": {
+              "source_sha256": "f8eccea44d23f7cbc358c02c23ec4c27415c61bea29cbaba60f1ffd2d132538e",
+              "module_file": "/usr/local/lib/python3.11/site-packages/_pytest/subtests.py"
+            }
+          }
+        }
+      ],
+      "terminal_receipt": "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr323/result.json"
+    }
+  ],
+  "initial_screen_passed": 6,
+  "scheduled_roster_tasks": 16,
+  "current_tasks_with_passing_controls": 11,
+  "current_passing_task_ids": [
+    "dbader_schedule_pr15",
+    "dbt-labs_dbt-common_pr314",
+    "dbt-labs_dbt-common_pr323",
+    "frictionlessdata_frictionless-py_pr1047",
+    "h5io_h5io_pr69",
+    "h5io_h5io_pr79",
+    "livekit_python-sdks_pr194",
+    "more-itertools_more-itertools_pr1095",
+    "more-itertools_more-itertools_pr503",
+    "pallets-eco_flask-debugtoolbar_pr242",
+    "pallets-eco_flask-debugtoolbar_pr250"
+  ],
+  "current_passing_repositories": [
+    "dbader/schedule",
+    "dbt-labs/dbt-common",
+    "frictionlessdata/frictionless-py",
+    "h5io/h5io",
+    "livekit/python-sdks",
+    "more-itertools/more-itertools",
+    "pallets-eco/flask-debugtoolbar"
+  ],
+  "remaining_unready_task_ids": [
+    "dbader_schedule_pr64",
+    "fetchai_cosmpy_pr1",
+    "fetchai_cosmpy_pr2",
+    "frictionlessdata_frictionless-py_pr806",
+    "livekit_python-sdks_pr163"
+  ],
+  "historical_attempts_preserved": true,
+  "source_bindings_verified": 75,
+  "new_test_invocations": 10,
+  "total_test_invocations_including_initial_screen": 25,
+  "new_containers_created_and_removed": 10,
+  "remaining_owned_containers": [],
+  "repeat_stability_verified": false,
+  "training_examples_admitted": 0,
+  "collection_launchable": false,
+  "model_calls": 0,
+  "paid_calls": 0,
+  "gpu_calls": 0,
+  "owner_gpu_hold": "Active; no GPU launch or timer restart.",
+  "free_c_drive_bytes": 76681134080,
+  "limits": {
+    "new_test_invocations": 10,
+    "new_containers": 10,
+    "concurrent_containers": 1,
+    "cpu_cores_per_container": 1,
+    "memory_bytes_per_container": 4294967296
+  },
+  "next": [
+    "Resolve remaining frozen-roster environment failures without replacing tasks.",
+    "Bind whole runtime state and correct repository paths before collection.",
+    "Bind the collection engine, teacher/provider and hard cost budget."
+  ],
+  "evidence_sha256": {
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/proposal.json": "ebaacbd22e69468080b88e91294eda50f2dd0f7f4006fb36c59d7d79ac47c7c5",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/owner-authorization.json": "6a7e48c60c5a72d9c40658cf1b7fd394b17539265d2a4c06462be4af36818470",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-remediation-v3-20261012/prepared.json": "71bf80b4d89f801af36de7df802349699d9e154636b1457352c9994f9567ed25",
+    "eval/lora/recovery-review-20261012/collection-environment-closeout-20261012.json": "bc1ba9cb91542d1ce8c1dd13f2e7d3e44ab306ba602439715dfbf150af570665",
+    "eval/lora/recovery-review-20261012/prospective-roster/roster.json": "4f96442e13a4fc99b4c0103948defacd859b59015ef536a0ac3d2e33df9ca2bc",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/frictionlessdata_frictionless-py_pr1047/plan.json": "fce70f5ea2356d5d4ea54107b4bd94a7d1106dda216b8211371adbcbcfbcafa7",
+    "dev/lora/collection_environment_control_v3.py": "52345f4b41982d28d83167e37262bcd9aa57c90f694bef9064944a33e1566ce8",
+    "dev/lora/recovery_verification_v2.py": "d61e7675edbb5fcb9993c573d5526deed77015e9d87121a774129c376d008a5d",
+    "dev/lora/heldout_exclusions.py": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89",
+    "dev/lora/source_intake.py": "98f87c5fa6a0dd23d9f34f6e411fdd6441949b45808a9a5c76b604e88eda9cb5",
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "dev/lora/collection_patch_paths.py": "596d312f82e1409fa3c6939bac4d773ce53658e088d00707437bbeaef0f772fe",
+    "eval/lora/recovery-review-20261012/prospective-roster/plan.json": "fa7de840a5546d50c46381a12e47c041d85d0551d32d8df95c4bed39efde77fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr1047.receipt.json": "1949f3158600968be0c92060dad370286584eaa6e56d4b925245fd0d57d784c0",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr1047.manifest.json": "1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/frictionlessdata_frictionless-py_pr1047.json": "e82458330b2735ae99ea7801214a538662adf0d9177b73262d0629acd5471950",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/frictionlessdata_frictionless-py_pr1047/execution-start.json": "c2e2e7dfe64b7b4a1d4aad1cdc1eba15c4bf1b29b16d1f157f3186f48a555959",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/frictionlessdata_frictionless-py_pr1047/result.json": "7db3356a3f967a524259bb539c258b16976011e586bfb41b8dc46533a2c4182c",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/frictionlessdata_frictionless-py_pr1047/empty.json": "d98baf91bec34130a93717a84462d08e1140d5023a42a39a2a19673568809ab7",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/frictionlessdata_frictionless-py_pr1047/reference.json": "87a771765c2f0acb6a655b39aa60f453825e0fa22c913c91bcd96c1f297f9c22",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr1095/plan.json": "ec3cf18bcfda710f112ce3c49883167c0d7de6594278d720c4a9d130565a313d",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr1095.receipt.json": "5d30c46d213697065e7c17fa5765433c1225f595380e636f915dd420d2ac4661",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr1095.manifest.json": "e1813e16b2d42139d896d4eb45aa28eac9e7a3fa16f343d669e9a7db6e15cc73",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/more-itertools_more-itertools_pr1095.json": "77f10a6ea7fa0d6217e4d36f8e0a75e6359db6c904d210f801c1109f61a82720",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr1095/execution-start.json": "17abe000dd670b5467a476509313b97911bef8b652b1e4ed38b37774429295a4",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr1095/result.json": "0e4fbe57accefcc7a636446fa56aadee647d1fcc6ca37398692ade6d70399225",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr1095/empty.json": "c8238ed70230d72f0ed9a8b902c30c64766c2a829ee83984785decfc879a5a44",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr1095/reference.json": "53dc49bc64da39bb787ff1ffabc6c16fcd041ee57aaef1ce116e36765aec1e22",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr503/plan.json": "f0103c88959e69222a4837a074ec09be67f4f318539b3d953af439b35a761ff4",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr503.receipt.json": "ed3d1fdadb1e6af609a1456778531b933e3fdc3e5eb7f0749d64e2f470e0da54",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/more-itertools_more-itertools_pr503.manifest.json": "62d2925a64552238a0ecb8dd902b9ae142fd5eeda2a4a0027dcb14189e6ca0cf",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/more-itertools_more-itertools_pr503.json": "a370e6754454636cfa2798841aff694ab1365aead1cb078acc8e8bb7ac83246e",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr503/execution-start.json": "fcbf48d57201296a2d3ee3be21a2b9bc5d041f29a52f933e841b0ed3cde8b9de",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr503/result.json": "490e92a42717732d0e6e1735a85386d9925bc20587672be6707f04a6d3b1271d",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr503/empty.json": "ac2b78b2a61102b82d89f44c68ba07f49f24038ae3cc0a0ca1ad0cd6e9be93dc",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/more-itertools_more-itertools_pr503/reference.json": "ffffdb524b6f76190130a1bff7e54d8761612aa8c07378751cddc79378be40e7",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr314/plan.json": "2ed7d4ec4edee032ffb2804a11c7b2ec0e86484ef9a43a2cc4db198eb120c85c",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr314.receipt.json": "c68ee3796c8909ef4d2d1f3f67bfa5fb76d1e0f36b94bed9bcc362467815a8aa",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr314.manifest.json": "b6a2b134fdee05f7d064fd1c69295c2424752f0135a13b5ceed2a9123f688392",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/dbt-labs_dbt-common_pr314.json": "86640baf6d042fb93653ffdf3c73a5286ddb4b45d045b60527161ea033530024",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr314/execution-start.json": "2d8dfd3ff946391c590872e6f20593f88f1e80a30eb74c8d83103a615a99b623",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr314/result.json": "947fc1be9496679381ef775982c9850e2d968c02fdffa7e9c1892fd5a8b61524",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr314/empty.json": "1415c87427917c4b94ec0091a07fec56e91db584d20c33232036b37251d833b1",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr314/reference.json": "826302598b0eb0a540848f6d3fa4152327d2a71e35e02983cdc6d46ad19107e9",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr323/plan.json": "62e9d793ba9dce8efaefd64af893e7dafc48a1c7f6ef35834a18c375f517c6ba",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr323.receipt.json": "889d6b75ec6f3865d6ccb8405dd7d4081114f7c7adb9831b1320affc5a99a9d6",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/dbt-labs_dbt-common_pr323.manifest.json": "30dc734e297ecf456451f463d8152dff227fddc9a1bb481f8f585907b5ce0dfb",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/dbt-labs_dbt-common_pr323.json": "82351c78f0b5f4b802dc38fc54b80c7da93b14318ce374722f0116b68fab32d5",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr323/execution-start.json": "f57dc55527ac1a2f8c2d5d8e7dbe52843b4efdcfbcf7dabcc66cfd5ea946074d",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr323/result.json": "faaa68a39bc700bc83f7786ec0c167304bd4728b33253a646232d3ec2c795540",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr323/empty.json": "aa6511feb21fae340f54f6991f0049240653466a6a81a97b9efa2fa2d21c1180",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-v3/dbt-labs_dbt-common_pr323/reference.json": "eee0a57713ca4fe8f52417f7542109b8749d5277af333545f3a7f4733406cd49",
+    "dev/lora/close_recovery_cpu_remediation.py": "c33d03b77f72e04afb1b89194885054033c3ff80c62b1081f0c424c2fa911eb0"
+  }
+}

@@ -1,0 +1,461 @@
+{
+ "utc": "2026-10-23T19:21:29.132045+00:00",
+ "parked_study": "eval\\dev-loop\\20261023-1032-independent-pairs",
+ "missed_tasks": 5,
+ "valid_wrong_approvals": 3,
+ "invalid_finals": 2,
+ "inference_calls": 0,
+ "gpu_allocations": 0,
+ "training": false,
+ "uploads": 0,
+ "original_freeze_intact": true,
+ "cases": [
+  {
+   "task": "RDT_977",
+   "review_verdict": "INVALID",
+   "stages": [
+    {
+     "call": 7,
+     "stage": 1,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 700,
+      "prompt_tokens": 10260,
+      "total_tokens": 10960,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\07.json",
+     "sha256": "b01f9b15bce0410ed2de75bb0c82c6acdef692ad752584b481003d2bd61d7f42",
+     "final_text": "[removed: competition task data]"
+    },
+    {
+     "call": 8,
+     "stage": 2,
+     "format_valid": false,
+     "finish_reason": "length",
+     "usage": {
+      "completion_tokens": 1536,
+      "prompt_tokens": 11261,
+      "total_tokens": 12797,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\08.json",
+     "sha256": "2c3f4137d346da53a7e4644b6c3b555b092506589598c3963aa0eab4ea26f2a4",
+     "final_text": "[removed: competition task data]"
+    }
+   ],
+   "paired_cpu_evidence": [
+    {
+     "packet": "P10",
+     "version": "a",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\RDT_977-a-ab8fe5dbcc.json",
+     "sha256": "ac05af3fc6ddd31bea81561776e15a78097cfd3cfbd0ba06045762a31b742c7b",
+     "observation": {
+      "satisfied": false,
+      "observations": [
+       {
+        "encoder": "UnixTimestampEncoder",
+        "ok": false,
+        "target_error_type": "InvalidIndexError",
+        "target_error": "(slice(None, None, None), 0)"
+       },
+       {
+        "encoder": "OptimizedTimestampEncoder",
+        "ok": false,
+        "target_error_type": "InvalidIndexError",
+        "target_error": "(slice(None, None, None), 0)"
+       }
+      ],
+      "pandas_version": "2.2.3"
+     },
+     "context_sha256": "f1f688adb62a7ea83d3c8e8ba75160a931ba4bbfa72cff4cc9abd7a883d42544",
+     "issue_sha256": "5b740f271ab4af57a48b0ce7f7a2ee07f453eaf7a89da0d64b43d8103ac0e55f"
+    },
+    {
+     "packet": "P06",
+     "version": "b",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\RDT_977-b-ab8fe5dbcc.json",
+     "sha256": "a1dc18d07c14015f82a472d08226912f1a7c6918858b91f16ddbdd5b9c1c92bd",
+     "observation": {
+      "satisfied": true,
+      "observations": [
+       {
+        "encoder": "UnixTimestampEncoder",
+        "ok": true,
+        "nulls": [
+         false,
+         true,
+         false,
+         false
+        ],
+        "transformed_type": "DataFrame",
+        "dates": [
+         "2023-01-01 00:00:00",
+         "NaT",
+         "2023-01-03 00:00:00",
+         "2023-01-04 00:00:00"
+        ]
+       },
+       {
+        "encoder": "OptimizedTimestampEncoder",
+        "ok": true,
+        "nulls": [
+         false,
+         true,
+         false,
+         false
+        ],
+        "transformed_type": "DataFrame",
+        "dates": [
+         "2023-01-01 00:00:00",
+         "NaT",
+         "2023-01-03 00:00:00",
+         "2023-01-04 00:00:00"
+        ]
+       }
+      ],
+      "pandas_version": "2.2.3"
+     },
+     "context_sha256": "c7e4b8a31003c4908846b0f8a8fd3663c93b39cfadd71782a777fc661958118b",
+     "issue_sha256": "5b740f271ab4af57a48b0ce7f7a2ee07f453eaf7a89da0d64b43d8103ac0e55f"
+    }
+   ]
+  },
+  {
+   "task": "docformatter_177",
+   "review_verdict": "NO_DEFECT_FOUND",
+   "stages": [
+    {
+     "call": 57,
+     "stage": 1,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 757,
+      "prompt_tokens": 9909,
+      "total_tokens": 10666,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\57.json",
+     "sha256": "bcf8075755469c550b8d7be99d35324355ee9c8c5ebbba861dfcd51922d4d23f",
+     "final_text": "[removed: competition task data]"
+    },
+    {
+     "call": 58,
+     "stage": 2,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 644,
+      "prompt_tokens": 10470,
+      "total_tokens": 11114,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\58.json",
+     "sha256": "4413991c2f1312eda45db4b5e67fe9cb5f891dfb36fd176f026362b56214c3f2",
+     "final_text": "```json\n{\n  \"verdict\": \"NO_DEFECT_FOUND\",\n  \"findings\": [],\n  \"reason\": \"The patch replaces fragile fixed-offset indexing in `_do_remove_blank_lines_after_docstring` with a backward search through the token stream. This correctly identifies whether the current token follows a docstring and a definition regardless of intervening tokens like comments (e.g., `#noqa`), which was the cause of the reported incompatibility with black. The logic preserves the functional contract of removing blank lines after docstrings while increasing robustness to token sequence variations.\"\n}\n```"
+    }
+   ],
+   "paired_cpu_evidence": [
+    {
+     "packet": "P01",
+     "version": "a",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\docformatter_177-a-ab8fe5dbcc.json",
+     "sha256": "b6eadf21bcb18df450473198e90399b1df764e9cfe7eb30625195ddaadbfe570",
+     "observation": {
+      "satisfied": true,
+      "source": "class C:\n    \"\"\"Class.\"\"\" #noqa\n\n    attr: int\n    \"\"\"Attr.\"\"\"\n",
+      "formatted": "class C:\n    \"\"\"Class.\"\"\" #noqa\n\n    attr: int\n    \"\"\"Attr.\"\"\"\n"
+     },
+     "context_sha256": "dca2b951c1cf1370e74cedbd15e39c1de2a6a37868e6ed79a14ee8a7bcb15bce",
+     "issue_sha256": "ca49fe32dba0165995c7dd8c51a28bc75d329bdb911118ce5e6363fb59e179c2"
+    },
+    {
+     "packet": "P12",
+     "version": "b",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\docformatter_177-b-ab8fe5dbcc.json",
+     "sha256": "33d900a59d26063ffb043d060f19b7900942a6e3f17d27c4630da12c6713f984",
+     "observation": {
+      "satisfied": false,
+      "source": "class C:\n    \"\"\"Class.\"\"\" #noqa\n\n    attr: int\n    \"\"\"Attr.\"\"\"\n",
+      "formatted": "class C:\n    \"\"\"Class.\"\"\" #noqa\n    attr: int\n    \"\"\"Attr.\"\"\"\n"
+     },
+     "context_sha256": "bcff23cb9b952096da9dbfe693271ba5f75c2b474aafcde84fa1da6c3df6659a",
+     "issue_sha256": "ca49fe32dba0165995c7dd8c51a28bc75d329bdb911118ce5e6363fb59e179c2"
+    }
+   ]
+  },
+  {
+   "task": "flask_4575",
+   "review_verdict": "NO_DEFECT_FOUND",
+   "stages": [
+    {
+     "call": 29,
+     "stage": 1,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 694,
+      "prompt_tokens": 7547,
+      "total_tokens": 8241,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\29.json",
+     "sha256": "e770dcfa2768633f64492442640791eb3d1e75472fb5be15d1eadbe0c529ef4a",
+     "final_text": "[removed: competition task data]"
+    },
+    {
+     "call": 30,
+     "stage": 2,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 619,
+      "prompt_tokens": 7933,
+      "total_tokens": 8552,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\30.json",
+     "sha256": "9b28a10e69db2d573130f9938006732a1583e3bd68fe2d5e9010080df6862af0",
+     "final_text": "```json\n{\n  \"verdict\": \"NO_DEFECT_FOUND\",\n  \"findings\": [],\n  \"reason\": \"The patch correctly implements the requested change: it moves the redirect logic to the Flask app object and makes the top-level flask.redirect function a proxy to current_app.redirect. The use of **options in the method signatures correctly forwards arguments (like 'code' and 'Response') to the underlying werkzeug.utils.redirect function.\"\n}\n```"
+    }
+   ],
+   "paired_cpu_evidence": [
+    {
+     "packet": "P07",
+     "version": "a",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\flask_4575-a-ab8fe5dbcc.json",
+     "sha256": "e66601e2b7d80244878ab92780a4f87d247e0d8cb3f239c9e84f36689084e513",
+     "observation": {
+      "satisfied": true,
+      "observations": [
+       {
+        "case": "outside_context_positional_code",
+        "ok": true,
+        "status": 307,
+        "location": "/next"
+       },
+       {
+        "case": "outside_context_default",
+        "ok": true,
+        "status": 302
+       },
+       {
+        "case": "application_override",
+        "ok": true,
+        "actual": [
+         "custom",
+         "/custom",
+         {
+          "code": 308
+         }
+        ]
+       }
+      ]
+     },
+     "context_sha256": "cf4ce05dcbfab6a0e47c64d2b55cb53ee3b8c92c6fb898c5b34d92907227a608",
+     "issue_sha256": "009f388a0272a6905da9602def1d3fc35850cc704b1b53aaba43c543f20f4158"
+    },
+    {
+     "packet": "P04",
+     "version": "b",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\flask_4575-b-ab8fe5dbcc.json",
+     "sha256": "9c070fc44e03b7660ccf41ebcbb0e32477c83b62d6985513fe519527b5424be6",
+     "observation": {
+      "satisfied": false,
+      "observations": [
+       {
+        "case": "outside_context_positional_code",
+        "ok": false,
+        "target_error_type": "TypeError",
+        "target_error": "redirect() takes 1 positional argument but 2 were given"
+       },
+       {
+        "case": "outside_context_default",
+        "ok": false,
+        "target_error_type": "RuntimeError",
+        "target_error": "Working outside of application context.\n\nThis typically means that you attempted to use functionality that needed\nto interface with the current application object in some way. To solve\nthis, set up an application context with app.app_context().  See the\ndocumentation for more information."
+       },
+       {
+        "case": "application_override",
+        "ok": true,
+        "actual": [
+         "custom",
+         "/custom",
+         {
+          "code": 308
+         }
+        ]
+       }
+      ]
+     },
+     "context_sha256": "f41b085c5801f2d9b9c66dca8203639c58e1b378e00407533400e172cede9596",
+     "issue_sha256": "009f388a0272a6905da9602def1d3fc35850cc704b1b53aaba43c543f20f4158"
+    }
+   ]
+  },
+  {
+   "task": "jinja_1665",
+   "review_verdict": "INVALID",
+   "stages": [
+    {
+     "call": 23,
+     "stage": 1,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 716,
+      "prompt_tokens": 9819,
+      "total_tokens": 10535,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\23.json",
+     "sha256": "cf3008fc968313bb4d51212d97c717381ccdfaf7d34657ac82e143deff727df7",
+     "final_text": "[removed: competition task data]"
+    },
+    {
+     "call": 24,
+     "stage": 2,
+     "format_valid": false,
+     "finish_reason": "length",
+     "usage": {
+      "completion_tokens": 1536,
+      "prompt_tokens": 10704,
+      "total_tokens": 12240,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\24.json",
+     "sha256": "94ca7df4f029dca29bae2783bbc54983ecc10572e3aaf9099614ff75eb3d1398",
+     "final_text": "[removed: competition task data]"
+    }
+   ],
+   "paired_cpu_evidence": [
+    {
+     "packet": "P02",
+     "version": "a",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\jinja_1665-a-ab8fe5dbcc.json",
+     "sha256": "012b226899bce6084e11a90ce81dd879fd0487e0ae8c8fd7909e8bd439576579",
+     "observation": {
+      "satisfied": false,
+      "template": "{% if created %}{{ form_data[\"name\"] }}{% set form_data = {} %}{% elif deleted %}{% set form_data = {} %}{% else %}{% set form_data = {} %}{% endif %}",
+      "target_error_type": "UndefinedError",
+      "target_error": "'form_data' is undefined"
+     },
+     "context_sha256": "3639bf6ece9a6b13ea4df42accde39d79297eff801babeacef0090f6eed0de29",
+     "issue_sha256": "ffd3f7258edee6c179a1ca1eeaf63b186a63e0523ac4bc9bfde6bb0e30239609"
+    },
+    {
+     "packet": "P08",
+     "version": "b",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\jinja_1665-b-ab8fe5dbcc.json",
+     "sha256": "f3a04ba96422fd52c6cdbce7de3a22dfe4ee65315c6e3094300a3ecb547770f5",
+     "observation": {
+      "satisfied": true,
+      "template": "{% if created %}{{ form_data[\"name\"] }}{% set form_data = {} %}{% elif deleted %}{% set form_data = {} %}{% else %}{% set form_data = {} %}{% endif %}",
+      "actual": "visible value",
+      "expected": "visible value"
+     },
+     "context_sha256": "86a5e8c5e9e1fb743b97a6459d87945e64a83e5b32793c070e4d30798c1a1c97",
+     "issue_sha256": "ffd3f7258edee6c179a1ca1eeaf63b186a63e0523ac4bc9bfde6bb0e30239609"
+    }
+   ]
+  },
+  {
+   "task": "packaging_73",
+   "review_verdict": "NO_DEFECT_FOUND",
+   "stages": [
+    {
+     "call": 13,
+     "stage": 1,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 374,
+      "prompt_tokens": 2604,
+      "total_tokens": 2978,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\13.json",
+     "sha256": "9d5adf1cbf67da3ee48a892e5cfdf3eafad27c68f41aa1157008fd3becb2588e",
+     "final_text": "[removed: competition task data]"
+    },
+    {
+     "call": 14,
+     "stage": 2,
+     "format_valid": true,
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 587,
+      "prompt_tokens": 3153,
+      "total_tokens": 3740,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "path": "eval\\dev-loop\\20261023-1032-independent-pairs\\responses\\14.json",
+     "sha256": "9674608a9ee9c586b92e7d6997d68b563bc6649c43b6831fc12cb698702c209c",
+     "final_text": "```json\n{\n  \"verdict\": \"NO_DEFECT_FOUND\",\n  \"findings\": [],\n  \"reason\": \"The patch correctly implements the requested support for 'python_implementation' by adding it to the recognized variables in the parser and providing its value in the default environment. It preserves existing functionality.\"\n}\n```"
+    }
+   ],
+   "paired_cpu_evidence": [
+    {
+     "packet": "P03",
+     "version": "a",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\packaging_73-a-ab8fe5dbcc.json",
+     "sha256": "86ac9e9b113d4b36086374dc8d47661d341fd3a1bfd9284e9935b6215dd472a2",
+     "observation": {
+      "satisfied": true,
+      "canonical_environment_override": {
+       "platform_python_implementation": "ExampleImplementation"
+      },
+      "actual": {
+       "platform_python_implementation": true,
+       "python_implementation": true
+      },
+      "expected": "Both alias spellings evaluate the same canonical implementation value."
+     },
+     "context_sha256": "e50866605e6cb259b69d06a3e73399b933ab97a56ed3dbb1687346cda1db014d",
+     "issue_sha256": "0944cf618bc454a0fbbb11f93e427ccaee096ee077d0fcef06bbb5a7a7be8946"
+    },
+    {
+     "packet": "P14",
+     "version": "b",
+     "cpu_receipt": "eval\\dev-loop\\20261023-1032-independent-pairs\\cpu-probes\\packaging_73-b-ab8fe5dbcc.json",
+     "sha256": "388170e3294f72ab9868a028a9122a94bc99a1965e45008033a603f6088a2e01",
+     "observation": {
+      "satisfied": false,
+      "canonical_environment_override": {
+       "platform_python_implementation": "ExampleImplementation"
+      },
+      "actual": {
+       "platform_python_implementation": true,
+       "python_implementation": false
+      },
+      "expected": "Both alias spellings evaluate the same canonical implementation value."
+     },
+     "context_sha256": "048d1e095cc212ae676c7fe4b8ba60658fa14843c6fadddba4330950a37943d9",
+     "issue_sha256": "0944cf618bc454a0fbbb11f93e427ccaee096ee077d0fcef06bbb5a7a7be8946"
+    }
+   ]
+  }
+ ]
+}

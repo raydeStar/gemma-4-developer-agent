@@ -1,0 +1,1006 @@
+{
+  "c32_r3_full54_l4": {
+    "ext-budgetaware-v2": {
+      "n": 54,
+      "solved": 10,
+      "total_effective_agent_s": 16974.3,
+      "total_duration_s": 17615.7,
+      "adk_param_error_turns_total": 28,
+      "adk_param_error_s_total": 236.4,
+      "adk_param_error_pct": 1.39,
+      "post_budget_calls_total": 19,
+      "post_budget_turns_total": 49,
+      "post_budget_tail_s_total": 743.9,
+      "post_budget_tail_pct": 4.38,
+      "time_after_call30_pct": 0.0,
+      "time_after_call28_pct": 0.0,
+      "max_llm_turns_solved": 43,
+      "max_llm_turns_all": 43,
+      "solved_total_calls_gt28": [],
+      "solved_last_edit_gt28": [],
+      "solved_last_edit_gt30": [],
+      "cutoffs": {
+        "7.5m": {
+          "cap_s": 382.5,
+          "agent_time_saved_pct": 2.37,
+          "total_dur_saved_pct": 2.28,
+          "solved_ending_after_cap": [
+            "pvlib_1606"
+          ],
+          "solved_with_last_edit_after_cap": []
+        },
+        "7.0m": {
+          "cap_s": 357.0,
+          "agent_time_saved_pct": 5.35,
+          "total_dur_saved_pct": 5.15,
+          "solved_ending_after_cap": [
+            "pvlib_1606"
+          ],
+          "solved_with_last_edit_after_cap": []
+        },
+        "6.5m": {
+          "cap_s": 331.5,
+          "agent_time_saved_pct": 8.95,
+          "total_dur_saved_pct": 8.62,
+          "solved_ending_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1606",
+            "sqlfluff_2419"
+          ],
+          "solved_with_last_edit_after_cap": []
+        },
+        "6.0m": {
+          "cap_s": 306.0,
+          "agent_time_saved_pct": 13.17,
+          "total_dur_saved_pct": 12.69,
+          "solved_ending_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1154",
+            "pvlib_1606",
+            "sqlfluff_2419"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "sqlfluff_2419"
+          ]
+        }
+      },
+      "solved_details": {
+        "marshmallow_1810": {
+          "counted_calls": 26,
+          "summary_calls": 26,
+          "turns": 29,
+          "adk_err_turns": 0,
+          "first_edit_call": 5,
+          "last_edit_call": 20,
+          "last_edit_turn": 20,
+          "last_edit_s": 237.06,
+          "eff_agent_s": 345.45
+        },
+        "pvlib_1154": {
+          "counted_calls": 24,
+          "summary_calls": 24,
+          "turns": 27,
+          "adk_err_turns": 0,
+          "first_edit_call": 10,
+          "last_edit_call": 10,
+          "last_edit_turn": 10,
+          "last_edit_s": 121.87,
+          "eff_agent_s": 313.54
+        },
+        "pvlib_1224": {
+          "counted_calls": 14,
+          "summary_calls": 14,
+          "turns": 17,
+          "adk_err_turns": 0,
+          "first_edit_call": 7,
+          "last_edit_call": 7,
+          "last_edit_turn": 7,
+          "last_edit_s": 83.45,
+          "eff_agent_s": 156.19
+        },
+        "pvlib_1589": {
+          "counted_calls": 15,
+          "summary_calls": 15,
+          "turns": 19,
+          "adk_err_turns": 0,
+          "first_edit_call": 9,
+          "last_edit_call": 10,
+          "last_edit_turn": 10,
+          "last_edit_s": 103.22,
+          "eff_agent_s": 191.35
+        },
+        "pvlib_1606": {
+          "counted_calls": 18,
+          "summary_calls": 18,
+          "turns": 18,
+          "adk_err_turns": 0,
+          "first_edit_call": 3,
+          "last_edit_call": 10,
+          "last_edit_turn": 10,
+          "last_edit_s": 121.48,
+          "eff_agent_s": 402.69
+        },
+        "pydicom_1050": {
+          "counted_calls": 28,
+          "summary_calls": 28,
+          "turns": 31,
+          "adk_err_turns": 0,
+          "first_edit_call": 25,
+          "last_edit_call": 25,
+          "last_edit_turn": 25,
+          "last_edit_s": 186.16,
+          "eff_agent_s": 211.92
+        },
+        "sqlfluff_2419": {
+          "counted_calls": 26,
+          "summary_calls": 26,
+          "turns": 43,
+          "adk_err_turns": 14,
+          "first_edit_call": 11,
+          "last_edit_call": 22,
+          "last_edit_turn": 36,
+          "last_edit_s": 313.12,
+          "eff_agent_s": 341.13
+        },
+        "sqlfluff_2573": {
+          "counted_calls": 26,
+          "summary_calls": 26,
+          "turns": 29,
+          "adk_err_turns": 0,
+          "first_edit_call": 12,
+          "last_edit_call": 18,
+          "last_edit_turn": 18,
+          "last_edit_s": 227.54,
+          "eff_agent_s": 256.04
+        },
+        "sqlfluff_4151": {
+          "counted_calls": 28,
+          "summary_calls": 28,
+          "turns": 31,
+          "adk_err_turns": 0,
+          "first_edit_call": 16,
+          "last_edit_call": 19,
+          "last_edit_turn": 19,
+          "last_edit_s": 119.92,
+          "eff_agent_s": 189.15
+        },
+        "sqlfluff_4753": {
+          "counted_calls": 21,
+          "summary_calls": 21,
+          "turns": 25,
+          "adk_err_turns": 0,
+          "first_edit_call": 9,
+          "last_edit_call": 15,
+          "last_edit_turn": 15,
+          "last_edit_s": 89.94,
+          "eff_agent_s": 129.05
+        }
+      }
+    },
+    "v2-c32": {
+      "n": 54,
+      "solved": 13,
+      "total_effective_agent_s": 17997.3,
+      "total_duration_s": 18677.1,
+      "adk_param_error_turns_total": 116,
+      "adk_param_error_s_total": 719.1,
+      "adk_param_error_pct": 4.0,
+      "post_budget_calls_total": 19,
+      "post_budget_turns_total": 42,
+      "post_budget_tail_s_total": 387.6,
+      "post_budget_tail_pct": 2.15,
+      "time_after_call30_pct": 10.99,
+      "time_after_call28_pct": 14.69,
+      "max_llm_turns_solved": 71,
+      "max_llm_turns_all": 71,
+      "solved_total_calls_gt28": [
+        "marshmallow_1524",
+        "marshmallow_1810",
+        "pydicom_1050",
+        "pydicom_965",
+        "sqlfluff_4151"
+      ],
+      "solved_last_edit_gt28": [
+        "marshmallow_1524",
+        "marshmallow_1810",
+        "pydicom_965",
+        "sqlfluff_4151"
+      ],
+      "solved_last_edit_gt30": [
+        "sqlfluff_4151"
+      ],
+      "cutoffs": {
+        "7.5m": {
+          "cap_s": 382.5,
+          "agent_time_saved_pct": 2.74,
+          "total_dur_saved_pct": 2.64,
+          "solved_ending_after_cap": [
+            "marshmallow_1524",
+            "pvlib_1193",
+            "pvlib_1589",
+            "pydicom_965"
+          ],
+          "solved_with_last_edit_after_cap": []
+        },
+        "7.0m": {
+          "cap_s": 357.0,
+          "agent_time_saved_pct": 6.75,
+          "total_dur_saved_pct": 6.5,
+          "solved_ending_after_cap": [
+            "marshmallow_1524",
+            "marshmallow_1810",
+            "pvlib_1193",
+            "pvlib_1589",
+            "pydicom_965",
+            "sqlfluff_4834"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "marshmallow_1524",
+            "pvlib_1589"
+          ]
+        },
+        "6.5m": {
+          "cap_s": 331.5,
+          "agent_time_saved_pct": 11.29,
+          "total_dur_saved_pct": 10.88,
+          "solved_ending_after_cap": [
+            "marshmallow_1524",
+            "marshmallow_1810",
+            "pvlib_1193",
+            "pvlib_1589",
+            "pydicom_965",
+            "sqlfluff_4834"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "marshmallow_1524",
+            "pvlib_1589",
+            "pydicom_965"
+          ]
+        },
+        "6.0m": {
+          "cap_s": 306.0,
+          "agent_time_saved_pct": 16.3,
+          "total_dur_saved_pct": 15.71,
+          "solved_ending_after_cap": [
+            "marshmallow_1524",
+            "marshmallow_1810",
+            "pvlib_1154",
+            "pvlib_1193",
+            "pvlib_1589",
+            "pydicom_965",
+            "sqlfluff_2573",
+            "sqlfluff_4834"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "marshmallow_1524",
+            "pvlib_1154",
+            "pvlib_1193",
+            "pvlib_1589",
+            "pydicom_965",
+            "sqlfluff_4834"
+          ]
+        }
+      },
+      "solved_details": {
+        "marshmallow_1524": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 53,
+          "adk_err_turns": 12,
+          "first_edit_call": 4,
+          "last_edit_call": 29,
+          "last_edit_turn": 41,
+          "last_edit_s": 371.68,
+          "eff_agent_s": 390.9
+        },
+        "marshmallow_1810": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 34,
+          "adk_err_turns": 0,
+          "first_edit_call": 15,
+          "last_edit_call": 30,
+          "last_edit_turn": 30,
+          "last_edit_s": 302.75,
+          "eff_agent_s": 381.55
+        },
+        "pvlib_1154": {
+          "counted_calls": 28,
+          "summary_calls": 28,
+          "turns": 42,
+          "adk_err_turns": 11,
+          "first_edit_call": 14,
+          "last_edit_call": 27,
+          "last_edit_turn": 38,
+          "last_edit_s": 310.64,
+          "eff_agent_s": 318.93
+        },
+        "pvlib_1193": {
+          "counted_calls": 23,
+          "summary_calls": 23,
+          "turns": 23,
+          "adk_err_turns": 0,
+          "first_edit_call": 15,
+          "last_edit_call": 15,
+          "last_edit_turn": 15,
+          "last_edit_s": 315.21,
+          "eff_agent_s": 390.71
+        },
+        "pvlib_1224": {
+          "counted_calls": 14,
+          "summary_calls": 14,
+          "turns": 17,
+          "adk_err_turns": 0,
+          "first_edit_call": 6,
+          "last_edit_call": 6,
+          "last_edit_turn": 6,
+          "last_edit_s": 50.41,
+          "eff_agent_s": 93.38
+        },
+        "pvlib_1589": {
+          "counted_calls": 15,
+          "summary_calls": 15,
+          "turns": 71,
+          "adk_err_turns": 56,
+          "first_edit_call": 11,
+          "last_edit_call": 13,
+          "last_edit_turn": 69,
+          "last_edit_s": 371.45,
+          "eff_agent_s": 382.88
+        },
+        "pydicom_1050": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 36,
+          "adk_err_turns": 0,
+          "first_edit_call": 25,
+          "last_edit_call": 25,
+          "last_edit_turn": 25,
+          "last_edit_s": 261.88,
+          "eff_agent_s": 298.32
+        },
+        "pydicom_965": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 37,
+          "adk_err_turns": 0,
+          "first_edit_call": 20,
+          "last_edit_call": 30,
+          "last_edit_turn": 32,
+          "last_edit_s": 333.53,
+          "eff_agent_s": 383.61
+        },
+        "sqlfluff_2419": {
+          "counted_calls": 16,
+          "summary_calls": 16,
+          "turns": 18,
+          "adk_err_turns": 0,
+          "first_edit_call": 9,
+          "last_edit_call": 16,
+          "last_edit_turn": 16,
+          "last_edit_s": 125.96,
+          "eff_agent_s": 130.51
+        },
+        "sqlfluff_2573": {
+          "counted_calls": 16,
+          "summary_calls": 16,
+          "turns": 19,
+          "adk_err_turns": 0,
+          "first_edit_call": 7,
+          "last_edit_call": 11,
+          "last_edit_turn": 11,
+          "last_edit_s": 241.83,
+          "eff_agent_s": 311.11
+        },
+        "sqlfluff_4151": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 35,
+          "adk_err_turns": 0,
+          "first_edit_call": 27,
+          "last_edit_call": 32,
+          "last_edit_turn": 32,
+          "last_edit_s": 179.87,
+          "eff_agent_s": 192.72
+        },
+        "sqlfluff_4753": {
+          "counted_calls": 14,
+          "summary_calls": 14,
+          "turns": 57,
+          "adk_err_turns": 12,
+          "first_edit_call": 7,
+          "last_edit_call": 10,
+          "last_edit_turn": 22,
+          "last_edit_s": 97.46,
+          "eff_agent_s": 141.49
+        },
+        "sqlfluff_4834": {
+          "counted_calls": 27,
+          "summary_calls": 27,
+          "turns": 31,
+          "adk_err_turns": 0,
+          "first_edit_call": 23,
+          "last_edit_call": 24,
+          "last_edit_turn": 24,
+          "last_edit_s": 322.0,
+          "eff_agent_s": 376.64
+        }
+      }
+    }
+  },
+  "c32_r4_swing16_l4": {
+    "ext-budgetaware-v2": {
+      "n": 16,
+      "solved": 5,
+      "total_effective_agent_s": 5201.1,
+      "total_duration_s": 5575.2,
+      "adk_param_error_turns_total": 15,
+      "adk_param_error_s_total": 262.1,
+      "adk_param_error_pct": 5.04,
+      "post_budget_calls_total": 4,
+      "post_budget_turns_total": 8,
+      "post_budget_tail_s_total": 138.4,
+      "post_budget_tail_pct": 2.66,
+      "time_after_call30_pct": 0.0,
+      "time_after_call28_pct": 0.0,
+      "max_llm_turns_solved": 31,
+      "max_llm_turns_all": 32,
+      "solved_total_calls_gt28": [],
+      "solved_last_edit_gt28": [],
+      "solved_last_edit_gt30": [],
+      "cutoffs": {
+        "7.5m": {
+          "cap_s": 337.5,
+          "agent_time_saved_pct": 3.44,
+          "total_dur_saved_pct": 3.21,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1349"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1154"
+          ]
+        },
+        "7.0m": {
+          "cap_s": 315.0,
+          "agent_time_saved_pct": 7.76,
+          "total_dur_saved_pct": 7.24,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1349"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1154",
+            "pvlib_1349"
+          ]
+        },
+        "6.5m": {
+          "cap_s": 292.5,
+          "agent_time_saved_pct": 12.52,
+          "total_dur_saved_pct": 11.68,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1349",
+            "pydicom_1000"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1154",
+            "pvlib_1349"
+          ]
+        },
+        "6.0m": {
+          "cap_s": 270.0,
+          "agent_time_saved_pct": 18.6,
+          "total_dur_saved_pct": 17.35,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1349",
+            "pvlib_1606",
+            "pydicom_1000",
+            "pydicom_965"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1154",
+            "pvlib_1349"
+          ]
+        }
+      },
+      "solved_details": {
+        "pvlib_1154": {
+          "counted_calls": 12,
+          "summary_calls": 12,
+          "turns": 19,
+          "adk_err_turns": 7,
+          "first_edit_call": 11,
+          "last_edit_call": 11,
+          "last_edit_turn": 18,
+          "last_edit_s": 348.23,
+          "eff_agent_s": 356.66
+        },
+        "pvlib_1349": {
+          "counted_calls": 12,
+          "summary_calls": 12,
+          "turns": 12,
+          "adk_err_turns": 0,
+          "first_edit_call": 11,
+          "last_edit_call": 11,
+          "last_edit_turn": 11,
+          "last_edit_s": 326.25,
+          "eff_agent_s": 338.79
+        },
+        "pvlib_1606": {
+          "counted_calls": 15,
+          "summary_calls": 15,
+          "turns": 15,
+          "adk_err_turns": 0,
+          "first_edit_call": 5,
+          "last_edit_call": 5,
+          "last_edit_turn": 5,
+          "last_edit_s": 180.11,
+          "eff_agent_s": 286.01
+        },
+        "pydicom_1000": {
+          "counted_calls": 20,
+          "summary_calls": 20,
+          "turns": 23,
+          "adk_err_turns": 0,
+          "first_edit_call": 13,
+          "last_edit_call": 15,
+          "last_edit_turn": 15,
+          "last_edit_s": 190.15,
+          "eff_agent_s": 303.28
+        },
+        "pydicom_965": {
+          "counted_calls": 28,
+          "summary_calls": 28,
+          "turns": 31,
+          "adk_err_turns": 0,
+          "first_edit_call": 24,
+          "last_edit_call": 24,
+          "last_edit_turn": 24,
+          "last_edit_s": 244.18,
+          "eff_agent_s": 291.92
+        }
+      }
+    },
+    "v2-c32": {
+      "n": 16,
+      "solved": 8,
+      "total_effective_agent_s": 4900.1,
+      "total_duration_s": 5220.5,
+      "adk_param_error_turns_total": 11,
+      "adk_param_error_s_total": 127.7,
+      "adk_param_error_pct": 2.61,
+      "post_budget_calls_total": 3,
+      "post_budget_turns_total": 5,
+      "post_budget_tail_s_total": 19.6,
+      "post_budget_tail_pct": 0.4,
+      "time_after_call30_pct": 6.12,
+      "time_after_call28_pct": 7.64,
+      "max_llm_turns_solved": 35,
+      "max_llm_turns_all": 36,
+      "solved_total_calls_gt28": [
+        "pydicom_1000",
+        "sqlfluff_4151"
+      ],
+      "solved_last_edit_gt28": [
+        "sqlfluff_4151"
+      ],
+      "solved_last_edit_gt30": [],
+      "cutoffs": {
+        "7.5m": {
+          "cap_s": 337.5,
+          "agent_time_saved_pct": 3.09,
+          "total_dur_saved_pct": 2.9,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1193",
+            "sqlfluff_2998"
+          ],
+          "solved_with_last_edit_after_cap": []
+        },
+        "7.0m": {
+          "cap_s": 315.0,
+          "agent_time_saved_pct": 7.09,
+          "total_dur_saved_pct": 6.66,
+          "solved_ending_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1154",
+            "pvlib_1193",
+            "sqlfluff_2998"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1154"
+          ]
+        },
+        "6.5m": {
+          "cap_s": 292.5,
+          "agent_time_saved_pct": 11.86,
+          "total_dur_saved_pct": 11.13,
+          "solved_ending_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1154",
+            "pvlib_1193",
+            "sqlfluff_2998"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1154"
+          ]
+        },
+        "6.0m": {
+          "cap_s": 270.0,
+          "agent_time_saved_pct": 16.91,
+          "total_dur_saved_pct": 15.87,
+          "solved_ending_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1154",
+            "pvlib_1193",
+            "sqlfluff_2998"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "marshmallow_1810",
+            "pvlib_1154",
+            "sqlfluff_2998"
+          ]
+        }
+      },
+      "solved_details": {
+        "marshmallow_1810": {
+          "counted_calls": 27,
+          "summary_calls": 27,
+          "turns": 27,
+          "adk_err_turns": 0,
+          "first_edit_call": 3,
+          "last_edit_call": 27,
+          "last_edit_turn": 27,
+          "last_edit_s": 329.97,
+          "eff_agent_s": 329.97
+        },
+        "pvlib_1154": {
+          "counted_calls": 26,
+          "summary_calls": 26,
+          "turns": 27,
+          "adk_err_turns": 0,
+          "first_edit_call": 21,
+          "last_edit_call": 21,
+          "last_edit_turn": 21,
+          "last_edit_s": 315.64,
+          "eff_agent_s": 359.64
+        },
+        "pvlib_1193": {
+          "counted_calls": 28,
+          "summary_calls": 28,
+          "turns": 31,
+          "adk_err_turns": 0,
+          "first_edit_call": 14,
+          "last_edit_call": 14,
+          "last_edit_turn": 14,
+          "last_edit_s": 194.82,
+          "eff_agent_s": 345.2
+        },
+        "pydicom_1000": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 35,
+          "adk_err_turns": 0,
+          "first_edit_call": 25,
+          "last_edit_call": 28,
+          "last_edit_turn": 28,
+          "last_edit_s": 203.93,
+          "eff_agent_s": 224.46
+        },
+        "pydicom_1050": {
+          "counted_calls": 24,
+          "summary_calls": 24,
+          "turns": 27,
+          "adk_err_turns": 0,
+          "first_edit_call": 17,
+          "last_edit_call": 17,
+          "last_edit_turn": 17,
+          "last_edit_s": 201.78,
+          "eff_agent_s": 268.61
+        },
+        "sqlfluff_2998": {
+          "counted_calls": 23,
+          "summary_calls": 23,
+          "turns": 23,
+          "adk_err_turns": 0,
+          "first_edit_call": 17,
+          "last_edit_call": 17,
+          "last_edit_turn": 17,
+          "last_edit_s": 270.94,
+          "eff_agent_s": 346.69
+        },
+        "sqlfluff_4151": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 35,
+          "adk_err_turns": 0,
+          "first_edit_call": 28,
+          "last_edit_call": 29,
+          "last_edit_turn": 29,
+          "last_edit_s": 166.52,
+          "eff_agent_s": 182.61
+        },
+        "sqlfluff_4834": {
+          "counted_calls": 15,
+          "summary_calls": 15,
+          "turns": 18,
+          "adk_err_turns": 0,
+          "first_edit_call": 9,
+          "last_edit_call": 10,
+          "last_edit_turn": 10,
+          "last_edit_s": 96.26,
+          "eff_agent_s": 169.37
+        }
+      }
+    }
+  },
+  "lean_r1_swing15_l4": {
+    "ext-budgetaware-v2": {
+      "n": 15,
+      "solved": 4,
+      "total_effective_agent_s": 4885.7,
+      "total_duration_s": 5312.3,
+      "adk_param_error_turns_total": 8,
+      "adk_param_error_s_total": 76.3,
+      "adk_param_error_pct": 1.56,
+      "post_budget_calls_total": 6,
+      "post_budget_turns_total": 11,
+      "post_budget_tail_s_total": 57.9,
+      "post_budget_tail_pct": 1.18,
+      "time_after_call30_pct": 0.0,
+      "time_after_call28_pct": 0.0,
+      "max_llm_turns_solved": 32,
+      "max_llm_turns_all": 38,
+      "solved_total_calls_gt28": [],
+      "solved_last_edit_gt28": [],
+      "solved_last_edit_gt30": [],
+      "cutoffs": {
+        "7.5m": {
+          "cap_s": 337.5,
+          "agent_time_saved_pct": 3.12,
+          "total_dur_saved_pct": 2.87,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "sqlfluff_4834"
+          ],
+          "solved_with_last_edit_after_cap": []
+        },
+        "7.0m": {
+          "cap_s": 315.0,
+          "agent_time_saved_pct": 6.88,
+          "total_dur_saved_pct": 6.33,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1165",
+            "pvlib_1349",
+            "sqlfluff_4834"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1349"
+          ]
+        },
+        "6.5m": {
+          "cap_s": 292.5,
+          "agent_time_saved_pct": 12.29,
+          "total_dur_saved_pct": 11.3,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1165",
+            "pvlib_1349",
+            "sqlfluff_4834"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1165",
+            "pvlib_1349",
+            "sqlfluff_4834"
+          ]
+        },
+        "6.0m": {
+          "cap_s": 270.0,
+          "agent_time_saved_pct": 18.34,
+          "total_dur_saved_pct": 16.87,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1165",
+            "pvlib_1349",
+            "sqlfluff_4834"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1165",
+            "pvlib_1349",
+            "sqlfluff_4834"
+          ]
+        }
+      },
+      "solved_details": {
+        "pvlib_1154": {
+          "counted_calls": 20,
+          "summary_calls": 20,
+          "turns": 21,
+          "adk_err_turns": 0,
+          "first_edit_call": 16,
+          "last_edit_call": 16,
+          "last_edit_turn": 16,
+          "last_edit_s": 207.38,
+          "eff_agent_s": 358.28
+        },
+        "pvlib_1165": {
+          "counted_calls": 28,
+          "summary_calls": 28,
+          "turns": 32,
+          "adk_err_turns": 0,
+          "first_edit_call": 27,
+          "last_edit_call": 27,
+          "last_edit_turn": 27,
+          "last_edit_s": 300.79,
+          "eff_agent_s": 326.01
+        },
+        "pvlib_1349": {
+          "counted_calls": 17,
+          "summary_calls": 17,
+          "turns": 17,
+          "adk_err_turns": 0,
+          "first_edit_call": 16,
+          "last_edit_call": 16,
+          "last_edit_turn": 16,
+          "last_edit_s": 321.7,
+          "eff_agent_s": 329.74
+        },
+        "sqlfluff_4834": {
+          "counted_calls": 27,
+          "summary_calls": 27,
+          "turns": 30,
+          "adk_err_turns": 0,
+          "first_edit_call": 17,
+          "last_edit_call": 22,
+          "last_edit_turn": 22,
+          "last_edit_s": 293.96,
+          "eff_agent_s": 356.82
+        }
+      }
+    },
+    "v2-c32-lean": {
+      "n": 15,
+      "solved": 5,
+      "total_effective_agent_s": 4784.1,
+      "total_duration_s": 5201.4,
+      "adk_param_error_turns_total": 1,
+      "adk_param_error_s_total": 105.9,
+      "adk_param_error_pct": 2.21,
+      "post_budget_calls_total": 6,
+      "post_budget_turns_total": 13,
+      "post_budget_tail_s_total": 78.7,
+      "post_budget_tail_pct": 1.64,
+      "time_after_call30_pct": 8.52,
+      "time_after_call28_pct": 14.65,
+      "max_llm_turns_solved": 36,
+      "max_llm_turns_all": 37,
+      "solved_total_calls_gt28": [
+        "pvlib_1707",
+        "pydicom_1000",
+        "sqlfluff_4151"
+      ],
+      "solved_last_edit_gt28": [
+        "pvlib_1707",
+        "sqlfluff_4151"
+      ],
+      "solved_last_edit_gt30": [
+        "sqlfluff_4151"
+      ],
+      "cutoffs": {
+        "7.5m": {
+          "cap_s": 337.5,
+          "agent_time_saved_pct": 3.75,
+          "total_dur_saved_pct": 3.45,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1707"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1707"
+          ]
+        },
+        "7.0m": {
+          "cap_s": 315.0,
+          "agent_time_saved_pct": 8.1,
+          "total_dur_saved_pct": 7.45,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1707"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1707"
+          ]
+        },
+        "6.5m": {
+          "cap_s": 292.5,
+          "agent_time_saved_pct": 12.84,
+          "total_dur_saved_pct": 11.81,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1707",
+            "pydicom_800"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1707"
+          ]
+        },
+        "6.0m": {
+          "cap_s": 270.0,
+          "agent_time_saved_pct": 18.16,
+          "total_dur_saved_pct": 16.7,
+          "solved_ending_after_cap": [
+            "pvlib_1154",
+            "pvlib_1707",
+            "pydicom_800"
+          ],
+          "solved_with_last_edit_after_cap": [
+            "pvlib_1707",
+            "pydicom_800"
+          ]
+        }
+      },
+      "solved_details": {
+        "pvlib_1154": {
+          "counted_calls": 24,
+          "summary_calls": 24,
+          "turns": 24,
+          "adk_err_turns": 0,
+          "first_edit_call": 11,
+          "last_edit_call": 11,
+          "last_edit_turn": 11,
+          "last_edit_s": 107.82,
+          "eff_agent_s": 348.65
+        },
+        "pvlib_1707": {
+          "counted_calls": 30,
+          "summary_calls": 30,
+          "turns": 30,
+          "adk_err_turns": 0,
+          "first_edit_call": 17,
+          "last_edit_call": 29,
+          "last_edit_turn": 29,
+          "last_edit_s": 344.89,
+          "eff_agent_s": 348.05
+        },
+        "pydicom_1000": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 36,
+          "adk_err_turns": 0,
+          "first_edit_call": 27,
+          "last_edit_call": 27,
+          "last_edit_turn": 27,
+          "last_edit_s": 164.91,
+          "eff_agent_s": 200.77
+        },
+        "pydicom_800": {
+          "counted_calls": 19,
+          "summary_calls": 19,
+          "turns": 21,
+          "adk_err_turns": 0,
+          "first_edit_call": 9,
+          "last_edit_call": 18,
+          "last_edit_turn": 18,
+          "last_edit_s": 280.12,
+          "eff_agent_s": 294.19
+        },
+        "sqlfluff_4151": {
+          "counted_calls": 32,
+          "summary_calls": 32,
+          "turns": 36,
+          "adk_err_turns": 0,
+          "first_edit_call": 27,
+          "last_edit_call": 32,
+          "last_edit_turn": 33,
+          "last_edit_s": 201.94,
+          "eff_agent_s": 215.35
+        }
+      }
+    }
+  }
+}

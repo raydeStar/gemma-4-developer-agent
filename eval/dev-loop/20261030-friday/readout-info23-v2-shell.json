@@ -1,0 +1,353 @@
+{
+  "kind": "info23-v2-shell",
+  "runs": [
+    {
+      "run_root": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54",
+      "time_scale": 0.75,
+      "complete": true,
+      "missing_rows": [],
+      "infrastructure_rows": [],
+      "flagged_tasks": [
+        "pvlib_1738"
+      ],
+      "sources": [
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/summary.json",
+          "sha256": "eb5c42f60f3f74c3b6bd1680e7634c631fbbd13e24b4903df73cf02bc197d13d"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/marshmallow/summary.json",
+          "sha256": "1ca1bf4b6c30dee962e98e88ff8c896cc55f93a3e9a554bd1620eb2c31f976d4"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/pvlib/summary.json",
+          "sha256": "a283775dc2ae00b1d0fd6ab7a9ddf4e109bd786b2db52aac83cc87d2f8c51289"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/pydicom/summary.json",
+          "sha256": "0c3f0f95b6d95d3569b3569469001d7f194b16e29f7474f1b563749e4b675e25"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_2419/summary.json",
+          "sha256": "6c14d01654ac4593910bc3e220956784b5656357ff6e20cbc93bc9e3c835b785"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_2573/summary.json",
+          "sha256": "22ccc9c4204c8cb2ebb5b1966cb772e6f71e6e797c94983ff03b4ac6cf9f02de"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_2998/summary.json",
+          "sha256": "3b008d2a00d3e6c4fd2278e9a48bf987a8f7f3eca941cb8eb3ae57dd412c8e72"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_4151/summary.json",
+          "sha256": "bec2b929f5c02c49e2972c07a567aad2997e78346cecb00b5dbdfd14c80a1ede"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_4753/summary.json",
+          "sha256": "7e4ced1a765713e04803e524852a39a2df99c2295a2e97230d2c9dfc38a6c059"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_4834/summary.json",
+          "sha256": "df609cab39fe6f10296883bb278391fbb5c69544b53d133f6e950498bcde666c"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_5206/summary.json",
+          "sha256": "e81159062fc9f3fdd8532861df67ba1dd6908bcbf9c1b07e8bad328b945010f4"
+        }
+      ],
+      "all": {
+        "tasks": 23,
+        "ext-budgetaware-v2": {
+          "solved": 10,
+          "time_capped": 9,
+          "call_capped": 0
+        },
+        "v2-shell": {
+          "solved": 10,
+          "time_capped": 8,
+          "call_capped": 0
+        },
+        "net": 0,
+        "wins": [
+          "marshmallow_1810",
+          "pydicom_965"
+        ],
+        "losses": [
+          "pydicom_1000",
+          "sqlfluff_2573"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6807.1,
+          "v2-shell": 6820.2
+        },
+        "agent_time_change_pct": 0.19,
+        "duration_change_pct": 1.29
+      },
+      "sensitivity_without_flagged": {
+        "tasks": 22,
+        "ext-budgetaware-v2": {
+          "solved": 10,
+          "time_capped": 8,
+          "call_capped": 0
+        },
+        "v2-shell": {
+          "solved": 10,
+          "time_capped": 8,
+          "call_capped": 0
+        },
+        "net": 0,
+        "wins": [
+          "marshmallow_1810",
+          "pydicom_965"
+        ],
+        "losses": [
+          "pydicom_1000",
+          "sqlfluff_2573"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6447.1,
+          "v2-shell": 6464.3
+        },
+        "agent_time_change_pct": 0.27,
+        "duration_change_pct": 1.35
+      },
+      "stable_task_losses": [
+        "sqlfluff_2573"
+      ],
+      "late_edit_tasks": {
+        "marshmallow_1810": {
+          "ext-budgetaware-v2": false,
+          "v2-shell": true
+        },
+        "pvlib_1154": {
+          "ext-budgetaware-v2": true,
+          "v2-shell": true
+        },
+        "pvlib_1193": {
+          "ext-budgetaware-v2": false,
+          "v2-shell": false
+        },
+        "pydicom_965": {
+          "ext-budgetaware-v2": false,
+          "v2-shell": true
+        },
+        "sqlfluff_4834": {
+          "ext-budgetaware-v2": false,
+          "v2-shell": false
+        }
+      },
+      "duration_seconds": {
+        "ext-budgetaware-v2": 7402.3,
+        "v2-shell": 7497.8
+      }
+    },
+    {
+      "run_root": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54",
+      "time_scale": 0.75,
+      "complete": true,
+      "missing_rows": [],
+      "infrastructure_rows": [],
+      "flagged_tasks": [],
+      "sources": [
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/summary.json",
+          "sha256": "246456cd55b44785e297fc0a2806d46410406de32f35fa9c752552b9635a556b"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/marshmallow/summary.json",
+          "sha256": "733dc51ba05b51177d4e07367b1076fd35311a72f7fa7bde6c40740c73a1a0f0"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/pvlib/summary.json",
+          "sha256": "978407df908ee54af9ee5c1c6000e0d94c9f5fafcfa0cc47914f3c168390a813"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/pydicom/summary.json",
+          "sha256": "f85e21a7574ae18726c597f761007a044afb3ce09e297331e7d319bca60d5cc7"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_2419/summary.json",
+          "sha256": "0c103f9fec48a0fbdc11923b193f1159350c62a99990e2fcde482db2d980b555"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_2573/summary.json",
+          "sha256": "bacc71ab88739a4f2549366c78094c183064137b37f4b6764a69787099149ba9"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_2998/summary.json",
+          "sha256": "3108758b1a13161bd85ecfeccffed78d8723acff59889756e2128dbb48cc2a1f"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_4151/summary.json",
+          "sha256": "68cee517dc7be2646a639e69217fa905dd4a55e58d0f85688c7491e7f29c1451"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_4753/summary.json",
+          "sha256": "564160dffa9270a928b6a1d2f543ab484353ef697220d10a8b20adc2c030ea63"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_4834/summary.json",
+          "sha256": "f73d7cd9229b296245bd675823b56f995497bcdda2149c3a190653cfb48fe850"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-v2-shell-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-shell/working/full54/groups/sqlfluff_5206/summary.json",
+          "sha256": "df6e90e7e46e9b6986ef3779c7951dcf23bed22401d3a443e79b88b38ff77d04"
+        }
+      ],
+      "all": {
+        "tasks": 23,
+        "ext-budgetaware-v2": {
+          "solved": 15,
+          "time_capped": 5,
+          "call_capped": 0
+        },
+        "v2-shell": {
+          "solved": 10,
+          "time_capped": 7,
+          "call_capped": 0
+        },
+        "net": -5,
+        "wins": [
+          "sqlfluff_2998"
+        ],
+        "losses": [
+          "marshmallow_1810",
+          "pvlib_1193",
+          "pvlib_1606",
+          "pydicom_800",
+          "pydicom_965",
+          "sqlfluff_4834"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6757.1,
+          "v2-shell": 6832.6
+        },
+        "agent_time_change_pct": 1.12,
+        "duration_change_pct": 0.25
+      },
+      "sensitivity_without_flagged": {
+        "tasks": 23,
+        "ext-budgetaware-v2": {
+          "solved": 15,
+          "time_capped": 5,
+          "call_capped": 0
+        },
+        "v2-shell": {
+          "solved": 10,
+          "time_capped": 7,
+          "call_capped": 0
+        },
+        "net": -5,
+        "wins": [
+          "sqlfluff_2998"
+        ],
+        "losses": [
+          "marshmallow_1810",
+          "pvlib_1193",
+          "pvlib_1606",
+          "pydicom_800",
+          "pydicom_965",
+          "sqlfluff_4834"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6757.1,
+          "v2-shell": 6832.6
+        },
+        "agent_time_change_pct": 1.12,
+        "duration_change_pct": 0.25
+      },
+      "stable_task_losses": [],
+      "late_edit_tasks": {
+        "marshmallow_1810": {
+          "ext-budgetaware-v2": true,
+          "v2-shell": false
+        },
+        "pvlib_1154": {
+          "ext-budgetaware-v2": true,
+          "v2-shell": true
+        },
+        "pvlib_1193": {
+          "ext-budgetaware-v2": true,
+          "v2-shell": false
+        },
+        "pydicom_965": {
+          "ext-budgetaware-v2": true,
+          "v2-shell": false
+        },
+        "sqlfluff_4834": {
+          "ext-budgetaware-v2": true,
+          "v2-shell": false
+        }
+      },
+      "duration_seconds": {
+        "ext-budgetaware-v2": 7175.3,
+        "v2-shell": 7193.2
+      }
+    }
+  ],
+  "attempts": 2,
+  "complete": [
+    true,
+    true
+  ],
+  "pooled_net": -5,
+  "pooled_duration_ratio": 1.0078,
+  "duration_at_or_under_wall_line": false,
+  "donor": "NOT A DONOR",
+  "verdict": "PARK",
+  "mechanism": [
+    {
+      "ext-budgetaware-v2": {
+        "episodes_traced": 23,
+        "model_turns": 589,
+        "completion_tokens": 159460,
+        "tool_calls": 563,
+        "undeclared_tool_calls": 0,
+        "reads": 225,
+        "searches": 161,
+        "edit_attempts": 51,
+        "edit_failures": 27
+      },
+      "v2-shell": {
+        "episodes_traced": 23,
+        "model_turns": 683,
+        "completion_tokens": 178331,
+        "tool_calls": 661,
+        "undeclared_tool_calls": 0,
+        "reads": 182,
+        "searches": 200,
+        "edit_attempts": 8,
+        "edit_failures": 0
+      }
+    },
+    {
+      "ext-budgetaware-v2": {
+        "episodes_traced": 23,
+        "model_turns": 559,
+        "completion_tokens": 171716,
+        "tool_calls": 528,
+        "undeclared_tool_calls": 0,
+        "reads": 195,
+        "searches": 166,
+        "edit_attempts": 51,
+        "edit_failures": 15
+      },
+      "v2-shell": {
+        "episodes_traced": 23,
+        "model_turns": 566,
+        "completion_tokens": 178000,
+        "tool_calls": 542,
+        "undeclared_tool_calls": 0,
+        "reads": 217,
+        "searches": 193,
+        "edit_attempts": 4,
+        "edit_failures": 0
+      }
+    }
+  ]
+}

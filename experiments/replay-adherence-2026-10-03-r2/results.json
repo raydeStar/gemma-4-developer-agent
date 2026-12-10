@@ -1,0 +1,196 @@
+{
+  "kind": "SYNTHETIC_ADHERENCE_RESULT",
+  "decision": "INCONCLUSIVE_INFRASTRUCTURE",
+  "error": "HTTPError: HTTP Error 502: Live grammar adapter contract failed",
+  "panels": [],
+  "distinct_synthetic_fixtures": 1,
+  "stable_win_fixtures": [],
+  "api_requests_attempted": 1,
+  "physical_requests": 0,
+  "unaccounted_api_requests": 0,
+  "accounting_complete": true,
+  "completion_tokens": 0,
+  "unknown_token_requests": 0,
+  "request_records": [
+    {
+      "path": "experiments/replay-adherence-2026-10-03-r2/runs/capture/0001-meta.json",
+      "sha256": "424a585d1a1dcae8cf64c807ac510496e89b6c8954d9c765defd53598627e0e0"
+    }
+  ],
+  "rows": [
+    {
+      "id": "p1-1-b00",
+      "trial": 1,
+      "fixture": "ordinary-replay",
+      "arm": "b00",
+      "sequence": 1,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-03-r2/requests/ordinary-replay-b00.json",
+        "sha256": "5edeeedec56b0992d0cb8d786b5f04d9ce8b69746c72f7eb48927970a759f9a2"
+      },
+      "started_at_utc": "2026-10-05T13:46:17.281730+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": false,
+        "passed": false,
+        "reason": "Infrastructure or response failure"
+      },
+      "error_type": "HTTPError",
+      "elapsed_seconds": 0.025729799992404878
+    }
+  ],
+  "unscheduled_continuations_unrun": [
+    {
+      "id": "p1-1-replay",
+      "trial": 1,
+      "fixture": "ordinary-replay",
+      "arm": "replay"
+    },
+    {
+      "id": "p1-2-replay",
+      "trial": 1,
+      "fixture": "unicode-replay",
+      "arm": "replay"
+    },
+    {
+      "id": "p1-2-b00",
+      "trial": 1,
+      "fixture": "unicode-replay",
+      "arm": "b00"
+    },
+    {
+      "id": "p1-3-b00",
+      "trial": 1,
+      "fixture": "escaped-string-replay",
+      "arm": "b00"
+    },
+    {
+      "id": "p1-3-replay",
+      "trial": 1,
+      "fixture": "escaped-string-replay",
+      "arm": "replay"
+    },
+    {
+      "id": "p1-4-replay",
+      "trial": 1,
+      "fixture": "setup-only-failure",
+      "arm": "replay"
+    },
+    {
+      "id": "p1-4-b00",
+      "trial": 1,
+      "fixture": "setup-only-failure",
+      "arm": "b00"
+    },
+    {
+      "id": "p1-5-b00",
+      "trial": 1,
+      "fixture": "unsupported-expectation",
+      "arm": "b00"
+    },
+    {
+      "id": "p1-5-replay",
+      "trial": 1,
+      "fixture": "unsupported-expectation",
+      "arm": "replay"
+    },
+    {
+      "id": "p1-6-replay",
+      "trial": 1,
+      "fixture": "fixture-api-repair",
+      "arm": "replay"
+    },
+    {
+      "id": "p1-6-b00",
+      "trial": 1,
+      "fixture": "fixture-api-repair",
+      "arm": "b00"
+    },
+    {
+      "id": "p2-1-b00",
+      "trial": 2,
+      "fixture": "ordinary-replay",
+      "arm": "b00"
+    },
+    {
+      "id": "p2-1-replay",
+      "trial": 2,
+      "fixture": "ordinary-replay",
+      "arm": "replay"
+    },
+    {
+      "id": "p2-2-replay",
+      "trial": 2,
+      "fixture": "unicode-replay",
+      "arm": "replay"
+    },
+    {
+      "id": "p2-2-b00",
+      "trial": 2,
+      "fixture": "unicode-replay",
+      "arm": "b00"
+    },
+    {
+      "id": "p2-3-b00",
+      "trial": 2,
+      "fixture": "escaped-string-replay",
+      "arm": "b00"
+    },
+    {
+      "id": "p2-3-replay",
+      "trial": 2,
+      "fixture": "escaped-string-replay",
+      "arm": "replay"
+    },
+    {
+      "id": "p2-4-replay",
+      "trial": 2,
+      "fixture": "setup-only-failure",
+      "arm": "replay"
+    },
+    {
+      "id": "p2-4-b00",
+      "trial": 2,
+      "fixture": "setup-only-failure",
+      "arm": "b00"
+    },
+    {
+      "id": "p2-5-b00",
+      "trial": 2,
+      "fixture": "unsupported-expectation",
+      "arm": "b00"
+    },
+    {
+      "id": "p2-5-replay",
+      "trial": 2,
+      "fixture": "unsupported-expectation",
+      "arm": "replay"
+    },
+    {
+      "id": "p2-6-replay",
+      "trial": 2,
+      "fixture": "fixture-api-repair",
+      "arm": "replay"
+    },
+    {
+      "id": "p2-6-b00",
+      "trial": 2,
+      "fixture": "fixture-api-repair",
+      "arm": "b00"
+    }
+  ],
+  "phases": {
+    "setup_seconds": 15.247642400034238,
+    "request_seconds": 0.0280481000081636,
+    "cleanup_seconds": 2.0981118000345305
+  },
+  "owned_total_seconds": 17.38274349999847,
+  "server_exit_code": 1,
+  "owned_process_cleanup_complete": true,
+  "promotion_eligible": false,
+  "repository_task_runs": 0,
+  "leaderboard_gain": null,
+  "false_rejection_rate": null,
+  "finished_at_utc": "2026-10-05T13:46:19.415717+00:00",
+  "next_action": "Research is required before a repository task screen: adherence is not controlled repair benefit."
+}

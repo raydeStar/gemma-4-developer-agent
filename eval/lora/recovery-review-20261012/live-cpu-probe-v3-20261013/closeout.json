@@ -1,0 +1,156 @@
+{
+  "actual_literal_config_differences_normalized": [
+    "User",
+    "Entrypoint"
+  ],
+  "additional_metadata_diagnostic_containers_removed": 1,
+  "artifact_bindings": {
+    "dev/lora/record_live_probe_success.py": {
+      "bytes": 8079,
+      "sha256": "3aab9ec3aa30ded95f064f58916a9dcecda84acb7e15d3d0f243caf39ee86633"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v2-diagnostic-20261013/mount-fix-first-check.log": {
+      "bytes": 4877,
+      "sha256": "c3676fe208221b51a87b1bb4f5693eeb59fc1148378a161a20dc45bdc89af744"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v2-diagnostic-20261013/result.json": {
+      "bytes": 1462,
+      "sha256": "445362b47a2d1dc74062f30ea2b732ea79fd232e1b3f6e3916739dd023b74dec"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-20261013/owner-cpu-authorization.json": {
+      "bytes": 657,
+      "sha256": "ecf874f9e9d45bd4641b2422a000de3f5a8157ae2409d6690e9ccbd908522195"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-20261013/plan.json": {
+      "bytes": 8407,
+      "sha256": "3ecd500ab4f7ac96b6eedfecff59652ce8451b111508fc4c5b79b6986aff966c"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/episode/capsule/manifest.json": {
+      "bytes": 5030,
+      "sha256": "826b09ce0ff1d0c124ff66201705baefcbc61eb83ac7335d119cc7869e0f2b0b"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/episode/continued/result.json": {
+      "bytes": 578,
+      "sha256": "77a0d0e46774ea25764044377ae018522974d72cc4703734391d1351f8596286"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/episode/restored/result.json": {
+      "bytes": 443,
+      "sha256": "cbea9885a45ce9511333cf96d72af6db4c091f97cb866bf96eb49174388f4e74"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/episode/terminal.json": {
+      "bytes": 24867,
+      "sha256": "50463337e839371b59fedfa5018980b168a570289991a0333f62aee2fee501db"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/result.json": {
+      "bytes": 3335,
+      "sha256": "250921cb4167487d9bcc6d3f622103bcbcad93e75f1922468cfca5991d14e22b"
+    },
+    "eval/lora/recovery-review-20261012/live-cpu-probe-v3-run-20261013/verification/result.json": {
+      "bytes": 1031,
+      "sha256": "e7bd4b311e3792077d837acb7bb5b1deb9ac1dd697b84dc6c9d5eec002bb686c"
+    }
+  },
+  "artifact_bytes_at_run_close": 1033894752,
+  "at_utc": "2026-10-13T03:03:24.265814+00:00",
+  "attempts": [
+    {
+      "containers_removed": 1,
+      "elapsed_seconds": 9.288,
+      "receipt": {
+        "bytes": 1389,
+        "sha256": "1fa3c4850dea3b12aab8aa88a3a6895cadeab6e601353b7e8c269bc0b89690c5"
+      },
+      "state": "SYNTHETIC_PROBE_FAILED_NO_RETRY",
+      "version": "v1"
+    },
+    {
+      "containers_removed": 2,
+      "elapsed_seconds": 18.028,
+      "receipt": {
+        "bytes": 2039,
+        "sha256": "5bc8b7f176e14403cf9a81b58f74e9e6e9edefba5ff804d7824f0744453ee509"
+      },
+      "state": "SYNTHETIC_PROBE_FAILED_NO_RETRY",
+      "version": "v2"
+    },
+    {
+      "containers_removed": 4,
+      "elapsed_seconds": 75.854,
+      "receipt": {
+        "bytes": 3335,
+        "sha256": "250921cb4167487d9bcc6d3f622103bcbcad93e75f1922468cfca5991d14e22b"
+      },
+      "state": "SYNTHETIC_DOCKER_RECOVERY_AND_VERIFICATION_PASSED",
+      "version": "v3"
+    }
+  ],
+  "elapsed_seconds": 75.854,
+  "export": {
+    "bytes": 1033320448,
+    "path": "episode/capsule/image.tar",
+    "sha256": "ff78db77476d8b84ed0f43afb1d77ff7bef2ef3bd0b0bf21d58873c2cdcd9620"
+  },
+  "gpu_calls": 0,
+  "historical_failures_retained": true,
+  "host_delta_includes_unrelated_activity": true,
+  "host_free_bytes_after": 98238619648,
+  "host_free_bytes_before": 100313554944,
+  "independent_tests_passed": 2,
+  "limits": [
+    "One synthetic repository and scripted target/teacher responses.",
+    "Idle filesystem/config recovery; no process-memory or kernel-state restoration.",
+    "One runtime image does not bound full-cohort storage.",
+    "No real recovery training examples or adapter improvement established."
+  ],
+  "live_engine_fidelity_verified": false,
+  "observed_host_decrease_bytes": 2074935296,
+  "original_source_image_unchanged": true,
+  "owned_probe_containers_remaining": 0,
+  "owner_cpu_approval": "Standing project CPU approval; do not ask again for bounded CPU work.",
+  "owner_gpu_hold_active": true,
+  "paid_calls": 0,
+  "plan_sha256": "3ecd500ab4f7ac96b6eedfecff59652ce8451b111508fc4c5b79b6986aff966c",
+  "real_model_calls": 0,
+  "real_tasks_consumed": 0,
+  "scripted_dispatches": [
+    2,
+    1,
+    3
+  ],
+  "source_bindings": {
+    "collection_patch_paths.py": "596d312f82e1409fa3c6939bac4d773ce53658e088d00707437bbeaef0f772fe",
+    "recovery_attempts.py": "f665acf6bbf30d3a2faaebda973bf21721768cf2fd902ec7ce4521d36c7839d5",
+    "recovery_boundary.py": "fa32095d21bfcfa03a3b4afccf8e00b2ba7eda2a8ef5161504f794928114de1d",
+    "recovery_container_capsule.py": "6be4a32ba7c3d578b0d533b24af665cccbafc65e4ce00a07e5a896cc7573ab90",
+    "recovery_continuation.py": "e20bd7d4930b1177184a3688fc3277531d6b519423f6bf5c79cdef0082b7c2cf",
+    "recovery_correction.py": "1589424820081ce61c9b18593796f50646e43ea7724da0ad69b6b6a92048252b",
+    "recovery_episode.py": "1b6a18a18db09f19b7c874b3f610a1a8a910cb94fd9e2e416ddbc34b48848a1f",
+    "recovery_episode_v2.py": "952681865faaf751c482ed6f3a60166593126a9c607ba130df5a4caf3be18f56",
+    "recovery_final_verification.py": "3f72d13049d8af2eea59395600495a038292666a20eb2eaed84a32da231e2f62",
+    "recovery_graph_runtime.py": "5960db1fe40b1fc8fee29e457a6508aac04e6ba5ece43048aeb5477bbdb85b56",
+    "recovery_graph_state.py": "e05fad504da1508b48ff2f5579b33b36f598ac1a3e338f15042a6b2d2d954f92",
+    "recovery_initial_image.py": "0163163007c21b77e016e88246c8aa21a6a756dbdb37d03e8ca4ff0d0081e42f",
+    "recovery_learner.py": "6a010970df029dfcd1f63551cbe58641cb9f90bcc549f75c31805b08618f4da2",
+    "recovery_live_probe.py": "7d2946dbea03784f869b451a9d638c320f1a32e138d39c3de3920be9e2fe2c7f",
+    "recovery_live_probe_v3.py": "0374102a88fb88c854b4000c5eac460aaf9ff4b4988f387410699e537a864ca7",
+    "recovery_prepared_runtime.py": "4b011549494da79ff2043eaa3e7d29c7efb83062591f9aa6ba3247360f0508eb",
+    "recovery_provider.py": "52adcb7c0b9c616c36e185c9a23ef00179908c72e8e169565d1118b59dc89df3",
+    "recovery_runner.py": "a44bd91789b72758d62b31bfa78e5130c67bfa449ebca5fab99300ae526caa18",
+    "recovery_runner_v2.py": "c39647120fe1fcaaed27b4b7dc26f28aa5bc684edf3aa41986f17657b11a65a0",
+    "recovery_teacher.py": "412de60eacf032056d59a9fb09b66ad6b292d3ef0c0da5f35ec54026f76b12fc",
+    "recovery_verification_v2.py": "d61e7675edbb5fcb9993c573d5526deed77015e9d87121a774129c376d008a5d",
+    "recovery_wire.py": "2c2d16413a465ef8833405e13ee116d6287db3a3851915102803925130bdde2e",
+    "render_sft.py": "7f5074f71f282063cfb1007804d0d844dbef7d7447b41d070b52b057a0ac58d0"
+  },
+  "state": "REAL_DOCKER_SYNTHETIC_RECOVERY_VERIFIED",
+  "successful_probe_images_retained": [
+    "sha256:5e467827dad3bc10076e02dba31ee9dd6176eb0af8af3ad19c114c60e2c3aa1a",
+    "sha256:58815aa3a26b2e3b010529bbfee3c337b902b50bf69fef728083a4c92a573bdb"
+  ],
+  "training_admissions": 0,
+  "verification_runtime": {
+    "pytest": "8.4.2",
+    "python": "3.11.14"
+  },
+  "verification_timeout_seconds": 300
+}

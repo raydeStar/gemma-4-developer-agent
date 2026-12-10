@@ -1,0 +1,272 @@
+{
+  "at_utc": "2026-10-12T20:08:00.665875+00:00",
+  "state": "COMPLETE_MIXED_RESULT_FAILS_PREDECLARED_TIMEOUT_RULE",
+  "run": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1",
+  "started_utc": "2026-10-12T17:25:51.532647+00:00",
+  "finished_utc": "2026-10-12T20:05:16.533658+00:00",
+  "scheduled": 54,
+  "returned_unique": 54,
+  "groups_completed_without_process_error": 21,
+  "controller_exit_code": 0,
+  "candidate_member_map_unchanged": true,
+  "control_member_map_unchanged": true,
+  "settings_runtime_validation": "Both saved comparison scripts passed frozen settings/runtime/bundle checks.",
+  "raw": {
+    "returned": 54,
+    "resolved": 17,
+    "timeouts": 22,
+    "zero_patch": 4,
+    "rejected_edits": 115,
+    "spiral_calls": 52,
+    "first_successful_edit_median_call": 10.0,
+    "first_successful_edit_median_seconds": 59.81298744678497,
+    "missing_traces": [],
+    "error_counts": {
+      "Agent exceeded session timeout (3.2 min)": 22
+    }
+  },
+  "primary_matched": {
+    "baseline": {
+      "returned": 53,
+      "resolved": 11,
+      "timeouts": 7,
+      "zero_patch": 6,
+      "rejected_edits": 121,
+      "spiral_calls": 85,
+      "first_successful_edit_median_call": 7,
+      "first_successful_edit_median_seconds": 37.72671866416931,
+      "missing_traces": [],
+      "error_counts": {
+        "Sandbox execution error: Unterminated string starting at: line 1 column 41 (char 40)": 1,
+        "Agent exceeded session timeout (3.2 min)": 7,
+        "Sandbox execution error: Unterminated string starting at: line 1 column 37 (char 36)": 1,
+        "Agent exceeded tool call budget (36 calls)": 1,
+        "Sandbox execution error: Unterminated string starting at: line 1 column 1284 (char 1283)": 1
+      }
+    },
+    "candidate": {
+      "returned": 53,
+      "resolved": 16,
+      "timeouts": 22,
+      "zero_patch": 4,
+      "rejected_edits": 115,
+      "spiral_calls": 52,
+      "first_successful_edit_median_call": 10,
+      "first_successful_edit_median_seconds": 59.91092610359192,
+      "missing_traces": [],
+      "error_counts": {
+        "Agent exceeded session timeout (3.2 min)": 22
+      }
+    }
+  },
+  "primary_wins": [
+    "marshmallow_1524",
+    "pvlib_1193",
+    "pvlib_1349",
+    "pydicom_1050",
+    "pydicom_965",
+    "sqlfluff_4151",
+    "sqlfluff_4834"
+  ],
+  "primary_losses": [
+    "marshmallow_1810",
+    "sqlfluff_5206"
+  ],
+  "missing_baseline": [
+    "sqlfluff_4753"
+  ],
+  "guard_only_matched": {
+    "guard": {
+      "returned": 54,
+      "resolved": 13,
+      "timeouts": 9,
+      "zero_patch": 3,
+      "rejected_edits": 82,
+      "spiral_calls": 25,
+      "first_successful_edit_median_call": 7.0,
+      "first_successful_edit_median_seconds": 45.873029828071594,
+      "missing_traces": [],
+      "error_counts": {
+        "Agent exceeded tool call budget (36 calls)": 1,
+        "Agent exceeded session timeout (3.2 min)": 9
+      }
+    },
+    "locate": {
+      "returned": 54,
+      "resolved": 17,
+      "timeouts": 22,
+      "zero_patch": 4,
+      "rejected_edits": 115,
+      "spiral_calls": 52,
+      "first_successful_edit_median_call": 10.0,
+      "first_successful_edit_median_seconds": 59.81298744678497,
+      "missing_traces": [],
+      "error_counts": {
+        "Agent exceeded session timeout (3.2 min)": 22
+      }
+    }
+  },
+  "guard_only_wins": [
+    "pvlib_1589",
+    "pvlib_1738",
+    "pydicom_1050",
+    "pydicom_965",
+    "sqlfluff_4151",
+    "sqlfluff_4834"
+  ],
+  "guard_only_losses": [
+    "pvlib_1165",
+    "pvlib_1707"
+  ],
+  "locate_first_tool_counts": {
+    "LOCATE_FIRST_SUCCESS": 52,
+    "LOCATE_FIRST_NOT_CONFIRMED_SUCCESS": 1,
+    "FIRST_TOOL_NOT_LOCATE": 1
+  },
+  "decision": "Do not launch the conditional exact-engine follow-up from this run: the frozen signal rule fails due to increased timeouts. No candidate edit, retry, upload or promotion follows.",
+  "gpu_release": "Owned llama-server PID43564 absent, no same executable/port8001 replacement; no owned WSL harness process. GPU observation1762MiB/22.82W. Desktop activity preserved.",
+  "fidelity": "Local llama.cpp GGUF/MTP proxy; same recorded runtime as pass2. Verification cap240s, while staff says scorer300s. No automatic regrading or retry.",
+  "metric_caveats": [
+    "Inherited heldout_compare metrics are retained unchanged. Spiral calls count identical consecutive calls, not necessarily failures.",
+    "Inherited first-edit detection recognizes selected error strings; it is a trace proxy, not an independent proof of successful file modification.",
+    "Raw paired counts retain error rows. All errors, missing results, missing traces and failed groups require separate interpretation.",
+    "Sequential local llama.cpp runs, not a contemporaneous or repeated vLLM comparison. Verification cap240s differs from hosted300s.",
+    "Locate changes retrieval skills and workflow relative to guard-only; this does not isolate one algorithmic ingredient."
+  ],
+  "training_or_generalization_claim": false,
+  "upload_authorized": false,
+  "promotion_qualified": false,
+  "source_result_files": [
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-marshmallow/task_results.jsonl",
+      "sha256": "766765a54cc44e51427826518e1351d5bd580a128d2665931cb8057f9f942f85",
+      "rows": 3
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-pvlib/task_results.jsonl",
+      "sha256": "d8304be5d7e7b90a9a5211f8ff1f856e976ae04e478f6a03e7593f4533aa23e1",
+      "rows": 18
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-pydicom/task_results.jsonl",
+      "sha256": "7a39e88d4e9a85125cb3619a086e4d155d2598d5daa1c7f8b8452ecb1c66ee0b",
+      "rows": 15
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_2419/task_results.jsonl",
+      "sha256": "8304062bb68ad556f5ff3bb6b6c067f5e6c1101fdc2ae48e28062e5e75bd7a16",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_2509/task_results.jsonl",
+      "sha256": "1bfdcc92b7a763c901690824631880cf324eab3e0d46b9805d31ca195dd83f79",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_2573/task_results.jsonl",
+      "sha256": "90eae167fe694f306e7c0f40eda020ef683c07c7640a09bfc53310a947f268c8",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_2625/task_results.jsonl",
+      "sha256": "99b24ef7cce8eea9a4675257f68582343d7ed68a9bd48b0589d8eaf94c44b518",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_2641/task_results.jsonl",
+      "sha256": "496996607530a9faff0783b1f94bcc581420eee9dbd1524dfbbb7a905d90b846",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_2998/task_results.jsonl",
+      "sha256": "c9af0afab73ae34951fc62fee3595204db3b1da70b08b38749c148d983e44b95",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_3354/task_results.jsonl",
+      "sha256": "564ae884e3b8723e15b876c2bfcb5b197f911ef92c227a1f47cce1e71bc803bf",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_3411/task_results.jsonl",
+      "sha256": "c11b939ac75fb8f36c2cbdea3a8b2f7bac93586471c37d9ac8b6478a8c32d892",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_3435/task_results.jsonl",
+      "sha256": "429d7547e288e55894c5bca5dded93c98ce4c07866fe9c7d9e6cb19e4eab5de7",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_4041/task_results.jsonl",
+      "sha256": "459cac02abb78382e13a254655ab86a8131d2b7ebb8fc705b8db709e62b607dc",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_4051/task_results.jsonl",
+      "sha256": "e51a7d31bed6d3560dfd4f1f7db612cc7131cb0622d9acf88635026683efd6a3",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_4151/task_results.jsonl",
+      "sha256": "4d6c913a3f8e350777d864597479bb23d0f4c3c27f90d92432527ae844bc955a",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_4753/task_results.jsonl",
+      "sha256": "94d61083dca11244c251e8e2277e3145120f4cacece5013169b96a8b2373b4fd",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_4778/task_results.jsonl",
+      "sha256": "817f7cfcb417fe8dab0de50f2b465d9e191f9f834d0c8d406cb8306a1544606a",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_4834/task_results.jsonl",
+      "sha256": "c5d2fb3cd184064df6294209d7d889604a11ea81bdb93e435bd4457f2c698637",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_4997/task_results.jsonl",
+      "sha256": "dd42fcc0a44eabd871d0afa0640371594d688ad117d452faa954cea2b44c4d8c",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_5074/task_results.jsonl",
+      "sha256": "da662ec4a9b41481405ec8b73cd7ae1392b95878213e722d63857f7adfb582a6",
+      "rows": 1
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/heldout-sqlfluff_5206/task_results.jsonl",
+      "sha256": "951899f35eddb37f06d7b313869c51875340b053ef9c87cf573ad44a738829de",
+      "rows": 1
+    }
+  ],
+  "evidence": [
+    {
+      "path": "eval/handoff-20261012/locate-plan.json",
+      "sha256": "cf6fd6d3c3745c65fb16a425c2bee274935c0181170ae1d23fa43d98dfaa9d84"
+    },
+    {
+      "path": "eval/handoff-20261012/locate-readout.json",
+      "sha256": "a6e48fc3884e6fb26a8c9a3930b7a8f389a14593b83716c87bbed0593f66fa2f"
+    },
+    {
+      "path": "eval/handoff-20261012/locate-versus-guard-readout.json",
+      "sha256": "25b0678e32c65a9cf177faaccc93b0330bb8c1e0a55d104b19ceb46d73ce0e0d"
+    },
+    {
+      "path": "eval/handoff-20261012/locate-after-error-process-exit-20261012.json",
+      "sha256": "34b333fbd44eaebf5a0c25127ff8f6dfbe542b5f2a998346a748fd39d994c4b3"
+    },
+    {
+      "path": "eval/handoff-20261012/locate-gpu-release-20261012.json",
+      "sha256": "59e4c0107202964e53e99ed15f73356ae7243c9c24e5cef3b4839ffe7f14b692"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1/run.json",
+      "sha256": "4dd7b9da8f072e83c2986a8d7415cddb6bccd02c70430dd7b5df0704ebbff865"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "instance_id": "packaging_634",
+  "source_instance_id": "pypa__packaging-634",
+  "repo": "pypa/packaging",
+  "base_commit": "5333ef4154d1f363de8fd5c5f80c41dc8932c3f2",
+  "created_at": "2022-12-08 22:53:45",
+  "version": "unspecified",
+  "environment": "packaging",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "packaging_634",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.9836631159999882,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pypa/packaging",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.991,
+      "targeted_test_files": [
+        "tests/test_requirements.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532314]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 6.8946,
+      "artifact": "validation/packaging_634/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 613,
+  "snapshot_sha256": "0e5ddd093af81e4a29b6571240222920e768eebe47d9d032f1d113e54b5a8c05"
+}

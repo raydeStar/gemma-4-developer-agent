@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "snapshot_utc": "2026-10-07T22:22:00Z",
+  "purpose": "Copy current research artifacts into a specific user-local folder readable by other local Codex threads",
+  "extract_contents_directly_into": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\research\\decision-pipeline",
+  "archive_layout": "All 10 bundle files at ZIP root; CPU specifications remain a nested ZIP file",
+  "synchronization": "Static snapshot; no automatic synchronization. Compare and merge future updates without blindly overwriting local edits.",
+  "authority_order": [
+    "README current-priority overlay",
+    "workflow v3",
+    "candidate ledger v4",
+    "historical sources with stated limitations"
+  ],
+  "missing_local_inputs": [
+    "scratch/local-lane-20261007T1801/exact-agent.diff",
+    "scratch/local-lane-20261007T1801/HANDOFF.md",
+    "attributable original comparison traces and receipts"
+  ],
+  "source_validation": {
+    "all_six_sources_byte_identical_to_current_materialization": true,
+    "ledger_version": 4,
+    "workflow_version": 3,
+    "ledger_records": 8,
+    "ledger_columns": 29,
+    "cpu_zip_crc_and_declared_sha256s_validated": true,
+    "cpu_code_executed": false,
+    "current_versions_rechecked_utc": "2026-10-07T22:23:46Z"
+  },
+  "files": [
+    {
+      "filename": "kaggle_research_candidates.csv",
+      "library_file_id": "libfile_13fca6838b6481918705eb31a9ebbd2a",
+      "file_id": "file_000000001a2c81f5ba2c3a9c46473897",
+      "library_version": 4,
+      "library_size_bytes": 37826,
+      "role": "Current reviewed candidate ledger; preparation order/current evidence",
+      "size_bytes": 37826,
+      "sha256": "21691de474bc0cc8d859c771b1a1b3fb421ff38c036268f45b047f82e1b3a1ff",
+      "content_preserved_exactly": true
+    },
+    {
+      "filename": "kaggle_research_workflow.txt",
+      "library_file_id": "libfile_55960c7371f8819185cfef0e2a86f485",
+      "file_id": "file_000000008854822f9c288a91d2b6b61e",
+      "library_version": 3,
+      "library_size_bytes": 15656,
+      "role": "Current research contract and latest afternoon pass",
+      "size_bytes": 15656,
+      "sha256": "5024777ef276a72ee908f99c6ee438ad8e7277d800826a649cacc83c42057a40",
+      "content_preserved_exactly": true
+    },
+    {
+      "filename": "BACKLOG.md",
+      "library_file_id": "libfile_2b3caeaa5c408191bd1f09678edfe830",
+      "file_id": "file_00000000fd4481f798948567452b5a02",
+      "library_version": 0,
+      "library_size_bytes": 7640,
+      "role": "Reconnaissance-only backlog; preserve stable KRB IDs",
+      "size_bytes": 7640,
+      "sha256": "c37a2f58df76c60b48a457f8985debbc5cd6231c24f144f8d2ebd6ae6eaa9930",
+      "content_preserved_exactly": true
+    },
+    {
+      "filename": "historical_repair_agent_recon_2026-10-07.md",
+      "library_file_id": "libfile_863ef675c7608191b98a8df3ddf686e9",
+      "file_id": "file_000000003f4481f5906b24935689e2ef",
+      "library_version": 0,
+      "library_size_bytes": 21981,
+      "role": "Historical source bank; prior preparation priority superseded",
+      "size_bytes": 21981,
+      "sha256": "9c9940510a6697ea20ca25fcc5a123e009a463e121e3d4583c114b99211664f5",
+      "content_preserved_exactly": true
+    },
+    {
+      "filename": "grounded_repro_regression_audit_2026-10-07.md",
+      "library_file_id": "libfile_c49e37f60ea881919ec218169055e91d",
+      "file_id": "file_0000000003e8820ea0b4b1d5e9c7768b",
+      "library_version": 0,
+      "library_size_bytes": 15583,
+      "role": "Historical grounded audit; missing-original/identity-search proposal superseded",
+      "size_bytes": 15583,
+      "sha256": "6ec85deeade6274339d6135b1a50d5f47a8c965edf904b32ca23f4a14ae49900",
+      "content_preserved_exactly": true
+    },
+    {
+      "filename": "repair_candidate_cpu_specs_2026-10-07.zip",
+      "library_file_id": "libfile_c7f1d305cab481919b4d05bb13c73420",
+      "file_id": "file_00000000117081f5ba4cbee4bbb346d0",
+      "library_version": 0,
+      "library_size_bytes": 17696,
+      "role": "Frozen in-memory CPU specification ZIP; nested input, not executed",
+      "size_bytes": 17696,
+      "sha256": "29f1a05b62330010248064c78a4857db27d612e4ced6a3cd6380246ab7f15c33",
+      "content_preserved_exactly": true
+    },
+    {
+      "filename": "README.md",
+      "role": "Read-first local extraction guide and current-priority overlay",
+      "library_version": null,
+      "generated_for_this_snapshot": true,
+      "size_bytes": 5717,
+      "sha256": "7db0f68f32acc4fdf40c8ad2e5045a12edf4f2c45b1c741633bea801fc9d3716"
+    },
+    {
+      "filename": "HANDOFF_PROMPT.txt",
+      "role": "Paste into another local Codex thread after extraction",
+      "library_version": null,
+      "generated_for_this_snapshot": true,
+      "size_bytes": 4037,
+      "sha256": "10045bf38d0819931b525abed3f74ddac1ad121ef36b8d47a104dbcde602e916"
+    }
+  ],
+  "manifest_integrity": "SHA256SUMS covers this manifest and every other root file except SHA256SUMS itself; the archive hash is provided separately at delivery."
+}

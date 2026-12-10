@@ -1,0 +1,73 @@
+{
+  "started_utc": "2026-10-23T20:00:00+00:00",
+  "deadline_utc": "2026-10-23T21:00:00+00:00",
+  "authorization": "Owner: alright lets go, following one-hour CPU audit recommendation",
+  "lane": "CPU research audit, not a model or candidate evaluation",
+  "question": "Do public native checks provide omitted behavioral evidence at bounded total cost?",
+  "tasks": [
+    "RDT_977",
+    "cfn-lint_3965",
+    "docformatter_177",
+    "flask_4575",
+    "jinja_1665",
+    "packaging_218",
+    "packaging_73",
+    "pystac_607"
+  ],
+  "inference_calls": 0,
+  "gpu_allocations": 0,
+  "training": false,
+  "uploads": 0,
+  "max_cpu_workers": 2,
+  "per_subprocess_timeout_seconds": 30,
+  "retries": 0,
+  "dependency_installs": 0,
+  "controls": "Original base and both certified own production patches; tests unchanged",
+  "approach": "Inventory base tests and original agent checks; freeze selectors before CPU outcomes; measure setup/selection/execution separately",
+  "advance_condition": "Useful additional defect separation with working controls preserved, public provenance, and bounded total cost; no automatic model launch",
+  "stop_condition": "One-hour limit, extensive infrastructure, hindsight-only checks, or no useful new evidence",
+  "inference_limits": "A CPU pass does not prove autonomous discovery, repair lift, generalization, or hosted parity",
+  "eligibility_sources": [
+    {
+      "path": "eval\\dev-loop\\20261014-morning\\lora-inputs\\manifest.json",
+      "sha256": "29595bd5ec7446dafd9f2ed8156e7945fbbf93a69f0ed29ce030ff2c9cb212ab"
+    },
+    {
+      "path": "eval\\lora-rft-20261016\\dataset-v2\\pool__pool-manifest.json",
+      "sha256": "d2c5af2183e63dd750de3544240257c8b403ba33934430a0f1cb676634d0c9be"
+    },
+    {
+      "path": "experiments\\process-v1\\policy.json",
+      "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+    },
+    {
+      "path": "experiments\\b00-localization-audit\\manifest.json",
+      "sha256": "82043d6b4b9b541ce6ac64374c38bc8e64a609a6c1465e5cb35a49225618b382"
+    },
+    {
+      "path": "eval\\onpolicy-20261013\\prepared-2150\\training-consumption.json",
+      "sha256": "bb12c12ce9238bf62fbd7c96866e31c1e8ae3734f9bc315ce9b1e3c60bfd144f"
+    },
+    {
+      "path": "official\\competition\\experiment-split-v1.json",
+      "sha256": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559"
+    },
+    {
+      "path": "eval\\heldout\\training-exclusions.json",
+      "sha256": "80407d6583f51811666fd9df02fa9bba55ead3c0263afdbd426d2d2ad1c31efc"
+    },
+    {
+      "path": "eval\\heldout-v2\\training-exclusions.json",
+      "sha256": "f4c87230ac15aa5041a8ea4b2b94904a728e65ce6831a00026d3ecb0e9e87900"
+    },
+    {
+      "path": "eval\\heldout-v2\\source\\repository-alias-exclusions-20261012.json",
+      "sha256": "20c352c22ee65cf71b9507b079d9a0ec38c4ae81da89dc1ae1df29fd11c24d55"
+    },
+    {
+      "path": "eval\\heldout-v2\\source\\expansion-20261012\\training-exclusions.json",
+      "sha256": "e63b03f83800275ec216c7788474c05bdc4d97ddae9828e772a4650572ebba26"
+    }
+  ],
+  "historical_freeze_checked": 191
+}

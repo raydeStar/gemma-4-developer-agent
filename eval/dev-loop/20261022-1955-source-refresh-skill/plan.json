@@ -1,0 +1,213 @@
+{
+  "created_utc": "2026-10-23T02:00:04.864442+00:00",
+  "scope": "CPU-only supported skill compilation and tool-path proof; no model activation claim",
+  "candidate": "submissions/v2-source-refresh-20261022",
+  "candidate_members": {
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "agent.yaml": "676012eb2173171f684af1496ecd3bb148ef58d5cb6d4477998e95aa59680d5c",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "3dc8a0cca4ff1cd0f4b33b008c6c9bdc947c82b5093f22f77c7764d3625db73c",
+    "skills/g4-source-refresh/SKILL.md": "400846191ada3290c88f7938cd71be2aee21863344b673bb5638872b06b5f77a",
+    "skills/g4-source-refresh/scripts/install.py": "2693ab7fe50d804309d329e346aaaa77c72b14911f03ad5761a9aa57ad6d705b"
+  },
+  "bundle_members": {
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf",
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6"
+  },
+  "fixture_members": {
+    "files.json": "dce2fb794d6c5046a845c1a1c595f65b23e4acf5010064fb1607a5acc0af8d3b",
+    "task.json": "da3e387e91ac7e8e21abe124ba3bdbf23de5d70750abd40406e9f4729d895cd6",
+    "toy.tgz": "32d615864e6657758b72990b3d66b38bf3de3f6896f3c2e40e0b0110c4195faf"
+  },
+  "script": [
+    [
+      "run_command",
+      {
+        "command": "git ls-files"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py",
+        "start_line": 166,
+        "end_line": 170
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py",
+        "start_line": 173,
+        "end_line": 185
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "channels.py",
+        "start_line": 165,
+        "end_line": 174
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "advisory.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "tests/test_delivery.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_00.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_01.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_02.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_03.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_04.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_05.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_06.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_07.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_08.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_09.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_10.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_11.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_12.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_13.txt"
+      }
+    ]
+  ],
+  "schedule": [
+    "control",
+    "refresh"
+  ],
+  "compaction": {
+    "compaction_interval": 15,
+    "overlap_size": 2,
+    "token_threshold": 14336,
+    "event_retention_size": 5
+  },
+  "limits": {
+    "tool_calls": 28,
+    "minutes": 8,
+    "turns": 40,
+    "scripted_upstream_requests": 12,
+    "concurrency": 1,
+    "automatic_retries": 0,
+    "conservative_all_nonexempt_tools": 28
+  },
+  "limits_note": "Count load_skill even if host does not; charge run_skill_script installation and retrieval. No limit extension.",
+  "refresh_selectors": [
+    "packets.py::pack",
+    "packets.py::unpack",
+    "packets.py::byte_count",
+    "channels.py::forward",
+    "channels.py::receive"
+  ],
+  "scripted_summary": "Remove advisory_scope from packets.pack, packets.unpack, packets.byte_count, channels.forward, channels.receive. Preserve behavior and advisory.diagnostic_ping. No edit yet. Verify tests/test_delivery.py.",
+  "acceptance": [
+    "Unmodified released compiler exposes the declared skill",
+    "Actual compaction removes target source in both arms",
+    "Refresh arm loads and installs skill, invokes normal run_command, obtains fresh exact source <=4800 chars",
+    "No custom App/plugin/callback/summarizer injection; independently graded repair passes all six tests",
+    "Conservative tool count <=28, physical scripted backend requests <=12, no retries"
+  ],
+  "prototype_files": {
+    "common.py": "5e2adcfad36b86cc7272262d5c238fd347b3efe487ac6a9bbce0e33258d573c5",
+    "cpu_guard.py": "8292cd75310d63dba47a54c7019716f13f325ad2b006d65f932b588c56e640b5",
+    "episode.py": "fcd504ac256711b0ec7b94b77ff1d0516b1b952ab8549de4d05073247b7a3e60",
+    "long_proxy.py": "1f602d68c6137db4cac907adc49b0f96ad868d35e861d528576d8ce4c3a20320",
+    "prepare.py": "4495fcb01d61ad268ec05dd803b0f4c69d0ee5b5426be381596d4f1eddd783da",
+    "probe.py": "3f4ada16a49f5156f99d487b66a7f56941deab2db90c998c37f48af045c966eb",
+    "run_cpu.py": "8a5b7c6d594d269cf00d8bafe496bd6c7f7089c43cda81f331a5da5627001e52",
+    "source_refresh.py": "db46082fd7fef80d850d25b32ac7f9bd2ef647c3b6c8d0f39023478ec954c387",
+    "strict_proxy.py": "6b17a20a09202d01b6a96dc8c90f59f976a8c279f5c2febe4fb41c58657a66cd",
+    "test_cpu.py": "ce28cb9641262c719ac7a1fab427410608a0cdf541923ebdc054be3b758d2882"
+  },
+  "runtime_files": {
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/harness/agent_runner.py": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/apps/compaction.py": "a80fbd53ecc372c3811ed79533dff031ddbc3402447bfdfc212c73b8f36d8682"
+  },
+  "prior_gpu_minutes_today": 48.130048461755116,
+  "gpu_minutes_added": 0,
+  "vertex_usd": 0,
+  "api_usd": 0,
+  "model_calls": 0,
+  "full_panel": "PARK",
+  "cpu_readiness_target_utc": "2026-10-23T02:30:00+00:00",
+  "future_model_pair": "Requires separate authorization; not launched by these scripts"
+}

@@ -1,0 +1,279 @@
+R16 -- Independent patch understanding before corrective training
+23 October 2026. Research and CPU-only feasibility work.
+
+DECISION
+
+The strongest remaining research thread is a bounded, independent description
+of what a patch actually does, followed by comparison with the requested
+behavior. Test whether this supplies useful feedback before investing in
+corrective training, another scout/fixer split, or a full recovery campaign.
+
+This is a stronger research direction than the original generic recovery idea.
+It is NOT yet a high-confidence competition candidate. The unchanged rubric
+assessment is 16/25, with risk-adjusted value below 3. No paper or CPU fixture
+establishes that Gemma will detect useful mismatches inside our time budget.
+More literature alone cannot supply that missing target-model observation.
+
+No model inference, teacher call, training, GPU, Docker, hosted evaluation or
+upload ran. B00 and all submission bundles are unchanged. The only executed
+checks used a scripted CPU responder or read existing training metadata and
+the agent's own tool events. No reference patches, hidden test bodies or
+verification output tails were inspected. No fresh validation task was selected.
+
+WHAT CHANGED SINCE R15
+
+1. Successful-trajectory training already has a substantial negative result.
+   The retained v2 r32/e2 adapter was trained on 303 own-success rows. Two
+   full54 runs gave base 20 solves versus adapter 15 across 108 attempts per
+   arm: 3 paired wins, 8 losses. This is 54 distinct tasks repeated, not 108
+   independent tasks. Both arms faced heavier timing pressure than planned;
+   the report also records more adapter timeouts. It is not proof that all
+   training fails, but it prevents treating another adapter as an untried bet.
+
+2. Waiting for a visibly failing test misses the intended error class.
+   R11's 13 right-file/incomplete-fix failures contained only three failures
+   of the agent's own post-edit test, all on one task. Four had passing own
+   tests; the remainder had no such check. These are historical classifications,
+   not a newly adjudicated clean cohort. Nevertheless, feedback generation
+   must be investigated separately from reacting to an existing error message.
+
+3. The old scout/fixer failure does not rule out every isolated review call.
+   That scout had tools and consumed nearly the entire shared 28-call budget.
+   A reviewer with zero tools cannot perform that search loop. We checked the
+   actual released compiler and request path, rather than assuming YAML support.
+   Parent overuse, bad payloads, latency and false criticism remain real risks.
+
+Local sources, preserved unchanged:
+- research/candidate-grades-20261017.md (including appended October 21 results)
+- research/r11-v2-failure-taxonomy-20261018.md, especially sections 4 and 6
+- research/r3-fix-precision-20261015.md (prior same-context diff review)
+- research/r15-corrective-recovery-20261023.md
+- eval/dev-loop/20261022-1838-source-ranges/official-HARNESS_README.md
+
+PRIMARY-SOURCE RESEARCH
+
+These are author-reported results, not replications here. Their percentages
+cannot be combined or converted into a Kaggle score forecast.
+
+RETRACE (August 2026), sections Experiments and Cost analysis:
+The method reconstructs intended repair reasoning and independently infers
+the problem implied by a patch. The backward view excludes the issue and its
+explicit restatements. Reported SWE-bench Verified results were 56.2 -> 63.2
+for GPT-5 mini and 75.8 -> 79.4 for MiniMax M2.5; ordinary self-refinement
+slightly hurt both. A 120-task ablation supports contributions from both views.
+One run per configuration; no Gemma experiment or matched eight-minute result.
+Reported API-dollar savings rely partly on caching and do not prove lower
+wall-clock cost on our local/hosted model. A one-reader adaptation would be a
+new experiment, not a reproduction of the full method.
+https://arxiv.org/html/2608.08950v1
+
+ExecCritic (September 2026), sections 5.1-5.3 and appendix A:
+With Qwen's repair policy fixed, no-test resolution was 61.2%, its own generated
+tests reduced this to 57.3%, and stronger-model tests raised it to 65.3%.
+Training test and repair policies eventually improved the system. This supports
+checking feedback quality rather than assuming more tests help. The recipe
+uses thousands of teacher traces, RL, and training rewards involving Gold and
+official outcomes. Repair has up to 200 initial turns plus five 40-turn rounds;
+test generation is separate overhead. This is not a cheap or directly portable
+Gemma recipe. We will not use its privileged training artifacts here.
+https://arxiv.org/html/2609.09133v1
+
+Steer, Don't Solve (June 2026), sections 4.2-4.6 and appendix E:
+A trained 8B critic improved several coding agents, whereas the untrained
+critic stayed close to the no-critic result. Headline comparisons select the
+best intervention interval and include a base-run fallback, with a matched
+fallback baseline. The scaffold allows 150 steps. Its separate Qwen critic
+and stronger teacher cannot simply be added to our single-model submission.
+The useful lesson is that short advice needs learned quality, not merely a
+separate agent label. It does not validate an untrained Gemma reviewer.
+https://arxiv.org/html/2606.21811v1
+
+Agentic Rubrics (January 2026), sections 3.2-4.2:
+Repository-grounded rubrics outperform other candidate selectors in Best@16
+experiments. An expert gets 30 repository-interaction turns, followed by a
+different judge. Scoring excludes the solver's trajectory to reduce its
+influence. This motivates independent evidence, but selecting among sixteen
+patches is different from improving our one bounded repair attempt.
+https://arxiv.org/html/2601.04171v1
+
+Public Gemma-specific cross-check:
+The gemma4-agent-lab README reports three historical 0.06 submissions and an
+ungraded recovery pilot; its snapshot is September 30. Its analyzer/review
+architecture is not independent positive evidence for this proposed mechanism.
+Retrieved through the GitHub connector; no external repository code was run.
+https://github.com/ns-0437/gemma4-agent-lab/blob/main/README.md
+
+NEW CPU FEASIBILITY EVIDENCE
+
+probe_context.py compiled temporary declarative parent/reviewer configurations
+with adk-submission 0.2.13, google-adk 1.36.1 and swegemma 0.2.11. A scripted
+BaseLlm returned invented fixture responses; all socket connections were blocked.
+No language model or HTTP service was involved.
+
+Four cases passed:
+- Default contents: child received the supplied synthetic code, not parent history.
+- include_contents=none: the current review request still reached the child.
+- Payload negative control: copying the issue into the request exposed it.
+- State-template negative control: referencing problem_description exposed it.
+
+Each case had three scripted requests (parent, child, parent); the child had
+zero tools, zero sub-agents and a configured 384-token output maximum. The
+parent received the result and continued. The probe verifies request isolation
+and configuration, not real-model activation, quality, token enforcement or
+latency. The real AgentTool copies session state; only unreferenced state was
+absent from the child's rendered request. Parent-supplied input remains a
+leakage channel. A per-call output cap is not a hard single-use limit.
+
+Receipt: context-probe.json. It contains synthetic request captures, package
+versions and the hash of the inspected AgentTool implementation. No hosted
+scorer parity claim is made.
+
+NEW ARCHIVED-TRACE CENSUS
+
+Before opening tool events, all ten source hashes in the existing training
+eligibility record were checked against current files; expansion-exclusion
+ledger coverage was also checked. The admitted pool is 202 already-consumed
+training tasks across 20 repositories. Paths in the old generation harness use
+the word heldout; the reconciled consumption/exclusion records, not that name,
+establish that these particular rows are training material.
+
+404 runs were audited: 118 resolved, 286 unresolved. There were no missing traces
+or outcome rows. This is two runs per task, not 404 independent tasks.
+
+Observed marker                                  Runs  Tasks  Repos  Unresolved
+Successful direct edit/write by tool call 20      242    144     20       156
+Later named test command by tool call 20           69     48     16        43
+Same later-check marker by observed second 360     57     41     16        34
+
+The 69 later-check runs include 26 resolved controls; the 43 unresolved runs
+span 30 distinct tasks and 15 repositories. Their check responses were 43
+status=ok and 26 CommandError. Neither category establishes semantic test
+quality, and CommandError may mean a broken test environment.
+
+Interpretation limits:
+- A successful edit/write may touch a temporary script or test; it is not
+  automatically a completed source patch worth reviewing.
+- The test marker matches pytest/unittest in an agent command. Arbitrary
+  Python checks and shell-based edits can be missed. It is a triage marker.
+- These training runs used time_scale=1.6 and six concurrent groups. Their
+  observed seconds do not establish headroom on the eight-minute scorer.
+- Earlier marker != repairable error. No patches were semantically adjudicated
+  by this census, and no checkpoint restore was proved.
+
+The first counting pass overcounted 336 observations without a recognized
+wrapper status, producing 36 final-count mismatches. Inspection found pre-tool
+mandatory-argument failures among them. The corrected pass counts recognized
+wrapper responses, excludes budget denials and free status/submission calls,
+and reconciles final totals against all 404 recorded tool counts: zero mismatches.
+Unknown-status observations remain recorded. The first result is preserved as
+headroom-audit.json; headroom-audit-v2.json is authoritative for this readout.
+This correction is bookkeeping, not evidence that malformed calls are harmless.
+
+THE THREAD TO PULL
+
+Question: does describing a patch's actual behavior without the original issue
+produce more useful discrepancy detection than ordinary issue-aware review?
+
+Illustrative invented example: an issue requests a limit per bucket, while a
+patch applies one limit to the entire batch. A blind reader may describe the
+batch-wide limit plainly. The comparison stage can then identify the scope
+mismatch. A passing self-written test can miss it if that test shares the
+solver's misunderstanding. This example illustrates the hypothesis, not an
+observed Gemma success.
+
+Minimal mechanism under consideration:
+1. Supply an isolated reader the patch and bounded source context, without the
+   issue, solver explanation, verifier verdict, or a successful reference trace.
+2. Ask for affected behavior, conditions, before/after differences and unknowns.
+3. Compare that description with the issue. Demand a specific contradictory or
+   omitted behavior; permit 'insufficient evidence'. Avoid vague quality scores.
+4. Let the solver investigate an evidenced discrepancy within its original limits.
+
+This differs from adding 'review your diff' to the existing conversation. It
+also differs from making a tool-using scout explore the repository. Nevertheless,
+the same Gemma model can share systematic errors across isolated calls.
+
+CHEAPEST DISCRIMINATING RESEARCH STEP -- DESIGN ONLY
+
+Before any continuation or training experiment, compare review quality on fixed
+archived patches. This avoids needing full checkpoint recovery just to ask
+whether the feedback signal exists.
+
+Proposed pilot: eight distinct eligible, already-exposed tasks spanning at least
+three repositories: four with a visible issue/patch discrepancy and four controls
+from successful runs. A curator must establish labels from public issue/source
+evidence, before model outputs, without reference patches or hidden tests.
+Final grade alone is not a semantic label; unjudgeable cases remain unknown.
+Packets require exact own patch, matching source state and context provenance.
+The census has NOT yet selected or certified these eight packets.
+
+Two arms, same model/backend, same source excerpts, same number of calls and
+generation caps:
+- Ordinary review: issue-aware behavior description, then discrepancy decision.
+- Independent review: issue-blind behavior description, then issue comparison.
+
+Two calls per arm per task = 32 bounded requests, not eight full task runs.
+Record actual input/output tokens and wall time; no padding to pretend equal
+token counts. Exact limits, packet hashes, order and wording must be frozen
+before execution. No model settings or cost claim are certified by this note.
+Independent review must neither receive nor infer a verdict from packet naming,
+labels or solver rationale. Judge outputs without knowing the treatment arm.
+
+Advance only if independent review finds at least two additional valid,
+actionable discrepancies on two different repositories, introduces no extra
+false alarms on the four controls, and has no invalid/missing/leaked packets.
+This is a conservative pilot decision rule, not statistical significance.
+Preserve all errors and abstentions. No tuning on these outputs followed by a
+claim of exact repeat. A survivor earns a whole-panel unchanged repeat, then
+an end-to-end comparison under unchanged v2 wall/tool limits.
+
+This preliminary result would prove feedback detection only. Actual repair
+benefit still requires paired continuations or full episodes: unchanged v2,
+matched ordinary review, and independent review. Both reviewer and parent
+handoff/comparison requests, context preparation, and tool use must be charged.
+Do not call it 'one free extra call'. A correct critique that arrives too late
+or causes a regression fails the practical test.
+
+WHAT WOULD REFUTE THE LEAD
+
+- No valid discrepancies beyond ordinary review at matched call limits.
+- Incorrect criticism of working patches, or frequent unsupported assumptions.
+- Payloads cannot stay independent in the normal submitted-agent workflow.
+- Gemma routinely ignores, repeats, or exhausts the budget on review.
+- Helpful offline feedback does not translate into paired repair gains.
+
+Any of these blocks escalation to corrective data collection or LoRA. If
+independent review works, corrective training becomes a later choice with an
+already-demonstrated signal; it must still beat a matched success-only control
+without unacceptable serving cost or loss of existing repair ability.
+
+CONFIDENCE ACCOUNTING
+
+Mechanism under assessment: independent patch behavior reconstruction supplies
+better actionable feedback than ordinary self-review under a bounded budget.
+
+Dimension                    Before static checks   After checks
+Direct evidence                        3                 3
+Independent corroboration              3                 4
+Shippability / parity                  3                 4
+Risk-adjusted value                    2                 2
+Generalization                         3                 3
+Total                                 14                16
+
+Direct evidence is repeated local evidence of the target error class, not a
+controlled Gemma review gain. Multiple papers support the distinction between
+feedback quality and more deliberation. The compiled/request-tested primitive
+raises local feasibility, but payload fidelity and hosted behavior remain
+unqualified. Unknown net cost and false-positive risk keep value at 2.
+Cross-repository opportunities support a failure class, not generalization of
+the proposed fix. No high-confidence score is claimed or threshold relaxed.
+
+DEV_LOOP continues to govern permitted training-task development testing; this
+assessment does not reinstate a per-run approval requirement. The current work
+remained research/CPU only as requested. Promotion gates, reserved validation,
+uploads and final selection are separate and untouched.
+
+Research conclusion: prioritize independent feedback quality. We have narrowed
+the uncertainty to a small, falsifiable target-model question. We have not yet
+earned confidence that this beats 0.22. The next useful evidence is Gemma's
+behavior on frozen review packets, not another bibliography or training run.

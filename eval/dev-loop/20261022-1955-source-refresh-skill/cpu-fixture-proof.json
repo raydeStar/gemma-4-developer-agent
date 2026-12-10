@@ -1,0 +1,198 @@
+{
+ "ready": true,
+ "rows": [
+  {
+   "task": "synthetic_compaction_ranges_20261022",
+   "arm": "compacted",
+   "state": "FAIL",
+   "attempt": 1,
+   "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+   },
+   "agent_seconds": 3.0471256749999966,
+   "agent_error": null,
+   "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "patch_nonempty": false,
+   "verdict": {
+    "resolved": false,
+    "test_exit_code": 1,
+    "has_error": false,
+    "summary_counts": [
+     "5 failed",
+     "1 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "de0900e2f19fd08211d3c4e027c9fc2b9ca9e742f5d0bb148342911ebbfeb9c0"
+   },
+   "seconds": 4.607244475000002,
+   "condition": "control",
+   "scripted_backend_requests": 3,
+   "actual_compaction_requests": 1,
+   "setup_calls": 20,
+   "conservative_tools_used": 20,
+   "source_missing_before_refresh": true,
+   "custom_source_blocks": 0,
+   "transport_errors": 0,
+   "fake_errors": [],
+   "model_calls": 0,
+   "gpu_minutes": 0,
+   "api_usd": 0,
+   "vertex_usd": 0,
+   "process_exit_code": 0,
+   "tool_names": [
+    "run_command",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "submit_patch"
+   ],
+   "changed_files": [],
+   "source_only_patch": false
+  },
+  {
+   "task": "synthetic_compaction_ranges_20261022",
+   "arm": "compacted",
+   "state": "PASS",
+   "attempt": 1,
+   "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+   },
+   "agent_seconds": 3.1689832739999986,
+   "agent_error": null,
+   "patch_sha256": "2148ae6f8e8685200ece79796bcbb4175caf7995b69015917c73e321b7fe31d1",
+   "patch_nonempty": true,
+   "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+     "6 passed"
+    ],
+    "collection_error": false,
+    "test_output_sha256": "cad18ae9966925f70a79773be57c5e5dcbc7746852a4e6c859232abb58b16b43"
+   },
+   "seconds": 4.676897850000003,
+   "condition": "refresh",
+   "scripted_backend_requests": 9,
+   "actual_compaction_requests": 1,
+   "setup_calls": 20,
+   "conservative_tools_used": 26,
+   "source_missing_before_refresh": true,
+   "custom_source_blocks": 0,
+   "transport_errors": 0,
+   "fake_errors": [],
+   "model_calls": 0,
+   "gpu_minutes": 0,
+   "api_usd": 0,
+   "vertex_usd": 0,
+   "process_exit_code": 0,
+   "tool_names": [
+    "run_command",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "load_skill",
+    "run_skill_script",
+    "run_command",
+    "run_command",
+    "run_command",
+    "run_command",
+    "submit_patch"
+   ],
+   "installation_tool_call": 22,
+   "installation_observation": {
+    "skill_name": "g4-source-refresh",
+    "file_path": "scripts/install.py",
+    "stdout": "[removed: competition task data]",
+    "stderr": "",
+    "status": "success"
+   },
+   "refresh_tool_call": 23,
+   "refresh_exit_code": 0,
+   "refresh_output_chars": 1826,
+   "refreshed_ranges": [
+    {
+     "path": "packets.py",
+     "start_line": 166,
+     "end_line": 170,
+     "sha256": "f056294d130c02148841421cab81b839781799b2b7953c442a1e6d517f25f65b"
+    },
+    {
+     "path": "packets.py",
+     "start_line": 173,
+     "end_line": 179,
+     "sha256": "3b82169651faed2d85ce3360478d3ebe6a23c42a643e110168db8de01d9468c6"
+    },
+    {
+     "path": "packets.py",
+     "start_line": 182,
+     "end_line": 185,
+     "sha256": "c975f525b7c0c6271b71cae467290c76a4a60c134a2ea57f4c33895177607fb6"
+    },
+    {
+     "path": "channels.py",
+     "start_line": 165,
+     "end_line": 168,
+     "sha256": "550f6d9d654ba8fd75630ebb6bb7f6cb0894028f5b0a29532922d1213e1c6c0c"
+    },
+    {
+     "path": "channels.py",
+     "start_line": 171,
+     "end_line": 174,
+     "sha256": "40f9c93b536b70e183178fdda9bfe5e3256a9616f29f2285be289224275a35ef"
+    }
+   ],
+   "exact_current_source": true,
+   "changed_files": [
+    "channels.py",
+    "packets.py"
+   ],
+   "source_only_patch": true
+  }
+ ],
+ "model_calls": 0,
+ "owned_gpu_minutes": 0,
+ "scripted_only_not_model_activation": true,
+ "owned_cpu_endpoints_closed": true,
+ "vertex_usd": 0
+}

@@ -1,0 +1,25 @@
+{
+  "at_utc": "2026-10-13T14:58:20.807034+00:00",
+  "scope": "Runtime source provenance; no model call or package modification",
+  "packages": {
+    "vllm": "0.19.1",
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13"
+  },
+  "sources": {
+    "vllm_gemma4": {
+      "path": "/content/py312/lib/python3.12/site-packages/vllm/model_executor/models/gemma4.py",
+      "sha256": "31c752290ca93c2d004b61e14f9bf7e6de2f11e59b538a903b3b409c9b96b5c5"
+    },
+    "vllm_parser": {
+      "path": "/content/py312/lib/python3.12/site-packages/vllm/tool_parsers/gemma4_tool_parser.py",
+      "sha256": "682b2152b76c031df9c58c3ffbb5b243945be5d8957ebdce00faef1b9de6b889"
+    },
+    "swegemma_tools_base": {
+      "path": "/content/py312/lib/python3.12/site-packages/swegemma/tools/base.py",
+      "sha256": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281"
+    }
+  },
+  "load_weights_sha256": "fbb9607e222982a22946bcbb2331c5c6c47912ed3595a382067a3b54e3e2f3f5",
+  "load_weights_vision_embedder_skip_literal_present": true
+}

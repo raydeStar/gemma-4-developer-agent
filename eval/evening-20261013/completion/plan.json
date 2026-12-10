@@ -1,0 +1,103 @@
+{
+  "at_utc": "2026-10-13T22:34:37.034953+00:00",
+  "state": "PREPARED_NOT_LAUNCHED",
+  "authorization": {
+    "path": "CODEX_COMMAND_2026-10-13-evening.md",
+    "sha256": "c5455b6562060525e36c51f0a4b11a70835dde7b718b18f454d8af1df8a27055"
+  },
+  "config": {
+    "mode": "bench",
+    "task_source": "heldout",
+    "bench_dataset": "raydestar/gemma-day-20261013",
+    "tasks": [
+      "sqlfluff_2419",
+      "sqlfluff_2509",
+      "sqlfluff_2573",
+      "sqlfluff_2625",
+      "sqlfluff_2641",
+      "sqlfluff_2998",
+      "sqlfluff_3354",
+      "sqlfluff_3411",
+      "sqlfluff_3435",
+      "sqlfluff_4041",
+      "sqlfluff_4051",
+      "sqlfluff_4151",
+      "sqlfluff_4753",
+      "sqlfluff_4778",
+      "sqlfluff_4834",
+      "sqlfluff_4997",
+      "sqlfluff_5074",
+      "sqlfluff_5206"
+    ],
+    "bundles": [
+      "v4-editguard-12b-day20261013"
+    ],
+    "max_bench_minutes": 78,
+    "heldout_work": "/content/heldout-runtime",
+    "concurrency": 2,
+    "task_parallel": 3,
+    "time_scale": 1.0,
+    "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+    "note": "Owner evening command: one missing-task completion, <=10 additional CU. Original returned results preserved; no automatic retry."
+  },
+  "label": "editguard-12b-evening-completion-20261013",
+  "members": {
+    "bench_config.json": "bcac4dbc48c57ac7ecc66f8c6f1597e8fa1bd3c64186b3e86c451901411ee737",
+    "bench_entry_gemma.py": "b010bb0ad5b2e09c58e41760c973c8ceed5aa35508671e72c73df5ffad79af55",
+    "bench_heldout.py": "b1546d89bc40399d82fe68e554d74f718b8f607bde1220a4aee12087742b0f32",
+    "bench_main_gemma.py": "5abbe199925400715ee9187d633473e37cb43d9d92f21c4a0ceb4d9c83703607",
+    "kaggle_image_overrides.txt": "750589f0bbb6609a5518b47577e5c5600b818b26d73de16fe6f434a6093463b4",
+    "v4-editguard-12b-day20261013__agent.yaml": "3e42819b2f6d551982598ef8c241e68887ef1379d353dedfbca0d3678a6f4260",
+    "v4-editguard-12b-day20261013__configs-SLASH-sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "v4-editguard-12b-day20261013__DERIVED_FROM.md": "8e3ca27c00defcd0111b6e0221912fa0fd8903a3d1ab85bf6c5664c2ac57b363",
+    "v4-editguard-12b-day20261013__eval_config.yaml": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae",
+    "v4-editguard-12b-day20261013__prompts-SLASH-system.md": "ac44d015b2b265ad4f7bf7969a4734a20174e4d80d669f4c3523e072ce9c4b9a",
+    "v4-editguard-12b-day20261013__skills-SLASH-verify-fix-SLASH-scripts-SLASH-diffcheck.py": "8eb4b1ca27b81c9e630386226bba306003552b57a4fe28fb1b3cd7063c61dd99",
+    "v4-editguard-12b-day20261013__skills-SLASH-verify-fix-SLASH-SKILL.md": "7fd7aff942f26b6d7387e5e17cbc1e998fd09682f3c25a19054644715548c647"
+  },
+  "launch_sha256": "84728177e460e1751f892d687aca825dc49bd88f48efb9577dc5c13263def529",
+  "boot_sha256": "f170eaf280880d535b218a316cc8f185993975fc741608cd19d6a810204756b4",
+  "prior_readout": {
+    "path": "eval\\evening-20261013\\partial-readout-v14.json",
+    "sha256": "87fa2497ddb52c6779f8bca0adeabe68f7e531a4c60e104b0e3d8b31042137ad"
+  },
+  "completed_rows_preserved": 36,
+  "only_missing_tasks": [
+    "sqlfluff_2419",
+    "sqlfluff_2509",
+    "sqlfluff_2573",
+    "sqlfluff_2625",
+    "sqlfluff_2641",
+    "sqlfluff_2998",
+    "sqlfluff_3354",
+    "sqlfluff_3411",
+    "sqlfluff_3435",
+    "sqlfluff_4041",
+    "sqlfluff_4051",
+    "sqlfluff_4151",
+    "sqlfluff_4753",
+    "sqlfluff_4778",
+    "sqlfluff_4834",
+    "sqlfluff_4997",
+    "sqlfluff_5074",
+    "sqlfluff_5206"
+  ],
+  "bundle_changes": false,
+  "evaluator_changes": false,
+  "automatic_retry": false,
+  "budget": {
+    "max_additional_cu": 10,
+    "max_rate_cu_h": 6.8,
+    "execution_minutes": 82,
+    "hard_cell_minutes": 86,
+    "allocation_reserve_minutes": 2,
+    "max_estimated_cu": 9.973333333333333
+  },
+  "limitations": [
+    "31B preserved from A, not contemporaneous with D.",
+    "Single 12B arm reduces serving load from up to 6 to 3 requests; single-task SQL groups from 2 to 1.",
+    "54-task roster may not finish within the cap; all missing/incomplete/error rows remain visible.",
+    "Reused development panel, not untouched validation; no training from these traces.",
+    "A100 results do not establish hosted L4 timing or promotion."
+  ]
+}

@@ -1,0 +1,97 @@
+{
+ "inputs": [
+  "eval/lora/nebius_clean_v3.jsonl",
+  "eval/lora/oswe_clean.jsonl",
+  "eval/lora/scale_clean.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl",
+  "eval/lora/judgments_public.jsonl"
+ ],
+ "include_unjudged": false,
+ "public_unjudged_ok": false,
+ "public_per_repo": 1,
+ "public_max": 300,
+ "max_per_task": 3,
+ "train": {
+  "examples": 262,
+  "tasks": 262,
+  "repos": 262,
+  "by_source": {
+   "oswe": 76,
+   "scale": 182,
+   "nebius": 4
+  },
+  "by_engine": {
+   "public": 262
+  },
+  "est_tokens": 0
+ },
+ "val": {
+  "examples": 38,
+  "tasks": 38,
+  "repos": 38,
+  "by_source": {
+   "oswe": 14,
+   "scale": 24
+  },
+  "by_engine": {
+   "public": 38
+  },
+  "est_tokens": 0
+ },
+ "excluded": {
+  "second judge: no verdict": 1,
+  "judge overall 2": 78,
+  "second judge: rejected": 53,
+  "public: too many steps without reasoning": 71,
+  "unjudged": 2371,
+  "judge: missing context": 9,
+  "over per-task cap": 0,
+  "over public cap": 81
+ },
+ "val_tasks_own": [],
+ "val_repos_public": [
+  "PennyLaneAI/pennylane",
+  "akarneliuk/pygnmi",
+  "astropy/specutils",
+  "benhoyt/graphyte",
+  "bufbuild/protovalidate-python",
+  "catcombo/jira2markdown",
+  "cloudtools/troposphere",
+  "corenting/immutabledict",
+  "davisking/dlib",
+  "django/channels",
+  "durandtibo/grizz",
+  "ekalinin/nodeenv",
+  "firebase/firebase-admin-python",
+  "fsspec/filesystem_spec",
+  "godaddy/tartufo",
+  "googleapis/python-db-dtypes-pandas",
+  "h5netcdf/h5netcdf",
+  "houfu/redlines",
+  "inveniosoftware-contrib/intbitset",
+  "jaraco/path",
+  "jupyter-server/pytest-jupyter",
+  "kontron/python-ipmi",
+  "mahmoudimus/nose-timer",
+  "mattupstate/flask-principal",
+  "miguelgrinberg/flask-httpauth",
+  "mvantellingen/python-zeep",
+  "numpy/numpy-financial",
+  "optimizely/python-sdk",
+  "petl-developers/petl",
+  "prompt-toolkit/python-prompt-toolkit",
+  "pycasbin/sqlalchemy-adapter",
+  "pysal/spaghetti",
+  "python-hyper/priority",
+  "realpython/codetiming",
+  "scikit-build/scikit-build",
+  "singingwolfboy/flask-dance",
+  "trailofbits/fickling",
+  "your-tools/python-cli-ui"
+ ],
+ "unjudged_kept": []
+}

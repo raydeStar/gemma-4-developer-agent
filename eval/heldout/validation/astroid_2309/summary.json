@@ -1,0 +1,54 @@
+{
+  "instance_id": "astroid_2309",
+  "source_instance_id": "pylint-dev__astroid-2309",
+  "repo": "pylint-dev/astroid",
+  "base_commit": "29b42e5e9745b172d5980511d14efeac745a5a82",
+  "version": "2.15",
+  "gold_files": [
+    "astroid/brain/brain_typing.py"
+  ],
+  "changed_lines": 13,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "astroid_2309",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.0979502459958894,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pylint-dev/astroid",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.1091,
+      "targeted_test_files": [
+        "tests/brain/test_typing.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532438]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.0773,
+      "artifact": "validation/astroid_2309/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 4264,
+  "snapshot_sha256": "de817386052485a6a36f4468e2abebd13f979e2f77ae2abcae6a3af4dd99632f"
+}

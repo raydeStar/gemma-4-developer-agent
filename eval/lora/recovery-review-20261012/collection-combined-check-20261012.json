@@ -1,0 +1,71 @@
+{
+  "at_utc": "2026-10-12T21:33:27.127969+00:00",
+  "state": "COMBINED_COLLECTION_CAPTURE_CPU_VERIFIED",
+  "previous_goal_turn": "PROGRESS: transport capture and 17 CPU tests completed.",
+  "tests": {
+    "initial_integration_attempt": {
+      "scheduled": 3,
+      "passed": 2,
+      "errors": 1,
+      "error": "KeyError max_tokens in test assertion; observed actual SDK field max_completion_tokens=8192. Implementation preserved the requested limit.",
+      "exit_code": 1
+    },
+    "corrected_full_suite": {
+      "passed": 33,
+      "exit_code": 0
+    },
+    "after_transport_hash_binding_and_tamper_check": {
+      "passed": 34,
+      "exit_code": 0
+    }
+  },
+  "scope": "Installed swegemma runner and ADK/LiteLLM/OpenAI stack, synthetic compiler/setup/fake sandbox, scripted HTTPX transport and real local POSIX workspace snapshot/restore. No model or real container.",
+  "verified": {
+    "harness_model_calls": 1,
+    "provider_mock_requests_sent": 1,
+    "serialized_requests": 2,
+    "tool_calls_executed": 0,
+    "output_token_limit": 8192,
+    "temperature": 0.2,
+    "harness_and_sdk_retries": 0,
+    "snapshot_contains_git_and_untracked_scratch_file": true,
+    "workspace_restore_matches": true,
+    "previous_request_in_capsule": true,
+    "hashes_bind_wire_files_before_snapshot": true,
+    "changed_wire_file_rejected": true,
+    "client_and_sandbox_cleaned_up_on_capture_failure": true,
+    "no_second_request_after_capture_failure": true
+  },
+  "environment_metadata": {
+    "linux_amd64_images": 13,
+    "matching_declared_workdirs": 13,
+    "missing_image_base_trees_resolved": 3,
+    "verified_base_build_files": 9,
+    "images_still_missing": 3,
+    "image_layers_downloaded": 0,
+    "environment_controls_passed": 0
+  },
+  "source_hashes": {
+    "dev/lora/recovery_provider.py": "52adcb7c0b9c616c36e185c9a23ef00179908c72e8e169565d1118b59dc89df3",
+    "dev/lora/recovery_runner.py": "a44bd91789b72758d62b31bfa78e5130c67bfa449ebca5fab99300ae526caa18",
+    "dev/lora/recovery_wire.py": "2c2d16413a465ef8833405e13ee116d6287db3a3851915102803925130bdde2e",
+    "dev/lora/recovery_capsule.py": "7902caa0a47a3e0f6baff94e7bd28cfb2cb9c3ec1cffa14713479c2f309da902",
+    "dev/lora/test_recovery_collection.py": "12170d7374780687d81f86f6c99ca0c39b5fb7a49da254268c509ccd758a4fad",
+    "dev/lora/check_collection_environment_metadata.py": "82141e7c3555326e4ee197b436ce9825e8c5d9bae2deb1d5932961ad8ddf05fb",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/result.json": "fd5bf11aec8d7a6057c1c857b6612024385a931a211dc94a91d9ace00868646a",
+    "eval/lora/recovery-review-20261012/prospective-roster/missing-image-build-inputs/receipt.json": "05b2074f82f8063095ff0f883ac74391ab78f973cdf2a4a40ef5b204aa2f5063"
+  },
+  "remaining": [
+    "Real engine/wheel/tokenizer identity and returned token agreement.",
+    "Live sandbox quiescence and full environment restore, including outside-workspace state.",
+    "Reconstruct three unavailable images using separately bound dependency choices and verify all initial controls.",
+    "Full task/verifier/input identity binding without exposing protected answer material.",
+    "Teacher/provider choice, one-action execution/continuation and hard all-in cost cap."
+  ],
+  "owner_gpu_hold": "Owner using local GPU for a few hours. Notify when a concrete run needs it; await affirmative clearance; no timer restart.",
+  "inference_calls": 0,
+  "paid_calls": 0,
+  "new_containers": 0,
+  "training": false,
+  "campaign_launchable": false
+}

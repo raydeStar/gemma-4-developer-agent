@@ -1,0 +1,57 @@
+EIGHT-PAIR FOLLOW-UP: CPU CERTIFICATION
+2026-10-23, before any model allocation.
+
+Eight distinct already-exposed training tasks, sixteen archived own production
+patches, seven repositories. Four repositories were absent from the pilot:
+docformatter, RDT, Jinja, and cfn-lint. Packaging contributes two tasks; every
+other repository contributes one. This is eight task pairs, not sixteen
+independent tasks.
+
+The same focused CPU witness executes both versions of each task. All eight
+defective versions fail and all eight control versions pass. Actual package
+code runs against existing CPU dependency environments; no behavioral stubs,
+model inference, training, uploads or new task consumption. The packaging
+implementation-name check controls documented sys/platform input values.
+
+Certified defects:
+- docformatter_177: inline comment after class docstring causes blank-line loss.
+- packaging_218: display-name fallback overrides available implementation name.
+- RDT_977: DataFrame indexed with ndarray syntax during datetime round trip.
+- jinja_1665: branch merge loses required resolution of a supplied context name.
+- flask_4575: public redirect loses no-context and positional-code support.
+- pystac_607: inferred title omits Item.properties while accepting Catalog.title.
+- packaging_73: legacy marker alias ignores canonical environment override.
+- cfn-lint_3965: custom-resource normalization defeats the proposed exemption.
+
+Selection followed the recorded intake order through candidate 14. Six earlier
+candidates were excluded because labels were ambiguous, no production patch
+was present, or the proposed control had a demonstrated defect. In particular,
+cfn-lint_4026 initially separated on a question-mark wildcard; the added
+bracket-class check exposed a second defect in its proposed control. Both
+receipt sets remain preserved. No model outputs influenced admission.
+Candidate 15 was inspected in a batch but not admitted or CPU-certified; the
+remaining candidates were not needed. See certification.json for every reason.
+
+One Flask environment path did not exist. CPU execution then used the existing
+public Flask environment, with no dependency installation. The final probe
+hash is ab8fe5dbcc874bd76feb8729723b36df377cb5e486b4cdf03f8a6a55df34710e
+for all sixteen certification receipts. Earlier probes and exclusions remain.
+
+Each packet contains the exact production hunks of its own archived patch,
+public issue, and source from its own reconstructed tree. The same union of
+source locations is used for both versions and both arms. Root reproduction
+scripts are omitted from model inputs to exclude solver rationale; complete
+archived patches, omission records and hashes remain private audit inputs.
+Witnesses, labels, historical grades, counterpart identity, reference patches,
+hidden tests and grader output are absent from model inputs.
+
+CPU tokenization gives a largest conservative context requirement of 15,176
+tokens, including reserves for prior description, completion and chat template,
+below the 32,768 limit. The protocol file is byte-identical to the pilot.
+Sixty-four calls, one allocation, concurrency one, no retries or automatic
+repeat, 20-minute hard cap. Host guard releases our process if Unreal reopens.
+
+Certification is a narrow executable contract check, not universal proof that
+a control has no other defect. Any newly verified control defect must be
+reported as contamination and fail the study's adequacy gate. The first
+pilot's failed gate remains unchanged and will not be pooled into this test.

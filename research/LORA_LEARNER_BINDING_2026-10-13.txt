@@ -1,0 +1,64 @@
+Recovery learner configuration: construction and actual compiled checks
+2026-10-13 UTC
+
+Eleven CPU tests passed on their first run. The new recovery_learner.py constructs
+the exact unchanged bf-tools36 configuration with a fresh base-only model
+registry. It checks the five frozen bundle members and the actual compiler
+output. A changed model alias, adapter, registry override or preattached client
+cannot hide behind an unchanged bundle directory.
+
+The compiled settings are:
+- 80 model calls, 36 counted tools, 480 active seconds; 240-second command default.
+- Temperature0.2, top-p0.95, maximum output8192.
+- include_thoughts=true, thinking_budget4096.
+- Provider enable_thinking=true and thinking_token_budget4096.
+- All nine unchanged tool declarations.
+
+The binding also covers prompt/global instruction/description hashes, transfer
+and context flags, generation configuration, compiler/model sources and tool
+schemas. Unsupported callbacks, planners, child/parent agents, input/output
+schemas and other unbound structure are rejected.
+
+New recovery_episode_v2.py extends v1 through function-local namespaces. It
+preserves v1's files and historical receipts. Both initial and continuation
+providers check the actual compiled agent before attaching the HTTP client.
+The expected identity is serialized in their closures so a caller cannot mutate
+the expected dictionary after creating those provider types.
+
+The two complete integration fixtures use the constructed configuration:
+- Ordinary: four scripted target responses, no teacher; independent1F2P+1P2P pass.
+- Recovery: two initial plus three continued scripted target responses, one
+  mock teacher correction; independent1F2P+1P2P pass.
+
+Both wire paths preserve all nine schemas, sampling, output/thinking limits and
+return_token_ids. Changing the registry after the initial binding is rejected
+before a task claim or learner container. Other tests reject changed bundle
+bytes, compiled sampling, prompt, tools and extra adapter aliases.
+
+This establishes the client configuration, not what a live vLLM server does with
+it. Actual rendering/token equality, thinking behavior, tool parser, remote
+transport and runtime timeouts/shutdown still need a bounded live-fidelity check.
+Docker and responses in these tests were fake; Git, tokenizers, compiled code,
+actual tool behavior, SQLite and independent pytest were real CPU work.
+
+The saved declaration-only binding explicitly uses UNBOUND graph paths. It does
+not prove that novel-repository graphs/embeddings are available. Actual graph
+assets must be resolved and bound for collection.
+
+No GPU, model/paid call, real task or Docker container ran. No training example
+was admitted, no LoRA was trained and no repair improvement is claimed. The
+GPU hold remains active. Environment control readiness stays11/16; real prepared
+learner images remain zero.
+
+Next: implement the concrete bounded live-fidelity entrypoint and reviewable
+proposal, covering real storage/capture/restore and then exact-engine/provider
+behavior. Full ordered remote campaign lifecycle remains unfinished.
+
+Evidence:
+eval/lora/recovery-review-20261012/learner-binding-20261013/compiled-binding.json
+eval/lora/recovery-review-20261012/learner-binding-20261013/result.json
+eval/lora/recovery-review-20261012/learner-binding-first-check-20261013.log
+dev/lora/recovery_learner.py
+dev/lora/recovery_episode_v2.py
+
+The settings now travel with an identity card. The server still owes us a demonstration.

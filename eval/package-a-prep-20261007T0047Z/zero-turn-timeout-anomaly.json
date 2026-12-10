@@ -1,0 +1,28 @@
+{
+  "label": "TIER1-PROXY",
+  "observation_scope": "Completed four-arm throughput comparison and first six B00 baseline episodes only",
+  "batch_id": "batch2-20261006-183131-c2d152",
+  "MTP_off_throughput": {
+    "episodes": 18,
+    "completed_agent_turns": 0,
+    "tool_calls": 0,
+    "submitted_patches": 0,
+    "recovered_patches": 0,
+    "outcomes": "18 FAIL"
+  },
+  "first_B00_baselines": {
+    "episodes": 6,
+    "configured_turn_budget": 40,
+    "configured_time_minutes": 1,
+    "completed_agent_turns": 0,
+    "tool_calls": 0,
+    "patch_kind": "EMPTY",
+    "patch_bytes": 0,
+    "outcomes": "6 FAIL",
+    "exact_error": "Agent exceeded session timeout (1 min)",
+    "failure_class": "TIME_BUDGET"
+  },
+  "interpretation": "Episode processing rates include valid failed/time-exhausted episodes. They do not establish useful solving throughput, hosted parity or candidate performance. Zero completed turns do not prove zero model computation.",
+  "action": "Preserve all failures. No frozen limit or runtime change. No new hardware experiment, inference retry or upload. Accurate ordinary timeout classification does not establish a permitted crash/plumbing/classification stop.",
+  "tomorrow_first_action": "Verify hosted time/tool limits and diagnose the zero-turn MTP-off timeout path before authorizing another frozen comparison."
+}

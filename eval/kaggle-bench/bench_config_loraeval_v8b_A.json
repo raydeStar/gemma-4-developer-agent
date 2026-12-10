@@ -1,0 +1,35 @@
+{
+  "bundles": [
+    "bf-tools36",
+    "bf-tools36-lora"
+  ],
+  "tasks": [
+    "fastapi_9425",
+    "fastapi_5624",
+    "rich_4079",
+    "rich_3777",
+    "fastapi_14873",
+    "fastapi_14419",
+    "rich_3052",
+    "rich_3468",
+    "fastapi_14459",
+    "fastapi_9753",
+    "fastapi_15589",
+    "rich_3006",
+    "fastapi_14430",
+    "fastapi_14485",
+    "rich_4075",
+    "rich_3454"
+  ],
+  "max_bench_minutes": 150,
+  "supplemental_wheels": true,
+  "note": "LoRA eval v8b (A): bf-tools36 v2 vs bf-tools36 + sft_v8b rank-64 epoch-1 adapter (loops removed, recovered failed edits kept untrained), same 16 held-out tasks as the v7 pilot's loraeval_A.",
+  "mode": "bench",
+  "concurrency": 2,
+  "time_scale": 1.25,
+  "adapter_sources": {
+    "bf-tools36-lora": {
+      "sft": "sft_v8b_r64_e1"
+    }
+  }
+}

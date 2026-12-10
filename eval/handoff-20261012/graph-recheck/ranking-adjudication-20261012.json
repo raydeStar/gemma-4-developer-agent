@@ -1,0 +1,66 @@
+{
+  "at_utc": "2026-10-12T14:34:49.467206+00:00",
+  "source_sha256": "28dba45de5a8f60e17f728c689e1ae5168d39c7bbbf8138f035c17c7c21b2f2b",
+  "method": "Read existing replay only; compare the literal qualified symbol query to a node independently returned by the existing subgraph call for that same query and snapshot. No new tool/model call or task answer inspection.",
+  "qualified_symbol_queries": 4,
+  "distinct_repository_symbol_queries": 2,
+  "exact_target_in_similarity_top5": 0,
+  "checks": [
+    {
+      "task": "fastapi_14786",
+      "query": "APIRouter.add_api_route",
+      "target_confirmed_in_graph": "fastapi.routing.APIRouter.add_api_route",
+      "similarity_top5_nodes": [
+        "fastapi.applications.FastAPI.__init__",
+        "fastapi.routing.get_websocket_app",
+        "fastapi.routing.APIRouter.api_route",
+        "fastapi.routing.APIRouter.options",
+        "fastapi.routing.APIRouter.patch"
+      ],
+      "exact_target_in_top5": false
+    },
+    {
+      "task": "fastapi_14794",
+      "query": "APIRouter.add_api_route",
+      "target_confirmed_in_graph": "fastapi.routing.APIRouter.add_api_route",
+      "similarity_top5_nodes": [
+        "fastapi.applications.FastAPI.__init__",
+        "fastapi.routing.get_websocket_app",
+        "fastapi.routing.APIRouter.api_route",
+        "fastapi.routing.APIRouter.options",
+        "fastapi.routing.APIRouter.patch"
+      ],
+      "exact_target_in_top5": false
+    },
+    {
+      "task": "rich_4006",
+      "query": "Console.print",
+      "target_confirmed_in_graph": "rich.console.Console.print",
+      "similarity_top5_nodes": [
+        "rich.segment.Segment.split_and_crop_lines",
+        "rich.console.Console.export_svg",
+        "tests.test_columns_align.render",
+        "rich.console.Console.log",
+        "tests.test_table.render_tables"
+      ],
+      "exact_target_in_top5": false
+    },
+    {
+      "task": "rich_4077",
+      "query": "Console.print",
+      "target_confirmed_in_graph": "rich.console.Console.print",
+      "similarity_top5_nodes": [
+        "rich.segment.Segment.split_and_crop_lines",
+        "rich.console.Console.export_svg",
+        "tests.test_columns_align.render",
+        "rich.segment.Segment.filter_control",
+        "rich.console.Console.log"
+      ],
+      "exact_target_in_top5": false
+    }
+  ],
+  "scope": "Small exact-symbol retrieval check across two repositories and two snapshots each; not issue localization accuracy, semantic-search quality generally, or repair-score evidence.",
+  "decision": "Defer a new search_similar_code-allowed inference variant today. Nonempty counts alone do not establish useful ranking; keep the frozen bf-locate comparison. Neighbor/subgraph functionality is not disproven.",
+  "candidate_changed": false,
+  "inference_calls": 0
+}

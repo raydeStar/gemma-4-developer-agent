@@ -1,0 +1,1 @@
+Accounting clarification: three distinct generated scripts were checked with CPU-only bash -n. Each was parsed once during inspection and once in the recorded reproduction: six parse invocations total. No script body was executed; model requests, GPU time, API cost and Vertex cost remain zero. Earlier audit files and manifests are preserved.

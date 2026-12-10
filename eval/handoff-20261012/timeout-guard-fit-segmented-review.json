@@ -1,0 +1,190 @@
+{
+  "scheduled": 54,
+  "returned": 54,
+  "distinct_returned": 54,
+  "resolved_raw_returned": 11,
+  "missing": [],
+  "unexpected": [],
+  "duplicates": [],
+  "invalid_durations": [],
+  "complete_timing_rows": true,
+  "error_counts": {
+    "Agent exceeded session timeout (2.0 min)": 30,
+    "Sandbox execution error: Unterminated string starting at: line 1 column 53 (char 52)": 1
+  },
+  "infrastructure_error_rows": [
+    "sqlfluff_4778"
+  ],
+  "timeouts": 30,
+  "projections": {
+    "observed_fit5": {
+      "mean_hosted_equivalent_minutes": 4.823611111111111,
+      "median_hosted_equivalent_minutes": 5.1693750000000005,
+      "max_hosted_equivalent_minutes": 5.705416666666667,
+      "projected_hours_unrounded": 14.804097222222222,
+      "maximum_projected_hours": 10.5,
+      "arithmetic_gate_passes": false,
+      "counterfactual": false
+    },
+    "counterfactual_fit4": {
+      "mean_hosted_equivalent_minutes": 3.8675694444444444,
+      "median_hosted_equivalent_minutes": 4.0,
+      "max_hosted_equivalent_minutes": 4,
+      "projected_hours_unrounded": 12.74860763888889,
+      "maximum_projected_hours": 10.5,
+      "arithmetic_gate_passes": false,
+      "counterfactual": true
+    }
+  },
+  "interpretation": "Raw returned counts retain errors. Arithmetic gate is not upload authorization or promotion qualification.",
+  "decision": "INFRASTRUCTURE_REVIEW_REQUIRED; arithmetic retained without eligibility claim",
+  "at_utc": "2026-10-12T17:24:46.291648+00:00",
+  "manifest": {
+    "path": "eval/handoff-20261012/timeout-continuation-authorized-20261012.json",
+    "sha256": "7d840d6e49776e36bbd64b019b2cacfb31530ed7143fb66acb276d20d6049790"
+  },
+  "segments": [
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+      "state": "OWNER_INTERRUPTED",
+      "returned": 8,
+      "run_sha256": "8368fb6522006682d9ec46a9965fcccf09c9f3a261a33463c8ad4bd4063426b8"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1",
+      "state": "FINISHED",
+      "returned": 46,
+      "run_sha256": "8e3f970269214bea3b000fba0af84a36688ea3b1c3d7f6ac0f49d0c86c1ee691"
+    }
+  ],
+  "attempt_accounting": {
+    "distinct_tasks": 54,
+    "graded_rows": 54,
+    "task_starts_including_owner_interruption": 55,
+    "owner_interrupted_starts": 1
+  },
+  "replacement_authorization": {
+    "owner_message": "gpu is free.",
+    "context": "Owner reply follows the explicit proposal to preserve8completed results, run45untouched tasks, retry only the interrupted pvlib_1213 once, then continue planned bf-locate. Owner previously said not yet and would ping when free; this ping clears that hold.",
+    "scope": "One46-task continuation and original frozen54-task locate queue; no automatic retries after this one owner-interrupted replacement; no upload."
+  },
+  "original_interrupted_task": "pvlib_1213",
+  "source_result_files": [
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-marshmallow/task_results.jsonl",
+      "sha256": "0d59d096aa132c67a68ca9a6a254c5099dcba790f60217261d81130475673a8a"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1/heldout-pvlib/task_results.jsonl",
+      "sha256": "9e03906870942b81bf5bf082f8741a25cdd1c08d1018e599580d484a06c28b92"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-pvlib/task_results.jsonl",
+      "sha256": "30b5e362063b339606a797cf92ff23c590b7c75cd4981d8d162337a2cc2a91db"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-pydicom/task_results.jsonl",
+      "sha256": "57a87341414beed28c6adea5fe2092f91daeb9bfc5f2b6f53219a75379c6281e"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_2419/task_results.jsonl",
+      "sha256": "9ba461cfa42fc9f07ad072900319350940f920de173b0e5ce0973a950ca4b5e9"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_2509/task_results.jsonl",
+      "sha256": "a30e4f76cf25ab2632aaffaf75e86c7391d11ac34cdcedcb7bb75a5c74d4e92c"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_2573/task_results.jsonl",
+      "sha256": "d74952a0d2c89f517a8a34fe669c243bfd0d3b7e1507c8801dbc71b0fd35d045"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_2625/task_results.jsonl",
+      "sha256": "6be3f63423d791024ce193c572150d7f4415731c0a5a7fd51bc525e91729449f"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_2641/task_results.jsonl",
+      "sha256": "4613db892f5da7bbb82989103d991c354677d6838b17c404e3fe4136f55a5d38"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_2998/task_results.jsonl",
+      "sha256": "bad3fbc7330e2102fead53decfccc8dbc27a9c269a819053681b42e18aa6f8fc"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_3354/task_results.jsonl",
+      "sha256": "8bd53120a388d3a83461f4dbc5324fe6ce16a441ddaa90d68713367ecce3d91a"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_3411/task_results.jsonl",
+      "sha256": "d76cbea6f369528639b72b0e80580106744bc6ac375dcac0d1ec995b0af33a89"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_3435/task_results.jsonl",
+      "sha256": "ea13e631c8c353a4310deb74f4021379c1817b7512423410d8a0ef1e706e434c"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4041/task_results.jsonl",
+      "sha256": "b0c94226e57f93b8a71c471389ea54791e045218b8fe926b5c48ad80479c66bb"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4051/task_results.jsonl",
+      "sha256": "ff7945ea48a3075d7b1d7ba6196b1db8d54abcd073990e7c5c3d22ba90e03dec"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4151/task_results.jsonl",
+      "sha256": "a3b3878ef4512f1f5da3c8038c97230076a4384d337ebe9ae094d6d7febd731a"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4753/task_results.jsonl",
+      "sha256": "cddb98ebb5c0224316037828d1a6306876b06b6e6296007afe06333460c5b5c8"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4778/task_results.jsonl",
+      "sha256": "cac376de1827324653b321fd4c4613c966e7f1e7cdddfee067bef40b76cf892f"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4834/task_results.jsonl",
+      "sha256": "47fd9f135a7639af9cb3e1ae5689e5bc5cd0283b697079beba8004b69836e454"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_4997/task_results.jsonl",
+      "sha256": "e425c2283642fa3718faa1f0e96072b5516a56c14ee772506cd4547e5d024f35"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_5074/task_results.jsonl",
+      "sha256": "47cd1ad0c7b13d8fe11c0fd425b9f8e2e2ea0a95560864b519bb01550ab22d5a"
+    },
+    {
+      "path": "eval/dev-loop/20261012-1550-ts25-heldout-guard-timefit5-r1-cont1/heldout-sqlfluff_5206/task_results.jsonl",
+      "sha256": "4ce0ddf6fbe09e9e035fa775badb72244de88b56b862d646e986dd72cc74ee8c"
+    }
+  ],
+  "projection_assumptions": {
+    "script": "dev/loop/project_hosted_time.py",
+    "sha256": "de490903b5132c047e297753c4106e3c0d491b972a4a7fa0712e45bb71bf1629",
+    "hidden_task_count_assumption": 129,
+    "uncalibrated_overhead_minutes": 2,
+    "startup_minutes": 8,
+    "maximum_projected_hours": 10.5,
+    "fallback": "If5min fails, make the same candidate4min with matching prompt budget text and project existing timing data with --cap4. No new inference without a new request.",
+    "caveats": [
+      "duration_seconds includes local setup and verification, so multiplying all of it by time_scale then adding overhead is not a calibrated agent-time estimate.",
+      "Clipping an existing run at4min is a counterfactual timing heuristic, not observed completion or solve evidence for the4min candidate.",
+      "Unknown or missing results must not be treated as zero-cost runs; incomplete timings cannot establish upload eligibility.",
+      "No public score, task mix or end-to-end runtime equivalence is established by this projection."
+    ]
+  },
+  "failed_groups": {},
+  "candidate": "submissions/v4-guard-fit5",
+  "comparison_control_raw": {
+    "scheduled": 54,
+    "returned": 53,
+    "resolved": 11,
+    "missing": [
+      "sqlfluff_4753"
+    ]
+  },
+  "caveat": "The owner interruption remains a separate physical attempt. Projection uses eight preserved and46completed measurements; neither original run.json nor any result is rewritten. Runtime capture timestamps alone are ignored.",
+  "upload_authorized": false,
+  "promotion_qualified": false
+}

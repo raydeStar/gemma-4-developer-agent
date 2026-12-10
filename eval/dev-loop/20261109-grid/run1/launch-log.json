@@ -1,0 +1,71 @@
+[
+ {
+  "at": "2026-11-14 00:01:21 UTC",
+  "step": "quota",
+  "left": 30.0,
+  "need": 6.43,
+  "cap_minutes": 185
+ },
+ {
+  "at": "2026-11-14 00:01:21 UTC",
+  "step": "idle",
+  "running": []
+ },
+ {
+  "at": "2026-11-14 00:01:23 UTC",
+  "step": "check",
+  "command": "python -I eval/dev-loop/20261109-grid/stage_check.py",
+  "returncode": 0,
+  "last_line": "26/26 ALL PASS"
+ },
+ {
+  "at": "2026-11-14 00:01:57 UTC",
+  "step": "publish",
+  "returncode": 0,
+  "tail": "[removed: competition task data]"
+ },
+ {
+  "at": "2026-11-14 00:02:04 UTC",
+  "step": "verify",
+  "attempt": 1,
+  "same": {
+   "queue.json": true,
+   "members.json": true
+  }
+ },
+ {
+  "at": "2026-11-14 00:02:07 UTC",
+  "step": "push",
+  "returncode": 0,
+  "version": 1,
+  "tail": "[removed: competition task data]"
+ },
+ {
+  "at": "2026-11-14 00:02:07 UTC",
+  "step": "status",
+  "state": "QUEUED",
+  "message": ""
+ },
+ {
+  "at": "2026-11-14 00:06:08 UTC",
+  "step": "status",
+  "state": "RUNNING",
+  "message": ""
+ },
+ {
+  "at": "2026-11-14 02:16:45 UTC",
+  "step": "status",
+  "state": "COMPLETE",
+  "message": ""
+ },
+ {
+  "at": "2026-11-14 02:19:44 UTC",
+  "step": "fetch",
+  "returncode": 0,
+  "folder": "eval\\dev-loop\\20261109-grid\\run1\\out-v1",
+  "run_roots": [
+   "eval\\dev-loop\\20261109-grid\\run1\\out-v1\\kaggle-l4-v2r-t2048-c32-vs-v2r-t0-c60\\working\\full54"
+  ],
+  "tail": "[removed: competition task data]"
+ }
+]

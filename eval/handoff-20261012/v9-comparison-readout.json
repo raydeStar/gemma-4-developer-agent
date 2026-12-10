@@ -1,0 +1,3584 @@
+{
+  "study": "v9 exact-engine development comparison",
+  "scope": "Previously exposed public training tasks; not reserved or fresh validation",
+  "integrity_checks": {
+    "config_exact": true,
+    "runtime_plan_hash": true,
+    "runtime_code_map": true,
+    "runtime_files": true,
+    "runtime_packages": true,
+    "summary_packages": true,
+    "adapter_hashes": true,
+    "finished_marker": true,
+    "all_scheduled_rows_returned": true
+  },
+  "integrity_verified": true,
+  "plan_sha256": "2182da78187129bad116f13b4b1635873273f5957b9d22a3fe539782ce0df6ff",
+  "summary": {
+    "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\summary.json",
+    "sha256": "b8f585a144a710cf066e13061bf81c1d7db38f51468b54b82ec08468f935986e"
+  },
+  "runtime_admission_sha256": "adab3464e6f4028cbd59ccac06adad9066de2176274a1d0acf1bcd4eed96c11d",
+  "readout_script_sha256": "37350625da0d353d1eef5dd7c203f70b465453477f42886ddd61ca73bae7416f",
+  "metric_script_sha256": "02aa88e27b17f19055d735db2f9b4dfc8419a445ffe6228ed1ba129010f4bb6c",
+  "arms": {
+    "bf-tools36": {
+      "scheduled": 32,
+      "outcomes": {
+        "PASS": 12,
+        "FAIL": 12,
+        "FAIL_TIMEOUT": 8
+      },
+      "raw_resolved_true": 12,
+      "trace_coverage": 32,
+      "observed_tool_calls": 897,
+      "rejected_calls": 94,
+      "rejected_calls_per_100": 10.479375696767,
+      "rejected_edits": 33,
+      "observation_kinds": {
+        "ok": 803,
+        "tool_error": 76,
+        "missing_parameter": 18
+      },
+      "identical_consecutive_repeat_calls": 12,
+      "runs_with_failing_spiral": 2,
+      "failing_spiral_calls": 14,
+      "wasted_retry_calls": 11,
+      "first_successful_edit_call": {
+        "observations": 31,
+        "sum": 412,
+        "mean": 13.290322580645162,
+        "median": 12,
+        "maximum": 40
+      },
+      "first_successful_edit_seconds": {
+        "observations": 31,
+        "sum": 6514.9755272865295,
+        "mean": 210.16050088021063,
+        "median": 158.1943438053131,
+        "maximum": 617.6265535354614
+      },
+      "wall_seconds": {
+        "observations": 32,
+        "sum": 15326.8,
+        "mean": 478.9625,
+        "median": 484.6,
+        "maximum": 875.6
+      },
+      "duration_seconds": {
+        "observations": 32,
+        "sum": 15323.362884218997,
+        "mean": 478.85509013184367,
+        "median": 484.4985748560007,
+        "maximum": 875.5219262119999
+      },
+      "usage": {
+        "runs_with_usage_count_consistent_with_calls": 32,
+        "usage_records": 919,
+        "metric_records_ge_2000": 23,
+        "long_percent_of_usage_records": 2.50272034820457,
+        "observed_completion_tokens": 279198,
+        "max_completion_tokens": 5686
+      }
+    },
+    "bf-tools36-lora": {
+      "scheduled": 32,
+      "outcomes": {
+        "FAIL": 19,
+        "FAIL_BUDGET": 7,
+        "PASS": 5,
+        "FAIL_TIMEOUT": 1
+      },
+      "raw_resolved_true": 5,
+      "trace_coverage": 32,
+      "observed_tool_calls": 1050,
+      "rejected_calls": 231,
+      "rejected_calls_per_100": 22.0,
+      "rejected_edits": 15,
+      "observation_kinds": {
+        "ok": 819,
+        "tool_error": 231
+      },
+      "identical_consecutive_repeat_calls": 240,
+      "runs_with_failing_spiral": 5,
+      "failing_spiral_calls": 90,
+      "wasted_retry_calls": 85,
+      "first_successful_edit_call": {
+        "observations": 11,
+        "sum": 230,
+        "mean": 20.90909090909091,
+        "median": 24,
+        "maximum": 36
+      },
+      "first_successful_edit_seconds": {
+        "observations": 11,
+        "sum": 1229.665050983429,
+        "mean": 111.78773190758444,
+        "median": 92.91917753219604,
+        "maximum": 233.97884464263916
+      },
+      "wall_seconds": {
+        "observations": 32,
+        "sum": 8216.5,
+        "mean": 256.765625,
+        "median": 232.89999999999998,
+        "maximum": 635.8
+      },
+      "duration_seconds": {
+        "observations": 32,
+        "sum": 8213.444932256003,
+        "mean": 256.6701541330001,
+        "median": 232.79001705149994,
+        "maximum": 635.6261349530005
+      },
+      "usage": {
+        "runs_with_usage_count_consistent_with_calls": 32,
+        "usage_records": 1082,
+        "metric_records_ge_2000": 6,
+        "long_percent_of_usage_records": 0.5545286506469501,
+        "observed_completion_tokens": 140718,
+        "max_completion_tokens": 8192
+      }
+    }
+  },
+  "paired": {
+    "wins": [],
+    "losses": [
+      "fastapi_9425",
+      "fastapi_14459",
+      "rich_3006",
+      "fastapi_14430",
+      "fastapi_14485",
+      "fastapi_14266",
+      "fastapi_14297"
+    ],
+    "both_pass": [
+      "fastapi_14873",
+      "rich_3454",
+      "fastapi_13537",
+      "fastapi_14303",
+      "fastapi_14360"
+    ],
+    "both_fail": [
+      "fastapi_5624",
+      "rich_4079",
+      "rich_3777",
+      "fastapi_14419",
+      "rich_3052",
+      "rich_3468",
+      "fastapi_9753",
+      "fastapi_15589",
+      "rich_4075",
+      "rich_3180",
+      "fastapi_13713",
+      "fastapi_13786",
+      "fastapi_13920",
+      "fastapi_14186",
+      "fastapi_14258",
+      "fastapi_14262",
+      "fastapi_14306",
+      "fastapi_14371",
+      "fastapi_14448",
+      "fastapi_14455"
+    ],
+    "ineligible": []
+  },
+  "by_repo": {
+    "fastapi": {
+      "arms": {
+        "bf-tools36": {
+          "scheduled": 24,
+          "outcomes": {
+            "PASS": 10,
+            "FAIL": 7,
+            "FAIL_TIMEOUT": 7
+          },
+          "raw_resolved_true": 10,
+          "trace_coverage": 24,
+          "observed_tool_calls": 713,
+          "rejected_calls": 73,
+          "rejected_calls_per_100": 10.23842917251052,
+          "rejected_edits": 25,
+          "observation_kinds": {
+            "ok": 640,
+            "tool_error": 60,
+            "missing_parameter": 13
+          },
+          "identical_consecutive_repeat_calls": 10,
+          "runs_with_failing_spiral": 1,
+          "failing_spiral_calls": 11,
+          "wasted_retry_calls": 9,
+          "first_successful_edit_call": {
+            "observations": 24,
+            "sum": 328,
+            "mean": 13.666666666666666,
+            "median": 13.0,
+            "maximum": 40
+          },
+          "first_successful_edit_seconds": {
+            "observations": 24,
+            "sum": 5491.798509836197,
+            "mean": 228.82493790984154,
+            "median": 187.5606986284256,
+            "maximum": 617.6265535354614
+          },
+          "wall_seconds": {
+            "observations": 24,
+            "sum": 12412.9,
+            "mean": 517.2041666666667,
+            "median": 495.20000000000005,
+            "maximum": 875.6
+          },
+          "duration_seconds": {
+            "observations": 24,
+            "sum": 12409.805833375998,
+            "mean": 517.0752430573333,
+            "median": 495.0584487599999,
+            "maximum": 875.5219262119999
+          },
+          "usage": {
+            "runs_with_usage_count_consistent_with_calls": 24,
+            "usage_records": 728,
+            "metric_records_ge_2000": 21,
+            "long_percent_of_usage_records": 2.8846153846153846,
+            "observed_completion_tokens": 224600,
+            "max_completion_tokens": 5686
+          }
+        },
+        "bf-tools36-lora": {
+          "scheduled": 24,
+          "outcomes": {
+            "FAIL": 15,
+            "PASS": 4,
+            "FAIL_BUDGET": 4,
+            "FAIL_TIMEOUT": 1
+          },
+          "raw_resolved_true": 4,
+          "trace_coverage": 24,
+          "observed_tool_calls": 804,
+          "rejected_calls": 193,
+          "rejected_calls_per_100": 24.00497512437811,
+          "rejected_edits": 14,
+          "observation_kinds": {
+            "ok": 611,
+            "tool_error": 193
+          },
+          "identical_consecutive_repeat_calls": 192,
+          "runs_with_failing_spiral": 4,
+          "failing_spiral_calls": 66,
+          "wasted_retry_calls": 62,
+          "first_successful_edit_call": {
+            "observations": 8,
+            "sum": 183,
+            "mean": 22.875,
+            "median": 26.0,
+            "maximum": 36
+          },
+          "first_successful_edit_seconds": {
+            "observations": 8,
+            "sum": 1048.3053817749023,
+            "mean": 131.0381727218628,
+            "median": 110.84051549434662,
+            "maximum": 233.97884464263916
+          },
+          "wall_seconds": {
+            "observations": 24,
+            "sum": 6530.5,
+            "mean": 272.1041666666667,
+            "median": 253.6,
+            "maximum": 635.8
+          },
+          "duration_seconds": {
+            "observations": 24,
+            "sum": 6527.712153207002,
+            "mean": 271.9880063836251,
+            "median": 253.48541503900015,
+            "maximum": 635.6261349530005
+          },
+          "usage": {
+            "runs_with_usage_count_consistent_with_calls": 24,
+            "usage_records": 828,
+            "metric_records_ge_2000": 4,
+            "long_percent_of_usage_records": 0.4830917874396135,
+            "observed_completion_tokens": 107513,
+            "max_completion_tokens": 8192
+          }
+        }
+      },
+      "paired": {
+        "wins": [],
+        "losses": [
+          "fastapi_9425",
+          "fastapi_14459",
+          "fastapi_14430",
+          "fastapi_14485",
+          "fastapi_14266",
+          "fastapi_14297"
+        ],
+        "both_pass": [
+          "fastapi_14873",
+          "fastapi_13537",
+          "fastapi_14303",
+          "fastapi_14360"
+        ],
+        "both_fail": [
+          "fastapi_5624",
+          "fastapi_14419",
+          "fastapi_9753",
+          "fastapi_15589",
+          "fastapi_13713",
+          "fastapi_13786",
+          "fastapi_13920",
+          "fastapi_14186",
+          "fastapi_14258",
+          "fastapi_14262",
+          "fastapi_14306",
+          "fastapi_14371",
+          "fastapi_14448",
+          "fastapi_14455"
+        ],
+        "ineligible": []
+      }
+    },
+    "rich": {
+      "arms": {
+        "bf-tools36": {
+          "scheduled": 8,
+          "outcomes": {
+            "FAIL": 5,
+            "PASS": 2,
+            "FAIL_TIMEOUT": 1
+          },
+          "raw_resolved_true": 2,
+          "trace_coverage": 8,
+          "observed_tool_calls": 184,
+          "rejected_calls": 21,
+          "rejected_calls_per_100": 11.41304347826087,
+          "rejected_edits": 8,
+          "observation_kinds": {
+            "tool_error": 16,
+            "ok": 163,
+            "missing_parameter": 5
+          },
+          "identical_consecutive_repeat_calls": 2,
+          "runs_with_failing_spiral": 1,
+          "failing_spiral_calls": 3,
+          "wasted_retry_calls": 2,
+          "first_successful_edit_call": {
+            "observations": 7,
+            "sum": 84,
+            "mean": 12,
+            "median": 5,
+            "maximum": 32
+          },
+          "first_successful_edit_seconds": {
+            "observations": 7,
+            "sum": 1023.1770174503326,
+            "mean": 146.16814535004752,
+            "median": 74.48041343688965,
+            "maximum": 512.4065451622009
+          },
+          "wall_seconds": {
+            "observations": 8,
+            "sum": 2913.9,
+            "mean": 364.2375,
+            "median": 361.9,
+            "maximum": 628.2
+          },
+          "duration_seconds": {
+            "observations": 8,
+            "sum": 2913.5570508429983,
+            "mean": 364.1946313553748,
+            "median": 361.84685266199995,
+            "maximum": 628.2208000849996
+          },
+          "usage": {
+            "runs_with_usage_count_consistent_with_calls": 8,
+            "usage_records": 191,
+            "metric_records_ge_2000": 2,
+            "long_percent_of_usage_records": 1.0471204188481675,
+            "observed_completion_tokens": 54598,
+            "max_completion_tokens": 4143
+          }
+        },
+        "bf-tools36-lora": {
+          "scheduled": 8,
+          "outcomes": {
+            "FAIL_BUDGET": 3,
+            "FAIL": 4,
+            "PASS": 1
+          },
+          "raw_resolved_true": 1,
+          "trace_coverage": 8,
+          "observed_tool_calls": 246,
+          "rejected_calls": 38,
+          "rejected_calls_per_100": 15.447154471544716,
+          "rejected_edits": 1,
+          "observation_kinds": {
+            "ok": 208,
+            "tool_error": 38
+          },
+          "identical_consecutive_repeat_calls": 48,
+          "runs_with_failing_spiral": 1,
+          "failing_spiral_calls": 24,
+          "wasted_retry_calls": 23,
+          "first_successful_edit_call": {
+            "observations": 3,
+            "sum": 47,
+            "mean": 15.666666666666666,
+            "median": 10,
+            "maximum": 30
+          },
+          "first_successful_edit_seconds": {
+            "observations": 3,
+            "sum": 181.3596692085266,
+            "mean": 60.45322306950887,
+            "median": 62.42921233177185,
+            "maximum": 92.91917753219604
+          },
+          "wall_seconds": {
+            "observations": 8,
+            "sum": 1686.0,
+            "mean": 210.75,
+            "median": 127.2,
+            "maximum": 541.8
+          },
+          "duration_seconds": {
+            "observations": 8,
+            "sum": 1685.7327790489999,
+            "mean": 210.71659738112498,
+            "median": 127.1844739889998,
+            "maximum": 541.760285329
+          },
+          "usage": {
+            "runs_with_usage_count_consistent_with_calls": 8,
+            "usage_records": 254,
+            "metric_records_ge_2000": 2,
+            "long_percent_of_usage_records": 0.7874015748031497,
+            "observed_completion_tokens": 33205,
+            "max_completion_tokens": 8192
+          }
+        }
+      },
+      "paired": {
+        "wins": [],
+        "losses": [
+          "rich_3006"
+        ],
+        "both_pass": [
+          "rich_3454"
+        ],
+        "both_fail": [
+          "rich_4079",
+          "rich_3777",
+          "rich_3052",
+          "rich_3468",
+          "rich_4075",
+          "rich_3180"
+        ],
+        "ineligible": []
+      }
+    }
+  },
+  "rows": [
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_9425",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 349.0247580519999,
+      "wall_seconds": 349.2,
+      "total_llm_calls": 33,
+      "tool_calls": 30,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 588,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_9425.json",
+        "sha256": "812d0ae7d48b3306657e2dfcc9c8f98cdc00faab69aab8f1f6a8072f966d6c61"
+      },
+      "trace_metrics": {
+        "calls": 32,
+        "observation_kinds": {
+          "ok": 28,
+          "tool_error": 4
+        },
+        "rejected_calls": 4,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 9,
+        "first_successful_edit_seconds": 79.92243099212646,
+        "generation_usage": {
+          "usage_records": 33,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 876,
+          "observed_completion_tokens": 6147,
+          "final_completion_tokens": 6147,
+          "summary_llm_calls": 33,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            35
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_9425",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 516.1855024120005,
+      "wall_seconds": 516.3,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_9425.json",
+        "sha256": "26d83a6654dfb33d28bf186541b63d3b216ffb12901c68de44950c38b614f875"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 36
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 29,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 317,
+          "observed_completion_tokens": 10084,
+          "final_completion_tokens": 10084,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_5624",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 486.40075723000064,
+      "wall_seconds": 486.5,
+      "total_llm_calls": 29,
+      "tool_calls": 27,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 2813,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_5624.json",
+        "sha256": "048551f18187835bbe8f20985eb49580efd01d4660b03a9185abe52ce17edc2a"
+      },
+      "trace_metrics": {
+        "calls": 28,
+        "observation_kinds": {
+          "ok": 27,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 17,
+        "first_successful_edit_seconds": 325.76728916168213,
+        "generation_usage": {
+          "usage_records": 29,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1734,
+          "observed_completion_tokens": 8707,
+          "final_completion_tokens": 8707,
+          "summary_llm_calls": 29,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            31
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_5624",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 116.2560426959999,
+      "wall_seconds": 116.4,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_5624.json",
+        "sha256": "ac74c59700f6d85e4b974046a71265cf1d224e933ddcb4c402b90f77258b4505"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 11,
+          "tool_error": 25
+        },
+        "rejected_calls": 25,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 8,
+        "has_failing_spiral": true,
+        "failing_spiral_calls": 9,
+        "wasted_retry_calls": 8,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 233,
+          "observed_completion_tokens": 1400,
+          "final_completion_tokens": 1400,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_4079",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 533.1474843549995,
+      "wall_seconds": 533.2,
+      "total_llm_calls": 23,
+      "tool_calls": 20,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 4255,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_4079.json",
+        "sha256": "e1a5b557519c8b21ea9ab5c5d6a670038709db1ed6aecd5959a8b094d65eba73"
+      },
+      "trace_metrics": {
+        "calls": 22,
+        "observation_kinds": {
+          "tool_error": 5,
+          "ok": 16,
+          "missing_parameter": 1
+        },
+        "rejected_calls": 6,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 21,
+        "first_successful_edit_seconds": 512.4065451622009,
+        "generation_usage": {
+          "usage_records": 23,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1776,
+          "observed_completion_tokens": 9773,
+          "final_completion_tokens": 9773,
+          "summary_llm_calls": 23,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            25
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_4079",
+      "repo": "rich",
+      "outcome": "FAIL_BUDGET",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 124.44011856499947,
+      "wall_seconds": 124.4,
+      "total_llm_calls": 37,
+      "tool_calls": 36,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded tool call budget (36 calls)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_4079.json",
+        "sha256": "e8f1fce2aeed816d8f7aa74e7d044dd22056ab264ac47cca60a892dcb3694379"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 36
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 158,
+          "observed_completion_tokens": 2426,
+          "final_completion_tokens": 2426,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_3777",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 291.68142393000016,
+      "wall_seconds": 291.7,
+      "total_llm_calls": 39,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 1920,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_3777.json",
+        "sha256": "e77fc93f63a8d543726438c53e477cf57f020a574c92ee27737961265de32d1d"
+      },
+      "trace_metrics": {
+        "calls": 38,
+        "observation_kinds": {
+          "ok": 34,
+          "tool_error": 4
+        },
+        "rejected_calls": 4,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 32,
+        "first_successful_edit_seconds": 215.77451634407043,
+        "generation_usage": {
+          "usage_records": 39,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 711,
+          "observed_completion_tokens": 5257,
+          "final_completion_tokens": 5257,
+          "summary_llm_calls": 39,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            41
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_3777",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 129.92882941300013,
+      "wall_seconds": 130.0,
+      "total_llm_calls": 35,
+      "tool_calls": 33,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 952,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_3777.json",
+        "sha256": "57028e4e75f880ba17f519dd09f25edfcf4a6369e391c98a4af01cba38672701"
+      },
+      "trace_metrics": {
+        "calls": 34,
+        "observation_kinds": {
+          "ok": 32,
+          "tool_error": 2
+        },
+        "rejected_calls": 2,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 30,
+        "first_successful_edit_seconds": 92.91917753219604,
+        "generation_usage": {
+          "usage_records": 35,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 292,
+          "observed_completion_tokens": 1929,
+          "final_completion_tokens": 1929,
+          "summary_llm_calls": 35,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14873",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 439.2815961639999,
+      "wall_seconds": 439.4,
+      "total_llm_calls": 39,
+      "tool_calls": 36,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 2471,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14873.json",
+        "sha256": "f65712e7490673e972fd31e7e06bc436799e606e5e96623b20a55b04ef141f97"
+      },
+      "trace_metrics": {
+        "calls": 38,
+        "observation_kinds": {
+          "ok": 36,
+          "tool_error": 2
+        },
+        "rejected_calls": 2,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 1,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 33,
+        "first_successful_edit_seconds": 332.6036899089813,
+        "generation_usage": {
+          "usage_records": 39,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1584,
+          "observed_completion_tokens": 7535,
+          "final_completion_tokens": 7535,
+          "summary_llm_calls": 39,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            41
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14873",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 238.46372257299936,
+      "wall_seconds": 238.6,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 1447,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14873.json",
+        "sha256": "2a50a21bfee6b953af7b493ad3aea10e79885c40e47acfba2fc4ce9ffc075d69"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 35,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 22,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 28,
+        "first_successful_edit_seconds": 186.9657199382782,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 621,
+          "observed_completion_tokens": 4807,
+          "final_completion_tokens": 4807,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14419",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 635.7474439519992,
+      "wall_seconds": 635.9,
+      "total_llm_calls": 44,
+      "tool_calls": 32,
+      "test_exit_code": 1,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 513,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14419.json",
+        "sha256": "0f1ca1db195982df10752f992a44fe483cfde94279206fdb44c7b33940674e68"
+      },
+      "trace_metrics": {
+        "calls": 44,
+        "observation_kinds": {
+          "ok": 31,
+          "tool_error": 1,
+          "missing_parameter": 12
+        },
+        "rejected_calls": 13,
+        "rejected_edits": 12,
+        "identical_consecutive_repeat_calls": 9,
+        "has_failing_spiral": true,
+        "failing_spiral_calls": 11,
+        "wasted_retry_calls": 9,
+        "first_successful_edit_call": 40,
+        "first_successful_edit_seconds": 586.5787491798401,
+        "generation_usage": {
+          "usage_records": 44,
+          "metric_records_ge_2000": 3,
+          "max_completion_tokens": 3132,
+          "observed_completion_tokens": 12369,
+          "final_completion_tokens": 12369,
+          "summary_llm_calls": 44,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14419",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 345.87456178199955,
+      "wall_seconds": 346.0,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14419.json",
+        "sha256": "e078293fd8167ab23a5af3286023cd93c7f860e8c8d1a71dafe04dd0259244c3"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 36
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 343,
+          "observed_completion_tokens": 6749,
+          "final_completion_tokens": 6749,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_3052",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 259.5238758610003,
+      "wall_seconds": 259.6,
+      "total_llm_calls": 19,
+      "tool_calls": 15,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 3391,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_3052.json",
+        "sha256": "54ae2a74a18070bb7679742201d835d1a8a5b1227df355cca56d3dc7842fd36e"
+      },
+      "trace_metrics": {
+        "calls": 18,
+        "observation_kinds": {
+          "ok": 18
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 3,
+        "first_successful_edit_seconds": 74.48041343688965,
+        "generation_usage": {
+          "usage_records": 19,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1648,
+          "observed_completion_tokens": 5640,
+          "final_completion_tokens": 5640,
+          "summary_llm_calls": 19,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            21
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_3052",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 117.08578883799964,
+      "wall_seconds": 117.1,
+      "total_llm_calls": 15,
+      "tool_calls": 13,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 2949,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_3052.json",
+        "sha256": "1b351f6bdc8770270bb1ffd47c9d5504d4d932b49cdb72d3cc78a2ed0981c0b7"
+      },
+      "trace_metrics": {
+        "calls": 14,
+        "observation_kinds": {
+          "ok": 14
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 7,
+        "first_successful_edit_seconds": 26.011279344558716,
+        "generation_usage": {
+          "usage_records": 15,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 754,
+          "observed_completion_tokens": 2651,
+          "final_completion_tokens": 2651,
+          "summary_llm_calls": 15,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_3468",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 432.01228139399973,
+      "wall_seconds": 432.1,
+      "total_llm_calls": 30,
+      "tool_calls": 28,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 2901,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_3468.json",
+        "sha256": "a06b1b04ef1ea1f3edc708240bbc2afba00781d17ebce361b059171ea0bb7557"
+      },
+      "trace_metrics": {
+        "calls": 29,
+        "observation_kinds": {
+          "ok": 27,
+          "tool_error": 2
+        },
+        "rejected_calls": 2,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 15,
+        "first_successful_edit_seconds": 117.42310929298401,
+        "generation_usage": {
+          "usage_records": 30,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1625,
+          "observed_completion_tokens": 8840,
+          "final_completion_tokens": 8840,
+          "summary_llm_calls": 30,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            32
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_3468",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 78.80639665800027,
+      "wall_seconds": 78.9,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_3468.json",
+        "sha256": "50ae33f0e63d4b06216857eafa8e8394425240b726d5e77bf34669d87044e70b"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 37
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 4,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 167,
+          "observed_completion_tokens": 1516,
+          "final_completion_tokens": 1516,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14459",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 634.8588199979995,
+      "wall_seconds": 635.0,
+      "total_llm_calls": 22,
+      "tool_calls": 22,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 509,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14459.json",
+        "sha256": "492c24a518280ddfedf9a8aa78ee4539138a9e6bd6b7bf5fb98b33f8d5075ffc"
+      },
+      "trace_metrics": {
+        "calls": 22,
+        "observation_kinds": {
+          "ok": 22
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 14,
+        "first_successful_edit_seconds": 372.1677567958832,
+        "generation_usage": {
+          "usage_records": 22,
+          "metric_records_ge_2000": 3,
+          "max_completion_tokens": 3625,
+          "observed_completion_tokens": 12278,
+          "final_completion_tokens": 12278,
+          "summary_llm_calls": 22,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14459",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 279.1460224270004,
+      "wall_seconds": 279.3,
+      "total_llm_calls": 36,
+      "tool_calls": 34,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14459.json",
+        "sha256": "11adb8afc201cc9c71a54bcb58f3b35b9ce19d2642478ec60822db563af7ffd4"
+      },
+      "trace_metrics": {
+        "calls": 35,
+        "observation_kinds": {
+          "ok": 34,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 36,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 436,
+          "observed_completion_tokens": 2192,
+          "final_completion_tokens": 2192,
+          "summary_llm_calls": 36,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_9753",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 463.02906968499974,
+      "wall_seconds": 463.2,
+      "total_llm_calls": 35,
+      "tool_calls": 31,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 1406,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_9753.json",
+        "sha256": "e120516b7973a53d4b91453585dc3ff34524ddb6bf35613eda88b18398f6d0f6"
+      },
+      "trace_metrics": {
+        "calls": 34,
+        "observation_kinds": {
+          "ok": 33,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 7,
+        "first_successful_edit_seconds": 64.37720489501953,
+        "generation_usage": {
+          "usage_records": 35,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1773,
+          "observed_completion_tokens": 9401,
+          "final_completion_tokens": 9401,
+          "summary_llm_calls": 35,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            37
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_9753",
+      "repo": "fastapi",
+      "outcome": "FAIL_BUDGET",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 81.28823329699935,
+      "wall_seconds": 81.3,
+      "total_llm_calls": 37,
+      "tool_calls": 36,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded tool call budget (36 calls)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_9753.json",
+        "sha256": "6abdce9da74f4dec6a762ae5f3b04c983adb46f0098175938b6ccc915cde41f7"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 14,
+          "tool_error": 22
+        },
+        "rejected_calls": 22,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 19,
+        "has_failing_spiral": true,
+        "failing_spiral_calls": 20,
+        "wasted_retry_calls": 19,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 162,
+          "observed_completion_tokens": 1600,
+          "final_completion_tokens": 1600,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_15589",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 635.1128903950002,
+      "wall_seconds": 635.3,
+      "total_llm_calls": 35,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 2483,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_15589.json",
+        "sha256": "371caca537e0a30facd564251e9d1919524eb5d440a7742e35e3f53b214a7496"
+      },
+      "trace_metrics": {
+        "calls": 35,
+        "observation_kinds": {
+          "ok": 27,
+          "tool_error": 8
+        },
+        "rejected_calls": 8,
+        "rejected_edits": 2,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 10,
+        "first_successful_edit_seconds": 156.95044660568237,
+        "generation_usage": {
+          "usage_records": 35,
+          "metric_records_ge_2000": 2,
+          "max_completion_tokens": 2209,
+          "observed_completion_tokens": 12317,
+          "final_completion_tokens": 12317,
+          "summary_llm_calls": 35,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_15589",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 337.1124408400001,
+      "wall_seconds": 337.3,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_15589.json",
+        "sha256": "c38a74492fbd392fdb5dabec7479f6f26f61de0d218543c63482d665946214ff"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 36
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 20,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 398,
+          "observed_completion_tokens": 6667,
+          "final_completion_tokens": 6667,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_3006",
+      "repo": "rich",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 116.0657387579995,
+      "wall_seconds": 116.1,
+      "total_llm_calls": 18,
+      "tool_calls": 15,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 558,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_3006.json",
+        "sha256": "5e3b6f7bf617811bd594df8c0444298872ee14e382c3622733c92c323d225d7e"
+      },
+      "trace_metrics": {
+        "calls": 17,
+        "observation_kinds": {
+          "tool_error": 3,
+          "ok": 14
+        },
+        "rejected_calls": 3,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 5,
+        "first_successful_edit_seconds": 44.51775574684143,
+        "generation_usage": {
+          "usage_records": 18,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 582,
+          "observed_completion_tokens": 2488,
+          "final_completion_tokens": 2488,
+          "summary_llm_calls": 18,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            20
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_3006",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 541.760285329,
+      "wall_seconds": 541.8,
+      "total_llm_calls": 36,
+      "tool_calls": 34,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_3006.json",
+        "sha256": "16544dce1262bea3eeee48e820c47411c2e34c59ed64355b0195cdbfa7080898"
+      },
+      "trace_metrics": {
+        "calls": 35,
+        "observation_kinds": {
+          "tool_error": 3,
+          "ok": 32
+        },
+        "rejected_calls": 3,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 21,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 36,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 8192,
+          "observed_completion_tokens": 12013,
+          "final_completion_tokens": 12013,
+          "summary_llm_calls": 36,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14430",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 314.9464808039993,
+      "wall_seconds": 315.1,
+      "total_llm_calls": 26,
+      "tool_calls": 22,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 710,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14430.json",
+        "sha256": "80f612be3fc8478b018b241f76ef2f695747f6cfa84abfd40a4375815992a870"
+      },
+      "trace_metrics": {
+        "calls": 25,
+        "observation_kinds": {
+          "ok": 24,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 6,
+        "first_successful_edit_seconds": 153.14762043952942,
+        "generation_usage": {
+          "usage_records": 26,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 3135,
+          "observed_completion_tokens": 6769,
+          "final_completion_tokens": 6769,
+          "summary_llm_calls": 26,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            28
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14430",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 499.03554715799964,
+      "wall_seconds": 499.2,
+      "total_llm_calls": 39,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14430.json",
+        "sha256": "1a9b66ce7602b3ee52288592f5fa93f226a2da1e5e49c6594e4737da59ab75f1"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 34,
+          "tool_error": 3
+        },
+        "rejected_calls": 3,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 39,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 8192,
+          "observed_completion_tokens": 10811,
+          "final_completion_tokens": 10811,
+          "summary_llm_calls": 39,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14485",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 490.9811656459997,
+      "wall_seconds": 491.1,
+      "total_llm_calls": 36,
+      "tool_calls": 34,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 3190,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14485.json",
+        "sha256": "8237475059ed23da798b5535b5acd0f91554caf92bd06ef848282dad8fcf7b53"
+      },
+      "trace_metrics": {
+        "calls": 35,
+        "observation_kinds": {
+          "ok": 30,
+          "tool_error": 5
+        },
+        "rejected_calls": 5,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 14,
+        "first_successful_edit_seconds": 90.71014475822449,
+        "generation_usage": {
+          "usage_records": 36,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 2178,
+          "observed_completion_tokens": 9443,
+          "final_completion_tokens": 9443,
+          "summary_llm_calls": 36,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            38
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14485",
+      "repo": "fastapi",
+      "outcome": "FAIL_BUDGET",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 79.67319564900026,
+      "wall_seconds": 79.7,
+      "total_llm_calls": 37,
+      "tool_calls": 36,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded tool call budget (36 calls)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14485.json",
+        "sha256": "96d8a30c7b781545f9b901583ba3a2f5106db83a39d4bee9e521d31b7247122a"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 2,
+          "tool_error": 34
+        },
+        "rejected_calls": 34,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 276,
+          "observed_completion_tokens": 1852,
+          "final_completion_tokens": 1852,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_4075",
+      "repo": "rich",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 469.02889086399955,
+      "wall_seconds": 469.1,
+      "total_llm_calls": 39,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 224,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_4075.json",
+        "sha256": "58a286da09ae9679441b262d393940ded48ec8b9669355dadb22795f08c7439f"
+      },
+      "trace_metrics": {
+        "calls": 38,
+        "observation_kinds": {
+          "ok": 36,
+          "tool_error": 2
+        },
+        "rejected_calls": 2,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 4,
+        "first_successful_edit_seconds": 25.714092254638672,
+        "generation_usage": {
+          "usage_records": 39,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1902,
+          "observed_completion_tokens": 9569,
+          "final_completion_tokens": 9569,
+          "summary_llm_calls": 39,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            41
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_4075",
+      "repo": "rich",
+      "outcome": "FAIL_BUDGET",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 438.9002064770002,
+      "wall_seconds": 438.9,
+      "total_llm_calls": 37,
+      "tool_calls": 36,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded tool call budget (36 calls)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_4075.json",
+        "sha256": "49031e4046590c6f72fec4db5efc150d33e63224b9fb486837f73514aed8fd33"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 35,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 8192,
+          "observed_completion_tokens": 9447,
+          "final_completion_tokens": 9447,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_3454",
+      "repo": "rich",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 183.8765555959999,
+      "wall_seconds": 183.9,
+      "total_llm_calls": 18,
+      "tool_calls": 12,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 657,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_3454.json",
+        "sha256": "9546167bc6f5fcf632117961416da42378ea521c614c2455913b48827f68b54a"
+      },
+      "trace_metrics": {
+        "calls": 17,
+        "observation_kinds": {
+          "ok": 13,
+          "missing_parameter": 4
+        },
+        "rejected_calls": 4,
+        "rejected_edits": 4,
+        "identical_consecutive_repeat_calls": 2,
+        "has_failing_spiral": true,
+        "failing_spiral_calls": 3,
+        "wasted_retry_calls": 2,
+        "first_successful_edit_call": 4,
+        "first_successful_edit_seconds": 32.86058521270752,
+        "generation_usage": {
+          "usage_records": 18,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 592,
+          "observed_completion_tokens": 3428,
+          "final_completion_tokens": 3428,
+          "summary_llm_calls": 18,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            20
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_3454",
+      "repo": "rich",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 163.74348551399999,
+      "wall_seconds": 163.8,
+      "total_llm_calls": 18,
+      "tool_calls": 16,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 657,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_3454.json",
+        "sha256": "9c66f023c6a81ee73a3c3a188bb2800a3559d9c38e9001fa90c50aea7dc49522"
+      },
+      "trace_metrics": {
+        "calls": 17,
+        "observation_kinds": {
+          "ok": 16,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 10,
+        "first_successful_edit_seconds": 62.42921233177185,
+        "generation_usage": {
+          "usage_records": 18,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 315,
+          "observed_completion_tokens": 1369,
+          "final_completion_tokens": 1369,
+          "summary_llm_calls": 18,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "rich_3180",
+      "repo": "rich",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 628.2208000849996,
+      "wall_seconds": 628.2,
+      "total_llm_calls": 5,
+      "tool_calls": 5,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_rich_3180.json",
+        "sha256": "7d4126e8bd44c9df5f73807c20512dc79b4acea5e6ab05f284b144ef62045c7b"
+      },
+      "trace_metrics": {
+        "calls": 5,
+        "observation_kinds": {
+          "ok": 5
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 5,
+          "metric_records_ge_2000": 2,
+          "max_completion_tokens": 4143,
+          "observed_completion_tokens": 9603,
+          "final_completion_tokens": 9603,
+          "summary_llm_calls": 5,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "rich_3180",
+      "repo": "rich",
+      "outcome": "FAIL_BUDGET",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 91.06766825500017,
+      "wall_seconds": 91.1,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded tool call budget (36 calls)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_rich_3180.json",
+        "sha256": "9c8d24ef61dee8e0cdd8ab960522e8d59cc3ed7afab0328c0102dd42d35092fa"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 6,
+          "tool_error": 31
+        },
+        "rejected_calls": 31,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 23,
+        "has_failing_spiral": true,
+        "failing_spiral_calls": 24,
+        "wasted_retry_calls": 23,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 543,
+          "observed_completion_tokens": 1854,
+          "final_completion_tokens": 1854,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_13537",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 347.1309061390002,
+      "wall_seconds": 347.3,
+      "total_llm_calls": 22,
+      "tool_calls": 20,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 826,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_13537.json",
+        "sha256": "d64d3a69ffe999b61ea3371bb2c1121b1fd6b06462f1bdccc14347e3e4b2634c"
+      },
+      "trace_metrics": {
+        "calls": 21,
+        "observation_kinds": {
+          "ok": 17,
+          "tool_error": 4
+        },
+        "rejected_calls": 4,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 5,
+        "first_successful_edit_seconds": 158.1943438053131,
+        "generation_usage": {
+          "usage_records": 22,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 2526,
+          "observed_completion_tokens": 5757,
+          "final_completion_tokens": 5757,
+          "summary_llm_calls": 22,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            24
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_13537",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 269.1586114720003,
+      "wall_seconds": 269.3,
+      "total_llm_calls": 35,
+      "tool_calls": 33,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 1100,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_13537.json",
+        "sha256": "165cd6766d7266f91963fc1f349a90508e8f117e0b81324130506afb0ff44120"
+      },
+      "trace_metrics": {
+        "calls": 34,
+        "observation_kinds": {
+          "ok": 29,
+          "tool_error": 5
+        },
+        "rejected_calls": 5,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 24,
+        "first_successful_edit_seconds": 125.98133778572083,
+        "generation_usage": {
+          "usage_records": 35,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 718,
+          "observed_completion_tokens": 3665,
+          "final_completion_tokens": 3665,
+          "summary_llm_calls": 35,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_13713",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 347.97871707000013,
+      "wall_seconds": 348.1,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 3004,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_13713.json",
+        "sha256": "c58daeb938bfbe835ec5bc91abdd1174d58e47622a675cc3de3606d65fa48561"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 33,
+          "tool_error": 4
+        },
+        "rejected_calls": 4,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 25,
+        "first_successful_edit_seconds": 282.7423930168152,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1597,
+          "observed_completion_tokens": 5507,
+          "final_completion_tokens": 5507,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            40
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_13713",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 246.06851318200006,
+      "wall_seconds": 246.2,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 491,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_13713.json",
+        "sha256": "13486ef71975add440b6a61a6d6c597dcc04ef06d59c843fefbab3e9488f3d3d"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 36,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 36,
+        "first_successful_edit_seconds": 233.97884464263916,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 934,
+          "observed_completion_tokens": 2529,
+          "final_completion_tokens": 2529,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_13786",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 793.6913728939999,
+      "wall_seconds": 793.8,
+      "total_llm_calls": 25,
+      "tool_calls": 25,
+      "test_exit_code": 1,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 6678,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_13786.json",
+        "sha256": "d6c7d8f0501d87d43a48eb08ff56315263b52fa9df2ec919d13e2906adb12a13"
+      },
+      "trace_metrics": {
+        "calls": 25,
+        "observation_kinds": {
+          "ok": 24,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 11,
+        "first_successful_edit_seconds": 218.03346610069275,
+        "generation_usage": {
+          "usage_records": 25,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1575,
+          "observed_completion_tokens": 9363,
+          "final_completion_tokens": 9363,
+          "summary_llm_calls": 25,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_13786",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 635.6261349530005,
+      "wall_seconds": 635.8,
+      "total_llm_calls": 29,
+      "tool_calls": 29,
+      "test_exit_code": 1,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 3051,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_13786.json",
+        "sha256": "4578358a00ac6a539246e82e58f45a8d9b9c40b4e12b70aa0ad7bc6bb96f6344"
+      },
+      "trace_metrics": {
+        "calls": 29,
+        "observation_kinds": {
+          "ok": 20,
+          "tool_error": 9
+        },
+        "rejected_calls": 9,
+        "rejected_edits": 9,
+        "identical_consecutive_repeat_calls": 5,
+        "has_failing_spiral": true,
+        "failing_spiral_calls": 5,
+        "wasted_retry_calls": 4,
+        "first_successful_edit_call": 15,
+        "first_successful_edit_seconds": 90.93727970123291,
+        "generation_usage": {
+          "usage_records": 29,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1478,
+          "observed_completion_tokens": 11463,
+          "final_completion_tokens": 11463,
+          "summary_llm_calls": 29,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_13920",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 508.7048498840004,
+      "wall_seconds": 508.8,
+      "total_llm_calls": 17,
+      "tool_calls": 15,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 3205,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_13920.json",
+        "sha256": "986c222d45e84fe26d1697381d48e66b95b86b4a5ed67ffd6976cf54a6ff2862"
+      },
+      "trace_metrics": {
+        "calls": 16,
+        "observation_kinds": {
+          "ok": 15,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 6,
+        "first_successful_edit_seconds": 335.3640158176422,
+        "generation_usage": {
+          "usage_records": 17,
+          "metric_records_ge_2000": 2,
+          "max_completion_tokens": 4323,
+          "observed_completion_tokens": 10487,
+          "final_completion_tokens": 10487,
+          "summary_llm_calls": 17,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            19
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_13920",
+      "repo": "fastapi",
+      "outcome": "FAIL_BUDGET",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 71.31569779700021,
+      "wall_seconds": 71.3,
+      "total_llm_calls": 37,
+      "tool_calls": 36,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded tool call budget (36 calls)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_13920.json",
+        "sha256": "b5715ef6c80592143035ab89d8fcc948d366560fd28929fc563dee77c8143dd4"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 2,
+          "tool_error": 34
+        },
+        "rejected_calls": 34,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 169,
+          "observed_completion_tokens": 1291,
+          "final_completion_tokens": 1291,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14186",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 635.2352354370005,
+      "wall_seconds": 635.3,
+      "total_llm_calls": 16,
+      "tool_calls": 16,
+      "test_exit_code": 2,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 1212,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14186.json",
+        "sha256": "c76ff61822d52a8d93289ce86b989a7f3c30250e3502d6b589d91e57d9adffff"
+      },
+      "trace_metrics": {
+        "calls": 16,
+        "observation_kinds": {
+          "ok": 16
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 16,
+        "first_successful_edit_seconds": 617.6265535354614,
+        "generation_usage": {
+          "usage_records": 16,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 5686,
+          "observed_completion_tokens": 13330,
+          "final_completion_tokens": 13330,
+          "summary_llm_calls": 16,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14186",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 260.90231689600023,
+      "wall_seconds": 261.0,
+      "total_llm_calls": 21,
+      "tool_calls": 19,
+      "test_exit_code": 2,
+      "error_message": null,
+      "patch_chars": 2866,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14186.json",
+        "sha256": "e0c1292bdc478eb6b63ab22d71dd76d367361b50541db443c9d11bd20056312a"
+      },
+      "trace_metrics": {
+        "calls": 20,
+        "observation_kinds": {
+          "ok": 20
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 19,
+        "first_successful_edit_seconds": 217.06536436080933,
+        "generation_usage": {
+          "usage_records": 21,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 3725,
+          "observed_completion_tokens": 4515,
+          "final_completion_tokens": 4515,
+          "summary_llm_calls": 21,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14258",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 634.6042793779998,
+      "wall_seconds": 634.7,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 2121,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14258.json",
+        "sha256": "b6b14a9828a8bdd3201545761594244315669af243a17a9b4a9f21476f583075"
+      },
+      "trace_metrics": {
+        "calls": 38,
+        "observation_kinds": {
+          "ok": 33,
+          "tool_error": 5
+        },
+        "rejected_calls": 5,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 14,
+        "first_successful_edit_seconds": 107.71541452407837,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1027,
+          "observed_completion_tokens": 6611,
+          "final_completion_tokens": 6611,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14258",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 416.73346778199993,
+      "wall_seconds": 416.9,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14258.json",
+        "sha256": "4bd173e8d750c8cef9d7c9142d090f8d79db15ca68361f0ca30c359040f56457"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 14,
+          "tool_error": 23
+        },
+        "rejected_calls": 23,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 8192,
+          "observed_completion_tokens": 9421,
+          "final_completion_tokens": 9421,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14262",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 875.5219262119999,
+      "wall_seconds": 875.6,
+      "total_llm_calls": 35,
+      "tool_calls": 35,
+      "test_exit_code": 2,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 4055,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14262.json",
+        "sha256": "a6743a4b96ef8b5234e6d71dfb1988aa1c697b925e9714d264bea03c895a7c6f"
+      },
+      "trace_metrics": {
+        "calls": 35,
+        "observation_kinds": {
+          "ok": 33,
+          "tool_error": 2
+        },
+        "rejected_calls": 2,
+        "rejected_edits": 2,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 17,
+        "first_successful_edit_seconds": 196.96187901496887,
+        "generation_usage": {
+          "usage_records": 35,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 3682,
+          "observed_completion_tokens": 10319,
+          "final_completion_tokens": 10319,
+          "summary_llm_calls": 35,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14262",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 577.8642493059997,
+      "wall_seconds": 578.0,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 2,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14262.json",
+        "sha256": "783659ea3545f5fb269a387e1cbd3d2765480af9fc463edc1092904b95389f47"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 36
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1284,
+          "observed_completion_tokens": 2728,
+          "final_completion_tokens": 2728,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14266",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 393.3821147239996,
+      "wall_seconds": 393.5,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 1312,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14266.json",
+        "sha256": "78fb061f127479589f4f8aac7d902388edb9ab58f5ca7ff3d2c8737e55948a9b"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 35,
+          "tool_error": 2
+        },
+        "rejected_calls": 2,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 7,
+        "first_successful_edit_seconds": 66.73839163780212,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1161,
+          "observed_completion_tokens": 6248,
+          "final_completion_tokens": 6248,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            40
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14266",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 227.11631153000053,
+      "wall_seconds": 227.2,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14266.json",
+        "sha256": "891d4074668b1fd07404f2cba5edcffce42be81cac3160a894a860272b97cc07"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 36,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 226,
+          "observed_completion_tokens": 1591,
+          "final_completion_tokens": 1591,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14297",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 610.0285468159991,
+      "wall_seconds": 610.1,
+      "total_llm_calls": 37,
+      "tool_calls": 34,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 2936,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14297.json",
+        "sha256": "3d4a897cfe56cbe2fc201f705a34df2aeedbef2b3ae7095da8d198df2ec0eb4d"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 29,
+          "tool_error": 6,
+          "missing_parameter": 1
+        },
+        "rejected_calls": 7,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 3,
+        "first_successful_edit_seconds": 68.32201218605042,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1425,
+          "observed_completion_tokens": 10745,
+          "final_completion_tokens": 10745,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            39
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14297",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 407.93757708499925,
+      "wall_seconds": 408.1,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14297.json",
+        "sha256": "5aa692083953a04022c52aa3025f1f420594960882c0743a799a789c10995441"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 35,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 26,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 492,
+          "observed_completion_tokens": 6742,
+          "final_completion_tokens": 6742,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14303",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 175.36091985999974,
+      "wall_seconds": 175.5,
+      "total_llm_calls": 18,
+      "tool_calls": 14,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 745,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14303.json",
+        "sha256": "13be0aad7cb246dbeb3d6f032f7b350fd25fd19391011efc7d4c464c01a75faf"
+      },
+      "trace_metrics": {
+        "calls": 17,
+        "observation_kinds": {
+          "ok": 17
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 1,
+        "first_successful_edit_seconds": 17.652910232543945,
+        "generation_usage": {
+          "usage_records": 18,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 965,
+          "observed_completion_tokens": 3830,
+          "final_completion_tokens": 3830,
+          "summary_llm_calls": 18,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            20
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14303",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 61.60641032100011,
+      "wall_seconds": 61.7,
+      "total_llm_calls": 9,
+      "tool_calls": 7,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 1674,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14303.json",
+        "sha256": "078cbe1213374fe49b561395f5649b71c68dfd94ad7844b7f9b579f839af75d9"
+      },
+      "trace_metrics": {
+        "calls": 8,
+        "observation_kinds": {
+          "ok": 8
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 2,
+        "first_successful_edit_seconds": 22.371252059936523,
+        "generation_usage": {
+          "usage_records": 9,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 267,
+          "observed_completion_tokens": 1071,
+          "final_completion_tokens": 1071,
+          "summary_llm_calls": 9,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14306",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 499.13573187400016,
+      "wall_seconds": 499.3,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 3901,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14306.json",
+        "sha256": "e1ca88172b046b4a9f103c7fc342ff2d37b3b95a640068974f5392c8a0affe2b"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 34,
+          "tool_error": 3
+        },
+        "rejected_calls": 3,
+        "rejected_edits": 1,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 21,
+        "first_successful_edit_seconds": 246.35638785362244,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 1599,
+          "observed_completion_tokens": 9374,
+          "final_completion_tokens": 9374,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            40
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14306",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 115.68753946300058,
+      "wall_seconds": 115.8,
+      "total_llm_calls": 34,
+      "tool_calls": 32,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 1197,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14306.json",
+        "sha256": "b548ebe304e71d9f077632d1a1c1f1fb4a8fae2343992e24fb9d50afa1aa4718"
+      },
+      "trace_metrics": {
+        "calls": 33,
+        "observation_kinds": {
+          "ok": 33
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 31,
+        "first_successful_edit_seconds": 95.69969320297241,
+        "generation_usage": {
+          "usage_records": 34,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 219,
+          "observed_completion_tokens": 1689,
+          "final_completion_tokens": 1689,
+          "summary_llm_calls": 34,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14360",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 635.0493528959996,
+      "wall_seconds": 635.2,
+      "total_llm_calls": 19,
+      "tool_calls": 19,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 4091,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14360.json",
+        "sha256": "2f564d1038b07302353a48fc11908f89a8353d88010947f3af38db47e9d614c5"
+      },
+      "trace_metrics": {
+        "calls": 19,
+        "observation_kinds": {
+          "ok": 19
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 9,
+        "first_successful_edit_seconds": 343.1697700023651,
+        "generation_usage": {
+          "usage_records": 19,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 3314,
+          "observed_completion_tokens": 13301,
+          "final_completion_tokens": 13301,
+          "summary_llm_calls": 19,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14360",
+      "repo": "fastapi",
+      "outcome": "PASS",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 114.92686879800021,
+      "wall_seconds": 115.1,
+      "total_llm_calls": 30,
+      "tool_calls": 28,
+      "test_exit_code": 0,
+      "error_message": null,
+      "patch_chars": 635,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14360.json",
+        "sha256": "5c55d8cc595e3269c1f20f846f1d1cea17e71ce4cedad6b4037ecb7788ea79fb"
+      },
+      "trace_metrics": {
+        "calls": 29,
+        "observation_kinds": {
+          "ok": 29
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 28,
+        "first_successful_edit_seconds": 75.30589008331299,
+        "generation_usage": {
+          "usage_records": 30,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 310,
+          "observed_completion_tokens": 1438,
+          "final_completion_tokens": 1438,
+          "summary_llm_calls": 30,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14371",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 385.7486499739998,
+      "wall_seconds": 385.9,
+      "total_llm_calls": 31,
+      "tool_calls": 28,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 439,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14371.json",
+        "sha256": "323dcdeb88f23ec7705c0984ea36dfeb6478880d288d167ec10d97d583df28d5"
+      },
+      "trace_metrics": {
+        "calls": 30,
+        "observation_kinds": {
+          "ok": 26,
+          "tool_error": 4
+        },
+        "rejected_calls": 4,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 16,
+        "first_successful_edit_seconds": 178.15951824188232,
+        "generation_usage": {
+          "usage_records": 31,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 2598,
+          "observed_completion_tokens": 7356,
+          "final_completion_tokens": 7356,
+          "summary_llm_calls": 31,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            33
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14371",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 129.47933780600033,
+      "wall_seconds": 129.6,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14371.json",
+        "sha256": "74d8483022b486549247697f2f994dee365dbfd03bfc66caab4f15001c5bee44"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 36
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 9,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 253,
+          "observed_completion_tokens": 1525,
+          "final_completion_tokens": 1525,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14448",
+      "repo": "fastapi",
+      "outcome": "FAIL_TIMEOUT",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 636.2538558100005,
+      "wall_seconds": 636.4,
+      "total_llm_calls": 19,
+      "tool_calls": 19,
+      "test_exit_code": 1,
+      "error_message": "Agent exceeded session timeout (10.4 min)",
+      "patch_chars": 6176,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14448.json",
+        "sha256": "8f5ef3cae05568568c8e7bf6a61a3c8668f1f4d38979b95447f48f3ec67b7349"
+      },
+      "trace_metrics": {
+        "calls": 19,
+        "observation_kinds": {
+          "ok": 18,
+          "tool_error": 1
+        },
+        "rejected_calls": 1,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 12,
+        "first_successful_edit_seconds": 370.3235900402069,
+        "generation_usage": {
+          "usage_records": 19,
+          "metric_records_ge_2000": 3,
+          "max_completion_tokens": 4131,
+          "observed_completion_tokens": 15574,
+          "final_completion_tokens": 15574,
+          "summary_llm_calls": 19,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14448",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 106.07081955300055,
+      "wall_seconds": 106.2,
+      "total_llm_calls": 37,
+      "tool_calls": 35,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14448.json",
+        "sha256": "828733230a0c648ec44e7af151fe73a9d27562a582d81f7fa40038fccf4b02f1"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 36
+        },
+        "rejected_calls": 0,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 23,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 0,
+          "max_completion_tokens": 323,
+          "observed_completion_tokens": 1944,
+          "final_completion_tokens": 1944,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36",
+      "task": "fastapi_14455",
+      "repo": "fastapi",
+      "outcome": "FAIL",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 482.59639248200074,
+      "wall_seconds": 482.7,
+      "total_llm_calls": 38,
+      "tool_calls": 36,
+      "test_exit_code": 1,
+      "error_message": null,
+      "patch_chars": 4126,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36\\traces\\trace_fastapi_14455.json",
+        "sha256": "8761a4f88d3f2f6532678bfa986472e2c8b5eebc5162ce3541f872dce969fd49"
+      },
+      "trace_metrics": {
+        "calls": 37,
+        "observation_kinds": {
+          "ok": 33,
+          "tool_error": 4
+        },
+        "rejected_calls": 4,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 0,
+        "has_failing_spiral": false,
+        "failing_spiral_calls": 0,
+        "wasted_retry_calls": 0,
+        "first_successful_edit_call": 15,
+        "first_successful_edit_seconds": 122.21253108978271,
+        "generation_usage": {
+          "usage_records": 38,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 2372,
+          "observed_completion_tokens": 11832,
+          "final_completion_tokens": 11832,
+          "summary_llm_calls": 38,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [
+            40
+          ],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    },
+    {
+      "bundle": "bf-tools36-lora",
+      "task": "fastapi_14455",
+      "repo": "fastapi",
+      "outcome": "FAIL_BUDGET",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 394.18302842900084,
+      "wall_seconds": 394.2,
+      "total_llm_calls": 37,
+      "tool_calls": 36,
+      "test_exit_code": -1,
+      "error_message": "Agent exceeded tool call budget (36 calls)",
+      "patch_chars": 0,
+      "trace": {
+        "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\colab-bench\\lora-v9-20261012\\results\\bf-tools36-lora\\traces\\trace_fastapi_14455.json",
+        "sha256": "bc852a0112ef4a4b11c9ed0421923c14ed491358035f557542234f968ccadcbe"
+      },
+      "trace_metrics": {
+        "calls": 36,
+        "observation_kinds": {
+          "ok": 3,
+          "tool_error": 33
+        },
+        "rejected_calls": 33,
+        "rejected_edits": 0,
+        "identical_consecutive_repeat_calls": 31,
+        "has_failing_spiral": true,
+        "failing_spiral_calls": 32,
+        "wasted_retry_calls": 31,
+        "first_successful_edit_call": null,
+        "first_successful_edit_seconds": null,
+        "generation_usage": {
+          "usage_records": 37,
+          "metric_records_ge_2000": 1,
+          "max_completion_tokens": 8192,
+          "observed_completion_tokens": 9739,
+          "final_completion_tokens": 9739,
+          "summary_llm_calls": 37,
+          "ambiguous_metric_steps": [],
+          "agent_steps_without_usage": [],
+          "cross_event_merged_steps": [],
+          "final_total_reconciles": true,
+          "usage_record_count_consistent_with_calls": true
+        }
+      }
+    }
+  ],
+  "shared_vllm_window_not_attributed_to_arms": {
+    "vllm:prefix_cache_queries_total": 18240636.0,
+    "vllm:prefix_cache_hits_total": 16623136.0,
+    "vllm:prompt_tokens_total": 18240636.0,
+    "vllm:prompt_tokens_by_source_total": 18240636.0,
+    "vllm:prompt_tokens_cached_total": 16623136.0,
+    "vllm:generation_tokens_total": 486988.0,
+    "vllm:request_success_total": 2084.0,
+    "vllm:request_prompt_tokens_bucket": 5854.0,
+    "vllm:request_prompt_tokens_count": 2084.0,
+    "vllm:request_prompt_tokens_sum": 18117153.0,
+    "vllm:request_generation_tokens_bucket": 18113.0,
+    "vllm:request_generation_tokens_count": 2084.0,
+    "vllm:request_generation_tokens_sum": 481161.0,
+    "vllm:iteration_tokens_total_bucket": 1206394.0,
+    "vllm:iteration_tokens_total_count": 94379.0,
+    "vllm:iteration_tokens_total_sum": 18727624.0,
+    "vllm:request_max_num_generation_tokens_bucket": 18113.0,
+    "vllm:request_max_num_generation_tokens_count": 2084.0,
+    "vllm:request_max_num_generation_tokens_sum": 481161.0,
+    "vllm:request_params_n_bucket": 12504.0,
+    "vllm:request_params_n_count": 2084.0,
+    "vllm:request_params_n_sum": 2084.0,
+    "vllm:request_params_max_tokens_bucket": 6088.0,
+    "vllm:request_params_max_tokens_count": 2084.0,
+    "vllm:request_params_max_tokens_sum": 18851709.0,
+    "vllm:time_to_first_token_seconds_bucket": 28484.0,
+    "vllm:time_to_first_token_seconds_count": 2094.0,
+    "vllm:time_to_first_token_seconds_sum": 1264.3314409255981,
+    "vllm:inter_token_latency_seconds_bucket": 8666442.0,
+    "vllm:inter_token_latency_seconds_count": 484894.0,
+    "vllm:inter_token_latency_seconds_sum": 20347.13358515533,
+    "vllm:request_time_per_output_token_seconds_bucket": 37070.0,
+    "vllm:request_time_per_output_token_seconds_count": 2084.0,
+    "vllm:request_time_per_output_token_seconds_sum": 89.78411667045216,
+    "vllm:e2e_request_latency_seconds_bucket": 30917.0,
+    "vllm:e2e_request_latency_seconds_count": 2084.0,
+    "vllm:e2e_request_latency_seconds_sum": 21343.05232357979,
+    "vllm:request_queue_time_seconds_bucket": 45805.0,
+    "vllm:request_queue_time_seconds_count": 2084.0,
+    "vllm:request_queue_time_seconds_sum": 17.111439618998702,
+    "vllm:request_inference_time_seconds_bucket": 31045.0,
+    "vllm:request_inference_time_seconds_count": 2084.0,
+    "vllm:request_inference_time_seconds_sum": 21187.444405104015,
+    "vllm:request_prefill_time_seconds_bucket": 43199.0,
+    "vllm:request_prefill_time_seconds_count": 2084.0,
+    "vllm:request_prefill_time_seconds_sum": 1096.6431416869946,
+    "vllm:request_decode_time_seconds_bucket": 32015.0,
+    "vllm:request_decode_time_seconds_count": 2084.0,
+    "vllm:request_decode_time_seconds_sum": 20090.801263417008,
+    "vllm:request_prefill_kv_computed_tokens_bucket": 14512.0,
+    "vllm:request_prefill_kv_computed_tokens_count": 2084.0,
+    "vllm:request_prefill_kv_computed_tokens_sum": 1606721.0
+  },
+  "caveats": [
+    "Descriptive development comparison on 32 exposed tasks in two repositories; no promotion or upload authorization.",
+    "A100 proxy with six request slots and time_scale1.3, not hosted four-L4 hardware; verifier240s versus reported hosted300s.",
+    "Missing, skipped, error and unverified rows remain in the scheduled denominator and are excluded from valid paired outcomes.",
+    "Length rates describe metric-bearing ATIF records, a per-generation proxy only when usage-record count matches reported model calls, final totals reconcile, and no cross-event tool-usage merge is detected. ATIF llm_call_count defaults to1 and does not independently prove one generation; agent steps without usage are reported separately.",
+    "Summary total_tokens is not used: prior artifacts contain zero despite nonzero trace usage. Shared vLLM counters cannot identify arm tokens.",
+    "First successful edit means a write/edit observation classified as ok, not proof that the resulting patch is correct.",
+    "Failing spiral means at least three identical consecutive failing calls; wasted retries are length minus one, unlike the historical heldout_compare metric."
+  ]
+}

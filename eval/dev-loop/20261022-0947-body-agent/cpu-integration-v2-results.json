@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "task": "synthetic_widget_20261022",
+      "arm": "control",
+      "state": "PASS",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 1.936239944999997,
+      "agent_error": null,
+      "patch_sha256": "3cc3634b198435252ddc23b86b14df453626fd1c605f9f5cda9fff161f553706",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "2 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "186a1ee68ec1722ab750da273b0c8797e80533e08d2d2af0ac6f831bd89ae258"
+      },
+      "seconds": 3.4508329119999956,
+      "synthetic_calls": 5,
+      "process_exit": 0
+    },
+    {
+      "task": "synthetic_widget_20261022",
+      "arm": "candidate",
+      "state": "PASS",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 1.9994427409999957,
+      "agent_error": null,
+      "patch_sha256": "3cc3634b198435252ddc23b86b14df453626fd1c605f9f5cda9fff161f553706",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "2 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "7e41a01bd1b228b572acb797d232245e8e6af443c5153b48b710b0682b5ce038"
+      },
+      "seconds": 3.5668953390000127,
+      "synthetic_calls": 7,
+      "process_exit": 0
+    }
+  ],
+  "ready": true,
+  "inference_calls": 0
+}

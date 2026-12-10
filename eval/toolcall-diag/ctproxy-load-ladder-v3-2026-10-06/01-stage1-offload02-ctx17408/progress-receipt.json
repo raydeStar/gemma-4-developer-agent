@@ -1,0 +1,1910 @@
+{
+  "label": "CT-PROXY",
+  "name": "01-stage1-offload02-ctx17408",
+  "owner_pid": 10206,
+  "started_utc": "2026-10-06T22:42:29.854383+00:00",
+  "offload_GiB": 2,
+  "context": 17408,
+  "achieved_context": null,
+  "baseline": {
+    "at_utc": "2026-10-06T22:42:29.659421+00:00",
+    "exit_code": 0,
+    "raw_NVML": "24564, 1077, 23062, 5",
+    "total_MiB": 24564.0,
+    "used_MiB": 1077.0,
+    "free_MiB": 23062.0,
+    "utilization_percent": 5.0,
+    "Linux_compute_processes_raw": "",
+    "Windows_GPU_owners_table": "Tue Oct  6 16:42:29 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 596.21                 Driver Version: 596.21         CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090      WDDM  |   00000000:01:00.0  On |                  Off |\n|  0%   43C    P8             15W /  450W |    1077MiB /  24564MiB |      5%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A           12640    C+G   ...xyewy\\ShellExperienceHost.exe      N/A      |\n|    0   N/A  N/A           14556    C+G   C:\\Windows\\explorer.exe               N/A      |\n|    0   N/A  N/A           14696    C+G   ...indows\\System32\\ShellHost.exe      N/A      |\n|    0   N/A  N/A           15040    C+G   ...2txyewy\\CrossDeviceResume.exe      N/A      |\n|    0   N/A  N/A           15088    C+G   ...cw5n1h2txyewy\\WidgetBoard.exe      N/A      |\n|    0   N/A  N/A           16092    C+G   ..._cw5n1h2txyewy\\SearchHost.exe      N/A      |\n|    0   N/A  N/A           16232    C+G   ...y\\StartMenuExperienceHost.exe      N/A      |\n|    0   N/A  N/A           18780    C+G   ....0.4258.53\\msedgewebview2.exe      N/A      |\n|    0   N/A  N/A           20108    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           20344    C+G   ...r\\frontend\\Docker Desktop.exe      N/A      |\n|    0   N/A  N/A           21496    C+G   ...5n1h2txyewy\\TextInputHost.exe      N/A      |\n|    0   N/A  N/A           22352    C+G   ...__kzh8wxbdkxb8p\\DCv2\\DCv2.exe      N/A      |\n|    0   N/A  N/A           22612    C+G   ...cord\\app-1.0.9261\\Discord.exe      N/A      |\n|    0   N/A  N/A           22988    C+G   ...grams\\Greenshot\\Greenshot.exe      N/A      |\n|    0   N/A  N/A           26416    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           29200    C+G   ...s\\Mozilla Firefox\\firefox.exe      N/A      |\n|    0   N/A  N/A           31856    C+G   ...\\codex-computer-use-swift.exe      N/A      |\n|    0   N/A  N/A           32248    C+G   ...s\\Mozilla Firefox\\firefox.exe      N/A      |\n|    0   N/A  N/A           32560    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n",
+    "Windows_owners": [
+      {
+        "pid": 12640,
+        "type": "C+G",
+        "name": "...xyewy\\ShellExperienceHost.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 14556,
+        "type": "C+G",
+        "name": "C:\\Windows\\explorer.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 14696,
+        "type": "C+G",
+        "name": "...indows\\System32\\ShellHost.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 15040,
+        "type": "C+G",
+        "name": "...2txyewy\\CrossDeviceResume.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 15088,
+        "type": "C+G",
+        "name": "...cw5n1h2txyewy\\WidgetBoard.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 16092,
+        "type": "C+G",
+        "name": "..._cw5n1h2txyewy\\SearchHost.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 16232,
+        "type": "C+G",
+        "name": "...y\\StartMenuExperienceHost.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 18780,
+        "type": "C+G",
+        "name": "....0.4258.53\\msedgewebview2.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 20108,
+        "type": "C+G",
+        "name": "..._pzs8sxrjxfjjc\\app\\claude.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 20344,
+        "type": "C+G",
+        "name": "...r\\frontend\\Docker Desktop.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 21496,
+        "type": "C+G",
+        "name": "...5n1h2txyewy\\TextInputHost.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 22352,
+        "type": "C+G",
+        "name": "...__kzh8wxbdkxb8p\\DCv2\\DCv2.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 22612,
+        "type": "C+G",
+        "name": "...cord\\app-1.0.9261\\Discord.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 22988,
+        "type": "C+G",
+        "name": "...grams\\Greenshot\\Greenshot.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 26416,
+        "type": "C+G",
+        "name": "..._pzs8sxrjxfjjc\\app\\claude.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 29200,
+        "type": "C+G",
+        "name": "...s\\Mozilla Firefox\\firefox.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 31856,
+        "type": "C+G",
+        "name": "...\\codex-computer-use-swift.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 32248,
+        "type": "C+G",
+        "name": "...s\\Mozilla Firefox\\firefox.exe",
+        "MiB": "N/A"
+      },
+      {
+        "pid": 32560,
+        "type": "C+G",
+        "name": "...2p2nqsd0c76g0\\app\\ChatGPT.exe",
+        "MiB": "N/A"
+      }
+    ],
+    "owner_memory_limit": "WDDM per-process resident MiB may be N/A; no inferred attribution."
+  },
+  "admission_precheck": {
+    "pass": true,
+    "failure_class": null,
+    "free_GiB": 22.521484375,
+    "total_GiB": 23.98828125,
+    "required_free_GiB": 21.839453125000002,
+    "utilization": 0.9,
+    "margin_GiB": 0.25
+  },
+  "state": {
+    "label": "CT-PROXY",
+    "stage": "LOAD_STARTED",
+    "runner_pid": 10217,
+    "started_utc": "2026-10-06T22:42:29.927159+00:00",
+    "rows": [],
+    "viability": "NOT_RUN",
+    "offload_GiB": 2,
+    "context": 17408,
+    "task_episodes": 0,
+    "graders": 0,
+    "model_load_attempts": 1,
+    "receipt_files_written": 0,
+    "coverage_hook": "REMOVED_ENTIRELY",
+    "config": {
+      "model": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-execution-2026-10-06/checkpoint-v2",
+      "tokenizer": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-execution-2026-10-06/checkpoint-v2",
+      "dtype": "bfloat16",
+      "tensor_parallel_size": 1,
+      "max_model_len": 17408,
+      "max_num_seqs": 1,
+      "enforce_eager": true,
+      "enable_prefix_caching": false,
+      "enable_chunked_prefill": true,
+      "max_num_batched_tokens": 2048,
+      "gpu_memory_utilization": 0.9,
+      "cpu_offload_gb": 2,
+      "kv_cache_dtype": "auto",
+      "speculative_config": null,
+      "enable_lora": true,
+      "max_loras": 8,
+      "max_lora_rank": 128,
+      "max_logprobs": -1,
+      "logprobs_mode": "raw_logprobs",
+      "trust_remote_code": false,
+      "limit_mm_per_prompt": {
+        "image": 0,
+        "video": 0
+      }
+    },
+    "torch_build": "2.10.0+cu128",
+    "cuda_version": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 4090",
+    "framework_free_total_before_bytes": [
+      24104665088,
+      25756696576
+    ],
+    "load_started_utc": "2026-10-06T22:42:35.646916+00:00"
+  },
+  "physical_GPU_samples": [
+    {
+      "at_utc": "2026-10-06T22:42:29.943136+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 1076, 23063, 5",
+      "total_MiB": 24564.0,
+      "used_MiB": 1076.0,
+      "free_MiB": 23063.0,
+      "utilization_percent": 5.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:32.078812+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 1066, 23073, 7",
+      "total_MiB": 24564.0,
+      "used_MiB": 1066.0,
+      "free_MiB": 23073.0,
+      "utilization_percent": 7.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:34.240143+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 792, 23347, 5",
+      "total_MiB": 24564.0,
+      "used_MiB": 792.0,
+      "free_MiB": 23347.0,
+      "utilization_percent": 5.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:36.312167+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 1180, 22959, 1",
+      "total_MiB": 24564.0,
+      "used_MiB": 1180.0,
+      "free_MiB": 22959.0,
+      "utilization_percent": 1.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:38.390149+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 1180, 22959, 1",
+      "total_MiB": 24564.0,
+      "used_MiB": 1180.0,
+      "free_MiB": 22959.0,
+      "utilization_percent": 1.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:40.465948+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 1170, 22969, 1",
+      "total_MiB": 24564.0,
+      "used_MiB": 1170.0,
+      "free_MiB": 22969.0,
+      "utilization_percent": 1.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:42.532453+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 1193, 22946, 2",
+      "total_MiB": 24564.0,
+      "used_MiB": 1193.0,
+      "free_MiB": 22946.0,
+      "utilization_percent": 2.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:44.621026+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 1200, 22939, 5",
+      "total_MiB": 24564.0,
+      "used_MiB": 1200.0,
+      "free_MiB": 22939.0,
+      "utilization_percent": 5.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:46.545160+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 5097, 19042, 35",
+      "total_MiB": 24564.0,
+      "used_MiB": 5097.0,
+      "free_MiB": 19042.0,
+      "utilization_percent": 35.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:48.612853+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21410, 2729, 2",
+      "total_MiB": 24564.0,
+      "used_MiB": 21410.0,
+      "free_MiB": 2729.0,
+      "utilization_percent": 2.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:50.679011+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21415, 2724, 2",
+      "total_MiB": 24564.0,
+      "used_MiB": 21415.0,
+      "free_MiB": 2724.0,
+      "utilization_percent": 2.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:52.743184+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21405, 2734, 2",
+      "total_MiB": 24564.0,
+      "used_MiB": 21405.0,
+      "free_MiB": 2734.0,
+      "utilization_percent": 2.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:54.812834+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21415, 2724, 7",
+      "total_MiB": 24564.0,
+      "used_MiB": 21415.0,
+      "free_MiB": 2724.0,
+      "utilization_percent": 7.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:56.881911+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21410, 2729, 12",
+      "total_MiB": 24564.0,
+      "used_MiB": 21410.0,
+      "free_MiB": 2729.0,
+      "utilization_percent": 12.0
+    },
+    {
+      "at_utc": "2026-10-06T22:42:58.951353+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21417, 2722, 12",
+      "total_MiB": 24564.0,
+      "used_MiB": 21417.0,
+      "free_MiB": 2722.0,
+      "utilization_percent": 12.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:01.053601+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21417, 2722, 6",
+      "total_MiB": 24564.0,
+      "used_MiB": 21417.0,
+      "free_MiB": 2722.0,
+      "utilization_percent": 6.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:03.119813+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21410, 2729, 17",
+      "total_MiB": 24564.0,
+      "used_MiB": 21410.0,
+      "free_MiB": 2729.0,
+      "utilization_percent": 17.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:05.206503+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21417, 2722, 35",
+      "total_MiB": 24564.0,
+      "used_MiB": 21417.0,
+      "free_MiB": 2722.0,
+      "utilization_percent": 35.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:07.282826+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21411, 2728, 14",
+      "total_MiB": 24564.0,
+      "used_MiB": 21411.0,
+      "free_MiB": 2728.0,
+      "utilization_percent": 14.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:09.342370+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21416, 2723, 23",
+      "total_MiB": 24564.0,
+      "used_MiB": 21416.0,
+      "free_MiB": 2723.0,
+      "utilization_percent": 23.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:11.422966+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21412, 2727, 15",
+      "total_MiB": 24564.0,
+      "used_MiB": 21412.0,
+      "free_MiB": 2727.0,
+      "utilization_percent": 15.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:13.502966+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21414, 2725, 19",
+      "total_MiB": 24564.0,
+      "used_MiB": 21414.0,
+      "free_MiB": 2725.0,
+      "utilization_percent": 19.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:15.566765+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21395, 2744, 14",
+      "total_MiB": 24564.0,
+      "used_MiB": 21395.0,
+      "free_MiB": 2744.0,
+      "utilization_percent": 14.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:17.457127+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21401, 2738, 22",
+      "total_MiB": 24564.0,
+      "used_MiB": 21401.0,
+      "free_MiB": 2738.0,
+      "utilization_percent": 22.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:19.514124+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21390, 2749, 16",
+      "total_MiB": 24564.0,
+      "used_MiB": 21390.0,
+      "free_MiB": 2749.0,
+      "utilization_percent": 16.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:21.610619+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21401, 2738, 18",
+      "total_MiB": 24564.0,
+      "used_MiB": 21401.0,
+      "free_MiB": 2738.0,
+      "utilization_percent": 18.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:23.667058+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21401, 2738, 14",
+      "total_MiB": 24564.0,
+      "used_MiB": 21401.0,
+      "free_MiB": 2738.0,
+      "utilization_percent": 14.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:25.728823+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21401, 2738, 18",
+      "total_MiB": 24564.0,
+      "used_MiB": 21401.0,
+      "free_MiB": 2738.0,
+      "utilization_percent": 18.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:27.791503+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21395, 2744, 16",
+      "total_MiB": 24564.0,
+      "used_MiB": 21395.0,
+      "free_MiB": 2744.0,
+      "utilization_percent": 16.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:29.856276+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21401, 2738, 18",
+      "total_MiB": 24564.0,
+      "used_MiB": 21401.0,
+      "free_MiB": 2738.0,
+      "utilization_percent": 18.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:31.936836+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21395, 2744, 15",
+      "total_MiB": 24564.0,
+      "used_MiB": 21395.0,
+      "free_MiB": 2744.0,
+      "utilization_percent": 15.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:33.991650+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21387, 2752, 20",
+      "total_MiB": 24564.0,
+      "used_MiB": 21387.0,
+      "free_MiB": 2752.0,
+      "utilization_percent": 20.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:36.053711+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21382, 2757, 15",
+      "total_MiB": 24564.0,
+      "used_MiB": 21382.0,
+      "free_MiB": 2757.0,
+      "utilization_percent": 15.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:38.122237+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21387, 2752, 17",
+      "total_MiB": 24564.0,
+      "used_MiB": 21387.0,
+      "free_MiB": 2752.0,
+      "utilization_percent": 17.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:40.191500+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21377, 2762, 12",
+      "total_MiB": 24564.0,
+      "used_MiB": 21377.0,
+      "free_MiB": 2762.0,
+      "utilization_percent": 12.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:42.295369+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21387, 2752, 15",
+      "total_MiB": 24564.0,
+      "used_MiB": 21387.0,
+      "free_MiB": 2752.0,
+      "utilization_percent": 15.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:44.369233+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21377, 2762, 11",
+      "total_MiB": 24564.0,
+      "used_MiB": 21377.0,
+      "free_MiB": 2762.0,
+      "utilization_percent": 11.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:46.276967+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21387, 2752, 13",
+      "total_MiB": 24564.0,
+      "used_MiB": 21387.0,
+      "free_MiB": 2752.0,
+      "utilization_percent": 13.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:48.355523+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21382, 2757, 12",
+      "total_MiB": 24564.0,
+      "used_MiB": 21382.0,
+      "free_MiB": 2757.0,
+      "utilization_percent": 12.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:50.433618+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21387, 2752, 12",
+      "total_MiB": 24564.0,
+      "used_MiB": 21387.0,
+      "free_MiB": 2752.0,
+      "utilization_percent": 12.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:52.513984+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21377, 2762, 13",
+      "total_MiB": 24564.0,
+      "used_MiB": 21377.0,
+      "free_MiB": 2762.0,
+      "utilization_percent": 13.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:54.614982+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21387, 2752, 7",
+      "total_MiB": 24564.0,
+      "used_MiB": 21387.0,
+      "free_MiB": 2752.0,
+      "utilization_percent": 7.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:56.717564+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21377, 2762, 12",
+      "total_MiB": 24564.0,
+      "used_MiB": 21377.0,
+      "free_MiB": 2762.0,
+      "utilization_percent": 12.0
+    },
+    {
+      "at_utc": "2026-10-06T22:43:58.786919+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 21389, 2750, 91",
+      "total_MiB": 24564.0,
+      "used_MiB": 21389.0,
+      "free_MiB": 2750.0,
+      "utilization_percent": 91.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:00.866628+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24117, 22, 94",
+      "total_MiB": 24564.0,
+      "used_MiB": 24117.0,
+      "free_MiB": 22.0,
+      "utilization_percent": 94.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:02.965145+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24103, 36, 60",
+      "total_MiB": 24564.0,
+      "used_MiB": 24103.0,
+      "free_MiB": 36.0,
+      "utilization_percent": 60.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:05.104161+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24082, 57, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24082.0,
+      "free_MiB": 57.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:07.181680+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24083, 56, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24083.0,
+      "free_MiB": 56.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:09.245884+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24087, 52, 97",
+      "total_MiB": 24564.0,
+      "used_MiB": 24087.0,
+      "free_MiB": 52.0,
+      "utilization_percent": 97.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:11.334818+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24096, 43, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24096.0,
+      "free_MiB": 43.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:13.408326+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24084, 55, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24084.0,
+      "free_MiB": 55.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:15.481515+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24098, 41, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24098.0,
+      "free_MiB": 41.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:17.378207+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24090, 49, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24090.0,
+      "free_MiB": 49.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:19.448880+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24095, 44, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24095.0,
+      "free_MiB": 44.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:21.507796+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24050, 89, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24050.0,
+      "free_MiB": 89.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:23.574337+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24055, 84, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24055.0,
+      "free_MiB": 84.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:25.648367+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24050, 89, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24050.0,
+      "free_MiB": 89.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:27.724356+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24055, 84, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24055.0,
+      "free_MiB": 84.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:29.796222+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24045, 94, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24045.0,
+      "free_MiB": 94.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:31.880174+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24055, 84, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24055.0,
+      "free_MiB": 84.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:33.965825+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24050, 89, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24050.0,
+      "free_MiB": 89.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:36.064915+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24055, 84, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24055.0,
+      "free_MiB": 84.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:38.145566+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24051, 88, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24051.0,
+      "free_MiB": 88.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:40.217197+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24055, 84, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24055.0,
+      "free_MiB": 84.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:42.280178+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24049, 90, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24049.0,
+      "free_MiB": 90.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:44.354336+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24058, 81, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24058.0,
+      "free_MiB": 81.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:46.238043+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24052, 87, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24052.0,
+      "free_MiB": 87.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:48.308869+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24058, 81, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24058.0,
+      "free_MiB": 81.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:50.373686+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24047, 92, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24047.0,
+      "free_MiB": 92.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:52.433059+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24058, 81, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24058.0,
+      "free_MiB": 81.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:54.498056+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24052, 87, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24052.0,
+      "free_MiB": 87.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:56.550985+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24058, 81, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24058.0,
+      "free_MiB": 81.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:44:58.614545+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24053, 86, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24053.0,
+      "free_MiB": 86.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:00.676270+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24058, 81, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24058.0,
+      "free_MiB": 81.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:02.245040+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24051, 88, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24051.0,
+      "free_MiB": 88.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:04.306261+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:06.373136+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24051, 88, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24051.0,
+      "free_MiB": 88.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:08.444139+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:10.522619+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24051, 88, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24051.0,
+      "free_MiB": 88.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:12.626468+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:14.725662+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24056, 83, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24056.0,
+      "free_MiB": 83.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:16.846556+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:18.907635+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:20.971036+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:23.040709+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:25.105776+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24055, 84, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24055.0,
+      "free_MiB": 84.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:27.182991+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:29.248404+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:31.326964+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24063, 76, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24063.0,
+      "free_MiB": 76.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:33.389974+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24063, 76, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24063.0,
+      "free_MiB": 76.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:35.452609+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24101, 38, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24101.0,
+      "free_MiB": 38.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:37.536742+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24098, 41, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24098.0,
+      "free_MiB": 41.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:39.617872+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24092, 47, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24092.0,
+      "free_MiB": 47.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:41.687638+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24085, 54, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24085.0,
+      "free_MiB": 54.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:43.758314+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24079, 60, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24079.0,
+      "free_MiB": 60.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:45.674341+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24111, 28, 99",
+      "total_MiB": 24564.0,
+      "used_MiB": 24111.0,
+      "free_MiB": 28.0,
+      "utilization_percent": 99.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:47.759939+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24106, 33, 99",
+      "total_MiB": 24564.0,
+      "used_MiB": 24106.0,
+      "free_MiB": 33.0,
+      "utilization_percent": 99.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:49.856443+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24104, 35, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24104.0,
+      "free_MiB": 35.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:51.905404+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24065, 74, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24065.0,
+      "free_MiB": 74.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:53.963244+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24061, 78, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24061.0,
+      "free_MiB": 78.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:56.043482+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24057, 82, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24057.0,
+      "free_MiB": 82.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:45:58.102333+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24079, 60, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24079.0,
+      "free_MiB": 60.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:00.159390+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24059, 80, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24059.0,
+      "free_MiB": 80.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:02.215271+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24070, 69, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24070.0,
+      "free_MiB": 69.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:04.277050+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24067, 72, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24067.0,
+      "free_MiB": 72.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:06.346555+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24073, 66, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24073.0,
+      "free_MiB": 66.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:08.415600+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24081, 58, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24081.0,
+      "free_MiB": 58.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:10.466684+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24082, 57, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24082.0,
+      "free_MiB": 57.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:12.538904+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24079, 60, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24079.0,
+      "free_MiB": 60.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:14.607788+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24065, 74, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24065.0,
+      "free_MiB": 74.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:16.492933+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24055, 84, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24055.0,
+      "free_MiB": 84.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:18.550448+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24064, 75, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24064.0,
+      "free_MiB": 75.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:20.618785+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24098, 41, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24098.0,
+      "free_MiB": 41.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:22.684711+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24098, 41, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24098.0,
+      "free_MiB": 41.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:24.778014+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24091, 48, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24091.0,
+      "free_MiB": 48.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:26.844125+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24073, 66, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24073.0,
+      "free_MiB": 66.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:28.930337+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24090, 49, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24090.0,
+      "free_MiB": 49.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:30.545334+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24090, 49, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24090.0,
+      "free_MiB": 49.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:32.595100+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24079, 60, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24079.0,
+      "free_MiB": 60.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:34.656444+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24062, 77, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24062.0,
+      "free_MiB": 77.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:36.708784+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24042, 97, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24042.0,
+      "free_MiB": 97.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:38.786203+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24048, 91, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24048.0,
+      "free_MiB": 91.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:40.846864+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24048, 91, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24048.0,
+      "free_MiB": 91.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:42.926246+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24094, 45, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24094.0,
+      "free_MiB": 45.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:45.044785+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24096, 43, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24096.0,
+      "free_MiB": 43.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:47.101446+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24100, 39, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24100.0,
+      "free_MiB": 39.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:49.152134+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24080, 59, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24080.0,
+      "free_MiB": 59.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:51.212997+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24095, 44, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24095.0,
+      "free_MiB": 44.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:53.263536+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24095, 44, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24095.0,
+      "free_MiB": 44.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:55.319013+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24104, 35, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24104.0,
+      "free_MiB": 35.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:57.388804+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24090, 49, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24090.0,
+      "free_MiB": 49.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:46:59.460159+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24094, 45, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24094.0,
+      "free_MiB": 45.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:01.540596+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24094, 45, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24094.0,
+      "free_MiB": 45.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:03.609134+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24089, 50, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24089.0,
+      "free_MiB": 50.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:05.666455+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24093, 46, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24093.0,
+      "free_MiB": 46.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:07.741555+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24093, 46, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24093.0,
+      "free_MiB": 46.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:09.808285+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24094, 45, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24094.0,
+      "free_MiB": 45.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:11.875053+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24098, 41, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24098.0,
+      "free_MiB": 41.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:13.949582+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24094, 45, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24094.0,
+      "free_MiB": 45.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:15.820123+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:17.873057+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24102, 37, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24102.0,
+      "free_MiB": 37.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:19.931273+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24101, 38, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24101.0,
+      "free_MiB": 38.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:21.980510+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24091, 48, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24091.0,
+      "free_MiB": 48.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:24.040451+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24083, 56, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24083.0,
+      "free_MiB": 56.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:26.112096+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24092, 47, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24092.0,
+      "free_MiB": 47.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:28.180831+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24091, 48, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24091.0,
+      "free_MiB": 48.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:30.249394+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24089, 50, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24089.0,
+      "free_MiB": 50.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:32.322672+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24090, 49, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24090.0,
+      "free_MiB": 49.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:34.414362+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24079, 60, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24079.0,
+      "free_MiB": 60.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:36.477957+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24076, 63, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24076.0,
+      "free_MiB": 63.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:38.593901+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24085, 54, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24085.0,
+      "free_MiB": 54.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:40.684116+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24087, 52, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24087.0,
+      "free_MiB": 52.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:42.775190+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24082, 57, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24082.0,
+      "free_MiB": 57.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:44.697772+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24094, 45, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24094.0,
+      "free_MiB": 45.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:46.773205+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24091, 48, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24091.0,
+      "free_MiB": 48.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:48.831824+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24091, 48, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24091.0,
+      "free_MiB": 48.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:50.905771+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24091, 48, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24091.0,
+      "free_MiB": 48.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:52.957243+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24091, 48, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24091.0,
+      "free_MiB": 48.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:55.028363+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24089, 50, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24089.0,
+      "free_MiB": 50.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:57.101156+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24084, 55, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24084.0,
+      "free_MiB": 55.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:47:59.191525+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:01.267422+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:03.352675+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:05.479656+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:07.564130+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:09.650949+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24084, 55, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24084.0,
+      "free_MiB": 55.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:11.736437+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:13.846765+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:15.736315+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:17.789515+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:19.851795+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:21.915793+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:23.980821+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24083, 56, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24083.0,
+      "free_MiB": 56.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:26.075392+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:28.153138+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:30.240019+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:32.334549+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:34.430489+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:36.529030+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24088, 51, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24088.0,
+      "free_MiB": 51.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:38.607612+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24093, 46, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24093.0,
+      "free_MiB": 46.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:40.703147+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24093, 46, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24093.0,
+      "free_MiB": 46.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:42.787262+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24089, 50, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24089.0,
+      "free_MiB": 50.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:44.706649+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24094, 45, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24094.0,
+      "free_MiB": 45.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:46.770543+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24089, 50, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24089.0,
+      "free_MiB": 50.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:48.844156+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24079, 60, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24079.0,
+      "free_MiB": 60.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:50.905138+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24089, 50, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24089.0,
+      "free_MiB": 50.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:52.975617+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24085, 54, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24085.0,
+      "free_MiB": 54.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:55.054558+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24089, 50, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24089.0,
+      "free_MiB": 50.0,
+      "utilization_percent": 100.0
+    },
+    {
+      "at_utc": "2026-10-06T22:48:57.135512+00:00",
+      "exit_code": 0,
+      "raw_NVML": "24564, 24083, 56, 100",
+      "total_MiB": 24564.0,
+      "used_MiB": 24083.0,
+      "free_MiB": 56.0,
+      "utilization_percent": 100.0
+    }
+  ],
+  "initialization_limit_seconds": 900,
+  "actual_OOM_established": false,
+  "authoritative_writer": "sole ladder manager; runners/workers write no receipts",
+  "launched": true,
+  "runner_pid": 10217,
+  "owned_pgid": 10217,
+  "crawl_evidence": {
+    "free_MiB_ceiling": 256,
+    "pinned_seconds": 300.0582873579988,
+    "no_progress_seconds": 300.05829673900007,
+    "actual_cuda_OOM_established": false
+  }
+}

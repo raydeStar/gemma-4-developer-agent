@@ -1,0 +1,58 @@
+{
+  "instance_id": "zarr-python_2682",
+  "source_instance_id": "zarr-developers__zarr-python-2682",
+  "repo": "zarr-developers/zarr-python",
+  "base_commit": "99a3576beebdb64b3f51ec0ea084aea6ebe74e96",
+  "created_at": "2025-01-10 05:12:23",
+  "version": "3.0",
+  "environment": "zarr-python",
+  "gold_files": [
+    "codecov.yml",
+    "pyproject.toml"
+  ],
+  "changed_lines": 18,
+  "swe_rebench_filtered": false,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "zarr-python_2682",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 1.9038118699972983,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "zarr-developers/zarr-python",
+      "test_exit_code": 4,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 1.9138,
+      "targeted_test_files": [
+        ".github/workflows/test.yml"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532441]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 4.6274,
+      "artifact": "validation/zarr-python_2682/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2401,
+  "base_build_receipt": "snapshots/zarr-python_2682.base-build.json",
+  "base_build_receipt_sha256": "d03fc168bf720fb2cd772387a4ac161fcce17dc9d2df8cfadf97d877907996d8",
+  "snapshot_sha256": "05a908e5ab19120d3a3f15a36d4e6be87788fbf5e4ba112a7b87d32872150d33"
+}

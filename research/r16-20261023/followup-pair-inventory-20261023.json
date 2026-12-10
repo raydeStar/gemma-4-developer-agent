@@ -1,0 +1,361 @@
+{
+  "utc": "2026-10-23T16:09:25.946875+00:00",
+  "status": "METADATA_FEASIBILITY_ONLY",
+  "eligible_tasks": 202,
+  "eligibility_sources_rechecked": [
+    {
+      "path": "eval\\dev-loop\\20261014-morning\\lora-inputs\\manifest.json",
+      "sha256": "29595bd5ec7446dafd9f2ed8156e7945fbbf93a69f0ed29ce030ff2c9cb212ab"
+    },
+    {
+      "path": "eval\\lora-rft-20261016\\dataset-v2\\pool__pool-manifest.json",
+      "sha256": "d2c5af2183e63dd750de3544240257c8b403ba33934430a0f1cb676634d0c9be"
+    },
+    {
+      "path": "experiments\\process-v1\\policy.json",
+      "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+    },
+    {
+      "path": "experiments\\b00-localization-audit\\manifest.json",
+      "sha256": "82043d6b4b9b541ce6ac64374c38bc8e64a609a6c1465e5cb35a49225618b382"
+    },
+    {
+      "path": "eval\\onpolicy-20261013\\prepared-2150\\training-consumption.json",
+      "sha256": "bb12c12ce9238bf62fbd7c96866e31c1e8ae3734f9bc315ce9b1e3c60bfd144f"
+    },
+    {
+      "path": "official\\competition\\experiment-split-v1.json",
+      "sha256": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559"
+    },
+    {
+      "path": "eval\\heldout\\training-exclusions.json",
+      "sha256": "80407d6583f51811666fd9df02fa9bba55ead3c0263afdbd426d2d2ad1c31efc"
+    },
+    {
+      "path": "eval\\heldout-v2\\training-exclusions.json",
+      "sha256": "f4c87230ac15aa5041a8ea4b2b94904a728e65ce6831a00026d3ecb0e9e87900"
+    },
+    {
+      "path": "eval\\heldout-v2\\source\\repository-alias-exclusions-20261012.json",
+      "sha256": "20c352c22ee65cf71b9507b079d9a0ec38c4ae81da89dc1ae1df29fd11c24d55"
+    },
+    {
+      "path": "eval\\heldout-v2\\source\\expansion-20261012\\training-exclusions.json",
+      "sha256": "e63b03f83800275ec216c7788474c05bdc4d97ddae9828e772a4650572ebba26"
+    }
+  ],
+  "archive_sources": [
+    {
+      "path": "eval\\lora-rft-20261020-v2gen\\gen-a\\evidence\\working\\generation\\summary.json",
+      "sha256": "8d49378ccdcf14f4ceec0e89352d546f30022a81596fe6d16fd2bfc20aa74a6b"
+    },
+    {
+      "path": "eval\\lora-rft-20261020-v2gen\\gen-b\\evidence\\working\\generation\\summary.json",
+      "sha256": "ad73f7b0f32e0c0c4e570fa8020186c02c9f072ed750b9214def3337b98c4d9a"
+    }
+  ],
+  "excluded_pilot_tasks": [
+    "flask_4992",
+    "flask_5014",
+    "mpmath_889",
+    "packaging_165",
+    "packaging_734",
+    "polyfactory_636",
+    "pystac_1361",
+    "wtforms_808"
+  ],
+  "excluded_prior_intake_tasks": [
+    "RDT_992",
+    "attrs_806",
+    "cfn-lint_3890",
+    "click_2041",
+    "docformatter_182",
+    "docformatter_195",
+    "markdown_1448",
+    "packaging_185",
+    "packaging_199",
+    "packaging_213",
+    "polyfactory_653",
+    "pystac_1018",
+    "werkzeug_2639"
+  ],
+  "candidate_tasks": 17,
+  "candidate_repositories": 10,
+  "counts_by_repo": {
+    "sdv-dev/RDT": 2,
+    "python-attrs/attrs": 1,
+    "aws-cloudformation/cfn-lint": 3,
+    "PyCQA/docformatter": 1,
+    "pallets/flask": 1,
+    "pallets/jinja": 1,
+    "Python-Markdown/markdown": 1,
+    "pypa/packaging": 2,
+    "stac-utils/pystac": 1,
+    "pallets/werkzeug": 4
+  },
+  "intake_order_seed": "independent-review-followup-20261023-v1",
+  "candidate_intake_order": [
+    {
+      "task": "docformatter_177",
+      "repo": "PyCQA/docformatter",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 517,
+        "b": 2169
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "werkzeug_2938",
+      "repo": "pallets/werkzeug",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 2128,
+        "b": 837
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "markdown_1440",
+      "repo": "Python-Markdown/markdown",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 255,
+        "b": 558
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "packaging_218",
+      "repo": "pypa/packaging",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 617,
+        "b": 565
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "RDT_977",
+      "repo": "sdv-dev/RDT",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 4520,
+        "b": 3583
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "attrs_1009",
+      "repo": "python-attrs/attrs",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 1638,
+        "b": 1406
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "cfn-lint_4026",
+      "repo": "aws-cloudformation/cfn-lint",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 1613,
+        "b": 1736
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "jinja_1665",
+      "repo": "pallets/jinja",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 4325,
+        "b": 2910
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "flask_4575",
+      "repo": "pallets/flask",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 1457,
+        "b": 1716
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "pystac_607",
+      "repo": "stac-utils/pystac",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 630,
+        "b": 480
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "werkzeug_2673",
+      "repo": "pallets/werkzeug",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 1631,
+        "b": 1996
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "packaging_73",
+      "repo": "pypa/packaging",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 618,
+        "b": 774
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "RDT_970",
+      "repo": "sdv-dev/RDT",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 538,
+        "b": 521
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "cfn-lint_3965",
+      "repo": "aws-cloudformation/cfn-lint",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 987,
+        "b": 1013
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "werkzeug_2995",
+      "repo": "pallets/werkzeug",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 681,
+        "b": 1106
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "cfn-lint_3866",
+      "repo": "aws-cloudformation/cfn-lint",
+      "historically_passing_run": "b",
+      "historically_failing_run": "a",
+      "patch_chars": {
+        "a": 903,
+        "b": 982
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    },
+    {
+      "task": "werkzeug_2692",
+      "repo": "pallets/werkzeug",
+      "historically_passing_run": "a",
+      "historically_failing_run": "b",
+      "patch_chars": {
+        "a": 4067,
+        "b": 2807
+      },
+      "generation_statuses": {
+        "a": "SUCCESS",
+        "b": "SUCCESS"
+      },
+      "semantic_label": "NOT_YET_CERTIFIED"
+    }
+  ],
+  "selected_tasks": [],
+  "certified_pairs": 0,
+  "new_issue_or_patch_content_read": false,
+  "new_inference_calls": 0,
+  "new_gpu_jobs": 0,
+  "training": false,
+  "uploads": 0
+}

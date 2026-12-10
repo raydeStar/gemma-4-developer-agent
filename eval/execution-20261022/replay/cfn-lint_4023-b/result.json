@@ -1,0 +1,50 @@
+{
+ "task": "cfn-lint_4023",
+ "arm": "b",
+ "original_resolved": true,
+ "state": "CPU_REPLAY_COMPLETE",
+ "model_calls": 0,
+ "steps": "[removed: competition task data]",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "adk-eval-core": "0.1.0",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ },
+ "runtime_sources": {
+  "swegemma.tools.base": "535a0e6d121549b41906685d0e440e8709c4b8b434bc31dcc82fa7740ec66281",
+  "swegemma.tools.workspace": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6",
+  "swegemma.tools.execution": "ff4df981ae1070334665ce8ab726c231e139ac5cf34bb5ebc4660eada28a7b2d",
+  "swegemma.harness.container_setup": "3192acdce35f2d0bd0b191186851b46c251390af16b7f139a1640e16fb1d862c"
+ },
+ "recorded_patch_equal": true,
+ "mutation": {
+  "status": "ok",
+  "filepath": "src/cfnlint/rules/resources/iam/Permissions.py",
+  "occurrences": 1,
+  "strategy": "exact",
+  "is_truncated": false
+ },
+ "mutation_seconds": 0.0008619970000012245,
+ "patch_changed": true,
+ "verdicts": [
+  {
+   "label": "reconstructed_cutoff",
+   "resolved": true,
+   "test_exit_code": 0,
+   "has_error": false,
+   "seconds": 4.090204575000001,
+   "test_output_sha256": "2edcd6d7d1d6532a3d04a499ccd3933e5e95366ba3a1e7d0bd7664e8ed3dd2c8"
+  },
+  {
+   "label": "first_denied_mutation",
+   "resolved": true,
+   "test_exit_code": 0,
+   "has_error": false,
+   "seconds": 4.450917905000011,
+   "test_output_sha256": "a5ba06b05523e74da758b2d084cf9ed28039e7dbe65be7fbcf1f17a219cc686a"
+  }
+ ],
+ "seconds": 17.676785719999998
+}

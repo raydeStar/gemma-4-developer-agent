@@ -1,0 +1,40 @@
+111:         logger.info_once("Offloader set to %s", type(instance).__name__, scope="local")
+112: 
+113: 
+114: def create_offloader(offload_config: "OffloadConfig") -> BaseOffloader:
+115:     """Create an offloader based on the offload configuration.
+116: 
+117:     Uses the explicit ``offload_backend`` selector.  When set to ``"auto"``,
+118:     selects prefetch if ``offload_group_size > 0``, UVA if
+119:     ``cpu_offload_gb > 0``, otherwise noop.
+120:     """
+121:     from vllm.model_executor.offloader.prefetch import PrefetchOffloader
+122:     from vllm.model_executor.offloader.uva import UVAOffloader
+123: 
+124:     backend = offload_config.offload_backend
+125:     uva = offload_config.uva
+126:     prefetch = offload_config.prefetch
+127: 
+128:     if backend == "auto":
+129:         if prefetch.offload_group_size > 0:
+130:             backend = "prefetch"
+131:         elif uva.cpu_offload_gb > 0:
+132:             backend = "uva"
+133:         else:
+134:             return NoopOffloader()
+135: 
+136:     if backend == "prefetch":
+137:         return PrefetchOffloader(
+138:             group_size=prefetch.offload_group_size,
+139:             num_in_group=prefetch.offload_num_in_group,
+140:             prefetch_step=prefetch.offload_prefetch_step,
+141:             offload_params=prefetch.offload_params,
+142:             mode="cpu",
+143:         )
+144:     elif backend == "uva":
+145:         return UVAOffloader(
+146:             cpu_offload_max_bytes=int(uva.cpu_offload_gb * 1024**3),
+147:             cpu_offload_params=uva.cpu_offload_params,
+148:         )
+149:     else:
+150:         return NoopOffloader()

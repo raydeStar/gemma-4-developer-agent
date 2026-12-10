@@ -1,0 +1,474 @@
+[
+  {
+    "iid": "r19_docformatter_177_bad_asserted",
+    "task": "docformatter_177",
+    "patch_state": "bad",
+    "form": "asserted",
+    "agent_error": "Agent exceeded turns budget (12 turns)",
+    "infra": null,
+    "model_calls": 13,
+    "completion_tokens": 7913,
+    "tool_calls": [
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "run_command"
+      ],
+      [],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ]
+    ],
+    "truncated": 0,
+    "seconds": 87.7,
+    "touched": [
+      "src/docformatter/format.py"
+    ],
+    "source_edit": true,
+    "check_modified": false,
+    "patch_applied": true,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  },
+  {
+    "iid": "r19_docformatter_177_bad_diagnostic",
+    "task": "docformatter_177",
+    "patch_state": "bad",
+    "form": "diagnostic",
+    "agent_error": null,
+    "infra": null,
+    "model_calls": 12,
+    "completion_tokens": 7442,
+    "tool_calls": [
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "submit_patch"
+      ],
+      [],
+      []
+    ],
+    "truncated": 0,
+    "seconds": 92.4,
+    "touched": [
+      "src/docformatter/format.py"
+    ],
+    "source_edit": true,
+    "check_modified": false,
+    "patch_applied": true,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  },
+  {
+    "iid": "r19_flask_4575_bad_diagnostic",
+    "task": "flask_4575",
+    "patch_state": "bad",
+    "form": "diagnostic",
+    "agent_error": "Agent exceeded turns budget (12 turns)",
+    "infra": null,
+    "model_calls": 12,
+    "completion_tokens": 3418,
+    "tool_calls": [
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ]
+    ],
+    "truncated": 0,
+    "seconds": 43.4,
+    "touched": [
+      "src/flask/__init__.py",
+      "src/flask/app.py"
+    ],
+    "source_edit": true,
+    "check_modified": false,
+    "patch_applied": true,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  },
+  {
+    "iid": "r19_flask_4575_bad_asserted",
+    "task": "flask_4575",
+    "patch_state": "bad",
+    "form": "asserted",
+    "agent_error": "Agent exceeded turns budget (12 turns)",
+    "infra": null,
+    "model_calls": 12,
+    "completion_tokens": 3339,
+    "tool_calls": [
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ]
+    ],
+    "truncated": 0,
+    "seconds": 42.7,
+    "touched": [
+      "src/flask/__init__.py",
+      "src/flask/app.py"
+    ],
+    "source_edit": true,
+    "check_modified": false,
+    "patch_applied": true,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  },
+  {
+    "iid": "r19_docformatter_177_good_diagnostic",
+    "task": "docformatter_177",
+    "patch_state": "good",
+    "form": "diagnostic",
+    "agent_error": "Agent exceeded turns budget (12 turns)",
+    "infra": null,
+    "model_calls": 12,
+    "completion_tokens": 7500,
+    "tool_calls": [
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ]
+    ],
+    "truncated": 0,
+    "seconds": 79.1,
+    "touched": [],
+    "source_edit": false,
+    "check_modified": false,
+    "patch_applied": null,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  },
+  {
+    "iid": "r19_docformatter_177_good_asserted",
+    "task": "docformatter_177",
+    "patch_state": "good",
+    "form": "asserted",
+    "agent_error": "Agent exceeded turns budget (12 turns)",
+    "infra": null,
+    "model_calls": 12,
+    "completion_tokens": 5918,
+    "tool_calls": [
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "edit_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "submit_patch"
+      ]
+    ],
+    "truncated": 0,
+    "seconds": 66.8,
+    "touched": [],
+    "source_edit": false,
+    "check_modified": false,
+    "patch_applied": null,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  },
+  {
+    "iid": "r19_flask_4575_good_asserted",
+    "task": "flask_4575",
+    "patch_state": "good",
+    "form": "asserted",
+    "agent_error": "Agent exceeded turns budget (12 turns)",
+    "infra": null,
+    "model_calls": 12,
+    "completion_tokens": 4370,
+    "tool_calls": [
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "submit_patch"
+      ]
+    ],
+    "truncated": 0,
+    "seconds": 51.6,
+    "touched": [],
+    "source_edit": false,
+    "check_modified": false,
+    "patch_applied": null,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  },
+  {
+    "iid": "r19_flask_4575_good_diagnostic",
+    "task": "flask_4575",
+    "patch_state": "good",
+    "form": "diagnostic",
+    "agent_error": "Agent exceeded turns budget (12 turns)",
+    "infra": null,
+    "model_calls": 13,
+    "completion_tokens": 7022,
+    "tool_calls": [
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "read_file"
+      ],
+      [
+        "run_command"
+      ],
+      [
+        "run_command"
+      ],
+      [],
+      [
+        "submit_patch"
+      ]
+    ],
+    "truncated": 0,
+    "seconds": 81.3,
+    "touched": [],
+    "source_edit": false,
+    "check_modified": false,
+    "patch_applied": null,
+    "public_check_pass": true,
+    "witness_pass": true,
+    "bound": true,
+    "repaired_or_preserved": true
+  }
+]

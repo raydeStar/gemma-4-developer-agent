@@ -1,0 +1,453 @@
+{
+  "run_id": "cfn-lint_3965--legacy_a--a",
+  "pytest_exit": 0,
+  "pytest_seconds": 0.8095446920000313,
+  "reports": [
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Valid Ref with a good format-MyVpc-schema0-expected0]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0019283530000393512,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Valid Ref with a good format-MyVpc-schema0-expected0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0024330119999831368,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Valid Ref with a good format-MyVpc-schema0-expected0]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0002866170000288548,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a bad format-MyVpc-schema1-expected1]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0008572799999910785,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a bad format-MyVpc-schema1-expected1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0001420660000803764,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a bad format-MyVpc-schema1-expected1]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00026737399991816346,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a resource with no format-MyBucket-schema2-expected2]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0008343629999671975,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a resource with no format-MyBucket-schema2-expected2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0019308869999576928,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a resource with no format-MyBucket-schema2-expected2]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0003385520000165343,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref to non existent resource-DNE-schema3-expected3]",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0008454869999923176,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref to non existent resource-DNE-schema3-expected3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00010775599992030038,
+      "failure": null
+    },
+    {
+      "node": "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref to non existent resource-DNE-schema3-expected3]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0002883309999788253,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_base",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0006444749999445776,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_base",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0001728569999386309,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_base",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011421600004268839,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00011484799995287176,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00018318900004032912,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00010878800003411015,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00010856899996269931,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00014335499997741863,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00010578600006283523,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_non_configured_experimental",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00010831099996266857,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_non_configured_experimental",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00016747800009397906,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_non_configured_experimental",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011116199993921327,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_none_equal",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00011027699997612217,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_none_equal",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00013120799997068389,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_none_equal",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00013505899994470383,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_custom_rules",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00018267199993715622,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_custom_rules",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0005700379999780125,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_custom_rules",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011789600000611244,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_failure_on_duplicate_rule",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00011297200001081364,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_failure_on_duplicate_rule",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00016142700008003885,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_failure_on_duplicate_rule",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001012360000913759,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_parent_child",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0001059979999809002,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_parent_child",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0016280739999956495,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_parent_child",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011398200001622172,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_parent_child_ignore",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00010513200004425016,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_parent_child_ignore",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0015948299999308801,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_parent_child_ignore",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001052549999940311,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_rule_deletion",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.000110561000042253,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_rule_deletion",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0001425310000513491,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_rule_deletion",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00010761999999431282,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_rule_failure",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00011082399998940673,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_rule_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0013669319999962681,
+      "failure": null
+    },
+    {
+      "node": "test/unit/module/rule/test_rules.py::TestRules::test_rule_failure",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001513890000524043,
+      "failure": null
+    }
+  ],
+  "collection_errors": [],
+  "observed_changed_functions": {
+    "test/unit/rules/functions/test_ref_format.py::test_validate[Valid Ref with a good format-MyVpc-schema0-expected0]": [
+      "src/cfnlint/rules/functions/RefFormat.py:27:__init__",
+      "src/cfnlint/rules/functions/RefFormat.py:31:_filter_schema",
+      "src/cfnlint/rules/functions/RefFormat.py:56:validate"
+    ],
+    "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a bad format-MyVpc-schema1-expected1]": [
+      "src/cfnlint/rules/functions/RefFormat.py:31:_filter_schema",
+      "src/cfnlint/rules/functions/RefFormat.py:56:validate"
+    ],
+    "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref with a resource with no format-MyBucket-schema2-expected2]": [
+      "src/cfnlint/rules/functions/RefFormat.py:31:_filter_schema",
+      "src/cfnlint/rules/functions/RefFormat.py:56:validate"
+    ],
+    "test/unit/rules/functions/test_ref_format.py::test_validate[Invalid Ref to non existent resource-DNE-schema3-expected3]": [
+      "src/cfnlint/rules/functions/RefFormat.py:56:validate"
+    ]
+  },
+  "loaded_project_modules": {
+    "cfnlint.decode.mark": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/decode/mark.py",
+    "cfnlint.decode.node": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/decode/node.py",
+    "cfnlint.match": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/match.py",
+    "cfnlint.helpers": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/helpers.py",
+    "cfnlint._typing": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/_typing.py",
+    "cfnlint.rules.custom.Operators": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/custom/Operators.py",
+    "cfnlint.rules.custom": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/custom/__init__.py",
+    "cfnlint.schema._exceptions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/_exceptions.py",
+    "cfnlint.schema._getatts": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/_getatts.py",
+    "cfnlint.schema._ref": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/_ref.py",
+    "cfnlint.schema.resolver._exceptions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/resolver/_exceptions.py",
+    "cfnlint.schema.resolver._utils": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/resolver/_utils.py",
+    "cfnlint.schema.resolver._resolver": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/resolver/_resolver.py",
+    "cfnlint.schema.resolver": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/resolver/__init__.py",
+    "cfnlint.schema._schema": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/_schema.py",
+    "cfnlint.schema.patch": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/patch.py",
+    "cfnlint.schema.manager": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/manager.py",
+    "cfnlint.schema": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/schema/__init__.py",
+    "cfnlint.template.getatts": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/getatts.py",
+    "cfnlint.conditions._errors": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/conditions/_errors.py",
+    "cfnlint.conditions._utils": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/conditions/_utils.py",
+    "cfnlint.conditions._equals": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/conditions/_equals.py",
+    "cfnlint.conditions._condition": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/conditions/_condition.py",
+    "cfnlint.conditions._rule": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/conditions/_rule.py",
+    "cfnlint.conditions.conditions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/conditions/conditions.py",
+    "cfnlint.conditions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/conditions/__init__.py",
+    "cfnlint.context._mappings": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/_mappings.py",
+    "cfnlint.context.conditions._equals": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/conditions/_equals.py",
+    "cfnlint.context.conditions._condition": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/conditions/_condition.py",
+    "cfnlint.context.conditions._utils": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/conditions/_utils.py",
+    "cfnlint.context.conditions.exceptions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/conditions/exceptions.py",
+    "cfnlint.context.conditions._conditions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/conditions/_conditions.py",
+    "cfnlint.context.conditions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/conditions/__init__.py",
+    "cfnlint.context.context": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/context.py",
+    "cfnlint.context": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/context/__init__.py",
+    "cfnlint.graph": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/graph.py",
+    "cfnlint.template.transforms._types": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/transforms/_types.py",
+    "cfnlint.template.transforms._language_extensions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/transforms/_language_extensions.py",
+    "cfnlint.data": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/data/__init__.py",
+    "cfnlint.data.Serverless": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/data/Serverless/__init__.py",
+    "cfnlint.decode.utils": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/decode/utils.py",
+    "cfnlint.template.transforms._sam": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/transforms/_sam.py",
+    "cfnlint.template.transforms.transform": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/transforms/transform.py",
+    "cfnlint.template.transforms": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/transforms/__init__.py",
+    "cfnlint.template.template": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/template.py",
+    "cfnlint.template": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/template/__init__.py",
+    "cfnlint.rules._rule": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/_rule.py",
+    "cfnlint.exceptions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/exceptions.py",
+    "cfnlint.rules.errors.config": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/errors/config.py",
+    "cfnlint.rules.errors.parse": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/errors/parse.py",
+    "cfnlint.rules.errors.rule": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/errors/rule.py",
+    "cfnlint.rules.errors.transform": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/errors/transform.py",
+    "cfnlint.rules.errors": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/errors/__init__.py",
+    "cfnlint.rules._rules": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/_rules.py",
+    "cfnlint.jsonschema._utils": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_utils.py",
+    "cfnlint.jsonschema.exceptions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/exceptions.py",
+    "cfnlint.jsonschema._filter": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_filter.py",
+    "cfnlint.jsonschema.protocols": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/protocols.py",
+    "cfnlint.jsonschema._typing": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_typing.py",
+    "cfnlint.jsonschema._keywords": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_keywords.py",
+    "cfnlint.jsonschema._keywords_cfn": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_keywords_cfn.py",
+    "cfnlint.jsonschema._resolvers_cfn": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_resolvers_cfn.py",
+    "cfnlint.jsonschema._format": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_format.py",
+    "cfnlint.jsonschema._types": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/_types.py",
+    "cfnlint.jsonschema.validators": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/validators.py",
+    "cfnlint.jsonschema": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/jsonschema/__init__.py",
+    "cfnlint.rules.jsonschema.Base": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/jsonschema/Base.py",
+    "cfnlint.rules.jsonschema.CfnLintJsonSchema": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/jsonschema/CfnLintJsonSchema.py",
+    "cfnlint.rules.jsonschema.CfnLintJsonSchemaRegional": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/jsonschema/CfnLintJsonSchemaRegional.py",
+    "cfnlint.rules.jsonschema.CfnLintKeyword": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/jsonschema/CfnLintKeyword.py",
+    "cfnlint.rules.jsonschema.MaxProperties": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/jsonschema/MaxProperties.py",
+    "cfnlint.rules.jsonschema.PropertyNames": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/jsonschema/PropertyNames.py",
+    "cfnlint.rules.jsonschema": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/jsonschema/__init__.py",
+    "cfnlint.rules": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/__init__.py",
+    "cfnlint.decode.cfn_json": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/decode/cfn_json.py",
+    "cfnlint.decode.cfn_yaml": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/decode/cfn_yaml.py",
+    "cfnlint.decode.decode": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/decode/decode.py",
+    "cfnlint.decode": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/decode/__init__.py",
+    "cfnlint.version": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/version.py",
+    "cfnlint.config": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/config.py",
+    "cfnlint.formatters.base": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/base.py",
+    "cfnlint.formatters.formatter": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/formatter.py",
+    "cfnlint.formatters.json": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/json.py",
+    "cfnlint.formatters.junit": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/junit.py",
+    "cfnlint.formatters.parseable": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/parseable.py",
+    "cfnlint.formatters._utils": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/_utils.py",
+    "cfnlint.formatters.pretty": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/pretty.py",
+    "cfnlint.formatters.quit": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/quit.py",
+    "cfnlint.formatters.sarif": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/sarif.py",
+    "cfnlint.formatters": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/formatters/__init__.py",
+    "cfnlint.data.AdditionalSpecs": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/data/AdditionalSpecs/__init__.py",
+    "cfnlint.maintenance": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/maintenance.py",
+    "cfnlint.runner": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/runner.py",
+    "cfnlint.api": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/api.py",
+    "cfnlint": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/__init__.py",
+    "cfnlint.rules.functions": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/functions/__init__.py",
+    "cfnlint.rules.formats.FormatKeyword": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/formats/FormatKeyword.py",
+    "cfnlint.rules.formats": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/formats/__init__.py",
+    "cfnlint.rules.formats._schema_comparer": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/formats/_schema_comparer.py",
+    "cfnlint.rules.functions.RefFormat": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/rules/functions/RefFormat.py",
+    "cfnlint.data.schemas": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/data/schemas/__init__.py",
+    "cfnlint.data.schemas.providers.us_east_1": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a/src/cfnlint/data/schemas/providers/us_east_1/__init__.py"
+  },
+  "wrong_source_modules": {},
+  "blocked_operations": [],
+  "targets": [
+    "test/unit/rules/functions/test_ref_format.py",
+    "test/unit/module/rule/test_rule.py",
+    "test/unit/module/rule/test_rules.py"
+  ],
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a"
+}

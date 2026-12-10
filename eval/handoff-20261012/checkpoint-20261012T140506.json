@@ -1,0 +1,49 @@
+{
+  "at_utc": "2026-10-12T14:05:06.765256+00:00",
+  "goal": "ACTIVE; original handoff not finished",
+  "local_guard": {
+    "session_id": 37755,
+    "run": "eval/dev-loop/20261012-1156-ts25-heldout-editguard-r1",
+    "last_recorded_rows": 47,
+    "state": "running"
+  },
+  "local_controller": {
+    "session_id": 35081,
+    "script": "eval/handoff-20261012/continue_priority_sequence.py",
+    "state": "Waiting for guard; records readout, chooses one frozen fit5 candidate, runs54-task timing once, saves projections, then starts original frozen locate once.",
+    "journal": "eval/handoff-20261012/priority-sequence-events.jsonl",
+    "old_controller_session74237": "Stoppedwhilewaiting;exit1;neverlaunchedlocate.",
+    "no_manual_duplicate_launch": true
+  },
+  "colab": {
+    "notebook": "https://colab.research.google.com/drive/1Mp_FzGC_t4-0LhJDOUIvqlEMx4vPwTpl",
+    "tab_id": "1286687916",
+    "browser_id": "3",
+    "cell_id": "2ePm3-nTPTFs",
+    "state": "Blocking A100 setup; model download process9216 confirmed14:02UTC,17Gdownloaded; setup/admission/inference pending.",
+    "start_utc_approx": "2026-10-12T13:14:00Z",
+    "cleanup_target_utc": "2026-10-12T16:55:00Z",
+    "revised_study_estimate_units": [
+      15,
+      20
+    ],
+    "prior_probe_units_estimate": 6.7
+  },
+  "heldout_v2": "READY:82 tasks13repos; no inference/upload; release-readiness-20261012.json",
+  "research": "Latest Claude hypothesis CPU check complete: grounded18 vsB0033 write/edit calls,3 vs17 missing-parameter failures,2 vs14 wasted identical retries in original two-task/two-trial-per-arm panel. JSON quoting parser sensitivity confirmed by reconstructed inputs; historical raw quoting unknown. Report grounded-parser-check.json. No additional paid study scheduled.",
+  "next": [
+    "Watchnewcontroller35081;donotmanuallyduplicatetimingorlocate.",
+    "Readguardreadoutandselectionwhencreated.",
+    "MonitorColabruntimeadmissionand64-runv9study;recoveroutputsanddeleteA100promptly;cleanupby16:55UTC.",
+    "Inspecttimingall54outcomes,settings,runtimeand<=10.5hprojectionat129tasks/2minoverhead;4minfallbackonlyif5fails.",
+    "Prepareexactarchive,missinggatesandcostbeforeaskinguploadapproval;noautomaticupload.",
+    "Closelocatevsbaselineandguard;budgetcheckconditionalfollowups."
+  ],
+  "owner_priority_brief": {
+    "attachment": "C:\\Users\\Ayric\\.codex\\attachments\\b789bb75-9c91-4d47-8db0-fb472b3b8451\\Pasted text.txt",
+    "priority": "timeout-budget candidate before locate; Codex is driver",
+    "plan": "eval/handoff-20261012/timeout-fit-plan.json",
+    "compile": "eval/handoff-20261012/timeout-fit-compile.json",
+    "upload": "explicitownerapprovalstillrequiredafterexactarchiveandtimgate"
+  }
+}

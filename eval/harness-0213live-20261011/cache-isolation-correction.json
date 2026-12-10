@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-10-12T01:27:37.982613+00:00",
+  "cause": "Supplied-patch driver omitted run_local per-group TMPDIR; official swegemma_sp_cache_v8/sp_base.tar ignores wheel-set identity. FastAPI cache reused for Rich, producing missing attrs and pytest plugin startup error.",
+  "initial_outcomes": {
+    "0213": {
+      "fastapi": {
+        "gold_pass": 2,
+        "empty_assertion_fail": 2
+      },
+      "rich": {
+        "infrastructure_errors": 4
+      }
+    }
+  },
+  "correction": "Use fresh TMPDIR per host and task group before swegemma imports, matching run_local cache isolation. No grader, task, wheel, image or candidate changes.",
+  "new_complete_cohort": "controls-isolated: same frozen four tasks, gold+empty, both hosts once each",
+  "scripts": {
+    "grade_controls.py": "dbd81909670818a53c66e57c3a9b827fc72839e9ed70878a97b465a9ccc54686",
+    "run_controls.py": "a14f68092283d39f431c6fde3488061cc2b278705bd9f0000ef7e2b3fd567f31"
+  }
+}

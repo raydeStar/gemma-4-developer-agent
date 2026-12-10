@@ -1,0 +1,234 @@
+{
+  "created_utc": "2026-10-23T00:42:02.284601+00:00",
+  "scope": "CPU-only range-retention research; not a deployable competition candidate",
+  "mechanism": "Retain exact successful read_file ranges through real compaction without reading or stitching gaps.",
+  "schedule": [
+    "control",
+    "bounded"
+  ],
+  "script": [
+    [
+      "run_command",
+      {
+        "command": "git ls-files"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py",
+        "start_line": 166,
+        "end_line": 170
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "packets.py",
+        "start_line": 173,
+        "end_line": 185
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "channels.py",
+        "start_line": 165,
+        "end_line": 174
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "advisory.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "tests/test_delivery.py"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_00.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_01.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_02.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_03.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_04.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_05.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_06.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_07.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_08.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_09.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_10.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_11.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_12.txt"
+      }
+    ],
+    [
+      "read_file",
+      {
+        "filepath": "notes/compat_13.txt"
+      }
+    ]
+  ],
+  "fixture_ranges": [
+    {
+      "filepath": "packets.py",
+      "start_line": 166,
+      "end_line": 170
+    },
+    {
+      "filepath": "packets.py",
+      "start_line": 173,
+      "end_line": 185
+    },
+    {
+      "filepath": "channels.py",
+      "start_line": 165,
+      "end_line": 174
+    }
+  ],
+  "limit_chars": 8000,
+  "policy": "Keep disjoint ranges separately. New overlap supersedes the entire older overlapping range. Conflicting overlapping text or total line count invalidates that file before adding the new observation. Failed/truncated reads invalidate the file. Potential mutations clear all.",
+  "compaction": {
+    "compaction_interval": 15,
+    "overlap_size": 2,
+    "token_threshold": 14336,
+    "event_retention_size": 5
+  },
+  "compaction_change": "Current official HARNESS_README freshly downloaded: interval 15, formerly frozen interval 5. Threshold and retained event count unchanged. Both new CPU arms use 15; no hosted parity claim.",
+  "limits": {
+    "tool_calls": 28,
+    "minutes": 8,
+    "turns": 40,
+    "scripted_upstream_requests": 12,
+    "concurrency": 1,
+    "automatic_retries": 0
+  },
+  "resources": {
+    "inference_calls": 0,
+    "owned_gpu_minutes": 0,
+    "api_usd": 0,
+    "vertex_usd": 0,
+    "full_panel": "PARK"
+  },
+  "prior_gpu_minutes_today": 48.130048461755116,
+  "bundle_members": {
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+    "SOURCE.md": "f7e59667a0b55e7fdf536d761c4d6583519262c9a80d1a73638778cd8d9e0fcf"
+  },
+  "fixture_members": {
+    "files.json": "dce2fb794d6c5046a845c1a1c595f65b23e4acf5010064fb1607a5acc0af8d3b",
+    "task.json": "da3e387e91ac7e8e21abe124ba3bdbf23de5d70750abd40406e9f4729d895cd6",
+    "toy.tgz": "32d615864e6657758b72990b3d66b38bf3de3f6896f3c2e40e0b0110c4195faf"
+  },
+  "original_fixture_members": {
+    "files.json": "f64d77359cb6ea7168cbde18074f0e69f3f8559a9edbbf1209f7650f6baefb2d",
+    "task.json": "c184b9e7a52b8b6bf2b20865af066c1ccf3ccca40fa5f0e26077c5c98b894c22",
+    "toy.tgz": "f130a7e99917bce533cf7e29f11a280ce20f7e73657413b6fe88a9ca7244ebd9"
+  },
+  "prototype_files": {
+    "bounded_source.py": "d1638f667a1bc0eb8e5333758657d847c11a5c1c843e1eff68bdadab96e905f9",
+    "common.py": "5e2adcfad36b86cc7272262d5c238fd347b3efe487ac6a9bbce0e33258d573c5",
+    "compatibility.py": "c68c103824fb0b6ac26d87f936060827080657548d2587d08402529dd24f3733",
+    "cpu_guard.py": "8292cd75310d63dba47a54c7019716f13f325ad2b006d65f932b588c56e640b5",
+    "episode.py": "b73b8fb99c753fb547f9bc18af3d1946d8210d843f567074f892fa5bf08b44f1",
+    "fetch_documentation.py": "72ba96f94210cab12bde7cc218b1a9c5cf408ba2cacf71294c7f7c22242e0779",
+    "long_proxy.py": "32cc6fc431caf2b6b78b723ac7c30e1478716db23ca21431c9f6fdab5c5079bb",
+    "prepare.py": "0cdb7dc4ba2530e8c5af1dfa14ac66d286bb63ddac96f1a71603a7795b94c778",
+    "probe.py": "e0f2cb3a7a15d0bd4ab3055ccd975be0699054f811bc91348dad5a60b7b918d5",
+    "run_cpu.py": "8e80bf66d283b7749231e8f97a6266a5cd6d8bb901652fa061099cbff17e69d6",
+    "strict_proxy.py": "6b17a20a09202d01b6a96dc8c90f59f976a8c279f5c2febe4fb41c58657a66cd",
+    "test_cpu.py": "a405126625e37eb5f67f547cf433b62889105841b5f5082d502873124d1d2b1e",
+    "verify.py": "34e95f5b6e57d91a4a3e9bf3ec9d51943169a821db685cfc9895fe0539e3bb59"
+  },
+  "runtime_files": {
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/apps/compaction.py": "a80fbd53ecc372c3811ed79533dff031ddbc3402447bfdfc212c73b8f36d8682",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/apps/llm_event_summarizer.py": "51ca4af8bda8b7d2a547ca1c85008a43eb63b8213fdee68f7a250b03413cd9e4",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/google/adk/flows/llm_flows/contents.py": "f0441e4903e0f9f41cd99b6f8fdbfdac9843923dabc1d998e19112d20d2ce6fa",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/harness/agent_runner.py": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+    "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/tools/workspace.py": "d38ba2f68636c5e33c9f607bd9e5401dbf81d77125b966ef87c799a1615b05c6"
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "official_document_sha256": "445000219b803942c469391ec8b69791a31e9cec2f934738c767e34b5ca0aa1f",
+  "acceptance": [
+    "CPU range and compatibility checks pass",
+    "Actual compaction removes source read events in both arms",
+    "Five exact observations including two disjoint ranges from packets.py remain <=8000 characters with no unseen padding",
+    "Scripted bounded repair grades 6/6 while source-absent control remains 1/6; stale carries cleared"
+  ],
+  "model_benefit": "UNTESTED",
+  "direct_competition_compatibility": "UNSUPPORTED",
+  "full_panel": "PARK"
+}

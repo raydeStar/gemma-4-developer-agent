@@ -1,0 +1,26 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "sqlfluff_4151"
+  ],
+  "bundles": [
+    "v4-editguard"
+  ],
+  "max_bench_minutes": 240,
+  "note": "Today fixed v4-editguard restores 21 previously unscoreable rows. Separate from old-version evidence; not a new full paired comparison.",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1792010768.1416264,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+  }
+}

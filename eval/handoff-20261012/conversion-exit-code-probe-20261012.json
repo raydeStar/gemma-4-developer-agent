@@ -1,0 +1,40 @@
+{
+  "at_utc": "2026-10-12T18:30:10.401802+00:00",
+  "scope": "Synthetic CPU counterexample only; no corpus source text or model calls",
+  "converter_sha256": "63a9b60c689e456715d6514049eeed334dae8fd7887baa9ee327a5367609be09",
+  "cases": [
+    {
+      "case": "missing_footer_error_text",
+      "synthetic_observation": "grep: missing-fixture: No such file or directory",
+      "converted": {
+        "status": "ok",
+        "stdout": "grep: missing-fixture: No such file or directory",
+        "stderr": "",
+        "exit_code": 0
+      }
+    },
+    {
+      "case": "explicit_error_footer",
+      "synthetic_observation": "grep: missing-fixture: No such file or directory\n[The command completed with exit code 2.]",
+      "converted": {
+        "status": "error",
+        "stdout": "grep: missing-fixture: No such file or directory",
+        "stderr": "",
+        "exit_code": 2
+      }
+    },
+    {
+      "case": "explicit_empty_search_footer",
+      "synthetic_observation": "\n[Command finished with exit code 1]",
+      "converted": {
+        "status": "error",
+        "stdout": "",
+        "stderr": "",
+        "exit_code": 1
+      }
+    }
+  ],
+  "finding": "Missing recognized footer is converted to explicit success even when output contains a command-error message. Actual prevalence and impact in the admitted corpus remain unknown.",
+  "next_data_requirement": "New collection/conversion must preserve a known exit code or record unknown; absence of a footer must not certify success.",
+  "existing_training_data_modified": false
+}

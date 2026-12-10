@@ -1,0 +1,52 @@
+{
+  "instance_id": "pytest_10356",
+  "source_instance_id": "pytest-dev__pytest-10356",
+  "repo": "pytest-dev/pytest",
+  "base_commit": "3c1534944cbd34e8a41bc9e76818018fadefc9a1",
+  "created_at": "2022-10-08T06:20:42Z",
+  "version": "7.2",
+  "environment": "pytest",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pytest_10356",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 3.108704783999997,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pytest-dev/pytest",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 3.1211,
+      "targeted_test_files": [
+        "testing/test_mark.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "0.1.dev14684+g3c15349"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532292]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.8061,
+      "artifact": "validation/pytest_10356/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 14684,
+  "base_build_receipt": "snapshots/pytest_10356.base-build.json",
+  "base_build_receipt_sha256": "c99399dac6e881aeaca01f79129eaa9c497f20e712048dc1f75186a392df5e6b",
+  "snapshot_sha256": "3626b4c46153d705b201a58a64e531a6e54063ed2956d960bb9512ad3e95831b"
+}

@@ -1,0 +1,280 @@
+{
+  "state": "FROZEN_BEFORE_GENERATION",
+  "at_utc": "2026-10-22T15:06:18.371680+00:00",
+  "selection": "Four previously CPU-replayed tasks with consistent exit 0/1: two historical failures and both solved controls; three repositories. Selected diagnostic, not random sample.",
+  "mechanism": "Issue-ranked complete function bodies may improve one-shot patch validity over read windows under the same character ceiling.",
+  "scope": "One-shot public-issue diagnostic, initial snapshot, same first three Python source paths read before first typed mutation. Not a full agent or continuation replay.",
+  "schedule": [
+    {
+      "task": "click_2397",
+      "arm": "windows"
+    },
+    {
+      "task": "click_2397",
+      "arm": "bodies"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "bodies"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "windows"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "windows"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "bodies"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "bodies"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "windows"
+    }
+  ],
+  "rows": [
+    {
+      "task": "click_2397",
+      "repo": "pallets/click",
+      "historically_resolved": false,
+      "trace_arm": "a",
+      "trace_sha256": "6cde1d6a9cf2e7957c7873853f87dba0759958b8c25f7c1c37e1cba729a2f0ba",
+      "snapshot_sha256": "bee985389dee3aa7d336b1374a855d56c601d55cf735583ac0b2f436ad56be63",
+      "task_row_sha256": "c4b54998157e8174a4e816f2e3859352dd641b8d06c6fe8a54b0d4e8c02cda5c",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/click_2397/bin/python",
+      "requirements_sha256": "e53ef421df740287bb7a80412575397b38aca9b7f08f6064fc2e2ecbcfe390b4",
+      "environment": "click",
+      "paths": [
+        "src/click/decorators.py",
+        "src/click/core.py"
+      ],
+      "window_chars": 8160,
+      "body_chars": 8067,
+      "bodies_selected": [
+        {
+          "path": "src/click/decorators.py",
+          "line": 168,
+          "score": 22
+        },
+        {
+          "path": "src/click/decorators.py",
+          "line": 421,
+          "score": 18
+        },
+        {
+          "path": "src/click/decorators.py",
+          "line": 137,
+          "score": 13
+        },
+        {
+          "path": "src/click/decorators.py",
+          "line": 143,
+          "score": 13
+        },
+        {
+          "path": "src/click/decorators.py",
+          "line": 152,
+          "score": 13
+        },
+        {
+          "path": "src/click/decorators.py",
+          "line": 162,
+          "score": 13
+        },
+        {
+          "path": "src/click/core.py",
+          "line": 1538,
+          "score": 12
+        }
+      ]
+    },
+    {
+      "task": "werkzeug_2692",
+      "repo": "pallets/werkzeug",
+      "historically_resolved": true,
+      "trace_arm": "a",
+      "trace_sha256": "871999dd43ecb4902b89391c31b9d6a10c1490e03911d00c15f4e98ea70fe57a",
+      "snapshot_sha256": "8b3356da17cc04845c8695d46e5a3e554040343cf57a51b3dc97442b6a4981c6",
+      "task_row_sha256": "8aacfeff8303a509e4dea87e197d9a32e3afb334b3b5f7b627b835f979421848",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/werkzeug_2692/bin/python",
+      "requirements_sha256": "10f2e6b75364ade0040d08cab3c80d1cf8bc9c948c199c4c7a3350b128e23f2c",
+      "environment": "werkzeug",
+      "paths": [
+        "src/werkzeug/urls.py"
+      ],
+      "window_chars": 4555,
+      "body_chars": 4521,
+      "bodies_selected": [
+        {
+          "path": "src/werkzeug/urls.py",
+          "line": 491,
+          "score": 24
+        },
+        {
+          "path": "src/werkzeug/urls.py",
+          "line": 767,
+          "score": 16
+        },
+        {
+          "path": "src/werkzeug/urls.py",
+          "line": 83,
+          "score": 14
+        },
+        {
+          "path": "src/werkzeug/urls.py",
+          "line": 80,
+          "score": 3
+        }
+      ]
+    },
+    {
+      "task": "cfn-lint_3947",
+      "repo": "aws-cloudformation/cfn-lint",
+      "historically_resolved": false,
+      "trace_arm": "b",
+      "trace_sha256": "862b097d3bc6e989a293aafa8bc334981e5d1a760994ef1814f8e940bdb82254",
+      "snapshot_sha256": "e29b34d3b24bb6efcf28bad9ac0043e0f49b90811dbc8b881e5cef9d4e2609e3",
+      "task_row_sha256": "d03ee678ecb8b6fc019657bde7660f77e2495076f5dc6d9c72ba806f30ecf5a8",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3947/bin/python",
+      "requirements_sha256": "1cb8a2e7088a7cc65830e1a6298e273974aa7e9750e5e85ce133d5fa76d9ae63",
+      "environment": "cfn-lint",
+      "paths": [
+        "src/cfnlint/rules/resources/properties/StringLength.py",
+        "src/cfnlint/rules/resources/properties/Properties.py",
+        "src/cfnlint/jsonschema/validators.py"
+      ],
+      "window_chars": 14358,
+      "body_chars": 14347,
+      "bodies_selected": [
+        {
+          "path": "src/cfnlint/jsonschema/validators.py",
+          "line": 47,
+          "score": 29
+        },
+        {
+          "path": "src/cfnlint/jsonschema/validators.py",
+          "line": 319,
+          "score": 10
+        },
+        {
+          "path": "src/cfnlint/rules/resources/properties/StringLength.py",
+          "line": 76,
+          "score": 8
+        },
+        {
+          "path": "src/cfnlint/rules/resources/properties/StringLength.py",
+          "line": 31,
+          "score": 3
+        }
+      ]
+    },
+    {
+      "task": "cfn-lint_4023",
+      "repo": "aws-cloudformation/cfn-lint",
+      "historically_resolved": true,
+      "trace_arm": "b",
+      "trace_sha256": "ef39f530a5106be93b53c1bb9436b0833649bd54746ce0f4012e01dacf4fef3e",
+      "snapshot_sha256": "27a9443bbfa3826439b568b34a5f20cbc1bfde107dcfb2633c09133e1bc2fcdf",
+      "task_row_sha256": "c0f018f91af378307e0f56bb9105b2ea96b1b41715a99922405ef9d97dd506e2",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_4023/bin/python",
+      "requirements_sha256": "1cb8a2e7088a7cc65830e1a6298e273974aa7e9750e5e85ce133d5fa76d9ae63",
+      "environment": "cfn-lint",
+      "paths": [
+        "src/cfnlint/rules/resources/iam/Permissions.py",
+        "src/cfnlint/helpers.py",
+        "src/cfnlint/rules/resources/iam/StatementResources.py"
+      ],
+      "window_chars": 11133,
+      "body_chars": 11000,
+      "bodies_selected": [
+        {
+          "path": "src/cfnlint/rules/resources/iam/Permissions.py",
+          "line": 32,
+          "score": 11
+        },
+        {
+          "path": "src/cfnlint/rules/resources/iam/Permissions.py",
+          "line": 25,
+          "score": 8
+        },
+        {
+          "path": "src/cfnlint/rules/resources/iam/StatementResources.py",
+          "line": 92,
+          "score": 8
+        },
+        {
+          "path": "src/cfnlint/helpers.py",
+          "line": 398,
+          "score": 7
+        },
+        {
+          "path": "src/cfnlint/rules/resources/iam/StatementResources.py",
+          "line": 86,
+          "score": 7
+        },
+        {
+          "path": "src/cfnlint/helpers.py",
+          "line": 526,
+          "score": 3
+        },
+        {
+          "path": "src/cfnlint/rules/resources/iam/StatementResources.py",
+          "line": 35,
+          "score": 3
+        },
+        {
+          "path": "src/cfnlint/helpers.py",
+          "line": 514,
+          "score": 2
+        },
+        {
+          "path": "src/cfnlint/helpers.py",
+          "line": 594,
+          "score": 2
+        },
+        {
+          "path": "src/cfnlint/rules/resources/iam/StatementResources.py",
+          "line": 20,
+          "score": 2
+        },
+        {
+          "path": "src/cfnlint/rules/resources/iam/StatementResources.py",
+          "line": 28,
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "prompts_sha256": "d57af76cf8f916431c37a5a1e1a1661a09d92a30e1f559076977efa2efc6ccbd",
+  "prepare_sha256": "097ea8432309d4ac7ab55c826fa20bfd16c2412c3702fd089cbcffd778bb8dbc",
+  "model": "google/gemma-4-31b",
+  "backend": "Kaggle server-side Benchmarks; generic 31B, exact CT parity unverified",
+  "max_calls": 8,
+  "max_output_tokens_per_call": 6144,
+  "max_prompt_characters": 60000,
+  "attempts_per_arm": 1,
+  "no_automatic_retries": true,
+  "no_temperature_or_seed_override": "Proxy does not support temperature override; backend defaults shared, stochasticity remains.",
+  "spend_guard_usd": 1.0,
+  "quota_source": "Free Kaggle Model Proxy credits only; no Vertex, local GPU, or Colab allocation",
+  "promising_gate": "At least one paired verified rescue, no paired losses, both historical solved controls solved by both arms, no infrastructure errors. Then consider a separate exact-repeat/full-agent test; no automatic repeat.",
+  "metrics": [
+    "resolved/attempted",
+    "paired wins/losses/ties",
+    "JSON/edit validity",
+    "input/output tokens",
+    "wall seconds",
+    "credit spend"
+  ],
+  "limitations": [
+    "Tiny selected exposed cohort; no inference about leaderboard lift.",
+    "Character ceiling is shared; actual token counts may differ.",
+    "No tool-use loop or retries. Historical solved controls might fail under one-shot restrictions."
+  ]
+}

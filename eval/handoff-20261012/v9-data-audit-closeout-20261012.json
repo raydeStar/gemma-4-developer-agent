@@ -1,0 +1,45 @@
+{
+  "at_utc": "2026-10-12T18:24:21.473290+00:00",
+  "previous_goal_turn": "progress: research brief prepared and owner direction recorded",
+  "this_goal_turn": "progress: training admission and recovery-loss evidence reconstructed, strict exclusion failure preserved",
+  "artifacts": [
+    {
+      "path": "eval/handoff-20261012/v9-training-admission-audit-20261012.json",
+      "sha256": "0e111ddd24234a77b869eab10516e2bb0368f7ebb5175e1e86097dc9b0565c71"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-training-admission-stop-20261012.json",
+      "sha256": "9b4a57cdda12c80c06f2eccdb2f121d0f216cbe97085ec1da19af4e029392cdd"
+    },
+    {
+      "path": "dev/lora/audit_v9_admission.py",
+      "sha256": "11135263950330f651834755e4e40d20bbae07cdcfb34bafba055b4e0380f03d"
+    },
+    {
+      "path": "dev/lora/test_audit_v9_admission.py",
+      "sha256": "4a76fa9ed16f6239b2d1f70b1d96f933a80f98bf4ab568e71b0a98124798b8a5"
+    },
+    {
+      "path": "research/LORA_DATASET_RESEARCH_BRIEF_2026-10-12.txt",
+      "sha256": "f3b3db44e98d6f8485feefdc4947a94d67dad6ae0f6e979ba2193c63153d6e69"
+    }
+  ],
+  "verification": {
+    "command": ".venv-kaggle/Scripts/python.exe -m unittest discover -s dev/lora -p test_audit_v9_admission.py -v",
+    "observed_tests": 5,
+    "observed_result": "PASS"
+  },
+  "running": {
+    "controller_session": 24000,
+    "label": "ts25-heldout-locate-r1",
+    "last_observed_saved": 20,
+    "scheduled": 54
+  },
+  "next_actions": [
+    "Continue original bf-locate without retries; inspect complete primary comparison and run prepared guard-only readout after it finishes.",
+    "Research/curation priority: recovery examples surviving actual rendered-length admission, with intact causal context.",
+    "Keep new training/exact-engine studies separately costed and planned; no additional GPU launch occurred."
+  ],
+  "goal_complete": false,
+  "unmet": "Original timeout-safe upload objective remains unmet; locate comparison unfinished."
+}

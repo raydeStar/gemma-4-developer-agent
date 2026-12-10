@@ -1,0 +1,1011 @@
+{
+  "runtime_comparison": "NEW_V28_BOTH_ARMS",
+  "profile": "google-qat-q4_0-llamacpp-b11146-cuda12-32k-f16kv-host-sampling-qat-mtp3",
+  "source_receipts": [
+    {
+      "path": "runs/gguf-speed-20260925T173948298433Z/manifest.json",
+      "sha256": "243db5c89b2f26c6076332cabd38d29a9588cf975d688aa41e395f39448f2961"
+    },
+    {
+      "path": "runs/e03h-chat-adk-20260926T041949873127Z/manifest.json",
+      "sha256": "afc2b35aa3517fe5c9d951ad8a046601cf2420a8c42a4799bc14b6b577f74c33"
+    },
+    {
+      "path": "runs/e03h-chat-adk-20260926T041949873127Z/receipt.json",
+      "sha256": "e406175490b0259242f09ac10d734884f772c6efd616fcb2402deef0208bd7ae"
+    },
+    {
+      "path": "runs/e03j-live-task-20260926T124404878683Z/manifest.json",
+      "sha256": "648a071b5c8fd046fc5e0de78d056de76a8d4325746a7cc8a0e39f67a6818166"
+    }
+  ],
+  "assets": [
+    {
+      "path": "official/gguf-standin/gemma-4-31B_q4_0-it.gguf",
+      "sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b"
+    },
+    {
+      "path": "official/gguf-standin/qat-assistant-q4_0.gguf",
+      "sha256": "53c6d04fd0d2add103ec63c4122a98e0be57fbf1995038689236481805b4a970"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/cublas64_12.dll",
+      "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/cublasLt64_12.dll",
+      "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/cudart64_12.dll",
+      "sha256": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-base.dll",
+      "sha256": "be315e18c795d15658f5d13b4a6e0b4cd534b7d69f6d4093db60ea74b0ada159"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-cpu-alderlake.dll",
+      "sha256": "ccd9f3c469b360afd285a2a96c84474483e0be728046f4fdd5b1a71ed735648a"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-cpu-cannonlake.dll",
+      "sha256": "e90b05f511dcc5df41f1a893c2e0aa9d5d20cc1ee41a064b1f85e7ed3c76da5e"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-cuda.dll",
+      "sha256": "a5a5e1e6c4a7cf9575ad7929dd1b5aca08dfbcbea2002e02b554a4895e03c679"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml-rpc.dll",
+      "sha256": "a0ce8dca03a4c7dce8c666a908f99ee7ae8ae83ceb410c27d93e9f16cd7d136f"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/ggml.dll",
+      "sha256": "da454325a1cdb658c469983ef78bc7c23a2729394607c2583446db4c19f7bcda"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/libomp.dll",
+      "sha256": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama-server-impl.dll",
+      "sha256": "64dacf4aa57ae009cba347a4c03ecd9c17d4dc677bec279b507c849a8b351c9e"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama-server.exe",
+      "sha256": "7b886298b688509ced3e92b420edd57dd3d665da72c1fc207d7a537be5870352"
+    },
+    {
+      "path": "official/local-compat-bundle/e03i-live-key-runtime/llama.dll",
+      "sha256": "8bc4713fde3b48a35c06c6d503c9fd128d349275e6fad6b48d235796c9d9739f"
+    }
+  ],
+  "support": [
+    {
+      "path": "official/probes/e05_compaction_proxy.py",
+      "sha256": "7391011c84ff1da8b6c48c05ac4ab1f3637af9bf1fb661a4800d0637e419dbd2"
+    },
+    {
+      "path": "official/probes/e03j_live_key_proxy.py",
+      "sha256": "594bc60db4a8472c642caeb437e3e3ab82b69dbe41b6654b10a782e0a9313cc8"
+    },
+    {
+      "path": "official/probes/e03j_forward_decoder.py",
+      "sha256": "692dfe42ff70359b14290f52cf10c84255f4f800656e63ff681d9a9a0814cdf6"
+    },
+    {
+      "path": "official/probes/e03i_offline_gate_audit.py",
+      "sha256": "271655b5f127956acc2865041d08439e1e057218421cafff5227ce6b9b88b108"
+    },
+    {
+      "path": "official/probes/e03_live_key_proxy.py",
+      "sha256": "7c8a2d5885a00ff72260f6bc08293067d5a1af28ee27c6a8da1e632e58864b83"
+    },
+    {
+      "path": "official/probes/e03_declared_key_grammar.py",
+      "sha256": "154f7e413bd5ba5bbb6a5d4d2e6570e6594dba4c67f8b9ad9a8acc5b562dddfe"
+    },
+    {
+      "path": "official/probes/e03_prefix_fidelity.py",
+      "sha256": "b790626131351814934164f7c5c830419bfa16823b5388077b1515a9318744a0"
+    },
+    {
+      "path": "official/probes/http_capture_proxy.py",
+      "sha256": "38d07112492423c787dd15276cfa0de777698e26d0289d01fab7c085228a6968"
+    },
+    {
+      "path": "official/probes/e03j_owned_process.py",
+      "sha256": "ad394d7bfe77004889e347a4589dc4e47c861cacc57801b6202714ccc1f031f8"
+    }
+  ],
+  "command_template": [
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\local-compat-bundle\\e03i-live-key-runtime\\llama-server.exe",
+    "-m",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\gemma-4-31B_q4_0-it.gguf",
+    "--alias",
+    "local-gemma4-31b-qat-q4_0-standin",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8001",
+    "-ngl",
+    "all",
+    "--fit",
+    "off",
+    "-c",
+    "32768",
+    "-np",
+    "1",
+    "-fa",
+    "on",
+    "-ctk",
+    "f16",
+    "-ctv",
+    "f16",
+    "-b",
+    "1024",
+    "-ub",
+    "256",
+    "-t",
+    "8",
+    "-tb",
+    "8",
+    "--jinja",
+    "--no-webui",
+    "--no-context-shift",
+    "--perf",
+    "-lv",
+    "4",
+    "--model-draft",
+    "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\official\\gguf-standin\\qat-assistant-q4_0.gguf",
+    "--spec-type",
+    "draft-mtp",
+    "--spec-draft-n-max",
+    "3",
+    "--spec-draft-ngl",
+    "all"
+  ],
+  "task_profiles": {
+    "fastapi-curated-v1": {
+      "tasks_path": "official/local-compat-bundle/tasks.jsonl",
+      "wheel_dir": "official/local-compat-bundle/wheels",
+      "wheel_count": 74,
+      "tmpdir": "/tmp/gemma4-compat-v1-20260925",
+      "task_source": {
+        "path": "official/local-compat-bundle/tasks.jsonl",
+        "sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6"
+      },
+      "wheels": [
+        {
+          "path": "official/local-compat-bundle/wheels/annotated_types-0.7.0-py3-none-any.whl",
+          "sha256": "1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/annotated_types-0.8.0-py3-none-any.whl",
+          "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/anyio-4.14.1-py3-none-any.whl",
+          "sha256": "4e5533c5b8ff0a24f5d7a176cbe6877129cd183893f66b537f8f227d10527d72"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/anyio-4.14.2-py3-none-any.whl",
+          "sha256": "9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/asttokens-3.0.2-py3-none-any.whl",
+          "sha256": "9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/certifi-2026.6.17-py3-none-any.whl",
+          "sha256": "2227dcbaafe0d2f59279d1762ddddc37783ed4354594f194ffc31d20f41fc3db"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/certifi-2026.7.22-py3-none-any.whl",
+          "sha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/charset_normalizer-3.4.7-py3-none-any.whl",
+          "sha256": "3dce51d0f5e7951f8bb4900c257dad282f49190fdbebecd4ba99bcc41fef404d"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/charset_normalizer-3.4.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "84fd18bcc17526fc2b3c1af7d2b9217d32c9c04448c16ec693b9b4f1985c3d33"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/charset_normalizer-3.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "b9af956078716df40d985fb0dfeb2c2120c5ca92ba4ff4b388acfd01cdc14d08"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/click-8.2.1-py3-none-any.whl",
+          "sha256": "61a3265b914e850b85317d0b3109c7f8cd35a670f963866005d6ef1d5175a12b"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/click-8.4.2-py3-none-any.whl",
+          "sha256": "e6f9f66136c816745b9d65817da91d61d957fb16e02e4dcd0552553c5a197b76"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/colorama-0.4.6-py2.py3-none-any.whl",
+          "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/dirty_equals-0.11-py3-none-any.whl",
+          "sha256": "b1d7093273fc2f9be12f443a8ead954ef6daaf6746fd42ef3a5616433ee85286"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/editables-0.6-py3-none-any.whl",
+          "sha256": "d70e4698078a1d033e7786d9c64e5be070d058a67c21417024d38a58ac20aa43"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/executing-2.2.1-py2.py3-none-any.whl",
+          "sha256": "760643d3452b4d777d295bb167ccc74c64a81df23fb5e08eff250c425a4b2017"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/fastapi-0.141.1-py3-none-any.whl",
+          "sha256": "bfb91aa2d334c61cb35ba9a116fc123b3d3df31640b801cf57a7a78ec3f603b3"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/Flask-2.2.5-py3-none-any.whl",
+          "sha256": "58107ed83443e86067e41eff4631b058178191a355886f8e479e347fa1285fdf"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/flask-2.3.3-py3-none-any.whl",
+          "sha256": "f69fcd559dc907ed196ab9df0e48471709175e696d6e698dd4dbe940f96ce66b"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/flask-3.1.3-py3-none-any.whl",
+          "sha256": "f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/flit_core-3.12.0-py3-none-any.whl",
+          "sha256": "e7a0304069ea895172e3c7bb703292e992c5d1555dd1233ab7b5621b5b69e62c"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/hatchling-1.30.1-py3-none-any.whl",
+          "sha256": "161eacafb3c6f91526e92116d21426369f2c36e98c36a864f11a96345ad4ee31"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/httpcore-1.0.9-py3-none-any.whl",
+          "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/httpx-0.28.1-py3-none-any.whl",
+          "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/idna-3.18-py3-none-any.whl",
+          "sha256": "7f952cbe720b688055e3f87de14f5c3e5fdaa8bc3928985c4077ca689de849a2"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/idna-3.19-py3-none-any.whl",
+          "sha256": "815e7be7a7806d54abb586dc943addc79e8b2ee16915059658cbeff4b1b43bf4"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/iniconfig-2.3.0-py3-none-any.whl",
+          "sha256": "f631c04d2c48c52b84d0d0549c99ff3859c98df65b3101406327ecc7d53fbf12"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/inline_snapshot-0.35.2-py3-none-any.whl",
+          "sha256": "91b230b310c95a8c3b91cdbc637e064c7c2f98c13935b64875a7ba9ef174e161"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/itsdangerous-2.2.0-py3-none-any.whl",
+          "sha256": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/jinja2-3.1.6-py3-none-any.whl",
+          "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/markdown_it_py-4.2.0-py3-none-any.whl",
+          "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "d6dd0be5b5b189d31db7cda48b91d7e0a9795f31430b7f271219ab30f1d3ac9d"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "ccfcd093f13f0f0b7fdd0f198b90053bf7b2f02a3927a30e63f3ccc9df56b676"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/mdurl-0.1.2-py3-none-any.whl",
+          "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/packaging-26.2-py3-none-any.whl",
+          "sha256": "5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/packaging-26.3-py3-none-any.whl",
+          "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pdm_backend-2.4.9-py3-none-any.whl",
+          "sha256": "8d1064751dadb0c40b1026b46826a448d85c8228a564985c62fb53d4aba538a1"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pluggy-1.6.0-py3-none-any.whl",
+          "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/poetry_core-2.4.1-py3-none-any.whl",
+          "sha256": "acf06f9537cd2625bdaec926d95d90b557ba15353bc71d27a3a8a441042b5316"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pydantic-1.10.15-py3-none-any.whl",
+          "sha256": "28e552a060ba2740d0d2aabe35162652c1459a0b9069fe0db7f4ee0e18e74d58"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pydantic-2.13.4-py3-none-any.whl",
+          "sha256": "45a282cde31d808236fd7ea9d919b128653c8b38b393d1c4ab335c62924d9aba"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pydantic_core-2.46.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "926c9541b14b12b1681dca8a0b75feb510b06c6341b70a8e500c2fdcff837cce"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pydantic_core-2.46.4-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "9551187363ffc0de2a00b2e47c25aeaeb1020b69b668762966df15fc5659dd5a"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pygments-2.20.0-py3-none-any.whl",
+          "sha256": "81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pygments-2.21.0-py3-none-any.whl",
+          "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pytest-6.2.5-py3-none-any.whl",
+          "sha256": "7310f8d27bc79ced999e760ca304d69f6ba6c6649c0b60fb0e04a4a77cacc134"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pytest-8.3.4-py3-none-any.whl",
+          "sha256": "50e16d954148559c9a74109af1eaf0c945ba2d8f30f0a3d3335edde19788b6f6"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/pytest-9.1.1-py3-none-any.whl",
+          "sha256": "37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/requests-2.33.0-py3-none-any.whl",
+          "sha256": "3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/requests-2.34.2-py3-none-any.whl",
+          "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/rich-15.0.0-py3-none-any.whl",
+          "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/setuptools-82.0.1-py3-none-any.whl",
+          "sha256": "a59e362652f08dcd477c78bb6e7bd9d80a7995bc73ce773050228a348ce2e5bb"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/setuptools-83.0.0-py3-none-any.whl",
+          "sha256": "29b23c360f22f414dc7336bb39178cc7bcbf6021ed2733cde173f09dba19abb3"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sniffio-1.3.1-py3-none-any.whl",
+          "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlalchemy-2.0.51-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "1bed1ee8b01da6088210aa9412023326fb98a599ba502e6118308601dcbef77f"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlalchemy-2.0.51-py3-none-any.whl",
+          "sha256": "bb024d8b621d0be75f4f44ecc7c950450026e76d66dc8f791bb5331d7fed59d5"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlalchemy-2.0.52-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "8738008376d22f30f411ea3efecf39b51110b6996d80bb73786f30bcfdd5fd3b"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlmodel-0.0.24-py3-none-any.whl",
+          "sha256": "6778852f09370908985b667d6a3ab92910d0d5ec88adcaf23dbc242715ff7193"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlmodel-0.0.25-py3-none-any.whl",
+          "sha256": "c98234cda701fb77e9dcbd81688c23bb251c13bb98ce1dd8d4adc467374d45b7"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlmodel-0.0.27-py3-none-any.whl",
+          "sha256": "667fe10aa8ff5438134668228dc7d7a08306f4c5c4c7e6ad3ad68defa0e7aa49"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlmodel-0.0.31-py3-none-any.whl",
+          "sha256": "6d946d56cac4c2db296ba1541357cee2e795d68174e2043cd138b916794b1513"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/sqlmodel-0.0.39-py3-none-any.whl",
+          "sha256": "90ebe92ce5cc11d7fff8dc7cb594790a102333c8fe7c14865254f6fc5c939795"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/starlette-0.50.0-py3-none-any.whl",
+          "sha256": "9e5391843ec9b6e472eed1365a78c8098cfceb7a74bfd4d6b1c0c0095efb3bca"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/tqdm-4.70.0-py3-none-any.whl",
+          "sha256": "7f585706bfddbdebf89daac705b2dfcc16890130727d3197ca62c732b4310953"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/typer-0.16.0-py3-none-any.whl",
+          "sha256": "1f79bed11d4d02d4310e3c1b7ba594183bcedb0ac73b27a9e5f28f6fb5b98855"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/typer-0.21.1-py3-none-any.whl",
+          "sha256": "7985e89081c636b88d172c2ee0cfe33c253160994d47bdfdc302defd7d1f1d01"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/typer-0.26.7-py3-none-any.whl",
+          "sha256": "5c87cfbc5d34491c5346ebf49c23e18d56ccb863268d3a8d592b26087c2f5e58"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/typing_extensions-4.15.0-py3-none-any.whl",
+          "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+          "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/typing_inspection-0.4.4-py3-none-any.whl",
+          "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/urllib3-2.7.0-py3-none-any.whl",
+          "sha256": "9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/werkzeug-2.3.8-py3-none-any.whl",
+          "sha256": "bba1f19f8ec89d4d607a3bd62f1904bd2e609472d93cd85e9d4e178f472c3748"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/werkzeug-3.1.8-py3-none-any.whl",
+          "sha256": "63a77fb8892bf28ebc3178683445222aa500e48ebad5ec77b0ad80f8726b1f50"
+        },
+        {
+          "path": "official/local-compat-bundle/wheels/wheel-0.47.0-py3-none-any.whl",
+          "sha256": "212281cab4dff978f6cedd499cd893e1f620791ca6ff7107cf270781e587eced"
+        }
+      ]
+    },
+    "standard-v1": {
+      "tasks_path": "official/competition/tasks.jsonl",
+      "wheel_dir": "official/competition/wheels",
+      "wheel_count": 124,
+      "tmpdir": "/tmp/gemma4-standard-v1-20260925",
+      "task_source": {
+        "path": "official/competition/tasks.jsonl",
+        "sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6"
+      },
+      "wheels": [
+        {
+          "path": "official/competition/wheels/annotated_types-0.7.0-py3-none-any.whl",
+          "sha256": "1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53"
+        },
+        {
+          "path": "official/competition/wheels/annotated_types-0.8.0-py3-none-any.whl",
+          "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+        },
+        {
+          "path": "official/competition/wheels/anyio-4.14.1-py3-none-any.whl",
+          "sha256": "4e5533c5b8ff0a24f5d7a176cbe6877129cd183893f66b537f8f227d10527d72"
+        },
+        {
+          "path": "official/competition/wheels/anyio-4.14.2-py3-none-any.whl",
+          "sha256": "9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494"
+        },
+        {
+          "path": "official/competition/wheels/certifi-2026.6.17-py3-none-any.whl",
+          "sha256": "2227dcbaafe0d2f59279d1762ddddc37783ed4354594f194ffc31d20f41fc3db"
+        },
+        {
+          "path": "official/competition/wheels/certifi-2026.7.22-py3-none-any.whl",
+          "sha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775"
+        },
+        {
+          "path": "official/competition/wheels/charset_normalizer-3.4.7-py3-none-any.whl",
+          "sha256": "3dce51d0f5e7951f8bb4900c257dad282f49190fdbebecd4ba99bcc41fef404d"
+        },
+        {
+          "path": "official/competition/wheels/charset_normalizer-3.4.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "84fd18bcc17526fc2b3c1af7d2b9217d32c9c04448c16ec693b9b4f1985c3d33"
+        },
+        {
+          "path": "official/competition/wheels/charset_normalizer-3.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "b9af956078716df40d985fb0dfeb2c2120c5ca92ba4ff4b388acfd01cdc14d08"
+        },
+        {
+          "path": "official/competition/wheels/click-8.2.1-py3-none-any.whl",
+          "sha256": "61a3265b914e850b85317d0b3109c7f8cd35a670f963866005d6ef1d5175a12b"
+        },
+        {
+          "path": "official/competition/wheels/click-8.4.2-py3-none-any.whl",
+          "sha256": "e6f9f66136c816745b9d65817da91d61d957fb16e02e4dcd0552553c5a197b76"
+        },
+        {
+          "path": "official/competition/wheels/colorama-0.4.6-py2.py3-none-any.whl",
+          "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+        },
+        {
+          "path": "official/competition/wheels/editables-0.6-py3-none-any.whl",
+          "sha256": "d70e4698078a1d033e7786d9c64e5be070d058a67c21417024d38a58ac20aa43"
+        },
+        {
+          "path": "official/competition/wheels/fastapi-0.141.1-py3-none-any.whl",
+          "sha256": "bfb91aa2d334c61cb35ba9a116fc123b3d3df31640b801cf57a7a78ec3f603b3"
+        },
+        {
+          "path": "official/competition/wheels/Flask-2.2.5-py3-none-any.whl",
+          "sha256": "58107ed83443e86067e41eff4631b058178191a355886f8e479e347fa1285fdf"
+        },
+        {
+          "path": "official/competition/wheels/flask-2.3.3-py3-none-any.whl",
+          "sha256": "f69fcd559dc907ed196ab9df0e48471709175e696d6e698dd4dbe940f96ce66b"
+        },
+        {
+          "path": "official/competition/wheels/flask-3.1.3-py3-none-any.whl",
+          "sha256": "f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c"
+        },
+        {
+          "path": "official/competition/wheels/flit_core-3.12.0-py3-none-any.whl",
+          "sha256": "e7a0304069ea895172e3c7bb703292e992c5d1555dd1233ab7b5621b5b69e62c"
+        },
+        {
+          "path": "official/competition/wheels/hatchling-1.30.1-py3-none-any.whl",
+          "sha256": "161eacafb3c6f91526e92116d21426369f2c36e98c36a864f11a96345ad4ee31"
+        },
+        {
+          "path": "official/competition/wheels/httpcore-1.0.9-py3-none-any.whl",
+          "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+        },
+        {
+          "path": "official/competition/wheels/httpx-0.28.1-py3-none-any.whl",
+          "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"
+        },
+        {
+          "path": "official/competition/wheels/idna-3.18-py3-none-any.whl",
+          "sha256": "7f952cbe720b688055e3f87de14f5c3e5fdaa8bc3928985c4077ca689de849a2"
+        },
+        {
+          "path": "official/competition/wheels/idna-3.19-py3-none-any.whl",
+          "sha256": "815e7be7a7806d54abb586dc943addc79e8b2ee16915059658cbeff4b1b43bf4"
+        },
+        {
+          "path": "official/competition/wheels/iniconfig-2.3.0-py3-none-any.whl",
+          "sha256": "f631c04d2c48c52b84d0d0549c99ff3859c98df65b3101406327ecc7d53fbf12"
+        },
+        {
+          "path": "official/competition/wheels/itsdangerous-2.2.0-py3-none-any.whl",
+          "sha256": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef"
+        },
+        {
+          "path": "official/competition/wheels/jinja2-3.1.6-py3-none-any.whl",
+          "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+        },
+        {
+          "path": "official/competition/wheels/markdown_it_py-4.2.0-py3-none-any.whl",
+          "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a"
+        },
+        {
+          "path": "official/competition/wheels/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "d6dd0be5b5b189d31db7cda48b91d7e0a9795f31430b7f271219ab30f1d3ac9d"
+        },
+        {
+          "path": "official/competition/wheels/markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "ccfcd093f13f0f0b7fdd0f198b90053bf7b2f02a3927a30e63f3ccc9df56b676"
+        },
+        {
+          "path": "official/competition/wheels/mdurl-0.1.2-py3-none-any.whl",
+          "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+        },
+        {
+          "path": "official/competition/wheels/packaging-26.2-py3-none-any.whl",
+          "sha256": "5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e"
+        },
+        {
+          "path": "official/competition/wheels/packaging-26.3-py3-none-any.whl",
+          "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+        },
+        {
+          "path": "official/competition/wheels/pdm_backend-2.4.9-py3-none-any.whl",
+          "sha256": "8d1064751dadb0c40b1026b46826a448d85c8228a564985c62fb53d4aba538a1"
+        },
+        {
+          "path": "official/competition/wheels/pluggy-1.6.0-py3-none-any.whl",
+          "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746"
+        },
+        {
+          "path": "official/competition/wheels/poetry_core-2.4.1-py3-none-any.whl",
+          "sha256": "acf06f9537cd2625bdaec926d95d90b557ba15353bc71d27a3a8a441042b5316"
+        },
+        {
+          "path": "official/competition/wheels/pydantic-1.10.15-py3-none-any.whl",
+          "sha256": "28e552a060ba2740d0d2aabe35162652c1459a0b9069fe0db7f4ee0e18e74d58"
+        },
+        {
+          "path": "official/competition/wheels/pydantic-2.13.4-py3-none-any.whl",
+          "sha256": "45a282cde31d808236fd7ea9d919b128653c8b38b393d1c4ab335c62924d9aba"
+        },
+        {
+          "path": "official/competition/wheels/pydantic_core-2.46.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "926c9541b14b12b1681dca8a0b75feb510b06c6341b70a8e500c2fdcff837cce"
+        },
+        {
+          "path": "official/competition/wheels/pydantic_core-2.46.4-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "9551187363ffc0de2a00b2e47c25aeaeb1020b69b668762966df15fc5659dd5a"
+        },
+        {
+          "path": "official/competition/wheels/pygments-2.20.0-py3-none-any.whl",
+          "sha256": "81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176"
+        },
+        {
+          "path": "official/competition/wheels/pygments-2.21.0-py3-none-any.whl",
+          "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+        },
+        {
+          "path": "official/competition/wheels/pytest-6.2.5-py3-none-any.whl",
+          "sha256": "7310f8d27bc79ced999e760ca304d69f6ba6c6649c0b60fb0e04a4a77cacc134"
+        },
+        {
+          "path": "official/competition/wheels/pytest-8.3.4-py3-none-any.whl",
+          "sha256": "50e16d954148559c9a74109af1eaf0c945ba2d8f30f0a3d3335edde19788b6f6"
+        },
+        {
+          "path": "official/competition/wheels/pytest-9.1.1-py3-none-any.whl",
+          "sha256": "37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"
+        },
+        {
+          "path": "official/competition/wheels/requests-2.33.0-py3-none-any.whl",
+          "sha256": "3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b"
+        },
+        {
+          "path": "official/competition/wheels/requests-2.34.2-py3-none-any.whl",
+          "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+        },
+        {
+          "path": "official/competition/wheels/rich-15.0.0-py3-none-any.whl",
+          "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+        },
+        {
+          "path": "official/competition/wheels/setuptools-82.0.1-py3-none-any.whl",
+          "sha256": "a59e362652f08dcd477c78bb6e7bd9d80a7995bc73ce773050228a348ce2e5bb"
+        },
+        {
+          "path": "official/competition/wheels/setuptools-83.0.0-py3-none-any.whl",
+          "sha256": "29b23c360f22f414dc7336bb39178cc7bcbf6021ed2733cde173f09dba19abb3"
+        },
+        {
+          "path": "official/competition/wheels/sniffio-1.3.1-py3-none-any.whl",
+          "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2"
+        },
+        {
+          "path": "official/competition/wheels/sqlalchemy-2.0.51-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "1bed1ee8b01da6088210aa9412023326fb98a599ba502e6118308601dcbef77f"
+        },
+        {
+          "path": "official/competition/wheels/sqlalchemy-2.0.51-py3-none-any.whl",
+          "sha256": "bb024d8b621d0be75f4f44ecc7c950450026e76d66dc8f791bb5331d7fed59d5"
+        },
+        {
+          "path": "official/competition/wheels/sqlalchemy-2.0.52-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "8738008376d22f30f411ea3efecf39b51110b6996d80bb73786f30bcfdd5fd3b"
+        },
+        {
+          "path": "official/competition/wheels/sqlmodel-0.0.24-py3-none-any.whl",
+          "sha256": "6778852f09370908985b667d6a3ab92910d0d5ec88adcaf23dbc242715ff7193"
+        },
+        {
+          "path": "official/competition/wheels/sqlmodel-0.0.25-py3-none-any.whl",
+          "sha256": "c98234cda701fb77e9dcbd81688c23bb251c13bb98ce1dd8d4adc467374d45b7"
+        },
+        {
+          "path": "official/competition/wheels/sqlmodel-0.0.27-py3-none-any.whl",
+          "sha256": "667fe10aa8ff5438134668228dc7d7a08306f4c5c4c7e6ad3ad68defa0e7aa49"
+        },
+        {
+          "path": "official/competition/wheels/sqlmodel-0.0.31-py3-none-any.whl",
+          "sha256": "6d946d56cac4c2db296ba1541357cee2e795d68174e2043cd138b916794b1513"
+        },
+        {
+          "path": "official/competition/wheels/sqlmodel-0.0.39-py3-none-any.whl",
+          "sha256": "90ebe92ce5cc11d7fff8dc7cb594790a102333c8fe7c14865254f6fc5c939795"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.19.0-py3-none-any.whl",
+          "sha256": "de752c8f6c2ac6ef78bfe44058fc61dc04895eba24d4e47d2ae254ba5c125c5e"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.20.0-py3-none-any.whl",
+          "sha256": "006a726e2398dc0c88c41b1810f66669932ada3ac8539e4ad6a981fde791343b"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.21.0-py3-none-any.whl",
+          "sha256": "0efc058261bbcddeca93cad577efd36d0c8a317e44376bcfc0e097a2b3dc24a7"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.22.0-py3-none-any.whl",
+          "sha256": "b5eda991ad5f0ee5d8ce4c4540202a573bb6691ecd0c712262d0bc85cf8f2c50"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.23.0-py3-none-any.whl",
+          "sha256": "a0412476cff97f7296b7257b0c1e637d94da060b28767be5d70e98d1da9c4864"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.24.0-py3-none-any.whl",
+          "sha256": "75e2b24d71ff4f7cb9a3338f83d234c2d4135bf80f52aeb105c02a01d72a5df1"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.25.0-py3-none-any.whl",
+          "sha256": "774f1df1983fd594b9b6fb3ded39c2aa1979d10ac45caac0f4255cbe2acb8628"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.26.0-py3-none-any.whl",
+          "sha256": "71595d3a19e9fdb359542538a89224b6bc11087170ad4473bc9051df5f5c7459"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.27.0-py3-none-any.whl",
+          "sha256": "918416370e846586541235ccd38a474c08b80443ed31c578a418e2209b3eef91"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.28.0-py3-none-any.whl",
+          "sha256": "e58b9fc402c579950260fbb6d57173395c4e62804c40d3ede7e9ef1074f0c579"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.30.0-py3-none-any.whl",
+          "sha256": "cb15a5dfbd8de70c999bd1ae4b7e1ba625d74520bc57b28cc4086c7969431f2d"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.31.0-py3-none-any.whl",
+          "sha256": "1aab7e04bcbafbb1867c1ce62f6b21c60a6e3cecb5a08dcee8abac7457fbcfbf"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.32.0-py3-none-any.whl",
+          "sha256": "bbc0973cfeba8cc767ee9b53f28d0b85fa77ab5045083e13fb99e6e7bcf0b748"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.35.0-py3-none-any.whl",
+          "sha256": "521234a99a5b5a11de1d0e2e8cea775cf2eeb081ad9dec3d9cecc8aed5ea11a7"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.36.0-py3-none-any.whl",
+          "sha256": "84edbd1d9e7a315390acd5789f1e4f93e834eb90f6a7d98450ef35e001ac3877"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.37.0-py3-none-any.whl",
+          "sha256": "53a95037cf6a563fca942ea16ba0260edce10258c213cbd554adc263fad22dfc"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.38.0-py3-none-any.whl",
+          "sha256": "dd58f5854ca4fc476710e48d61b29fa4ff3639d42604a786f9d2091e64b95c7e"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.38.1-py3-none-any.whl",
+          "sha256": "42688a287165bd6acc53068457b5cbf28a3204110b704930411728a633f0f7b8"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.38.2-py3-none-any.whl",
+          "sha256": "4ec6a59df6bbafdab5f567754481657f7ed90dc9d69b0c9ff017907dd54faeff"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.38.3-py3-none-any.whl",
+          "sha256": "0e4af343a4e59324b96fbe0f3c6ad8c3a908d73f12f5c80a797803a6c3ad4687"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.38.4-py3-none-any.whl",
+          "sha256": "526f53a77f0e43b85f583438aee1a940fd84f8fd610353e8b0c1a77ad8a87e76"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.38.5-py3-none-any.whl",
+          "sha256": "632f420a9d13e3ee2a6f18f437b0a9f1faecb0bc42e1942aa2ea0e379a4c4206"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.38.6-py3-none-any.whl",
+          "sha256": "4517a1409e2e73ee4951214ba012052b9e16f60e90d73cfb06192c19203bbb05"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.39.0-py3-none-any.whl",
+          "sha256": "57164a38948018134537d31367fb46ef9be6050a8e955fb4990235960ed03f92"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.39.1-py3-none-any.whl",
+          "sha256": "0d31c90dacae588734e91b98cb4469fd37848ef23d2dd34355c5542bc827c02a"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.39.2-py3-none-any.whl",
+          "sha256": "134dd6deb655a9775991d352312d53f1879775e5cc8a481f966e83416a2c3f71"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.40.0-py3-none-any.whl",
+          "sha256": "c494a22fae73805376ea6bf88439783ecfba9aac88a43911b48c653437e784c4"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.41.0-py3-none-any.whl",
+          "sha256": "a0193a3c413ebc9c78bff1c3546a45bb8c8bcb4a84cae8747d650a65bd37210a"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.41.1-py3-none-any.whl",
+          "sha256": "eea797e3cd183a9fb10ac57c3d90610319aee7c34d2998fc0a8d71d27b59aae6"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.41.2-py3-none-any.whl",
+          "sha256": "fbc189474b4731cf30fcef52f18a8d070e3f3b46c6a04c97579e85e6ffca942d"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.41.3-py3-none-any.whl",
+          "sha256": "44cedb2b7c77a9de33a8b74b2b90e9f50d11fcf25d8270ea525ad71a25374ff7"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.42.0-py3-none-any.whl",
+          "sha256": "02f877201a3d6d301714b5c72f15cac305ea5cc9e213c4b46a5af7eecad0d625"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.43.0-py3-none-any.whl",
+          "sha256": "0e0a91f33c57b30820cbe0828f993df67f890f1e4ae48ed8080f24793446450c"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.44.0-py3-none-any.whl",
+          "sha256": "19edeb75844c16dcd4f9dd72f22f9108c1539f3fc9c4c88885654fef64f85aea"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.45.0-py3-none-any.whl",
+          "sha256": "c911ba0e86eed5b336931623f45e56a8c6d76c618f2749d9f5ed9ee55a5bf1bb"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.45.1-py3-none-any.whl",
+          "sha256": "5656c0524f586e9148d9a3c1dd5257fb42a99892fb0dc6877dd76ef4d184aac3"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.45.2-py3-none-any.whl",
+          "sha256": "4daec3356fb0cb1e723a5235e5beaf375d2259af27532958e2d79df549dad9da"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.45.3-py3-none-any.whl",
+          "sha256": "dfb6d332576f136ec740296c7e8bb8c8a7125044e7c6da30744718880cdd059d"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.46.0-py3-none-any.whl",
+          "sha256": "913f0798bd90ba90a9156383bcf1350a17d6259451d0d8ee27fc0cf2db609038"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.46.1-py3-none-any.whl",
+          "sha256": "77c74ed9d2720138b25875133f3a2dae6d854af2ec37dceb56aef370c1d8a227"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.46.2-py3-none-any.whl",
+          "sha256": "595633ce89f8ffa71a015caed34a5b2dc1c0cdb3f0f1fbd1e69339cf2abeec35"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.47.0-py3-none-any.whl",
+          "sha256": "9d052d4933683af40ffd47c7465433570b4949dc937e20ad1d73b34e72f10c37"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.47.1-py3-none-any.whl",
+          "sha256": "5e11c9f5c7c3f24959edbf2dffdc01bba860228acf657129467d8a7468591527"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.47.2-py3-none-any.whl",
+          "sha256": "c5847e96134e5c5371ee9fac6fdf1a67336d5815e09eb2a01fdb57a351ef915b"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.47.3-py3-none-any.whl",
+          "sha256": "89c0778ca62a76b826101e7c709e70680a1699ca7da6b44d38eb0a7e61fe4b51"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.48.0-py3-none-any.whl",
+          "sha256": "0764ca97b097582558ecb498132ed0c7d942f233f365b86ba37770e026510659"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.49.0-py3-none-any.whl",
+          "sha256": "6f3988f55dda3fd36e5640aeaceee5b691063e0ebc4d7851e1c3a6695fbdc8ba"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.49.1-py3-none-any.whl",
+          "sha256": "d92ce9f07e4a3caa3ac13a79523bd18e3bc0042bb8ff2d759a8e7dd0e1859875"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.49.2-py3-none-any.whl",
+          "sha256": "0d40c638fe75eaf16e3160103f6962918e0e17cf16cc09351e4c54b899a46291"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.49.3-py3-none-any.whl",
+          "sha256": "b579b99715fdc2980cf88c8ec96d3bf1ce16f5a8051a7c2b84ef9b1cdecaea2f"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.50.0-py3-none-any.whl",
+          "sha256": "9e5391843ec9b6e472eed1365a78c8098cfceb7a74bfd4d6b1c0c0095efb3bca"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.51.0-py3-none-any.whl",
+          "sha256": "fb460a3d6fd3c958d729fdd96aee297f89a51b0181f16401fe8fd4cb6129165d"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.52.0-py3-none-any.whl",
+          "sha256": "ae047dccdfedb2dd9f86efe182e259eb72bcf50e7cd49309a46c906160df2545"
+        },
+        {
+          "path": "official/competition/wheels/starlette-0.52.1-py3-none-any.whl",
+          "sha256": "0029d43eb3d273bc4f83a08720b4912ea4b071087a3b48db01b7c839f7954d74"
+        },
+        {
+          "path": "official/competition/wheels/starlette-1.3.1-py3-none-any.whl",
+          "sha256": "c7372aae11c3c3f26a42df7bd626cec2f47d03483d261d369516a615a53714c6"
+        },
+        {
+          "path": "official/competition/wheels/starlette-1.6.0-py3-none-any.whl",
+          "sha256": "a86dd39d14bb45f85a3d18525215a9ef0cfd1f192ac793220e72598c90335f0c"
+        },
+        {
+          "path": "official/competition/wheels/tqdm-4.70.0-py3-none-any.whl",
+          "sha256": "7f585706bfddbdebf89daac705b2dfcc16890130727d3197ca62c732b4310953"
+        },
+        {
+          "path": "official/competition/wheels/typer-0.16.0-py3-none-any.whl",
+          "sha256": "1f79bed11d4d02d4310e3c1b7ba594183bcedb0ac73b27a9e5f28f6fb5b98855"
+        },
+        {
+          "path": "official/competition/wheels/typer-0.21.1-py3-none-any.whl",
+          "sha256": "7985e89081c636b88d172c2ee0cfe33c253160994d47bdfdc302defd7d1f1d01"
+        },
+        {
+          "path": "official/competition/wheels/typer-0.26.7-py3-none-any.whl",
+          "sha256": "5c87cfbc5d34491c5346ebf49c23e18d56ccb863268d3a8d592b26087c2f5e58"
+        },
+        {
+          "path": "official/competition/wheels/typing_extensions-4.15.0-py3-none-any.whl",
+          "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
+        },
+        {
+          "path": "official/competition/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+          "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+        },
+        {
+          "path": "official/competition/wheels/urllib3-2.7.0-py3-none-any.whl",
+          "sha256": "9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897"
+        },
+        {
+          "path": "official/competition/wheels/werkzeug-2.3.8-py3-none-any.whl",
+          "sha256": "bba1f19f8ec89d4d607a3bd62f1904bd2e609472d93cd85e9d4e178f472c3748"
+        },
+        {
+          "path": "official/competition/wheels/werkzeug-3.1.8-py3-none-any.whl",
+          "sha256": "63a77fb8892bf28ebc3178683445222aa500e48ebad5ec77b0ad80f8726b1f50"
+        },
+        {
+          "path": "official/competition/wheels/wheel-0.47.0-py3-none-any.whl",
+          "sha256": "212281cab4dff978f6cedd499cd893e1f620791ca6ff7107cf270781e587eced"
+        }
+      ]
+    }
+  },
+  "image_tag": "swebench-sandbox:compat-v1",
+  "image_id": "sha256:b0d4e08e372757ee1d90749392d5baceea373dcb1282a90c3da9d05451a3ed8d",
+  "compaction": {
+    "compaction_interval": 5,
+    "overlap_size": 2,
+    "token_threshold": 14336,
+    "event_retention_size": 5
+  },
+  "context_cache": {
+    "min_tokens": 2048,
+    "ttl_seconds": 1800,
+    "cache_intervals": 10
+  },
+  "constraints_enabled": false,
+  "child_agents": false,
+  "fidelity_limits": [
+    "Q4_0 GGUF is not hosted CT W4A16 checkpoint equivalence.",
+    "Windows llama.cpp CUDA/MTP is not hosted vLLM or L4 timing parity.",
+    "MTP may alter numerical sampling; retained local profile uses min_p 0.05.",
+    "Derived sandbox and curated FastAPI dependencies are local verifier profiles.",
+    "Development tasks are exposed; no private-set or cross-repository improvement is established."
+  ],
+  "cpu_hash_seconds": 20.32968450000044,
+  "real_model_requests": 0
+}

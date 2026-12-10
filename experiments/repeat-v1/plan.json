@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "campaign_id": "B00-E01-repeat-v1",
+  "created_at_utc": "2026-09-25T21:23:25.641682+00:00",
+  "selection_boundary": "All 20 first-pass dev-v2 runs complete; no holdout or reference patch used.",
+  "status": "frozen",
+  "stamp": "20260925t212325",
+  "task_count": 3,
+  "run_count": 6,
+  "schedule_rule": "Adjacent pairs; reverse original first-arm order.",
+  "inputs": {
+    "base_campaign_plan_sha256": "688e6eb7067f39a1b257493681847902ddb6da8f8fb07ca51253845738de3bbe",
+    "base_campaign_analysis_sha256": "7e9f12dbdfff21a59343e7cc5e2e462a854a8f78f482456d2270a5b1eef7fd6e",
+    "base_patch_audit_sha256": "9c7cd5ffde52a3045979f3f164ea5c875ec95f065fc77d5ac0b6c7f9ce0cf1c9",
+    "adjudications_sha256": "6497134d58e285d2fa0dafc43bf597eb18cf1160bfd6224632c809147dc7b494",
+    "repeat_runner_sha256": "06bf0e6fe55a2ed79c500ce979bc3dbcd7c574f49163bdbb4d355e6888decb12",
+    "base_inputs": {
+      "dev_sha256": "887a10c04eddadaa59bb8b0945013ebef82c59c06a6e03c7cfde97a9de2f0cca",
+      "holdout_sha256": "52be881667d6be83346d3ad1d8b3457d1b26776ebe924d221c75dfa77c8b645d",
+      "sandbox_compat_sha256": "854aef64a5ff3593248e43faaefd9e1b42754bcd78b974ce8943cc6c1f155c9b",
+      "runner_sha256": "3bc49cf6869ec7c863453479b7bd739d3250534149089b6b94cddd7e0a845afc",
+      "supervisor_sha256": "235d0b8dc0ed849a534d00ef2324e4f82cf6d706e03b2d77ae87de9687625496",
+      "qualified_speed_manifest_sha256": "243db5c89b2f26c6076332cabd38d29a9588cf975d688aa41e395f39448f2961",
+      "agent_sha256": {
+        "neutral": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765",
+        "capped": "71c52f814f4dd27b878d13b2ff28a244e92719e832357ba84302f1fe0efc0abd"
+      },
+      "verifier_controls": {
+        "fastapi_14356": {
+          "receipt_sha256": "8c575105d5b05c0ced34bfa9c109a15628a1967b29d0ac811a37227e2766c536",
+          "manifest_sha256": "6321ec23154a08a4973d2be27c4483d3de736452db112839d560aff062957128"
+        },
+        "fastapi_14786": {
+          "receipt_sha256": "3a51a4a681796d48a64cc3f4e32458c392a6790ac1963f16b1dd01d735c8e2e9",
+          "manifest_sha256": "067c2366dd5da02f7a6815b40268fa4d92b91578e76f86290d13c8e055b43ce2"
+        },
+        "fastapi_12942": {
+          "receipt_sha256": "15c18113c67b568f7d972f5336ee914b4bf3a774f722da0b5b40906bfc770467",
+          "manifest_sha256": "0f7f24196226035ebf8f794cae9f87bbbcf2af83f8e7dec9d39db90618ffd691"
+        },
+        "fastapi_14482": {
+          "receipt_sha256": "9af48874bce85a23603959441fc4e7275a1ac9ea3d179c8a937ce6236777ec9d",
+          "manifest_sha256": "3c944bf51bfb3fc37a0a444d10b7d9201686433093db607813b6f4b9f42e21fd"
+        },
+        "fastapi_14794": {
+          "receipt_sha256": "b9542a7ceac6444232b3a07ca329c3078dd5a67ad68073ebc4bb90425e18e965",
+          "manifest_sha256": "9770e8007b8e759f0166be0c5315528cad1c1140a1c79dc5cca06a8234827168"
+        },
+        "rich_4006": {
+          "receipt_sha256": "884a0cdea74b735208ddec096c079bb2996f7a489d39adb4f196548365d8a52a",
+          "manifest_sha256": "8e2bcd8f75ca345b309d9630d7384d87d331978bbc3dcf605bd973f22a262073"
+        },
+        "rich_3935": {
+          "receipt_sha256": "392d9d8744a56593a9a1c84c806be9c2b28a6af9ee07e72d2fd9ba82667faece",
+          "manifest_sha256": "d9833998e6790de67fb23c48574d78df0a4187a9e85cb2a8bf68301d1318d52a"
+        },
+        "rich_3772": {
+          "receipt_sha256": "221c6adb50ad6b02afda1e2ede8201b3fbae6fd5a83a7c35ee7dfb22ae7dbaa3",
+          "manifest_sha256": "02baf0f6fef21e4d86c453054b01f3adb84177dad25ac138bb750fa0861e408c"
+        },
+        "rich_4077": {
+          "receipt_sha256": "f0233b847933a3c09400e9f112f6e6ce90f854e826e3d9c5cd13db0af6599065",
+          "manifest_sha256": "768818c6be75684d3f0e38fd541f1fab447608dc5b3ba068a2ae27272922ebb0"
+        },
+        "rich_3934": {
+          "receipt_sha256": "552ad679dd8e56ded2cb826eae68377846eb588967455058e001d99a1b79ec37",
+          "manifest_sha256": "68ff9cc8fde468ca7fc6e990d80ff104445e5c9b07b3d505e4b0b5a9b699608e"
+        }
+      }
+    }
+  },
+  "schedule": [
+    {
+      "sequence": 1,
+      "task_id": "rich_4077",
+      "arm": "capped",
+      "experiment_id": "E01-output-cap",
+      "trial": 2,
+      "selection_rationale": "Only first-pass solve split: neutral PASS, capped FAIL.",
+      "run_name": "gguf-repeat-v1-capped-rich_4077-r2-20260925t21232500"
+    },
+    {
+      "sequence": 2,
+      "task_id": "rich_4077",
+      "arm": "neutral",
+      "experiment_id": "B00-neutral",
+      "trial": 2,
+      "selection_rationale": "Only first-pass solve split: neutral PASS, capped FAIL.",
+      "run_name": "gguf-repeat-v1-neutral-rich_4077-r2-20260925t21232501"
+    },
+    {
+      "sequence": 3,
+      "task_id": "rich_4006",
+      "arm": "neutral",
+      "experiment_id": "B00-neutral",
+      "trial": 2,
+      "selection_rationale": "Both failed differently; capped hit output limit and malformed tool JSON.",
+      "run_name": "gguf-repeat-v1-neutral-rich_4006-r2-20260925t21232502"
+    },
+    {
+      "sequence": 4,
+      "task_id": "rich_4006",
+      "arm": "capped",
+      "experiment_id": "E01-output-cap",
+      "trial": 2,
+      "selection_rationale": "Both failed differently; capped hit output limit and malformed tool JSON.",
+      "run_name": "gguf-repeat-v1-capped-rich_4006-r2-20260925t21232503"
+    },
+    {
+      "sequence": 5,
+      "task_id": "fastapi_12942",
+      "arm": "capped",
+      "experiment_id": "E01-output-cap",
+      "trial": 2,
+      "selection_rationale": "Both passed, but capped filled context and needed three nudges.",
+      "run_name": "gguf-repeat-v1-capped-fastapi_12942-r2-20260925t21232504"
+    },
+    {
+      "sequence": 6,
+      "task_id": "fastapi_12942",
+      "arm": "neutral",
+      "experiment_id": "B00-neutral",
+      "trial": 2,
+      "selection_rationale": "Both passed, but capped filled context and needed three nudges.",
+      "run_name": "gguf-repeat-v1-neutral-fastapi_12942-r2-20260925t21232505"
+    }
+  ]
+}

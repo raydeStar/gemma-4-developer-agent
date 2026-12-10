@@ -1,0 +1,56 @@
+{
+  "task": "synthetic_edit_recovery_20261022",
+  "arm": "retained",
+  "state": "VERIFIER_ERROR",
+  "attempt": 1,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_seconds": 2.6372527100000003,
+  "agent_error": null,
+  "patch_sha256": "d253128ec72c6645de15fc3102366d72290db776270dc52573f36e7054a4ed44",
+  "patch_nonempty": true,
+  "verdict": {
+    "resolved": false,
+    "test_exit_code": 2,
+    "has_error": false,
+    "summary_counts": [
+      "1 error",
+      "1 error"
+    ],
+    "collection_error": true,
+    "test_output_sha256": "57c5864d4ede6afe90f7fa45616f2cf3b9d5608d7c0700172dc1a7afe8905d0a"
+  },
+  "seconds": 4.584874508999999,
+  "first_edit_call": 4,
+  "edit_events": [
+    {
+      "call": 2,
+      "kind": "edit_file",
+      "executed_without_reported_error": false,
+      "error_type": "FileEditError",
+      "exit_code": null
+    },
+    {
+      "call": 4,
+      "kind": "python.writelines",
+      "executed_without_reported_error": true,
+      "error_type": null,
+      "exit_code": 0
+    }
+  ],
+  "evidence_level": "executed_mutator_heuristic_not_source_byte_proof",
+  "physical_model_calls": 6,
+  "output_tokens": 6,
+  "input_tokens": 6,
+  "transport_errors": 0,
+  "seed_valid": true,
+  "source_only": true,
+  "successful_agent_checks": [],
+  "protocol_errors": 0,
+  "recovery_pass": false
+}

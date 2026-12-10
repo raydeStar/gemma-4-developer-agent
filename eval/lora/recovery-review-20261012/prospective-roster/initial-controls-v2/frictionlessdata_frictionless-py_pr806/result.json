@@ -1,0 +1,40 @@
+{
+  "state": "INITIAL_CONTROLS_FINISHED",
+  "at_utc": "2026-10-12T22:06:47.778729+00:00",
+  "instance_id": "frictionlessdata_frictionless-py_pr806",
+  "rows": [
+    {
+      "arm": "empty",
+      "state": "FAIL",
+      "stage": "verification",
+      "passed": 365,
+      "failed": 2,
+      "expected": 367,
+      "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+      "f2p_failed": 2,
+      "p2p_passed": 365,
+      "process_exit_code": 1,
+      "opaque_verdict_sha256": "64dc6601abf84743318baf9a325e1a230cf01ec21180c1382af807076a9761df",
+      "container_id": "7afe7859a96dafb626e7afda4378dadc54a33cf3e63f8e0871bd1bbffb41dc37",
+      "container_removed": true
+    },
+    {
+      "arm": "reference",
+      "state": "ERROR",
+      "stage": "reference-apply",
+      "exception_type": "RuntimeError",
+      "container_id": "5a0b9fcef5a81e419f65f52b2ca485f5164b649135f15f1769af66fb579c5921",
+      "container_removed": true
+    }
+  ],
+  "scheduled_arms": 2,
+  "started_arms": 2,
+  "unstarted_arms": [],
+  "controls_passed": false,
+  "seconds": 94.9806927079917,
+  "model_calls": 0,
+  "gpu_devices": 0,
+  "paid_calls": 0,
+  "remaining_owned_containers": [],
+  "campaign_launchable": false
+}

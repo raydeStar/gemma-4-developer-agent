@@ -1,0 +1,23 @@
+{
+  "run_id": "jinja_1665--issue_nodes--a",
+  "task": "jinja_1665",
+  "suite": "issue_nodes",
+  "version": "a",
+  "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/a",
+  "targets": [
+    "tests/test_filters.py::TestFilter::test_filter_undefined_in_elif",
+    "tests/test_filters.py::TestFilter::test_filter_undefined_in_else",
+    "tests/test_api.py::TestExtendedAPI::test_get_template_undefined",
+    "tests/test_api.py::TestUndefined::test_logging_undefined",
+    "tests/test_debug.py::TestDebug::test_syntax_error",
+    "tests/test_filters.py::TestFilter::test_filter_undefined_in_if",
+    "tests/test_filters.py::TestFilter::test_filter_undefined_in_nested_if",
+    "tests/test_tests.py::TestTestsCase::test_defined"
+  ],
+  "package": "jinja",
+  "changed_files": [
+    "src/jinja2/idtracking.py"
+  ],
+  "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/jinja_1665--issue_nodes--a.json"
+}

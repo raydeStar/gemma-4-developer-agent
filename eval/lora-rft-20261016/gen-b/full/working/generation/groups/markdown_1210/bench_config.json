@@ -1,0 +1,27 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-20261016",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+    "markdown_1210"
+  ],
+  "bundles": [
+    "v5l-b"
+  ],
+  "concurrency": 2,
+  "task_parallel": 3,
+  "group_parallel": 6,
+  "time_scale": 1.6,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "max_bench_minutes": 460,
+  "note": "LoRA RFT generation, 2 attempts/task via byte-identical v5l copies. Volume run, not parity; no promotion. Per-task metadata envs make one group per task, so group_parallel=3 gives the intended 3 tasks x 2 arms = 6 streams.",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1792230706.3121948,
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+  }
+}

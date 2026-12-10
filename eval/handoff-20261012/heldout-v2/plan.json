@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-12T12:07:56.994228+00:00",
+  "stage": "one newest eligible CPU grading validation per each of 12 prepared repositories; no automatic retries",
+  "max_attempts_per_repository": 1,
+  "source_count": 198,
+  "repositories": [
+    "anyio",
+    "apispec",
+    "mashumaro",
+    "mkdocs",
+    "rdflib",
+    "setuptools_scm",
+    "sphinx",
+    "sympy",
+    "textual",
+    "towncrier",
+    "xarray",
+    "zarr-python"
+  ],
+  "release_gate": {
+    "min_tasks": 80,
+    "max_tasks": 120,
+    "min_repositories": 8,
+    "max_repository_fraction": 0.2
+  },
+  "inputs": {
+    "eval\\heldout-v2\\source\\metadata.json": "c7062315d6f2ce15c6f3e8ce359e4a2ba286342752eff93fa53637bafa0d1032",
+    "eval\\heldout-v2\\training-exclusions.json": "f4c87230ac15aa5041a8ea4b2b94904a728e65ce6831a00026d3ecb0e9e87900",
+    "eval\\heldout-v2\\source\\contamination-inventory.json": "fabc224f28b86bed4eddd6998891a6ce7e2f0fcfb1b9d9efa9a4906d5a98fd18"
+  },
+  "no_model_calls": true,
+  "no_gpu": true
+}

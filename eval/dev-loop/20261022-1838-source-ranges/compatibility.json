@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-10-23T00:41:51.840400+00:00",
+  "checks": [
+    {
+      "probe": "plugins",
+      "result": "REJECTED_EXTRA_FIELD"
+    },
+    {
+      "probe": "events_compaction_config",
+      "result": "REJECTED_EXTRA_FIELD"
+    },
+    {
+      "probe": "before_model_callback",
+      "result": "REJECTED_EXTRA_FIELD"
+    },
+    {
+      "probe": "ordinary_declarative_config_with_python_file",
+      "result": "COMPILES_WITHOUT_IMPORTING_PYTHON"
+    },
+    {
+      "probe": "callback_name_no_host_registry",
+      "result": "COMPILES_BUT_CALLBACK_IS_UNSET"
+    },
+    {
+      "probe": "callback_name_empty_host_registry",
+      "result": "CALLBACK_NOT_FOUND"
+    },
+    {
+      "probe": "arbitrary_python_tool_name",
+      "result": "TOOL_NOT_FOUND"
+    },
+    {
+      "probe": "released_swegemma_compiler_call",
+      "result": "NO_CALLBACK_REGISTRY_SUPPLIED",
+      "keywords": [
+        "submission_dir",
+        "tool_registry",
+        "model_registry",
+        "code_executor",
+        "script_timeout",
+        "limits",
+        "generation_constraints",
+        "adapter_manifest",
+        "adapter_resolver_fn"
+      ]
+    }
+  ],
+  "checks_passed": 8,
+  "model_calls": 0,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "google-adk": "1.36.1"
+  },
+  "official_doc_sha256": "445000219b803942c469391ec8b69791a31e9cec2f934738c767e34b5ca0aa1f",
+  "agent_runner_path": "/home/raydestar/gemma4-recon/.venv-harness-0213live-20261011/lib/python3.12/site-packages/swegemma/harness/agent_runner.py",
+  "agent_runner_sha256": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+  "direct_submission_compatibility": "UNSUPPORTED_BY_DOCUMENTED_SURFACE_AND_PINNED_COMPILER",
+  "limitation": "Current official document plus pinned released runtime, not a hosted execution or organizer approval.",
+  "supported_alternative": "A skill/run_command can explicitly retrieve exact source in the sandbox, at normal tool cost. This is retrieval after compaction, not automatic source injection."
+}

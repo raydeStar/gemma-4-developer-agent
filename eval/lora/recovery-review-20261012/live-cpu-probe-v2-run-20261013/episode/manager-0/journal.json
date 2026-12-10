@@ -1,0 +1,92 @@
+[
+ {
+  "command": "git rev-parse --show-toplevel",
+  "exit_code": 0,
+  "origin": "environment-start",
+  "state": "EXECUTED",
+  "stderr": {
+   "bytes": 0,
+   "file": "command-0000-stderr.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+   "bytes": 32,
+   "file": "command-0000-stdout.bin",
+   "sha256": "0a89c547a6cf280a389c85926e1e9c3fd2224a9bcddedc51b9588644ac3906b2"
+  },
+  "timeout_seconds": 30,
+  "workdir": "/workspace/gemma-recovery-probe"
+ },
+ {
+  "command": "git rev-parse HEAD",
+  "exit_code": 0,
+  "origin": "environment-start",
+  "state": "EXECUTED",
+  "stderr": {
+   "bytes": 0,
+   "file": "command-0001-stderr.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+   "bytes": 41,
+   "file": "command-0001-stdout.bin",
+   "sha256": "af28aee64b118762c4bdb2eba127881e4c1ab5d43394992ac896a49768fed093"
+  },
+  "timeout_seconds": 30,
+  "workdir": "/workspace/gemma-recovery-probe"
+ },
+ {
+  "command": "git status --porcelain=v1 --untracked-files=all",
+  "exit_code": 0,
+  "origin": "environment-start",
+  "state": "EXECUTED",
+  "stderr": {
+   "bytes": 0,
+   "file": "command-0002-stderr.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+   "bytes": 0,
+   "file": "command-0002-stdout.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timeout_seconds": 30,
+  "workdir": "/workspace/gemma-recovery-probe"
+ },
+ {
+  "command": "test -d .git && test ! -L .git && test ! -e .git/commondir && test ! -s .git/objects/info/alternates",
+  "exit_code": 0,
+  "origin": "environment-start",
+  "state": "EXECUTED",
+  "stderr": {
+   "bytes": 0,
+   "file": "command-0003-stderr.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+   "bytes": 0,
+   "file": "command-0003-stdout.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timeout_seconds": 30,
+  "workdir": "/workspace/gemma-recovery-probe"
+ },
+ {
+  "command": "[removed: competition task data]",
+  "exit_code": 1,
+  "origin": "capsule-control",
+  "state": "EXECUTED",
+  "stderr": {
+   "bytes": 127,
+   "file": "command-0004-stderr.bin",
+   "sha256": "9308b45e477427e751af4c580aadae62edaf3b287499599be838938562f62d51"
+  },
+  "stdout": {
+   "bytes": 0,
+   "file": "command-0004-stdout.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timeout_seconds": 30,
+  "workdir": "/workspace/gemma-recovery-probe"
+ }
+]

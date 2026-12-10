@@ -1,0 +1,11 @@
+Recovery collection transport checkpoint - 2026-10-12
+
+Seventeen relevant CPU tests pass: six new provider-transport checks, nine existing ADK boundary checks and two isolated installed-runner checks. The new tests use the installed ADK/LiteLLM/OpenAI client stack with HTTPX MockTransport; both ordinary network transport implementations are patched to fail. There is no model inference or paid request.
+
+The transport saves serialized HTTPX request bodies and identity-encoded response bodies before SDK normalization. It requires explicit provider-reported prompt/output token arrays and matching usage counts. The opt-in ADK boundary nominates the original call ID and arguments; the transport binds those to its retained response and confirms the exact tool-error observation appears in the subsequent serialized request. It saves that next request and stops before sending. Synthetic evidence shows two serialized requests, one upstream mock call, and no second generation. Headers are not saved; a fixture authorization credential is absent from every saved file. HTTP 500, missing tokens, count mismatch and capture failure stop without retries.
+
+Representation limits: these are HTTPX body bytes, not packet/TLS captures. Returned token IDs are provider claims until checked against the actual deployed engine and tokenizer. The unsent request has no returned prompt-token IDs and is not described as a served prompt. No production client, actual model or real sandbox was exercised.
+
+The default boundary/collect_agent behavior remains an ADK stop. Production integration still needs to bind the deferred transport, client settings, exact counters, state snapshot and cleanup in one admitted runner, then verify sandbox quiescence and environment restoration. The three unavailable image tags, initial controls, teacher action, provider and all-in cost cap also remain open. No collection launch or training admission follows from these tests.
+
+Receipt: eval/lora/recovery-review-20261012/collection-wire-check-20261012.json

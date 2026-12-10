@@ -1,0 +1,75 @@
+{
+  "label": "TIER0-MOCK",
+  "status": "PASS",
+  "wall_seconds": 2.402001652997569,
+  "inference_calls": 0,
+  "fixtures_sha256": "c35d319b5a63d6fae668e959d93995c10a33797f2c7c63f4a1761e8cc2e0a4b2",
+  "cases": [
+    {
+      "case": "slot-01-C01-pylint-dev__astroid-1196",
+      "model_calls": 45,
+      "recorded_responses": 41,
+      "responses_consumed": 41,
+      "error": "Agent exceeded turns budget (45 turns)",
+      "patch_bytes": 2973,
+      "cleanup_verified": true,
+      "recorded_shell_commands_executed": 0
+    },
+    {
+      "case": "slot-02-C02-pylint-dev__astroid-1196",
+      "model_calls": 45,
+      "recorded_responses": 41,
+      "responses_consumed": 41,
+      "error": "Agent exceeded turns budget (45 turns)",
+      "patch_bytes": 2945,
+      "cleanup_verified": true,
+      "recorded_shell_commands_executed": 0
+    },
+    {
+      "case": "slot-03-C02-pydicom__pydicom-1694",
+      "model_calls": 45,
+      "recorded_responses": 41,
+      "responses_consumed": 41,
+      "error": "Agent exceeded turns budget (45 turns)",
+      "patch_bytes": 1833,
+      "cleanup_verified": true,
+      "recorded_shell_commands_executed": 0
+    },
+    {
+      "case": "slot-04-C01-pydicom__pydicom-1694",
+      "model_calls": 20,
+      "recorded_responses": 20,
+      "responses_consumed": 20,
+      "error": null,
+      "patch_bytes": 1689,
+      "cleanup_verified": true,
+      "recorded_shell_commands_executed": 0
+    },
+    {
+      "case": "explicit-submit",
+      "model_calls": 6,
+      "recorded_responses": 6,
+      "responses_consumed": 6,
+      "error": null,
+      "patch_bytes": 135,
+      "cleanup_verified": true,
+      "recorded_shell_commands_executed": 0
+    },
+    {
+      "case": "fallback-recovery",
+      "model_calls": 8,
+      "recorded_responses": 5,
+      "responses_consumed": 5,
+      "error": null,
+      "patch_bytes": 135,
+      "cleanup_verified": true,
+      "recorded_shell_commands_executed": 0
+    }
+  ],
+  "invalid_edits_rejected": 31,
+  "real_dispatch": true,
+  "real_recovery": true,
+  "real_patch_extraction": true,
+  "real_submit_path": true,
+  "recorded_shell_commands_executed": 0
+}

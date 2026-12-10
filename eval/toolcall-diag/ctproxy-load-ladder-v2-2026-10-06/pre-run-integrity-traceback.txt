@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v2-2026-10-06/preflight.py", line 113, in <module>
+    if __name__ == '__main__': main()
+  File "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v2-2026-10-06/preflight.py", line 36, in main
+    verify(directory); print('IMMUTABLE_FILE_GUARD_PASS'); return
+  File "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v2-2026-10-06/preflight.py", line 27, in verify
+    assert digest(file) == row['sha256'], ('UNEXPECTED_FILE_CHANGE', str(file))
+AssertionError: ('UNEXPECTED_FILE_CHANGE', '/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v2-2026-10-06/ladder_manager.py')

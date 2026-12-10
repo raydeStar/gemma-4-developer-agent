@@ -1,0 +1,90 @@
+{
+  "at_utc": "2026-10-22T15:33:05.108366+00:00",
+  "decision": "STOP_NO_ESCALATION",
+  "primary": "All eight outputs fail frozen JSON-only contract: four empty and four fenced. No accepted primary patches; no valid primary solve comparison.",
+  "secondary": "CPU-only, post-generation fence-wrapper audit: one pass per four scheduled arms in each variant; one jointly graded pair (same patch, tie), three incomplete pairs. No observed rescue.",
+  "registration": "Kaggle registration errored because task hard-coded the model instead of kbench.llm. The executed Python run completed eight calls, explicitly identified as google/gemma-4-31b; downloaded outputs match streamed receipts.",
+  "model_calls": 8,
+  "distinct_tasks": 4,
+  "repositories": 3,
+  "max_calls_per_arm": 1,
+  "cost_usd": 0.02943165,
+  "input_tokens": 27771,
+  "output_tokens": 42110,
+  "generation_wall_seconds": 1176.5229942180001,
+  "primary_accepted": 0,
+  "secondary_grader_executions": 4,
+  "secondary_grade_infrastructure_errors": 0,
+  "per_task": [
+    {
+      "task": "click_2397",
+      "historically_resolved": false,
+      "windows": "INVALID_PROPOSAL",
+      "bodies": "INVALID_PROPOSAL",
+      "both_graded": false,
+      "same_patch": false
+    },
+    {
+      "task": "werkzeug_2692",
+      "historically_resolved": true,
+      "windows": "FAIL",
+      "bodies": "INVALID_PROPOSAL",
+      "both_graded": false,
+      "same_patch": false
+    },
+    {
+      "task": "cfn-lint_3947",
+      "historically_resolved": false,
+      "windows": "INVALID_PROPOSAL",
+      "bodies": "FAIL",
+      "both_graded": false,
+      "same_patch": false
+    },
+    {
+      "task": "cfn-lint_4023",
+      "historically_resolved": true,
+      "windows": "PASS",
+      "bodies": "PASS",
+      "both_graded": true,
+      "same_patch": true
+    }
+  ],
+  "quota_after": {
+    "DAILY": {
+      "used_usd": 0.029431649999999365,
+      "remaining_usd": 9.97056835,
+      "refill": "2026-10-23T15:09:40.461Z"
+    },
+    "MONTHLY": {
+      "used_usd": 20.317853255000003,
+      "remaining_usd": 79.682146745,
+      "refill": "2026-11-08T02:16:33.153Z"
+    }
+  },
+  "promising_gate_passed": false,
+  "primary_thresholds_changed": false,
+  "automatic_model_retries": 0,
+  "vertex_new_spend_usd": 0,
+  "local_gpu_started": false,
+  "colab_started": false,
+  "lora_started": false,
+  "competition_submission": false,
+  "next": "Do not repeat this panel or spend on Vertex. First prove the exact API/model/output settings on a tiny synthetic source-edit example, then freeze a new comparison with the transport contract validated. No additional research chat is needed.",
+  "limitations": [
+    "Exposed, deliberately selected tasks; not validation or broad expected lift.",
+    "Generic Kaggle Gemma model; exact competition CT checkpoint/runtime parity unverified.",
+    "One-shot code-context restriction is not the normal six-tool agent.",
+    "Empty outputs near cap suggest a generation-control issue; thought/output allocation was not fully captured, so root cause remains unproven.",
+    "Secondary wrapper extraction is post-generation and cannot rescue the failed primary gate."
+  ],
+  "bindings": {
+    "plan.json": "41cde2a9f462de049ad46cd3c8ce893569b47241fa8d2d65069c42caeba6fbd2",
+    "benchmark.py": "81bb6bb7ef52a0021576afb0296178f40823626667ea004a14bcc12726999d9e",
+    "generation-results.json": "ebb8d5220daef7165a8f3710463fa30693ea9fe863d2c0a8f6293a67237a6392",
+    "grade-results.json": "09dce6fac3ad5a0ca4a179c498ef7f35d38554e39147ca80dca1ff834d6d1f49",
+    "fence-audit/grade-results.json": "1fde9abdca3c9a036ddb763b02ed440a7250374c9941d2e44d92d3cf34c41d28",
+    "final-remote-state.json": "9951957fc4d2ca6f068e7d7d370397eccb966fe3904451e289ff93bce5cf3382",
+    "download/gemma-context-pair-20261022-0901/1/gemini-3.8-flash/5339436/gemma-context-pair-20261022-0901-run_id_Run_1_google_gemma-4-31b.run.json": "fc27d401feb006d15b14ea1dbbc797a44091a2089522510523ec14b2e54c6dc6",
+    "download/gemma-context-pair-20261022-0901/1/gemini-3.8-flash/5339436/context-pair/results.json": "7fa9c9933072597c5a2f8af5232a0ae55730ff56021a60a95c46884f58111d7f"
+  }
+}

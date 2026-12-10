@@ -1,0 +1,25 @@
+{
+  "label": "CT-PROXY",
+  "at_utc": "2026-10-06T22:36:54.478637+00:00",
+  "status": "STOP_OTHER_PRE_RUN_INTEGRITY",
+  "fingerprints_checked": 193,
+  "mismatches": [
+    {
+      "path": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-load-ladder-v2-2026-10-06/ladder_manager.py",
+      "expected_sha256": "ff3112b7cc4d231b18312b5ed6e3a2b47bb55b03212e1c5988c1d0f557a1512f",
+      "actual_sha256": "4a1eb9c0b0dd00a1a80aba88002712507e0361630efc873594e9d4b613c312d2",
+      "expected_bytes": 16357,
+      "actual_bytes": 16357
+    }
+  ],
+  "other_guarded_artifacts_unchanged": true,
+  "frozen_fingerprints_reset": false,
+  "GPU_raw_NVML": "24564, 1090, 23049, 7",
+  "Linux_compute_processes_raw": "",
+  "Windows_GPU_owners_table": "Tue Oct  6 16:36:54 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 596.21                 Driver Version: 596.21         CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090      WDDM  |   00000000:01:00.0  On |                  Off |\n|  0%   43C    P8             16W /  450W |    1090MiB /  24564MiB |      9%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A           12640    C+G   ...xyewy\\ShellExperienceHost.exe      N/A      |\n|    0   N/A  N/A           14556    C+G   C:\\Windows\\explorer.exe               N/A      |\n|    0   N/A  N/A           14696    C+G   ...indows\\System32\\ShellHost.exe      N/A      |\n|    0   N/A  N/A           15040    C+G   ...2txyewy\\CrossDeviceResume.exe      N/A      |\n|    0   N/A  N/A           15088    C+G   ...cw5n1h2txyewy\\WidgetBoard.exe      N/A      |\n|    0   N/A  N/A           16092    C+G   ..._cw5n1h2txyewy\\SearchHost.exe      N/A      |\n|    0   N/A  N/A           16232    C+G   ...y\\StartMenuExperienceHost.exe      N/A      |\n|    0   N/A  N/A           18780    C+G   ....0.4258.53\\msedgewebview2.exe      N/A      |\n|    0   N/A  N/A           20108    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           20344    C+G   ...r\\frontend\\Docker Desktop.exe      N/A      |\n|    0   N/A  N/A           21496    C+G   ...5n1h2txyewy\\TextInputHost.exe      N/A      |\n|    0   N/A  N/A           22352    C+G   ...__kzh8wxbdkxb8p\\DCv2\\DCv2.exe      N/A      |\n|    0   N/A  N/A           22612    C+G   ...cord\\app-1.0.9261\\Discord.exe      N/A      |\n|    0   N/A  N/A           22988    C+G   ...grams\\Greenshot\\Greenshot.exe      N/A      |\n|    0   N/A  N/A           26416    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           29200    C+G   ...s\\Mozilla Firefox\\firefox.exe      N/A      |\n|    0   N/A  N/A           31856    C+G   ...\\codex-computer-use-swift.exe      N/A      |\n|    0   N/A  N/A           32248    C+G   ...s\\Mozilla Firefox\\firefox.exe      N/A      |\n|    0   N/A  N/A           32560    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n",
+  "owned_diagnostic_processes": [],
+  "GPU_rungs_launched": 0,
+  "signals_sent": 0,
+  "overlay_retained": "/tmp/ctproxy-owner-resume-2026-10-06",
+  "overlay_logical_bytes": 3021622248
+}

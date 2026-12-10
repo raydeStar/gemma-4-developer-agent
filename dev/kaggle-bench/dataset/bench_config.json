@@ -1,0 +1,30 @@
+{
+  "mode": "bench",
+  "bundles": [
+    "bf-verifyskill4",
+    "bf-lookup"
+  ],
+  "tasks": [
+    "fastapi_9425",
+    "fastapi_5624",
+    "rich_4079",
+    "rich_3777",
+    "fastapi_14873",
+    "fastapi_14419",
+    "rich_3052",
+    "rich_3468",
+    "rich_2725",
+    "rich_3006",
+    "rich_3067",
+    "rich_3718",
+    "fastapi_14360",
+    "fastapi_14361",
+    "fastapi_14372",
+    "fastapi_9555"
+  ],
+  "max_bench_minutes": 150,
+  "supplemental_wheels": true,
+  "concurrency": 2,
+  "time_scale": 1.25,
+  "note": "Run 19A (2026-10-11): bf-lookup (v4 + one-call lookup skill as first call) vs bf-verifyskill4 on run 16's 16 tasks; exact engine. Mechanism: lookup called early, fewer pre-edit calls."
+}

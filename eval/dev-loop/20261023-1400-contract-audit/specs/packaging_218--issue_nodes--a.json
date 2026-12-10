@@ -1,0 +1,23 @@
+{
+  "run_id": "packaging_218--issue_nodes--a",
+  "task": "packaging_218",
+  "suite": "issue_nodes",
+  "version": "a",
+  "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/a",
+  "targets": [
+    "tests/test_tags.py::test_pypy_tags",
+    "tests/test_tags.py::test_sys_tags_linux_cpython",
+    "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+    "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+    "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+    "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation"
+  ],
+  "package": "packaging",
+  "changed_files": [
+    "packaging/tags.py"
+  ],
+  "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_218--issue_nodes--a.json"
+}

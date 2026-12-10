@@ -1,0 +1,54 @@
+{
+  "instance_id": "pvlib_1854",
+  "source_instance_id": "pvlib__pvlib-python-1854",
+  "repo": "pvlib/pvlib-python",
+  "base_commit": "27a3a07ebc84b11014d3753e4923902adf9a38c0",
+  "version": "0.9",
+  "gold_files": [
+    "pvlib/pvsystem.py"
+  ],
+  "changed_lines": 11,
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "prior_exposure_sources": [],
+  "verified_annotation": null,
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pvlib_1854",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 4.524247633002233,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "pvlib/pvlib-python",
+      "test_exit_code": 4,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 4.5419,
+      "targeted_test_files": [
+        "pvlib/tests/test_pvsystem.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "7.4.4"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532489]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 7.5881,
+      "artifact": "validation/pvlib_1854/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 1537,
+  "snapshot_sha256": "b2687cfa0d09639cff94dc2680b928dc6078f1c26cb58c32a1026c314df63d36"
+}

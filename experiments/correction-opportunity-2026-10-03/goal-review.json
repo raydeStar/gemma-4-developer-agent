@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "review_stage": "Limited curated task-prompt addendum after tool-only AST review",
+  "goals": [
+    {
+      "task_id": "rich_4006",
+      "trace_reference": "trajectories/failed/gguf-bench-v2-neutral-rich_4006-r1-20260925t20082011/trace.json:step:2",
+      "task_prompt_sha256": "fbd648965fc6d42e4ee2bae84b072ce0f6e71c57517fe3a8ce1a727ff9d044c8",
+      "statement_sha256": "28fae6196b2c67989d1ad751a3376902c8f4cc40de5731bf588a9cd21ad42357",
+      "statement_characters": 96,
+      "statement_text_reproduced": false,
+      "goal_class": "NONTERMINATION",
+      "scope": "Already-consumed curated prompt only; external issue discussion not opened",
+      "acceptance_contract_complete": false
+    },
+    {
+      "task_id": "rich_3934",
+      "trace_reference": "trajectories/failed/gguf-bench-v2-neutral-rich_3934-r1-20260925t20082019/trace.json:step:2",
+      "task_prompt_sha256": "a41d51bfa33d9d70788f83064d726cca0094860d3c9c9aab3a034aa90b7c9efb",
+      "statement_sha256": "a6ef01efa86026eef0fe04e879e160c95c5fe4591d78fef627ce1d0e123769c6",
+      "statement_characters": 64,
+      "statement_text_reproduced": false,
+      "goal_class": "UNDERSPECIFIED_EMPTY_RENDERING",
+      "scope": "Already-consumed curated prompt only; external issue discussion not opened",
+      "acceptance_contract_complete": false
+    }
+  ],
+  "boundary": "review.json preserves the earlier tool-only relevance uncertainty; this addendum qualifies termination relevance only, never a complete semantic oracle"
+}

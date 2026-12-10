@@ -1,0 +1,47 @@
+{
+  "recorded_at_utc": "2026-10-27T14:53:00Z",
+  "recorded_at_mdt": "2026-10-27 08:53:00 MDT",
+  "model": "Google (Antigravity)",
+  "result_blind": true,
+  "predictions": {
+    "optA_v2_k1024_vs_v2_swing20": {
+      "control": "ext-budgetaware-v2",
+      "candidate": "v2-k1024",
+      "candidate_archive_sha256": "2db8ebc81aefd337b6b3a122e381190182bccdb10a4a2ced5c5b6e32631b8ca2",
+      "panel_tasks": 20,
+      "predicted_net_solves": 0,
+      "plausible_net_solves_range": [-2, 2],
+      "predicted_stable_task_losses": 0,
+      "predicted_agent_time_change_pct": -8.5,
+      "plausible_agent_time_change_pct_range": [-11.5, -5.5],
+      "predicted_verdict": "ADVANCE",
+      "borderline_note": "If net solves is -1 (within single-draw T=0.2 noise), pre-set rule yields INCONCLUSIVE (1 exact repeat).",
+      "mechanism_basis": {
+        "swing20_v2_ub_saved_pct_all": -13.25,
+        "swing20_v2_ub_saved_pct_uncapped": -7.14,
+        "historical_475ep_v2_ub_saved_pct_all": -14.31,
+        "historical_475ep_v2_ub_saved_pct_uncapped": -6.27,
+        "empirical_realization_ratio_from_think2048": 0.807,
+        "pre_edit_truncation_exposure_on_swing20_solves": "9/12 (75.0%) solved v2 episodes on 26 Oct screen had >=1 pre-edit call >1024 thought tokens (3/12 >2048); estimated -1 to -2 solve risk.",
+        "timecap_rescue_upside_on_swing20": "3/5 time-capped v2 episodes on 26 Oct screen (pvlib_1606, sqlfluff_2573, pvlib_1165) wasted 83-100s on single 3634-3998 token thinking turns plus 98-113s in killed in-flight LLM turns; estimated +1 to +2 solve upside."
+      }
+    },
+    "optB_c32_7m_k1024_vs_c32_7m_swing20": {
+      "control": "v2-c32-7m",
+      "candidate": "v2-c32-7m-k1024",
+      "candidate_archive_sha256": "399140cb81684729359f3b35d69df11754b1988c379ed1c40b015fbc7e54bd7a",
+      "panel_tasks": 20,
+      "predicted_net_solves": 1,
+      "plausible_net_solves_range": [-1, 3],
+      "predicted_stable_task_losses": 0,
+      "predicted_agent_time_change_pct": -7.5,
+      "predicted_chained_duration_ratio_vs_v2": 0.846,
+      "predicted_verdict": "ADVANCE",
+      "mechanism_basis": {
+        "swing20_c32_7m_ub_saved_pct_all": -10.19,
+        "swing20_c32_7m_ub_saved_pct_uncapped": -6.82,
+        "empty_patch_timeout_rescue": "v2-c32-7m lost pvlib_1707 (141.9s wasted >1024 + 51.4s killed in-flight) and pvlib_1154 (16.3s >1024 + 89.9s killed in-flight) to the 315s cap with patch_chars=0; k1024 directly prevents 100s+ single-turn stalls under the 7m cap."
+      }
+    }
+  }
+}

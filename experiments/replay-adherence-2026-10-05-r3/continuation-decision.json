@@ -1,0 +1,52 @@
+{
+  "kind": "SYMMETRIC_WIRE_CORRECTION_FULL_PANEL_REPLACEMENT",
+  "prepared_at_utc": "2026-10-05T14:19:14.671522+00:00",
+  "previous_attempt": {
+    "path": "experiments/replay-adherence-2026-10-03-r2/results.json",
+    "sha256": "58e955f9e0b3422da77e8683b158b53e70ba5e558039752d049b59f140e3640a"
+  },
+  "previous_attempt_generation_requests": 0,
+  "cpu_authorization": "User said \"ok lets go\" after the CPU-only R3 preparation proposal. This block prepares R3; GPU execution remains held.",
+  "gpu_execution_authorized": false,
+  "archives_unchanged": true,
+  "candidate_prompt_unchanged": true,
+  "changed_contract": "Omit only message reasoning_content values that are null, equally for both arms. Preserve every other field.",
+  "new_runtime_comparison": true,
+  "native_cpu_canary": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/transport-cpu-receipt.json",
+    "sha256": "fd211db83dc5a2a8cf77158a22246449c00bce74015a8ef911447b63f4169a03"
+  },
+  "schedule_and_gates_unchanged": true,
+  "automatic_retry": false,
+  "rubric_before": {
+    "scores": [
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "total": 14
+  },
+  "rubric_after": {
+    "scores": [
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "total": 14
+  },
+  "repository_task_screen_admitted": false,
+  "promotion_eligible": false,
+  "missing_evidence": [
+    "Target-model adherence",
+    "Repeated controlled repair benefit",
+    "Disjoint validation and holdout attestations",
+    "Conservative hosted timing forecast",
+    "Hosted evaluation"
+  ],
+  "learning_question": "One replay instruction improves first-action preservation of a demonstrated diagnostic without making Gemma trust invalid fixtures.",
+  "next_action": "After a separate GPU-ready continuation decision and fresh preflight, run one frozen synthetic panel; exact repeat only if its unchanged gates pass."
+}

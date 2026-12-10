@@ -1,0 +1,1570 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-03T18:12:27.103413+00:00",
+  "decision": "BUDGET_HYPOTHESIS_CLOSED",
+  "goal_complete": true,
+  "real_task_runs": 2,
+  "distinct_real_tasks": 1,
+  "real_repositories": 1,
+  "physical_model_requests": 72,
+  "completion_tokens": 41615,
+  "protected_files_unchanged": 91,
+  "prior_artifact_references_unchanged": 137,
+  "promotion_eligible": false,
+  "upload_performed": false,
+  "archive_scope": "Original sealed preparation package plus permitted agent capture, generated patches, metadata, CPU bookkeeping correction and completed result evidence. Private evaluator/worker/server logs and hidden verification payloads are excluded.",
+  "artifacts": [
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/b00/agent.yaml",
+      "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/b00/eval_config.yaml",
+      "sha256": "65d90911a3889edcbbd5080389a4387fb5ca8be555402d3b567540e13fc98c2c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/b00/submission.zip",
+      "sha256": "85cde36a9e8f5f7d11f71e91c1bec09f43860621895893682754608c6710145d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/time6/agent.yaml",
+      "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/time6/eval_config.yaml",
+      "sha256": "f9cb774da0d851612e0c6b95098c6118d4611d80b3d04beb9de3e81f496dc4c6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/time6/submission.zip",
+      "sha256": "5c2993694b313263e6e2d961f3da9087936e37fc2daf796a3d185a96db423b28"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/turns80/agent.yaml",
+      "sha256": "2f3fb04473e6601adb5e7ee55ff5f1bab7452c40d2628a92e239220035cf9765"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/turns80/eval_config.yaml",
+      "sha256": "2de5e929c90f81027c7908875aadeae48dc56b12ebc86b2813b2511ff5213074"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/bundles/turns80/submission.zip",
+      "sha256": "6ff0d182e3e0fc7c8da9fcfa09bde44313dfd6b2adf9362158113e9fcd359372"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/close_package.py",
+      "sha256": "71d3a1739ac5f6802097d33c32f9117512c72d0552632c5035cd4a31c2002a00"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/cpu-receipt-r2.json",
+      "sha256": "6c08f750e0ea9e0a318922f6268ec2d26b177de2b36ca8c39d992004722293f1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/cpu-receipt.json",
+      "sha256": "a4ec1f178555870af9b99dd45be1a0689386c2ba3eb3df999d6276cb3de25825"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/cpu_contracts-r1.py",
+      "sha256": "047b3b5f6c7d6f45045b1ab21a8469b5475d809145507859e311fcadb464419f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/cpu_contracts.py",
+      "sha256": "d75d402c4dfc078d60025fd7b79608351e173c00dc72d0d31a32a07623f508d5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/discovery-plan.json",
+      "sha256": "a24b407db96d0d9baf7f18aa05549c7460d7aa37d7527ad8f974f6866f27ec3d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/discovery.py",
+      "sha256": "a95c6141e3e4e5a0cb6504cbbcfca6c57ebd741c40f293e28e898243bc75ac16"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/dry-run-preflight.json",
+      "sha256": "1d8055d84940c2cce6e11641a2b4ed5eb9ec1890badfadc441d3d7e8e6e5158a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/execution-lock.json",
+      "sha256": "d294ce1826003fe1bb3701d7ce886c6958d3584a22286de67287e8cfcf332776"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/EXECUTION.md",
+      "sha256": "f7bdd2e03125f6a0838c3c4ce927adb75f3411e9d699f0bdbeaf2d7be510e9a1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/frozen-inputs.json",
+      "sha256": "d2835bd9511878f8db6b5010255ae2f082fcbd86b8cd5738cc6b4f8cc3fcee59"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/gate-evidence-time6.json",
+      "sha256": "4cab2e044c3525064b89f06dccbaf9b2b38a64358fe0ce47a7e16c2189423a7d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/gate-evidence-turns80.json",
+      "sha256": "88227f6bf6a8f5c7b186a12cadd52ef576e49166106a87471edc34acf5d583a2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/gate-plan-time6.json",
+      "sha256": "c08f86061daac871817aae97e8efcb72a4a59ae5d9fbf96085bc56988d963fbb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/gate-plan-turns80.json",
+      "sha256": "849ad630d2d0bbe706c3bfcac8144cb52861af653985b39ad1549a72696b2906"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/launch.py",
+      "sha256": "a1a534e2b4af6b6732f7eb8d0b36b441549c960fccc1abe78e2e290d8ce6eac2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/LAUNCH_RUNBOOK.md",
+      "sha256": "6a49e1fe70c71f5603fbaaef3c22f0b40e66fc07c56f7febe04989b510978652"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/pin_runtime.py",
+      "sha256": "33b7852e66b75e2e2b630f8ceff1aeef16de3dcca2f2f75edccffc405ad0abde"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/PLAN.md",
+      "sha256": "3364dadf8c77ebb8c1f5e02b2ef02bcd16ead6c62f5def6eeee8ac5262eca266"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/preparation-receipt.json",
+      "sha256": "5f80cf48a547b10d0f04d287fef16175fb5e87dfd11f0c84fd4ac68a4647cc6d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/prepare.py",
+      "sha256": "c372f8c5390ee57c535ba3cfd539f9bd72127ee848634e2e62843aa48f9883e1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/preservation-final.json",
+      "sha256": "9de5fe60b16c2215551c215e5f129d2e38dde6bd41c00f490fc95f367ac921ef"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/process-value.json",
+      "sha256": "1685fdfdcd55efbcae04ac354035f4d7950b582d6ed63758a2609f5e8447a348"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/promotion-gate-time6.json",
+      "sha256": "ad108dbe3d843d7b1a012c2c21f3d47766d98482654c920b384fa2d05018bad5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/promotion-gate-turns80.json",
+      "sha256": "13fb86359933f1a8889a024d70e01c88cc777cbe7320b65acc6416b403af0531"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/REPORT.md",
+      "sha256": "cd355807bac85211b7c7db6312311bc0d12ef1451ad38229b7e515c811bd78e1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runtime.json",
+      "sha256": "98d957b17bce55bee7607879d4aa95811deab47dacb304e6fa815632e765213b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/seal.py",
+      "sha256": "e292b6c22ac009985d342afa4614d46411440cfbc6db19405d8ab89a161785ad"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/all-physical-compaction/logs/synthetic_all-physical-compaction.log",
+      "sha256": "789c2afe9fb328b3c7bb4076a9f2b8847995f266e1ccb500ea6f2d3c6831e749"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/b00-charged-tools/logs/synthetic_b00-charged-tools.log",
+      "sha256": "d986ddfcc2f41ac711316ec60659bdb5511b7ffd872e8cc400913f049b8ad0c5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/b00-deadline-cancellation/logs/synthetic_b00-deadline-cancellation.log",
+      "sha256": "34561880112cf2f5c69c09944fe1957092ce591af81b21dcaa4b85d734f14ae5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/b00-normal/logs/synthetic_b00-normal.log",
+      "sha256": "2a3a92057b085c04f2e9da9a7ef91500234cc9b5daaa0ba2e4bc645a0b7b28be"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/b00-time-boundary/logs/synthetic_b00-time-boundary.log",
+      "sha256": "9341df7a1a57a8c13d404ff85e81617f0501d8e30e97076443ab8c4dd9a46e54"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/b00-turns/logs/synthetic_b00-turns.log",
+      "sha256": "f92649c9089a69ee239c0ce58207bd534d27f352191884640fe3dac2e033cf3c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/shared-post-submit-exception/logs/synthetic_shared-post-submit-exception.log",
+      "sha256": "1194a6f35f1b6d524fe878c2805bc77f225d66d0041d94a8e34d373b168f18d4"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/time6-charged-tools/logs/synthetic_time6-charged-tools.log",
+      "sha256": "2ecc3d44dbb6b048725830b13d895374632df6818c15cb09047e5f7963e7ec71"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/time6-deadline-cancellation/logs/synthetic_time6-deadline-cancellation.log",
+      "sha256": "34561880112cf2f5c69c09944fe1957092ce591af81b21dcaa4b85d734f14ae5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/time6-normal/logs/synthetic_time6-normal.log",
+      "sha256": "bdba766669080776b5869355214482f5185a22c87e27fc2cfd8a4257f84ed38e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/time6-six-minute-boundary/logs/synthetic_time6-six-minute-boundary.log",
+      "sha256": "9341df7a1a57a8c13d404ff85e81617f0501d8e30e97076443ab8c4dd9a46e54"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/time6-time-boundary/logs/synthetic_time6-time-boundary.log",
+      "sha256": "305ee2e23024fa5b3273d78380ea38c147cc9a088741fa7581eadbd430108061"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/time6-turns/logs/synthetic_time6-turns.log",
+      "sha256": "f92649c9089a69ee239c0ce58207bd534d27f352191884640fe3dac2e033cf3c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/turns80-charged-tools/logs/synthetic_turns80-charged-tools.log",
+      "sha256": "1a60af35ab438cc41bbc1ee3a31753c089ee64de60e8484ae892f05c90408e95"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/turns80-deadline-cancellation/logs/synthetic_turns80-deadline-cancellation.log",
+      "sha256": "34561880112cf2f5c69c09944fe1957092ce591af81b21dcaa4b85d734f14ae5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/turns80-normal/logs/synthetic_turns80-normal.log",
+      "sha256": "bdba766669080776b5869355214482f5185a22c87e27fc2cfd8a4257f84ed38e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/synthetic-logs/v28/unused/turns80-turns/logs/synthetic_turns80-turns.log",
+      "sha256": "f7587043d9864cfa6b2725e33b2fb9adf0c8a6b0e6591085bfc968e6a7e512b9"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/task_worker.py",
+      "sha256": "e2f54b43af57b5c79c632caf2fa4ca8154082bd99cc383320945ead156020494"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/test_discovery.py",
+      "sha256": "b869ee5d20df9d7a6055b7f2c723d094daa5b399a6e7852cc40f8392c8094555"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/test_launch.py",
+      "sha256": "71bc2f3551968624cf3389c55df04c575229960e1a6d5cb275ec24fe8a33f1a3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/test_worker.py",
+      "sha256": "8f5945a694d8be59d82d03f466d8d4fa8ad397b70a7ff779d713f2566afee7fe"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/decisions.log",
+      "sha256": "6dcb73f6c0565881daa5c712964627e145b2dcafb75939b160479effaf3d88ef"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/owner.log",
+      "sha256": "7a7f5ec5b6fd8abc971e9432b0d79042b3beca7bda17a456e46bc65191d17e10"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/receipt.json",
+      "sha256": "6f6a696a41dc90e0f6d09b4f25e5458d26c6585f49ee9d14731e6888edc2c397"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/worker.log",
+      "sha256": "855cddccc4052a283eb63e470ac573dca13fb92818df941d0fbe4772cb414104"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/manifest.json",
+      "sha256": "01f800cbe0e6b6912758591e0eac12b16b0f1c0ac2201273e76ac21ecf16269a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/RESULTS.md",
+      "sha256": "7bfcb9a2d9b942ce2818a7af6dbf253fd1e3e7d35684d7f8389d603476775e71"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/results-r1.json",
+      "sha256": "472475f01173b789cd5c8845bc98bcc00015efe46b91d687853b6a8796dd1f23"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/discovery_r2.py",
+      "sha256": "ebe3c5d32c9566927b45b2a6deb0fa2e680a86693443b9a5f01381a54fd37f34"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/launch_r2.py",
+      "sha256": "ea25981b1d8d0a39c6505c071fdc835739a98def0345ca333da0895d18b62dc8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/test_bookkeeping_r2.py",
+      "sha256": "b940ec27cd1bec6aa2a51637fda037421446fec6729fcfdf6560fd9cd16f1edc"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/CONTINUATION_R2.md",
+      "sha256": "11588485b90bbc7afcb3dc7f8cb4e07b1c631f795a32d8ccc5468b576453807e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/continuation-lock-r2.json",
+      "sha256": "61238268ca4482197b97f0bb4902a2c6d4378604431f952d8cd70fbe3fb723e1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/bookkeeping-r2-receipt.json",
+      "sha256": "63816d87641cdbfe0a7a6ec801d0792a83ab9eee938d4fd3f1092778ebb2f1c1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/bookkeeping-r2.log",
+      "sha256": "8dd09402edb1163780a329a100fde9d490d887a8850fd7034f5262930186903c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/preflight-continuation-r2.json",
+      "sha256": "afd050819af48a191e80bd59f0ff202fcc466610a4a37ab836be0c83abc9a726"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/final-discovery-r2.json",
+      "sha256": "49df976251db07a0d61726e13b0fc3f4036bc0c69bba876ffa274ea9876cf903"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/live-closeout-preservation-r1.json",
+      "sha256": "983ffe1a782b01edb51b2350114b8f3bc254947e2bf613c7f7ffadb20fc82de1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/verification/live-cleanup-r1.json",
+      "sha256": "27978d96c02c3f6c3a8c042d6919b072db5dfd179024fb65d8d756b14b570f4a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/binding.json",
+      "sha256": "99c0f2bd99c1f5cbef5149414edd2afc1fe3c68315b3b44824d6c75ad5a8add8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/verifier.json",
+      "sha256": "6fdb6716f5f36f7f590cdf5010287176f289d7d7d7ebf3f61f269481e82cffc8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/usage.json",
+      "sha256": "9d51a92b1447f577a96339895e5edd755f6db26321cd787385cdca4cb945a5eb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/owner-phases.json",
+      "sha256": "ce5253f1cccefb7aced3e8b36d88d77c441fe895f05d9944b0fa43196e6c2183"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/returned.patch",
+      "sha256": "859290431575457affcf3d9c1518625edc6632883453f78ac9e0282d54b6ad9b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/gpu-before.json",
+      "sha256": "8798d7b98035d4d2241fc273823a88632e745180c1ba2e2aff7d66dd78d603ec"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/linux-ownership.json",
+      "sha256": "5f9bccab6efbd6303f5ff3ba8afe140039b5382c6caa45c8f717911cd8e8e12c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/docker-ownership.json",
+      "sha256": "b05d9b65aac73e138e4bd46f704c997eb7acd4919d890a3046dceec753a5fa36"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/server-command.json",
+      "sha256": "e749ad01b641981ece2070b49fd4eee4219b5113bd57e66122255bdc4e02aded"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/adjudication-r2.json",
+      "sha256": "2f003775cfe3b14f6e430d5c0da04f7435c3793f82700774c9f00c4ed4291534"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/event-audit-r1.json",
+      "sha256": "bb2aeed665609de912a82b7086fe90e21eca89424976cae5e8f8e840be2ac0a6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0001-incoming.body",
+      "sha256": "37636192594d6cfbd40cf3cb1153b9e1a64d78dfa7b6ba387d36fa9cc979ebbf"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0001-meta.json",
+      "sha256": "90ad6d9a18c82bd037b76bd45c9516cfba45acdc10b66247956cad076028fda1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0001-request.body",
+      "sha256": "4457b2f3562e29685186588ad3f94d2ce4351016a5decbfa01df553691e93a2b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0001-response.body",
+      "sha256": "3c206c994085be5114bc168885acfe1f35198821f2ff2f136af1949d03c13350"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0002-incoming.body",
+      "sha256": "2941f6934a8bf0d3f91b617ec3a674f0be654243d5c94e695afefe8f3729cafb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0002-meta.json",
+      "sha256": "fab7f98913072628604791186e11ccd67417edca42ff417310a50fa88c794005"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0002-request.body",
+      "sha256": "277f12d2bc5fcfb966032215f0952f9b578ccba38c793622cf8e1487ae6b5dc7"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0002-response.body",
+      "sha256": "4bfe511e8c93d965c61c0cf682528cff34af249327fc29b55319cedfcea0d030"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0003-incoming.body",
+      "sha256": "8876dcaea711159569b2e47cc918108839bc24f9e5841bc17338c1a988c52790"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0003-meta.json",
+      "sha256": "a352698dc9b65bccad021af89b94307ab1123c35ef8c1f8a2a5de232f912b4f2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0003-request.body",
+      "sha256": "d01b821b16226fa5bd7e9c71beb6cca9e70b3118fed88392377595bd2d81312d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0003-response.body",
+      "sha256": "f856328da8180f2c9c69dc46ea7ae57d417515dce8cbeb656e1c78b59b88d581"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0004-incoming.body",
+      "sha256": "9da573513b80cbdff71c490057f0a6e413b4d92f35172448c4e4048d0a65290d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0004-meta.json",
+      "sha256": "ae4d056b715ae5e22b60d7d8be37edc0848c2a44332049cf7e74e4dce245e90d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0004-request.body",
+      "sha256": "451766cec5e8e07435dbe408816eac7498a627ccaf3f10bde50738c0c212a355"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0004-response.body",
+      "sha256": "9f73002050d1f956b16327659631a9c7002072438c422b0dbc908f6ed4639751"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0005-incoming.body",
+      "sha256": "581d5e0791ff70438c66842a8894e9367e2b98858d0b01d2fd14b36deaf41df8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0005-meta.json",
+      "sha256": "67b2e77190d2b27f946a2c27cb1c0564f67e25cd35499f535ca168ea8eb196f7"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0005-request.body",
+      "sha256": "e0ef8c369635edab498d4c8bc6f9b4e39c45c32ca1fc6bc211e6374acd2d4eb9"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0005-response.body",
+      "sha256": "76370d48767df73213f198dd3bb9a59792224cde67177b1238469805854cde1c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0006-incoming.body",
+      "sha256": "0eadde208a0545c9a5e28cbd612493fb03ec326de783d01a599c4040b57b297e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0006-meta.json",
+      "sha256": "fb4e3a06529869e55ee8f1922c1fcd51c53e839e40a922eb15bf8527181e5a63"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0006-request.body",
+      "sha256": "1b5f502442ee815127669b168ce5943916466c9f4080dc8a5114ad0395ff7d2d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0006-response.body",
+      "sha256": "429ce87ba5684c92b597fd9c16977bbf47ed2f8593b2bc9c68849168d05a619d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0007-incoming.body",
+      "sha256": "2cac7988d06517cca3b3ff41a9cebc94b39215c6481ec966a5836f2b134235d3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0007-meta.json",
+      "sha256": "01e1fae94f57495a5f6d349217d1de772aea95d299c142c2bbf5868f179e8040"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0007-request.body",
+      "sha256": "059d63cf56b64a73a629758772a81fb74319fa94a55493d419f75a749f3bc9ae"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0007-response.body",
+      "sha256": "6332504c58cde5329ecfe7aebbcce5060917a49974dbbfbd8d9e520279e8a290"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0008-incoming.body",
+      "sha256": "cde4d65e0b07c00a19a93f2dfd73f9eb82b9e4192a7c202c274e561e64df1374"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0008-meta.json",
+      "sha256": "0200e42bc11967ff8601d7456d45b26e9a53222b6ecf015777a92470d313b132"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0008-request.body",
+      "sha256": "a05633c62a612f6a3304cff9841f7afd1a012fe5298082f1352179fa8e6f9dce"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0008-response.body",
+      "sha256": "4f0bed3c49d1fc5ce13e5ad6225bfec71dd0a4e802a89baa4585a86345303c95"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0009-incoming.body",
+      "sha256": "fbea4ba4476106be2268cb19771eea9b8b364c8d3a0106b9fe6c9ca024289eea"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0009-meta.json",
+      "sha256": "6abdfb39ed9bf46450105d5169711365a9073dae373e397f5b886ee611e12cc5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0009-request.body",
+      "sha256": "d20e7a264a1db418d6f0ec125c6463bc6b300b518104682ab2b1cda041101796"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0009-response.body",
+      "sha256": "11e45206c0a9c26ceba12faf7ead39c127d94d0f52614fac67c0aa1548fec386"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0010-incoming.body",
+      "sha256": "d88d9292be9c91f3482dc369ee40e51ed4972d50562897bc6a997f17470081a3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0010-meta.json",
+      "sha256": "0ef7e006ff12e3aeb78d65de59d5c3a15534d41f5df1a9f196ba02f303c90726"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0010-request.body",
+      "sha256": "8f657805db281e62861b30db95bd362eb08836dba976b67300c803a33aba1a01"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0010-response.body",
+      "sha256": "2bc00305c9630b8646b15f7e7d6ec65377cbb5f4a912ab55fe0fad4f3c280ad0"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0011-incoming.body",
+      "sha256": "dd052e0fb6ffba6d30aafc7c4fe90875076d42209d15810ce9da59ca084929cc"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0011-meta.json",
+      "sha256": "eefc925d7cd0bde290535309a22bd7d3f73e3c5ab69f31da19dcc76caab21def"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0011-request.body",
+      "sha256": "65f4e28839a4e656755b6c120ad91052c55cfacf5f9365008394a8c98553220b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0011-response.body",
+      "sha256": "d9d60b6260e2955fa454f3d2caa7437da82b7d43874c15edfa37d4eccbbf1012"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0012-incoming.body",
+      "sha256": "e9c49fd4a914f0125c7abb5a82f4d08ef09f6752d375c2b519bd74d74fd20644"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0012-meta.json",
+      "sha256": "40096847f90a6932bb255b5eb8ab908c4e66515e89b4135f0105eac01df0e80d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0012-request.body",
+      "sha256": "c2eaca8901fbe16481e81780873ccf64ece20cc56cea44b29eb21b9eb71af686"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0012-response.body",
+      "sha256": "61c2934d02af8ca88ac4f2fa4335deb130902710b841d626d0f22ef1c407318c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0013-incoming.body",
+      "sha256": "1bb26d04c18f7e543e882eb5e53d538f1dee2c0028ff46f01be4d26b436757b5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0013-meta.json",
+      "sha256": "011a25a1291d926be7e4118c797221cc15cd953365406ae92ad71840cc04aadb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0013-request.body",
+      "sha256": "1472cb05a3435b949346ac2ea42373e86ca3688ebd5d19ab1ade78357925c120"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0013-response.body",
+      "sha256": "45c38fc55656cd25ad1f4c3fcc9df9fc5281aa33da981593a29899bd23d050a0"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0014-incoming.body",
+      "sha256": "59648f2bd10ef4d41eb0be85bcd66dff989142308017cdfa7e28a4c5a5c9d0b6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0014-meta.json",
+      "sha256": "c9d41700c8160c98c2a4b5c5ddf2901127c2cb1362de449234055b975b66bc69"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0014-request.body",
+      "sha256": "453d1333d2bebc107252541649f9afb8a4fe5c768e88476d2ac2075f1fceddf2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0014-response.body",
+      "sha256": "f02b616dce240e5d198583550026277ea2e8e3fd682e07b7ce36825abe22a7d8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0015-incoming.body",
+      "sha256": "5c8c52500b5c5da722605b6c04dab927f1b130ffcb1919e3dc16b9456d33a451"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0015-meta.json",
+      "sha256": "c4e7c3fa3a44a50285f16c75ec264fd4d2ba4ca7df71a4b947ecba2279c80b7b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0015-request.body",
+      "sha256": "20d7db2e17a330159efb734d32da16bd4f35cc427fdd174f29af3cd88c2f6a6a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0015-response.body",
+      "sha256": "cb015f6a9d2e0618d711adeacaa1bf2d8b2ae48093f2d7d054d9fbe1d7eee936"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0016-incoming.body",
+      "sha256": "f706622060b1c14eabd072946c06927b67069e16a5ff9d54520ab1f3daf4daa7"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0016-meta.json",
+      "sha256": "20ff027463c4cf88e69b5683c24c957ab0733932c4071971181628295a5fb604"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0016-request.body",
+      "sha256": "20e040cc22386ffbe57799a0facf3d86a211436e7f62b51624f9288a09abb441"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0016-response.body",
+      "sha256": "6618beb8814923e71ab89c8133a6eb5d6f0d15ed2792fd672cba3549e73ed475"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0017-incoming.body",
+      "sha256": "3ec709e2be62da8efe1d0d007db1c64b6453509877db7e0ad770837bf5cda6d2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0017-meta.json",
+      "sha256": "7241ad22ce075769cff07bb5d2530cab30b43b97cc5285f9f5d5e28bb78bb81f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0017-request.body",
+      "sha256": "18a56450dd402163be215ae5f8e761d7a8bd440e69926a81ebff61d2e6491fab"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0017-response.body",
+      "sha256": "8792f560c3a40750b3b50c9292796574c325e11c3c53b9762ec82a43ee682f1d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0018-incoming.body",
+      "sha256": "845f8cdde1ad0e5fa96d7de48770beb1a84ebb822efc1f9085f7f9463ff39bea"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0018-meta.json",
+      "sha256": "98ce3166dd3733e5f96c93b6ebe4a62aa30e196e416b01dcf403bb204d9134df"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0018-request.body",
+      "sha256": "d2405d92d771ca3e8790ef27206e0f501e31440ae2847e2e48214f95c4cb0c3d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0018-response.body",
+      "sha256": "325a2e9125de26d7f7383f117300135c57bf60243389e819df28460eb86b532d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0019-incoming.body",
+      "sha256": "05ebe6dda19d4bead71f1aa8a4603544ed8a8875729c7c6cf7131e730f97fb68"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0019-meta.json",
+      "sha256": "0359c2d37f5fb8d440640e0ca223b7305a4ba21f669469d346692040eb2b1fc1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0019-request.body",
+      "sha256": "16af2fc489a79f0d2fbf7e74b0eb9f918382486c937f348aa103be9a5ad62d87"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0019-response.body",
+      "sha256": "5e3c2b6ec99de95657aff288eb2c13002bb04873cc00cc5e757e10f1b46d8d60"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0020-incoming.body",
+      "sha256": "d527c0244d12569b9720b6d8dfc6f23a348fa52b5e80c98ab4c217e3157db19b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0020-meta.json",
+      "sha256": "4b7cce115df06f82abea39284e069cc5f8d77fd8c06c31aea084fcca2db70556"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0020-request.body",
+      "sha256": "aebcf59b6b29b8b87f3d2c020e1a688e39ee68ec383e02a9ff7d96f79737b7c6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0020-response.body",
+      "sha256": "d12a6e9c6d974bf44f44d8ac8076a0c3d9a189965e992a328966389d7fdc7e1c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0021-incoming.body",
+      "sha256": "8ed7d992b8872dccf3639529cb00526d07f9708e5310706411fd14b804c0e915"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0021-meta.json",
+      "sha256": "f9e42dcff71845bf4b069525edf3bcefd76e47986dddaee139b0047f34959c06"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0021-request.body",
+      "sha256": "d8b29e69318fbc54a9391e2b6fb075643518a0672d07a6670a309cb3c2e580c2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0021-response.body",
+      "sha256": "ac44e305c5614aa3471f994bf4673422bf2c67abb3ec32d76f251a0bd143fc3a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0022-incoming.body",
+      "sha256": "18b53d59b2e592b5d19157fa737578e16bef924fe27c47e1ce8702f364533921"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0022-meta.json",
+      "sha256": "3c5b78c34a1dc1f1b5f6ec3399e6610f82a7c63b20ec828e45dc6021f71e2543"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0022-request.body",
+      "sha256": "be35126443b232938bfa97462660a6c782605d291407e0010937c3f15ef214ff"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0022-response.body",
+      "sha256": "fe00ed9db2b6393e4b28b81f5313b9927eceaef08684888e306246b125bf5dee"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0023-incoming.body",
+      "sha256": "8435c6f366447a185c5981beda159499fecfb2a37fd5e7f78d513c5b0385214c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0023-meta.json",
+      "sha256": "8ec4817da969cfd2450fbbcf1fde6213bb547ef144fbc39cac57501d831767af"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0023-request.body",
+      "sha256": "7141d5a3571b1d9ca6eabd77f987eaa9e1086ba52b0579cb77e2aa8eb83f0eec"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0023-response.body",
+      "sha256": "c74f02d000a1e5441c6ef90c528ada1f3f2e87859699c5f3e05ff66e3a4ec63b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0024-incoming.body",
+      "sha256": "f2d24fd9fc51c7f15481b5a75c90492d6db3139e7f8d42345884b951b2f60892"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0024-meta.json",
+      "sha256": "996adc0dd0cf8a72ca6aa5b5f6b1cdaa193612d011a749923a5b09d9ed6e9a6e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0024-request.body",
+      "sha256": "49b37a6e63a4bd2861566466aa2dcc0e265065d78b85141d977bb63cc4095d67"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0024-response.body",
+      "sha256": "f520f8f5bd0b30cb31acf40aa3928d865038e5fcd2d678ca6210a3ed359ce43c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0025-incoming.body",
+      "sha256": "49381d21c31934a7b6052cfe8ec2fe754cf23f86e4e26841cdf220b90b3c2dea"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0025-meta.json",
+      "sha256": "d1f65504ee4a6f7f6d37b5c1e205b3e2c15b4bfd43cb87586126a3cf9eb68480"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0025-request.body",
+      "sha256": "8da5f4c065b9c29b132e97c565ee8bf5598599d1c63b98e8b7d7321ebb0b00dc"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0025-response.body",
+      "sha256": "2a7c5302d7e6642a2f50eccb8958963703d0f36ba56a92ee21201144ff15d48d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0026-incoming.body",
+      "sha256": "d15ed702b01274c69d56c1a4df78ba0245f09ec4005583db462ef8b0a6cbf718"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0026-meta.json",
+      "sha256": "bb0a754f24e51949a643646a568835b3440bcbf4828da7c190bab671d864424c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0026-request.body",
+      "sha256": "439ae3e5160192b8ebb9632f0139362ab51907caf92d82bfc67804f681feb8a8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0026-response.body",
+      "sha256": "1c3d32c5c92835dd31c54c6ad42958a415aa14aa264e2709529a56e103f70eb5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0027-incoming.body",
+      "sha256": "55254b7657a63354bd39da75d07d6a0a6e211491639528e5576bec32827ceb98"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0027-meta.json",
+      "sha256": "2f139781e86ba7d87b1667853219dab63915427d19c7083c33baf65ff365ac27"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0027-request.body",
+      "sha256": "2c072f7a9ab7bbd6dccf5fe713e10923b58d283888c70d6f69d593595e117869"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0027-response.body",
+      "sha256": "3a3d985386fb449d3dc48630d0b78ba341f989263b5fd64b9b960d5fee9239cd"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0028-incoming.body",
+      "sha256": "5b960387fc64f0da40acf930b4e0280c8fabae01d53e91f9b5d747e06ed4f2d1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0028-meta.json",
+      "sha256": "f4300cf113c66613f8ce455e4aef06e9983a3c55c9b28540c1c7eea856ad7229"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0028-request.body",
+      "sha256": "cf484abe3be498b29a82af9c0f2e5969e93e8d989422bac9a2709c881f9b6481"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0028-response.body",
+      "sha256": "1ba64ff9c64a22eff224e3542cc7a8e7168ff42362af4bf6b5ed6850ac8ce067"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0029-incoming.body",
+      "sha256": "ec380a54ca2ebf7bf30763d326c3fcfa91cc85e62995a3691942279499e7b3b8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0029-meta.json",
+      "sha256": "defd3973203b135377cf20b94e9ea32019c1760985ead7a54c08c226de47dc7e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0029-request.body",
+      "sha256": "c2e82b0d3e2807da60f386f10aa746ec8940f067bb38640048ed3d442cba95b6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0029-response.body",
+      "sha256": "53fb0b1b2d9e2136a2c4a90987be84655f82fa46f7924cfc792ef617fd0e57f8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0030-incoming.body",
+      "sha256": "920c059bd878c9875bc9c098969a4cd814d66cba3924e9d7b7a19a4a8399ee00"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0030-meta.json",
+      "sha256": "cad6378870be417d906609501475ed6192c4cb52975a4109233ca4541d17066c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0030-request.body",
+      "sha256": "7d298af952b9ae118ec2f2491b92327dab2828a15f3fae465e87b7f710643353"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0030-response.body",
+      "sha256": "8b8e9bb40b9a1c6c754a6a80aa12efeaf34dc26739febc766a730f016e1593e3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0031-incoming.body",
+      "sha256": "542e1a1da28b9fdc2eb5d647ebed13fe91567d9bc2b808d2b140a959a2c2b2ad"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0031-meta.json",
+      "sha256": "03b9403bee377e1e3ac2ba902e1360c701ed8625d283158c4b75708986da074a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0031-request.body",
+      "sha256": "6ca607d33d24f0d7504d0558b0b1bc7ec74425b1c38c5e20e882db58082f0d4a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-1/capture/0031-response.body",
+      "sha256": "ddf9edef7170f5ea53e51e01c2ab45b40a40e89f468de1470cd24492d327a913"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/binding.json",
+      "sha256": "04d246de43ad0f07e88c8c25fe451d20ff4c5680ec106d80cfa6e4b11acf6bd2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/verifier.json",
+      "sha256": "b3d1e9cab2b395ce50aca8331b25ec990baa71cee32018b270aebc775c7fde58"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/usage.json",
+      "sha256": "b6d8cea1fd0ae63b1bbce804b040ead0c5543f28ec3dcadea78ff0a5e5098e28"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/owner-phases.json",
+      "sha256": "45946dc5bba827445e5ff29ee68314169416cd54f5a5d054ca723eeb22fb1989"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/returned.patch",
+      "sha256": "b8608a9bba7b68de5069e474d48cfec7b7b0f048ec4111a9c80426722d67a063"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/gpu-before.json",
+      "sha256": "c6f6bcddb39b8aa6fc94517502302fe6774b6196709ac4a0bd95c6a94cc65c1f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/linux-ownership.json",
+      "sha256": "4ba2019deba908b5edd79babf55a092fcade794109d388adb6ca91de51a1f69f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/docker-ownership.json",
+      "sha256": "485cb527233e594b44a5983b073c1ad8207c729f19708dec6ef71476d360d680"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/server-command.json",
+      "sha256": "e749ad01b641981ece2070b49fd4eee4219b5113bd57e66122255bdc4e02aded"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/event-audit-r1.json",
+      "sha256": "5a272598436b6ec5938ae0ea54273b70777e59db4170ea4c1a55889455fbe1dd"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0001-incoming.body",
+      "sha256": "d6061b5dde236b204f28270e81672811acf0157b2f60ab66cec2d387f3c1f60f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0001-meta.json",
+      "sha256": "8447967e62c28c59cc64da4c4988d97e825b4f39c067c675fddec266b6b214c3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0001-request.body",
+      "sha256": "18dbda9d8c7f066884d2b311f3a9283c54405b262921ed3727f961f2be8224a6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0001-response.body",
+      "sha256": "33c385388c8bb5b0c2301aa00aacca308464fe0481eff8fb3dff3e7cd13742f2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0002-incoming.body",
+      "sha256": "db0d7f6b710abae769a54641fc70e48773e0afe4158b6826f786f705840689e6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0002-meta.json",
+      "sha256": "f99e408b183ecba0076e7de364add2f67762354762404054601e752fc94afa10"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0002-request.body",
+      "sha256": "20a34eac833da8c6e1e54dcd329012f31ec841f4056e32a7bc9205bdd038b268"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0002-response.body",
+      "sha256": "06e4602df8373c830fb0d2a1faebe15f79fa172dedb68762ae4a4da348f7739d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0003-incoming.body",
+      "sha256": "eca505c993ecce907f4f9cdf8c5551da37344fc52c01b560e7c5e578e7c92323"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0003-meta.json",
+      "sha256": "961035f8b93fc2ef8c4ea5b48bebbd1de2e6ad94ed5a78efde854a8cc29088fb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0003-request.body",
+      "sha256": "86b14898c5a12996176fe153d3cbf315d03f59089a126ba0f80e5338339d9069"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0003-response.body",
+      "sha256": "b6db74eb73305d26e417d2acd5b1a8e1ebba3883e0bc15ba000207310e0cf58c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0004-incoming.body",
+      "sha256": "afd40928ad7369121ce4d855fd0415437410ffcc7a30a227a68da4e135f00ac3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0004-meta.json",
+      "sha256": "b9d6a3429d8615091142b7328784e598aea5d9f099ac8ca1922a129654891376"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0004-request.body",
+      "sha256": "0dc486c3e5c3fab3fd93dc462fac2226b2f39fa01cf97d314bb42874ee7245cb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0004-response.body",
+      "sha256": "96df400a7e7b16919781640ee65dce14602c4440dd5b60b38147e287b7e6bc12"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0005-incoming.body",
+      "sha256": "dc3c03e7aa4bc32e8adae281f1466c817580060007cc247b657e3316a36e2799"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0005-meta.json",
+      "sha256": "16c53940b8406d4cd4cc62380e528b0a6464f8d31250a1a02c8dc7819cd6837d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0005-request.body",
+      "sha256": "a4d4aa8a1aae3a31e83f71a4bfa59035b24d73862ac0c25b555ffab9a7cc2ff7"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0005-response.body",
+      "sha256": "c261e2cdb5946628f93fa8d6aea015c441d50e6c6ae54d1f6258af3d36118751"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0006-incoming.body",
+      "sha256": "2944ec61b2288777031b50e282809247f8aeb37316917a09057378cfe146d59a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0006-meta.json",
+      "sha256": "dacdac358628ee676432d2716985f4d2202dce73cb900f0a04284949d8ecac0f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0006-request.body",
+      "sha256": "83d12a831030aaf4f995779b8fca3d333e9aa1a4287ea08e0f540a7484073f68"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0006-response.body",
+      "sha256": "7207390c5ebb47ab95d7c1b0e24c36c65174378ab8139fdc9fadcaba4196fdf9"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0007-incoming.body",
+      "sha256": "24b2365284ce7a0a714ae807830b3c7a99d10dc127cceeaec61899530a24b749"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0007-meta.json",
+      "sha256": "0e5e8dd7353de8ba61a1aadf4b7aecbc3365fbc8bf03e629c2fc5f9e5872d04d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0007-request.body",
+      "sha256": "d6cac84269cdf2b1710c394c9c7565890a962666d15ea403e3ba96843d9e47f7"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0007-response.body",
+      "sha256": "507ef1f2c2bced1eaa228664710b8df577370ae56cfcc9abea253adfd054ee5b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0008-incoming.body",
+      "sha256": "15ca0dbb9c1e6bd70c053c176dba1a85a70daf6d081932e81313ed23830a6496"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0008-meta.json",
+      "sha256": "88043929a15b0e6d9e6bf9b11f71e988dd6a9b5a93757d56ff81cd597692233d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0008-request.body",
+      "sha256": "4636e266d935d591c04c9719845342b03cc18899ab6ecb0796beb327885178f1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0008-response.body",
+      "sha256": "8f3d25629fa16c38281e25261ed6a9bce87a3366c1869022feefa6b07322c534"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0009-incoming.body",
+      "sha256": "4452a06c50b849987edb0225bd6602983fa29ef66f556c83aeda079ef72d7ade"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0009-meta.json",
+      "sha256": "229aceaf651e01ef951ffe2f6b7ae202f77e5a05450d7c8495cec8f3cb1da4b5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0009-request.body",
+      "sha256": "7578a3ef2557e176a9b0ccd6ea5a93b2e3bcb082b1e0a2b0fd39033fbb4e512e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0009-response.body",
+      "sha256": "83e79169c773789cab39c44afb4b9bc2fab72dc1adf94c8302a03897a0a3449a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0010-incoming.body",
+      "sha256": "fc1d274a0659c10cef7d8360cdf9ada1d7a74d13a052df7575aa291427223591"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0010-meta.json",
+      "sha256": "63039d83b826178f90e5714f22cb41607e36e94e38ad4c1cc4521a8a91e42f56"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0010-request.body",
+      "sha256": "e7fd4c0e4c8d943e71d0ceec38368a96b7976b85361a07cc0f8a9671361a4ad8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0010-response.body",
+      "sha256": "1a9715d82e75ce261fc662e794e5ac19f50acbd13d1b7e913ad606f2239a1f39"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0011-incoming.body",
+      "sha256": "7777c682597057ccfd9ecce7dd7876ad9678bbbd4e2c5b23aab4a7d28f4eafe9"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0011-meta.json",
+      "sha256": "95ecb58c3acc1a5a768567aabaf773e47809f75490ef6f022c63b74c531b52c3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0011-request.body",
+      "sha256": "25e9e211c6e7c5b70b8f91cfbf6e9e15800ad5b654da50c0466ce68f3754683e"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0011-response.body",
+      "sha256": "927252d9c50bb4cae475fca5531d31441398c7267ba802deaf89f57b80f81849"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0012-incoming.body",
+      "sha256": "7740d608e243a00c0c921fa399411772d263765f0ebe4af9eede2c19143ee48a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0012-meta.json",
+      "sha256": "0ccc8c93eb26ea415053f369b1c14908425f6181fa18e31f913e2a5029dfcd49"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0012-request.body",
+      "sha256": "ac786977a687ec0fb853e5127b9c7dd8b2eacffed57d4b70b15f463716f80a75"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0012-response.body",
+      "sha256": "2983dfe1241d40df327b87f113d4a6ed417d540145934f3ef060e16a3fbf5275"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0013-incoming.body",
+      "sha256": "c9f66bca7d87b257b71b911d1d5a8b97ee404ade056c281b9a340eddd5840eef"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0013-meta.json",
+      "sha256": "d2d07d82ebf284c40512558e528735f40aa896d78c2a7d10d127a6e30475bfde"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0013-request.body",
+      "sha256": "9f8ec3b3054ceb11bd7552e0f039ffcd3c76f0e230f9f92ff3f6390efb94bc8a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0013-response.body",
+      "sha256": "e624796e0f43db6ac938830496c7c8d349220f6112dc60a4e031c9eb4739ec9b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0014-incoming.body",
+      "sha256": "6b8faa295ab27f80d8503cdbc79aeed712d98b71ca1d01c599fe9cd65642f3ff"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0014-meta.json",
+      "sha256": "0e6b1e2dabe52175de9fef9bddede013a9d4df88285948bd26b469b2a21e76bb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0014-request.body",
+      "sha256": "d67c1ef00e508b5e34349c0ea834b3f291344b154ac91348bbd05583252aff5f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0014-response.body",
+      "sha256": "9e3536d0a06a1d39fe31a4565e3690ec72a9a3cf096d0ac89c11dbb2a4033514"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0015-incoming.body",
+      "sha256": "bea97ad24171a29b698da80dcf476aac9390ac095ead58895b34a1d158bba6d1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0015-meta.json",
+      "sha256": "250cec38809f06283e3876756bd1785b450451d6296394249b3f21867704d11f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0015-request.body",
+      "sha256": "f57de8b85e6208f896851780881c999724aaab89167c0addc72f0577dffde190"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0015-response.body",
+      "sha256": "94d6f03db68ada76806ce65b8269d61a3932818ecb8a0c7012cd7e9fe2b67a57"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0016-incoming.body",
+      "sha256": "fb3a5657acc96b6c122a54ecbed674a4401cfbe2fd355b33305ec27963ec7d3a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0016-meta.json",
+      "sha256": "de81c3aab34b775871d4992f4fab7fe2e99b52c8b7c8dda0a315a74151914c82"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0016-request.body",
+      "sha256": "77bd7371542a6f252204be6252849f857252680db22fe8707e6d8e3cfbd4d2ae"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0016-response.body",
+      "sha256": "dfdcfa7841f998412eeaf85a4349de100ddd715756eb81c1536f3bd49cbcc772"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0017-incoming.body",
+      "sha256": "4042b38d038a78e92b10946335e14a926bd895dd611d5bdb4a789ef433cb4157"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0017-meta.json",
+      "sha256": "7fdbd761a690b12846b8200c105cfcaa16888294fe0dea5b0915785ec77cd0cd"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0017-request.body",
+      "sha256": "b3e233bd24576e03c38846e757b43134ed43848f9d24939d23f573cefc69b382"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0017-response.body",
+      "sha256": "ab808d2060ff50d146bcccee965259cb18d449be48373f053f57ddab02327aa2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0018-incoming.body",
+      "sha256": "6e184b6246f6883a0af270288ef0b125bd75f8b4132a05c2d47345e6dfc8c204"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0018-meta.json",
+      "sha256": "f63bf16cb0f366bff285e31a3146a2c36361b3a20d45366eeb42db27ece6974a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0018-request.body",
+      "sha256": "07449393b2c4838d34f21df3a5ab9c4e2b73bce23472ca79d51bf7220013b9de"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0018-response.body",
+      "sha256": "05c41556d232caa265f534c54910eacd711fc9faa090abcd94afe8f0b24df932"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0019-incoming.body",
+      "sha256": "f99a819afd84f3de244add41605589611b76702fefd4b3b401f1e6b0357b8290"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0019-meta.json",
+      "sha256": "40632260f923af096240d09f35e1943cfaa3c6e3b4813e89e6436b229ebf2ca2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0019-request.body",
+      "sha256": "8796c2b2c068d050c55de4ab0db6d8299dea59f936aa6680c3e8d7742a77eca0"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0019-response.body",
+      "sha256": "22a269c3510a11db5aafccd824eaec60e40c9055a1d91eb3482ae6482c94893a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0020-incoming.body",
+      "sha256": "1cdcf17f75b2fcdc741f3bcaa8797cfd9af9d384c076ea209f49a2de3d06dbf3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0020-meta.json",
+      "sha256": "0043cfb5c4612dada6bf438baf4229b7d9aef2ea9bed50fcabab6a512892e2fa"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0020-request.body",
+      "sha256": "145eb490c9102598473d250d3cc3f010551fef02f692e71c8a1fdfe6265a79a2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0020-response.body",
+      "sha256": "9a71d3c4cb9f25786c3e317f456cdf2f99f387be7326450f634edaa20ec631b3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0021-incoming.body",
+      "sha256": "22d23cb55c82df3c599e8b1d2b66d5be6823863032414a239c8c75d793240585"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0021-meta.json",
+      "sha256": "79e24d4407e575e2df044e6ca3a651bc9bf3ccfbc9fa6d660c4da365f493db36"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0021-request.body",
+      "sha256": "d2b4b2662e17efcfa19005090f975e29ca867282a92b82e6cf3a1bcae9c57648"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0021-response.body",
+      "sha256": "1bb67383c5a3964accda1d0d526f3de3e2a5cfd01d1ff7bca3a915c1082089cf"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0022-incoming.body",
+      "sha256": "79832391bb5cf1d18ef3932f69837620d3a024097998cdf62454380e4760502f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0022-meta.json",
+      "sha256": "f929cb8f07b8ba30ffb62d042c9ae98b4cf9e0b9a6b01478d7b7198285744872"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0022-request.body",
+      "sha256": "ab76e99d0b7f629a6546ca1e8decd2dfe9eecbe17285b767e6d5b040ddbfac76"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0022-response.body",
+      "sha256": "22bbceb13ea8303dcf67390362694bf6c436a53888b11561c4a1182ab592f7cd"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0023-incoming.body",
+      "sha256": "dc9f5058956a4019f3557b1d0feeae5a7e0c40fe27c5e2492492b3c86bad90a6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0023-meta.json",
+      "sha256": "e9826caa689becfef09fdbea3c5dcf45470d65592f196accd5c5a5084dd6632f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0023-request.body",
+      "sha256": "5839eae74b3e693b2a67f3f0803f4537d533e507f42bb4f0431b12015d634a7a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0023-response.body",
+      "sha256": "bdff893899e3d8dea9d970f8664545ebb61f21ecc6701de525924ef91fe00f80"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0024-incoming.body",
+      "sha256": "ad700f4bfaf37efa0fa2a0cb31120c003a82c0ec2179ec31426f1f4de6ce8285"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0024-meta.json",
+      "sha256": "2227c145d5db86d33cb23fef9e6ebc2925d0d96ca87cda1523b170feade6960d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0024-request.body",
+      "sha256": "93d2cf1a0e5380cb97f8abcedb1ed6bb21db670137aceb5bc83c9cd9e57d4c9d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0024-response.body",
+      "sha256": "2d19f6196fe5bbfecee1e7cce5a6339334b40743697350b948b9e175a3006476"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0025-incoming.body",
+      "sha256": "4b722ec66b1779a27064ba8252a906ae607a83a9436f662eadf5c25b8ebcf2d1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0025-meta.json",
+      "sha256": "a18ea08a6ed69a72e45a7db7a0fa66a6348afc9c688c0d89e99231785c47ed26"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0025-request.body",
+      "sha256": "3105f57a8f66ec2a119397123c1458a02f0f3ee99918775b3ec9ce64437fdffd"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0025-response.body",
+      "sha256": "473678641fccbc7d9542bc528412563f68516c750eaf2f3f1736edf502b58f84"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0026-incoming.body",
+      "sha256": "9d65202f0c6ac41a632592ecc3e1592e5379a3de78ab34974fe7f106d0c54508"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0026-meta.json",
+      "sha256": "53f9fd36e9865df77dbf5eca4f3f525ab3f1a47343d8198ff3a6334b626ccb46"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0026-request.body",
+      "sha256": "6d22c288e28ba3984ef9f5b889e929f03c34cfe75fa1aebb68aca17be2a5620f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0026-response.body",
+      "sha256": "67af08ef1ff0094d18e1af2ed33dc7ab2c4ba8a7af9a3634063a5f7aebd4029d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0027-incoming.body",
+      "sha256": "d9f0a0948e8a8beeb49aa19578630778f55c96e6f2afcad6b657665a62b5e933"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0027-meta.json",
+      "sha256": "a6d2ab299078540b41030650c71ee8ddd02555b2188044849c3bdd57d42d2de4"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0027-request.body",
+      "sha256": "e62bbd099d1de58cb017a70a22861d4036c2a999ff961cfc88757d8383172ae1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0027-response.body",
+      "sha256": "313d28c22d01515ee936422cdab7ef7273bde571fbeedde1134910f3cc26d0f8"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0028-incoming.body",
+      "sha256": "754fbd83eef9629bc55b26cac4177c99e7191e98c0e54532180b7f973c9b3536"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0028-meta.json",
+      "sha256": "1c78ffe0ddb76e48319a72c3571c92d47d236cb0fedbec68cd705114b6d63b48"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0028-request.body",
+      "sha256": "10afc8afa89ddea150ccc9dc94a77e2ddf12f897276972c2a9fba2939e1ec3a6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0028-response.body",
+      "sha256": "09b298c9dcdcb108a4bf06d250db4961370ca36319674308f98c52cdc66391cd"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0029-incoming.body",
+      "sha256": "2b852136e91938bc961a1c099a6f21493fb2291677115897ca80c0900af5c601"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0029-meta.json",
+      "sha256": "2a5cce34565829fe50f94811cf2b44b213502ef285de313dac14265e6f803f37"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0029-request.body",
+      "sha256": "844b9b16df63fd49bd6940ec58b7b976de8b57dadf97447f0324b944922df0ab"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0029-response.body",
+      "sha256": "51e398580967a693c5cf2bd64165710165fa1d64e0908cf1b3d35b3ee74e5f56"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0030-incoming.body",
+      "sha256": "8edf190268257b2ba775dd1702c2fe5034ba625bc2045055ff9c793a05c44ec3"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0030-meta.json",
+      "sha256": "51a9d8041ad87c174f816a1806534eec31a2e8bd08cccfb214d17ccd1551dcbf"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0030-request.body",
+      "sha256": "e838b416d9f1178abe2761b84755707b12a8cb4ec656d7b0c31e91e2e44347ba"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0030-response.body",
+      "sha256": "9d8edec12db434b52daa415b28850d36fd6f7a25205ea1fcf997bb8518cd9264"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0031-incoming.body",
+      "sha256": "6888518eb599bc40a52a97ca072ba20846f717b84a7a79b8a5d4ff86321b505a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0031-meta.json",
+      "sha256": "0710f462b21dd77fe0bd55af7a8b87d111fb9f9f28b2f88625693de33f39a97a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0031-request.body",
+      "sha256": "0704a6f0751789904ad842a8c3c1bda6c3127891f8ce4c1a6ffa99b643176d49"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0031-response.body",
+      "sha256": "dbebdf69864855ab59f412d9e86bf5e4ab9ba310a36b11385a0b66612ca1b690"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0032-incoming.body",
+      "sha256": "df591bfe75d0cc58e1cf91ca07f17fc296730a5ad03f05c104e9a7d0fd42d77f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0032-meta.json",
+      "sha256": "ff9781b1499df9f21a9abe683b1e5acc7ea007c809c9e1f9c0e6b157920e4efb"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0032-request.body",
+      "sha256": "4b605de121de2f305734887717283c54ca44b18578545204ee3adef651001ffd"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0032-response.body",
+      "sha256": "b222af72c090d56094f014d7af910a234d784c5ffe68ae4dc5d4117f3d43b83f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0033-incoming.body",
+      "sha256": "8cfafb61707d8aac5883a9f3f059d5bcdaf846c0207447429f362de2ed0061a5"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0033-meta.json",
+      "sha256": "696120e92639ebf7d773248f0674b2ae7502fc1c841b2a2fb67f75756aca2992"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0033-request.body",
+      "sha256": "8ff9d6e4404ae381923a0b4ea17767c613042307fb5da9595d327f552d66bb2f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0033-response.body",
+      "sha256": "c85eb7d574440cb8151df96a9d4b62f3ce08bab07eb27eb72261312841d3341c"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0034-incoming.body",
+      "sha256": "ea452b0e30f0e3422b1bfec4b4f7bc7ab514fe2327d176cce2ec6608d6e15508"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0034-meta.json",
+      "sha256": "4baef7630d3ef754877ff664d30b317548716ff2765d2b5fed130a6e8533fe20"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0034-request.body",
+      "sha256": "e6bf52f16ba3b8c544fa5ba0cebef6e8fcc1b4070f66e20dcf56eb93c5aa9b55"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0034-response.body",
+      "sha256": "7cc7d3a72680cc1d27416a6d89db18e3f294830bdf1ad21d88611d8bf332b295"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0035-incoming.body",
+      "sha256": "aec035a6d439f58abdeb6c4d1e6770eeedb65b6057004b053adb429c69ce5d7d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0035-meta.json",
+      "sha256": "6523775b455da2b33fd352b4fe99a3594fd593ac0b39ff5b962a426e7bfd68ea"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0035-request.body",
+      "sha256": "3cf153ce657ac2cf534125d6e3541a1c2bbc69f9afafd58efd81c155fc132b38"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0035-response.body",
+      "sha256": "7535a358dcba512449a7d01829b453943f6fd832681300d5264819ee3bb8c81d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0036-incoming.body",
+      "sha256": "41b68162263ca7a29757aa27bac87eb3a56bc2c66c8e757aa849ee0b26704483"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0036-meta.json",
+      "sha256": "b3751a68f3535b3fe72f4a464848e75e74dca8d532164942046a862605226e6b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0036-request.body",
+      "sha256": "b60979c93062c1004039a9bdd2b78630930292faedbd90186265911b16f4064a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0036-response.body",
+      "sha256": "6b7a02b8c7571d2f59144f5ffc4f4517fbba98217054dd510bcba8156ca8dc28"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0037-incoming.body",
+      "sha256": "bdc79c0572e12976373f92c5174885894c94200b3d7e30bd991100dd344c99ba"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0037-meta.json",
+      "sha256": "b7dc9ca759a3fc0f73e5c61c9bef998912eea5d5370adc96225a9b301c5fba87"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0037-request.body",
+      "sha256": "35c8dbfd33d6b14fe7f5c1d9be5b4e6d9e8d4b979f0705058725e86855c327f1"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0037-response.body",
+      "sha256": "c8e9c3d93fa0ef46e449972443a973d0a2406ef227ef710e96e686bb5a954040"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0038-incoming.body",
+      "sha256": "0b7a1c153cedf90a7e96f4ffd9a9218d41cc1102e7504ac5e839140a928bca53"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0038-meta.json",
+      "sha256": "388e852c3f60f820ace287e0a36d17e3fa023498883539888b35ea1e54577f4d"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0038-request.body",
+      "sha256": "2b7b334751d59779083ae3e08969aa7e39d93720e4a6ec56605a9cd2d7f590ae"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0038-response.body",
+      "sha256": "074955ec36752467c3f440489f16954abc7da4bbf6aba518c3aa2849abc0a3c2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0039-incoming.body",
+      "sha256": "1096a20a3d6ec6d26ca09944446651c703e4e7d16029ddc3cbbe3ebecbe6efcf"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0039-meta.json",
+      "sha256": "e81f589e79bebef60d7ff7cb74af7f83d31e9bae8c25fa4c6447295dfc9470ef"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0039-request.body",
+      "sha256": "2f41d6ff4a948bf6525b5140e543587f62fcd516755bfbdccfef4166a9a41a5a"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0039-response.body",
+      "sha256": "d85c3465d17cc300cd43087d51f7993472e3e123e1c2c96f881d748cbacaee9f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0040-incoming.body",
+      "sha256": "28668e84ebfe45130d4682e0394ebd4b1c53ff44d08cb4594dfc0060e0c6f29b"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0040-meta.json",
+      "sha256": "cf5b28b62e30a847d4162bd8e562dc8fa741906b59568447735cf0a1014ac293"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0040-request.body",
+      "sha256": "521e15b5f9a58e72e96ff1f871cfd22788792976f51d2de3206623b7d591ddd0"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0040-response.body",
+      "sha256": "07eb360e00b1a6d49750169b1a23b62b034ccd770c38402e66aa1419a4c0c9b4"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0041-incoming.body",
+      "sha256": "401f0a10a066dd0c34144b96c85ab6e728126dedf478ded5b6123b98ba802ff4"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0041-meta.json",
+      "sha256": "259a1e4aa3d69da5843258d2dcf157f8576293d9d609ed26c043e735cc7a1e55"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0041-request.body",
+      "sha256": "c984bec2abe09d3ba0a5ab078dcadbf08099ce47a7381f1559d8996be05092e2"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03/runs/time-1-2/capture/0041-response.body",
+      "sha256": "38887e01b2548f8199802748e8cdff49217bc74f1ba39d6da23d98450bb17fb6"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03.package.zip",
+      "sha256": "7689ff4f4caf0eefbd4007a061a22e95b61ca9e79173c0979fa33ff4705e6e9f"
+    },
+    {
+      "path": "experiments/score-first-discovery-2026-10-03.package-receipt.json",
+      "sha256": "463fbc3c4142e81a873af4505d748ba4605c30a459a9465799ec5aac93ed86c7"
+    },
+    {
+      "path": "experiments/score-first-readiness-2026-10-03/restored-readiness-r1.json",
+      "sha256": "e46354452b6272a5c5695603d259e2067e637682566dc01c613829dc8dca7c5a"
+    }
+  ]
+}

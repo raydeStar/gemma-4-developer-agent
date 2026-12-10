@@ -1,0 +1,38 @@
+{
+  "mode": "bench",
+  "bundles": [
+    "bf-verifyskill4",
+    "bf-lookup2"
+  ],
+  "tasks": [
+    "fastapi_13207",
+    "fastapi_14485",
+    "rich_4077",
+    "fastapi_9425",
+    "fastapi_5624",
+    "rich_4079",
+    "rich_3063",
+    "fastapi_15589",
+    "fastapi_14459",
+    "fastapi_14419",
+    "fastapi_14349",
+    "fastapi_14077",
+    "fastapi_14873",
+    "rich_2725",
+    "fastapi_11194",
+    "fastapi_14266",
+    "rich_4075",
+    "fastapi_9753",
+    "rich_3777",
+    "rich_3067",
+    "rich_3676",
+    "rich_3894",
+    "fastapi_14356"
+  ],
+  "max_bench_minutes": 240,
+  "supplemental_wheels": true,
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.5,
+  "note": "Colab panel run (2026-10-11): bf-lookup2 vs v4 on the 23-task sometimes panel, 3 tasks x 2 arms at once. Install forced to the Kaggle bench image's package versions (kaggle_image_overrides.txt) after two vLLM API-server freezes with Colab's newer packages; stall watchdog on. time_scale 1.5 is an estimate (debug run: 5.3 s/request at 2 streams and 222 tokens vs Kaggle single-stream 8.05 s at ~300); check mean_request_seconds afterwards. bf-lookup2 replaces bf-lookup, whose args example froze the vLLM gemma4 tool parser (2026-10-11)."
+}

@@ -1,0 +1,16 @@
+{
+  "mode": "bench",
+  "bundles": [
+    "bf-verifyskill4",
+    "bf-lookup"
+  ],
+  "tasks": [
+    "rich_3006",
+    "fastapi_9425"
+  ],
+  "max_bench_minutes": 40,
+  "supplemental_wheels": true,
+  "concurrency": 2,
+  "time_scale": 1.25,
+  "note": "Colab debug run (2026-10-11): 2 quick tasks to confirm the bench works end to end on Colab before the 32-task run."
+}

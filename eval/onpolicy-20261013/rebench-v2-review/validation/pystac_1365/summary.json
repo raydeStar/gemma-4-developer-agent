@@ -1,0 +1,50 @@
+{
+  "instance_id": "pystac_1365",
+  "source_instance_id": "stac-utils__pystac-1365",
+  "repo": "stac-utils/pystac",
+  "base_commit": "a88906b48302c16cd684b0bf2f0775d97c6b7a38",
+  "created_at": "2024-07-16 16:33:10",
+  "version": "unspecified",
+  "environment": "pystac",
+  "status": "dropped",
+  "reason": "gold_validation_failed",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "pystac_1365",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.3093971630000283,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": "Required test node did not pass: test_import_pystac_client_when_available",
+      "trace_path": null,
+      "metadata": {},
+      "repo": "stac-utils/pystac",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.3257,
+      "targeted_test_files": [
+        "tests/test_pystac_client.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532292]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.1854,
+      "artifact": "validation/pystac_1365/gold-1"
+    }
+  ],
+  "snapshot_commit_count": 2033,
+  "snapshot_sha256": "c3fb0359fade178df409489518d883968c4690379d13bf322de5e5e5082ba72f"
+}

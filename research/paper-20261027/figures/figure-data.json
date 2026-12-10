@@ -1,0 +1,294 @@
+{
+  "fig1": {
+    "tasks": 54,
+    "always": 4,
+    "coin_flips": 17,
+    "never": 33,
+    "coin_flip_raw_range": [
+      0.067,
+      0.842
+    ],
+    "episodes": 677,
+    "per_task_raw_rate": {
+      "sqlfluff_4753": 1.0,
+      "sqlfluff_2419": 1.0,
+      "pvlib_1589": 1.0,
+      "pvlib_1224": 1.0,
+      "pvlib_1154": 0.842,
+      "pvlib_1349": 0.789,
+      "sqlfluff_2573": 0.765,
+      "marshmallow_1810": 0.684,
+      "pydicom_1050": 0.632,
+      "pydicom_1000": 0.526,
+      "pvlib_1606": 0.526,
+      "pydicom_800": 0.474,
+      "sqlfluff_4151": 0.421,
+      "pydicom_965": 0.421,
+      "marshmallow_1524": 0.4,
+      "pvlib_1193": 0.368,
+      "sqlfluff_2998": 0.316,
+      "sqlfluff_4834": 0.263,
+      "pvlib_1707": 0.211,
+      "pvlib_1165": 0.105,
+      "sqlfluff_5206": 0.067,
+      "marshmallow_1702": 0.0,
+      "pvlib_1738": 0.0,
+      "pvlib_1160": 0.0,
+      "sqlfluff_5074": 0.0,
+      "sqlfluff_4997": 0.0,
+      "sqlfluff_4778": 0.0,
+      "sqlfluff_4051": 0.0,
+      "sqlfluff_4041": 0.0,
+      "sqlfluff_3435": 0.0,
+      "sqlfluff_3411": 0.0,
+      "sqlfluff_3354": 0.0,
+      "sqlfluff_2641": 0.0,
+      "sqlfluff_2625": 0.0,
+      "sqlfluff_2509": 0.0,
+      "pydicom_996": 0.0,
+      "pydicom_958": 0.0,
+      "pydicom_938": 0.0,
+      "pydicom_933": 0.0,
+      "pydicom_901": 0.0,
+      "pydicom_900": 0.0,
+      "pydicom_816": 0.0,
+      "pydicom_793": 0.0,
+      "pydicom_1413": 0.0,
+      "pydicom_1139": 0.0,
+      "pydicom_1033": 0.0,
+      "pvlib_1852": 0.0,
+      "pvlib_1832": 0.0,
+      "pvlib_1782": 0.0,
+      "pvlib_1737": 0.0,
+      "pvlib_1653": 0.0,
+      "pvlib_1218": 0.0,
+      "pvlib_1213": 0.0,
+      "pvlib_1140": 0.0
+    }
+  },
+  "fig2": {
+    "pairs": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "false_positive_rate": 0.05,
+    "E+1": [
+      0.06,
+      0.09,
+      0.137,
+      0.172,
+      0.181,
+      0.252,
+      0.328,
+      0.382
+    ],
+    "E+2": [
+      0.115,
+      0.198,
+      0.311,
+      0.399,
+      0.472,
+      0.619,
+      0.77,
+      0.857
+    ],
+    "E+3": [
+      0.197,
+      0.359,
+      0.539,
+      0.665,
+      0.777,
+      0.897,
+      0.972,
+      0.992
+    ],
+    "E+4": [
+      0.305,
+      0.548,
+      0.753,
+      0.864,
+      0.944,
+      0.986,
+      0.999,
+      1.0
+    ],
+    "pairs_for_80pct": {
+      "E+1": 54,
+      "E+2": 14,
+      "E+3": 7,
+      "E+4": 4
+    }
+  },
+  "fig3": {
+    "model": "our heterogeneity, tau 0",
+    "hosted_mean_of_58": 8.47,
+    "n": [
+      1,
+      2,
+      7,
+      12,
+      17,
+      19,
+      23,
+      30
+    ],
+    "expected_best_of_58": [
+      8.47,
+      9.57,
+      11.16,
+      11.73,
+      12.08,
+      12.19,
+      12.37,
+      12.61
+    ],
+    "teams_at_or_above_observed_26oct": {
+      "13": 48,
+      "14": 4,
+      "15": 0
+    },
+    "teams_at_or_above_expected_17_entries": {
+      "13": 118.9,
+      "14": 40.6,
+      "15": 10.7
+    }
+  },
+  "fig4": {
+    "Count-tracking or conditional": {
+      "Edit a source file by call 12": [
+        301,
+        1061
+      ],
+      "Edit when 4 calls remain": [
+        8,
+        53
+      ],
+      "Scout with at most 10 calls": [
+        3,
+        40
+      ],
+      "Edit right after the budget warning": [
+        0,
+        52
+      ]
+    },
+    "Static prohibition or format": {
+      "Never call the graph tools": [
+        990,
+        990
+      ],
+      "Never run the full test suite": [
+        1089,
+        1098
+      ],
+      "At most 2 test commands": [
+        212,
+        225
+      ],
+      "Prefix tests with timeout": [
+        188,
+        225
+      ]
+    },
+    "Named first call": {
+      "First call: g4-edit skill": [
+        44,
+        54
+      ],
+      "First call: skill probe": [
+        43,
+        54
+      ],
+      "First call: graph search": [
+        3,
+        8
+      ],
+      "First call: locator skill": [
+        18,
+        54
+      ]
+    },
+    "Shell-only variant, two pairs (writes)": {
+      "Do not edit with python -c": [
+        14,
+        74
+      ],
+      "Edit as a quoted-heredoc script": [
+        0,
+        74
+      ]
+    }
+  },
+  "fig5": [
+    {
+      "bundle": "32 calls, 7-minute cap",
+      "low": 0.915,
+      "high": 0.915,
+      "outcome": "finished",
+      "hosted_attempts": 2,
+      "also_finished": 0
+    },
+    {
+      "bundle": "Budget-fit (28 calls, older prompt)",
+      "low": 0.925,
+      "high": 0.925,
+      "outcome": "finished",
+      "hosted_attempts": 2,
+      "also_finished": 0
+    },
+    {
+      "bundle": "36 calls + verify skill",
+      "low": 0.925,
+      "high": 0.99,
+      "outcome": "timed out",
+      "hosted_attempts": 1,
+      "also_finished": 0
+    },
+    {
+      "bundle": "28 calls + edit skills",
+      "low": 0.958,
+      "high": 0.981,
+      "outcome": "timed out",
+      "hosted_attempts": 1,
+      "also_finished": 0
+    },
+    {
+      "bundle": "32 calls, trimmed prompt",
+      "low": 0.979,
+      "high": 1.01,
+      "outcome": "timed out",
+      "hosted_attempts": 1,
+      "also_finished": 0
+    },
+    {
+      "bundle": "v2 (28 calls, 8 minutes)",
+      "low": 1.0,
+      "high": 1.0,
+      "outcome": "finished",
+      "hosted_attempts": 5,
+      "also_finished": 0
+    },
+    {
+      "bundle": "32 calls (c32)",
+      "low": 1.0,
+      "high": 1.03,
+      "outcome": "timed out",
+      "hosted_attempts": 9,
+      "also_finished": 1
+    },
+    {
+      "bundle": "36 calls, heredoc edits",
+      "low": 1.267,
+      "high": 1.313,
+      "outcome": "timed out",
+      "hosted_attempts": 1,
+      "also_finished": 0
+    }
+  ]
+}

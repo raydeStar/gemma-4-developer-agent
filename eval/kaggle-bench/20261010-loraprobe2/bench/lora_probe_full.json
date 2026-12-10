@@ -1,0 +1,953 @@
+{
+ "started": 1791643461.6968143,
+ "adapters": {
+  "zeroB_r32": {
+   "tensors": 820,
+   "bytes": 489841600,
+   "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+   ]
+  },
+  "small_r32": {
+   "tensors": 820,
+   "bytes": 489841600,
+   "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+   ]
+  },
+  "small_r64": {
+   "tensors": 820,
+   "bytes": 979559552,
+   "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+   ]
+  }
+ },
+ "requests": [
+  {
+   "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Here",
+     -0.0003
+    ],
+    [
+     " is",
+     -0.0
+    ],
+    [
+     " a",
+     -0.0001
+    ],
+    [
+     " professional",
+     -0.1807
+    ],
+    [
+     " implementation",
+     -0.0001
+    ],
+    [
+     " of",
+     -0.2572
+    ],
+    [
+     " the",
+     -0.5231
+    ],
+    [
+     " Fibonacci",
+     -0.0001
+    ],
+    [
+     " sequence",
+     -0.1269
+    ],
+    [
+     " using",
+     -0.6984
+    ],
+    [
+     " an",
+     -0.0035
+    ],
+    [
+     " iterative",
+     -0.0298
+    ],
+    [
+     " approach",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0438
+    ],
+    [
+     " ",
+     -0.6893
+    ],
+    [
+     "\n\n",
+     -0.0
+    ],
+    [
+     "I",
+     -0.0752
+    ],
+    [
+     " have",
+     -0.0011
+    ],
+    [
+     " chosen",
+     -0.0268
+    ],
+    [
+     " the",
+     -0.0098
+    ],
+    [
+     " **",
+     -0.5231
+    ],
+    [
+     "iter",
+     -0.0
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     " method",
+     -0.1151
+    ],
+    [
+     "**",
+     -0.0001
+    ],
+    [
+     " over",
+     -0.0116
+    ],
+    [
+     " the",
+     -0.3148
+    ],
+    [
+     " recursive",
+     -0.0
+    ],
+    [
+     " method",
+     -0.062
+    ],
+    [
+     " because",
+     -0.0
+    ],
+    [
+     " it",
+     -0.0002
+    ],
+    [
+     " has",
+     -0.0071
+    ],
+    [
+     " a",
+     -0.0001
+    ],
+    [
+     " time",
+     -0.0787
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0008
+    ],
+    [
+     "O",
+     -0.0
+    ],
+    [
+     "(",
+     -0.0
+    ],
+    [
+     "n",
+     -0.0
+    ],
+    [
+     ")$",
+     -0.0
+    ],
+    [
+     " and",
+     -0.0
+    ],
+    [
+     " a",
+     -0.05
+    ],
+    [
+     " space",
+     -0.0
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0
+    ],
+    [
+     "O",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "small_r32",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Here",
+     -0.0002
+    ],
+    [
+     " is",
+     -0.0
+    ],
+    [
+     " a",
+     -0.0001
+    ],
+    [
+     " professional",
+     -0.1934
+    ],
+    [
+     " implementation",
+     -0.0001
+    ],
+    [
+     " of",
+     -0.2695
+    ],
+    [
+     " the",
+     -0.5231
+    ],
+    [
+     " Fibonacci",
+     -0.0001
+    ],
+    [
+     " sequence",
+     -0.1002
+    ],
+    [
+     " using",
+     -0.699
+    ],
+    [
+     " an",
+     -0.0037
+    ],
+    [
+     " iterative",
+     -0.0298
+    ],
+    [
+     " approach",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0435
+    ],
+    [
+     " ",
+     -0.6884
+    ],
+    [
+     "\n\n",
+     -0.0
+    ],
+    [
+     "I",
+     -0.0757
+    ],
+    [
+     " have",
+     -0.0015
+    ],
+    [
+     " chosen",
+     -0.0268
+    ],
+    [
+     " the",
+     -0.0098
+    ],
+    [
+     " **",
+     -0.5231
+    ],
+    [
+     "iter",
+     -0.0
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     " method",
+     -0.1025
+    ],
+    [
+     "**",
+     -0.0001
+    ],
+    [
+     " over",
+     -0.0128
+    ],
+    [
+     " the",
+     -0.3146
+    ],
+    [
+     " recursive",
+     -0.0
+    ],
+    [
+     " method",
+     -0.0549
+    ],
+    [
+     " because",
+     -0.0
+    ],
+    [
+     " it",
+     -0.0002
+    ],
+    [
+     " has",
+     -0.0081
+    ],
+    [
+     " a",
+     -0.0001
+    ],
+    [
+     " time",
+     -0.0838
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0009
+    ],
+    [
+     "O",
+     -0.0
+    ],
+    [
+     "(",
+     -0.0
+    ],
+    [
+     "n",
+     -0.0
+    ],
+    [
+     ")$",
+     -0.0
+    ],
+    [
+     " and",
+     -0.0
+    ],
+    [
+     " a",
+     -0.0565
+    ],
+    [
+     " space",
+     -0.0
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0
+    ],
+    [
+     "O",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "small_r64",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Here",
+     -0.0002
+    ],
+    [
+     " is",
+     -0.0
+    ],
+    [
+     " a",
+     -0.0002
+    ],
+    [
+     " professional",
+     -0.2003
+    ],
+    [
+     " implementation",
+     -0.0002
+    ],
+    [
+     " of",
+     -0.2413
+    ],
+    [
+     " the",
+     -0.4741
+    ],
+    [
+     " Fibonacci",
+     -0.0001
+    ],
+    [
+     " sequence",
+     -0.1269
+    ],
+    [
+     " using",
+     -0.6375
+    ],
+    [
+     " an",
+     -0.0031
+    ],
+    [
+     " iterative",
+     -0.0264
+    ],
+    [
+     " approach",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0351
+    ],
+    [
+     " ",
+     -0.7539
+    ],
+    [
+     "\n\n",
+     -0.0
+    ],
+    [
+     "I",
+     -0.0793
+    ],
+    [
+     " have",
+     -0.0011
+    ],
+    [
+     " chosen",
+     -0.0267
+    ],
+    [
+     " the",
+     -0.0077
+    ],
+    [
+     " **",
+     -0.5231
+    ],
+    [
+     "iter",
+     -0.0
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     " method",
+     -0.1148
+    ],
+    [
+     "**",
+     -0.0001
+    ],
+    [
+     " over",
+     -0.0111
+    ],
+    [
+     " the",
+     -0.282
+    ],
+    [
+     " recursive",
+     -0.0001
+    ],
+    [
+     " method",
+     -0.0549
+    ],
+    [
+     " because",
+     -0.0
+    ],
+    [
+     " it",
+     -0.0002
+    ],
+    [
+     " has",
+     -0.0059
+    ],
+    [
+     " a",
+     -0.0001
+    ],
+    [
+     " time",
+     -0.0944
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0007
+    ],
+    [
+     "O",
+     -0.0
+    ],
+    [
+     "(",
+     -0.0
+    ],
+    [
+     "n",
+     -0.0
+    ],
+    [
+     ")$",
+     -0.0
+    ],
+    [
+     " and",
+     -0.0
+    ],
+    [
+     " a",
+     -0.0502
+    ],
+    [
+     " space",
+     -0.0
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0
+    ],
+    [
+     "O",
+     -0.0
+    ]
+   ]
+  },
+  {
+   "model": "zeroB_r32",
+   "text": "[removed: competition task data]",
+   "tokens": [
+    [
+     "Here",
+     -0.0003
+    ],
+    [
+     " is",
+     -0.0
+    ],
+    [
+     " a",
+     -0.0001
+    ],
+    [
+     " professional",
+     -0.1807
+    ],
+    [
+     " implementation",
+     -0.0001
+    ],
+    [
+     " of",
+     -0.2572
+    ],
+    [
+     " the",
+     -0.5231
+    ],
+    [
+     " Fibonacci",
+     -0.0001
+    ],
+    [
+     " sequence",
+     -0.1269
+    ],
+    [
+     " using",
+     -0.6984
+    ],
+    [
+     " an",
+     -0.0035
+    ],
+    [
+     " iterative",
+     -0.0298
+    ],
+    [
+     " approach",
+     -0.0
+    ],
+    [
+     ".",
+     -0.0438
+    ],
+    [
+     " ",
+     -0.6893
+    ],
+    [
+     "\n\n",
+     -0.0
+    ],
+    [
+     "I",
+     -0.0752
+    ],
+    [
+     " have",
+     -0.0011
+    ],
+    [
+     " chosen",
+     -0.0268
+    ],
+    [
+     " the",
+     -0.0098
+    ],
+    [
+     " **",
+     -0.5231
+    ],
+    [
+     "iter",
+     -0.0
+    ],
+    [
+     "ative",
+     -0.0
+    ],
+    [
+     " method",
+     -0.1151
+    ],
+    [
+     "**",
+     -0.0001
+    ],
+    [
+     " over",
+     -0.0116
+    ],
+    [
+     " the",
+     -0.3148
+    ],
+    [
+     " recursive",
+     -0.0
+    ],
+    [
+     " method",
+     -0.062
+    ],
+    [
+     " because",
+     -0.0
+    ],
+    [
+     " it",
+     -0.0002
+    ],
+    [
+     " has",
+     -0.0071
+    ],
+    [
+     " a",
+     -0.0001
+    ],
+    [
+     " time",
+     -0.0787
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0008
+    ],
+    [
+     "O",
+     -0.0
+    ],
+    [
+     "(",
+     -0.0
+    ],
+    [
+     "n",
+     -0.0
+    ],
+    [
+     ")$",
+     -0.0
+    ],
+    [
+     " and",
+     -0.0
+    ],
+    [
+     " a",
+     -0.05
+    ],
+    [
+     " space",
+     -0.0
+    ],
+    [
+     " complexity",
+     -0.0
+    ],
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " $",
+     -0.0
+    ],
+    [
+     "O",
+     -0.0
+    ]
+   ]
+  }
+ ],
+ "speed": [
+  {
+   "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+   "rep": 0,
+   "seconds": 12.99,
+   "completion_tokens": 512,
+   "tok_per_s": 39.42
+  },
+  {
+   "model": "small_r32",
+   "rep": 0,
+   "seconds": 16.23,
+   "completion_tokens": 512,
+   "tok_per_s": 31.55
+  },
+  {
+   "model": "small_r64",
+   "rep": 0,
+   "seconds": 16.15,
+   "completion_tokens": 512,
+   "tok_per_s": 31.71
+  },
+  {
+   "model": "zeroB_r32",
+   "rep": 0,
+   "seconds": 16.05,
+   "completion_tokens": 512,
+   "tok_per_s": 31.9
+  },
+  {
+   "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+   "rep": 1,
+   "seconds": 12.87,
+   "completion_tokens": 512,
+   "tok_per_s": 39.78
+  },
+  {
+   "model": "small_r32",
+   "rep": 1,
+   "seconds": 16.16,
+   "completion_tokens": 512,
+   "tok_per_s": 31.68
+  },
+  {
+   "model": "small_r64",
+   "rep": 1,
+   "seconds": 16.25,
+   "completion_tokens": 512,
+   "tok_per_s": 31.51
+  },
+  {
+   "model": "zeroB_r32",
+   "rep": 1,
+   "seconds": 16.13,
+   "completion_tokens": 512,
+   "tok_per_s": 31.74
+  },
+  {
+   "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+   "rep": 2,
+   "seconds": 12.89,
+   "completion_tokens": 512,
+   "tok_per_s": 39.73
+  },
+  {
+   "model": "small_r32",
+   "rep": 2,
+   "seconds": 16.13,
+   "completion_tokens": 512,
+   "tok_per_s": 31.75
+  },
+  {
+   "model": "small_r64",
+   "rep": 2,
+   "seconds": 16.19,
+   "completion_tokens": 512,
+   "tok_per_s": 31.62
+  },
+  {
+   "model": "zeroB_r32",
+   "rep": 2,
+   "seconds": 16.09,
+   "completion_tokens": 512,
+   "tok_per_s": 31.81
+  }
+ ],
+ "startup_seconds": 932.7,
+ "served_models": [
+  "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "small_r32",
+  "small_r64",
+  "zeroB_r32"
+ ],
+ "verdict": {
+  "small_r32": {
+   "same_text": true,
+   "first_divergent_token": null,
+   "max_logprob_diff_before_divergence": 0.0267,
+   "median_tok_per_s": 31.68
+  },
+  "small_r64": {
+   "same_text": true,
+   "first_divergent_token": null,
+   "max_logprob_diff_before_divergence": 0.0646,
+   "median_tok_per_s": 31.62
+  },
+  "zeroB_r32": {
+   "same_text": true,
+   "first_divergent_token": null,
+   "max_logprob_diff_before_divergence": 0.0,
+   "median_tok_per_s": 31.81
+  },
+  "base_median_tok_per_s": 39.73
+ },
+ "finished": 1791644595.7376816
+}

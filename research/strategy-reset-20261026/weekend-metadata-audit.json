@@ -1,0 +1,1819 @@
+{
+  "c32_r1": {
+    "candidate": "v2-c32",
+    "scheduled_returned_rows": 108,
+    "distinct_tasks": 54,
+    "missing": [],
+    "duplicates": [],
+    "flagged": [
+      {
+        "task": "marshmallow_1524",
+        "arm": "ext-budgetaware-v2",
+        "test_exit_code": 4,
+        "status": "SUCCESS",
+        "exception": null,
+        "skipped": null
+      },
+      {
+        "task": "marshmallow_1524",
+        "arm": "v2-c32",
+        "test_exit_code": 4,
+        "status": "SUCCESS",
+        "exception": null,
+        "skipped": null
+      },
+      {
+        "task": "sqlfluff_3435",
+        "arm": "ext-budgetaware-v2",
+        "test_exit_code": 4,
+        "status": "SUCCESS",
+        "exception": null,
+        "skipped": null
+      },
+      {
+        "task": "sqlfluff_4051",
+        "arm": "v2-c32",
+        "test_exit_code": 4,
+        "status": "SUCCESS",
+        "exception": null,
+        "skipped": null
+      }
+    ],
+    "all": {
+      "n": 54,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 13,
+      "candidate_solved": 10,
+      "wins": [],
+      "losses": [
+        "pydicom_1000",
+        "pydicom_800",
+        "sqlfluff_4151"
+      ],
+      "ties": 51,
+      "joint_solved": [
+        "marshmallow_1810",
+        "pvlib_1154",
+        "pvlib_1224",
+        "pvlib_1349",
+        "pvlib_1589",
+        "pydicom_1050",
+        "sqlfluff_2419",
+        "sqlfluff_2573",
+        "sqlfluff_2998",
+        "sqlfluff_4753"
+      ],
+      "net": -3,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 13734.114655673002,
+        "v2-c32": 14152.52723286801
+      },
+      "time_change_pct": 3.0465201994085422,
+      "joint_solved_time_ratio": 1.01066216285066,
+      "wins_with_more_than_28_tool_calls": [],
+      "wins_with_more_than_28_calls_and_control_at_28": []
+    },
+    "sensitivity_excluding_flagged_and_exposure": {
+      "n": 51,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 13,
+      "candidate_solved": 10,
+      "wins": [],
+      "losses": [
+        "pydicom_1000",
+        "pydicom_800",
+        "sqlfluff_4151"
+      ],
+      "ties": 48,
+      "joint_solved": [
+        "marshmallow_1810",
+        "pvlib_1154",
+        "pvlib_1224",
+        "pvlib_1349",
+        "pvlib_1589",
+        "pydicom_1050",
+        "sqlfluff_2419",
+        "sqlfluff_2573",
+        "sqlfluff_2998",
+        "sqlfluff_4753"
+      ],
+      "net": -3,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 12837.740163884,
+        "v2-c32": 13313.329328418007
+      },
+      "time_change_pct": 3.7046174674259857,
+      "joint_solved_time_ratio": 1.01066216285066,
+      "wins_with_more_than_28_tool_calls": [],
+      "wins_with_more_than_28_calls_and_control_at_28": []
+    },
+    "sources": [
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/marshmallow/summary.json",
+        "sha256": "64fd9cb75d1d51825c125622ce6cec9279333f37a314c7502fed98fc542f1e11"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/pvlib/summary.json",
+        "sha256": "9b72275d6dac576621776fb40cfd3a7d8c7dc676b317eae034ca39b94bb2e675"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/pydicom/summary.json",
+        "sha256": "e8f2712804de8d464c1c4caea46d4e6c9073e50633caca7f4a0ee5dcaea35351"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_2419/summary.json",
+        "sha256": "a5b145aab0fad6081cd3a22d062c53f36e4a2ce4d71a5f134c1a6ec9e21ad134"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_2509/summary.json",
+        "sha256": "ebed735b847d67f42656ab2cdfcce1478c630e0891bf6be25dd242b2ffc203aa"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_2573/summary.json",
+        "sha256": "1373be73e57521f047ed2fce559a9cd596e14f44b86593f8da426ee1b960128c"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_2625/summary.json",
+        "sha256": "4bdce87130d4fb0de94e8890ec26ad533a00d3b5a8e020b177214ef40a343f77"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_2641/summary.json",
+        "sha256": "94fcf2c8ae90539b6f906c0af59be83c5606e46b9e952e54e737a82c26243ab3"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_2998/summary.json",
+        "sha256": "f2962782c1a25cd911bcd49030d25362a33bda53ca2be082e3712801b8ac93e1"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_3354/summary.json",
+        "sha256": "b054ec4c3916c5121f870680c2e6116aad118f1c7c57b12b232bb11fc6304cbb"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_3411/summary.json",
+        "sha256": "965f617d14a341e5ba365c4269f6f22cd2f51e732855bdcc7feada46071a1773"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_3435/summary.json",
+        "sha256": "44d8a505e5a182aaa7a4a7813b654282c32ccd9437a632ce2c703ac69c0b8dc7"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_4041/summary.json",
+        "sha256": "ab18f45fb6a7db389df06a4a337549537322c2372e90fc0c36a4bbfc9f95f1e2"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_4051/summary.json",
+        "sha256": "f0fcce760670a225a843c47a994aa33f99f2361a81adcf48d5210f51f811557e"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_4151/summary.json",
+        "sha256": "c82be2d84acf5f0e663f23cb2cd907ddc44e8b6d8391ec638a21070f35e740e6"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_4753/summary.json",
+        "sha256": "ae191231ebb4eb69047c0ab5d6e4eefb8a8d53b46959e87521baef259ac19454"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_4778/summary.json",
+        "sha256": "e72681ef39c57e16bec5ecd39be2ac31ac899b66a7f54b39500550da566a9214"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_4834/summary.json",
+        "sha256": "c21291b9852287e7ef2d52a8d18be863fbc6b5093c3120a1d95e47623052c1eb"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_4997/summary.json",
+        "sha256": "b3b454e3150421458b3f3793facee2823bdea417df85d3c5bb2180c9927c3e34"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_5074/summary.json",
+        "sha256": "a3d7ac62a13cb93f22c376eee322f5462c5ac18d8270f5925c072a569adaf191"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r1/evidence/working/full54/groups/sqlfluff_5206/summary.json",
+        "sha256": "02da11b1f64bafb6b7308b823d51b06f12ed81f92ac6f975d9ea5f9d353b1ad3"
+      }
+    ],
+    "tasks": [
+      "marshmallow_1524",
+      "marshmallow_1702",
+      "marshmallow_1810",
+      "pvlib_1140",
+      "pvlib_1154",
+      "pvlib_1160",
+      "pvlib_1165",
+      "pvlib_1193",
+      "pvlib_1213",
+      "pvlib_1218",
+      "pvlib_1224",
+      "pvlib_1349",
+      "pvlib_1589",
+      "pvlib_1606",
+      "pvlib_1653",
+      "pvlib_1707",
+      "pvlib_1737",
+      "pvlib_1738",
+      "pvlib_1782",
+      "pvlib_1832",
+      "pvlib_1852",
+      "pydicom_1000",
+      "pydicom_1033",
+      "pydicom_1050",
+      "pydicom_1139",
+      "pydicom_1413",
+      "pydicom_793",
+      "pydicom_800",
+      "pydicom_816",
+      "pydicom_900",
+      "pydicom_901",
+      "pydicom_933",
+      "pydicom_938",
+      "pydicom_958",
+      "pydicom_965",
+      "pydicom_996",
+      "sqlfluff_2419",
+      "sqlfluff_2509",
+      "sqlfluff_2573",
+      "sqlfluff_2625",
+      "sqlfluff_2641",
+      "sqlfluff_2998",
+      "sqlfluff_3354",
+      "sqlfluff_3411",
+      "sqlfluff_3435",
+      "sqlfluff_4041",
+      "sqlfluff_4051",
+      "sqlfluff_4151",
+      "sqlfluff_4753",
+      "sqlfluff_4778",
+      "sqlfluff_4834",
+      "sqlfluff_4997",
+      "sqlfluff_5074",
+      "sqlfluff_5206"
+    ]
+  },
+  "c32_r2": {
+    "candidate": "v2-c32",
+    "scheduled_returned_rows": 108,
+    "distinct_tasks": 54,
+    "missing": [],
+    "duplicates": [],
+    "flagged": [
+      {
+        "task": "sqlfluff_3435",
+        "arm": "v2-c32",
+        "test_exit_code": 4,
+        "status": "SUCCESS",
+        "exception": null,
+        "skipped": null
+      }
+    ],
+    "all": {
+      "n": 54,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 10,
+      "candidate_solved": 18,
+      "wins": [
+        "marshmallow_1524",
+        "marshmallow_1702",
+        "marshmallow_1810",
+        "pvlib_1165",
+        "pvlib_1193",
+        "pvlib_1606",
+        "pvlib_1707",
+        "pydicom_1050",
+        "pydicom_800",
+        "sqlfluff_2998"
+      ],
+      "losses": [
+        "pvlib_1349",
+        "pydicom_965"
+      ],
+      "ties": 42,
+      "joint_solved": [
+        "pvlib_1154",
+        "pvlib_1224",
+        "pvlib_1589",
+        "pydicom_1000",
+        "sqlfluff_2419",
+        "sqlfluff_2573",
+        "sqlfluff_4151",
+        "sqlfluff_4753"
+      ],
+      "net": 8,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 14355.040173261998,
+        "v2-c32": 13972.927376304002
+      },
+      "time_change_pct": -2.6618720139127694,
+      "joint_solved_time_ratio": 0.9921246712348264,
+      "wins_with_more_than_28_tool_calls": [
+        "marshmallow_1524",
+        "marshmallow_1702",
+        "pvlib_1165",
+        "pvlib_1193",
+        "pydicom_1050"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "pvlib_1165",
+        "pydicom_1050"
+      ]
+    },
+    "sensitivity_excluding_flagged_and_exposure": {
+      "n": 52,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 10,
+      "candidate_solved": 17,
+      "wins": [
+        "marshmallow_1702",
+        "marshmallow_1810",
+        "pvlib_1165",
+        "pvlib_1193",
+        "pvlib_1606",
+        "pvlib_1707",
+        "pydicom_1050",
+        "pydicom_800",
+        "sqlfluff_2998"
+      ],
+      "losses": [
+        "pvlib_1349",
+        "pydicom_965"
+      ],
+      "ties": 41,
+      "joint_solved": [
+        "pvlib_1154",
+        "pvlib_1224",
+        "pvlib_1589",
+        "pydicom_1000",
+        "sqlfluff_2419",
+        "sqlfluff_2573",
+        "sqlfluff_4151",
+        "sqlfluff_4753"
+      ],
+      "net": 7,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 13746.348332262998,
+        "v2-c32": 13388.234305572003
+      },
+      "time_change_pct": -2.6051575155453754,
+      "joint_solved_time_ratio": 0.9921246712348264,
+      "wins_with_more_than_28_tool_calls": [
+        "marshmallow_1702",
+        "pvlib_1165",
+        "pvlib_1193",
+        "pydicom_1050"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "pvlib_1165",
+        "pydicom_1050"
+      ]
+    },
+    "sources": [
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/marshmallow/summary.json",
+        "sha256": "67ef35a901bc3454dc1793d8b2dbff2117b9898e3d821406b3c8636f9768326b"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/pvlib/summary.json",
+        "sha256": "cedb702ddca60a4f3cf4ca61989d7afa1feef4edad7d3748eebadf136a54d567"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/pydicom/summary.json",
+        "sha256": "7ef3059831fa03ea6aebde1deefbfd6ffea5315713540301e79a7d0689fa8e93"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_2419/summary.json",
+        "sha256": "cd64bf748bda9357928feca7ebec3327150ef649f5e13436f425feb9ec30442a"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_2509/summary.json",
+        "sha256": "fcb9f7ced51212c2ca03d40cdf529d165b0aadf2956c07428a0ee3622776cc9a"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_2573/summary.json",
+        "sha256": "d971d95127e00dd4ed88cd09d91c9b0cc4f260e4ee61d657c374594188f1cb34"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_2625/summary.json",
+        "sha256": "0e3b079766ac5c6d63f15c4c8cbc63628e43a69b125d4534c2830a0ee3f8d6ab"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_2641/summary.json",
+        "sha256": "8ce7beff7a8fd4ac6d0e0f92694b7635f9f9ccbd48f946e4661ca089df428dc7"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_2998/summary.json",
+        "sha256": "f56dab39463923fec07c3c6c46071d82b6c527fdadc5c31d984a7e4fb6ed4364"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_3354/summary.json",
+        "sha256": "461f03167c3d01071794d11e88c509e74413fc2c7c9032abe1a35ffd7bd72293"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_3411/summary.json",
+        "sha256": "9e79f652d4763a9c29be2c2c0a4b404ada83e1e97615f8cdf3fa45c52bf731dd"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_3435/summary.json",
+        "sha256": "6b6b8938c96e8062aa950e188963abd42d8049b4f3b3b76a350c5fdf79448846"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_4041/summary.json",
+        "sha256": "bd9f64daa86e685e399a8ba7fe969626fa5981e2d012db327ce5d92b3fa5408f"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_4051/summary.json",
+        "sha256": "dc35ebf7e91c0602bbb6ef9d7c6e26b513c0c8c9817af2dc83dd6fd1230b9af5"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_4151/summary.json",
+        "sha256": "0de5b5218448b74107fd0ba4ef7f00b91bd109921faebd11e134f3fff4b6f6ee"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_4753/summary.json",
+        "sha256": "f7ebd5ef81daac5ee648556ed13e73476362e2dfdda8d70e051aaddba2f22d39"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_4778/summary.json",
+        "sha256": "ec49708e2640b05b5281bb8cce22cb62bdbd2e200632d88244c4477a9141e349"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_4834/summary.json",
+        "sha256": "5e04692f57f58318e632e29fe6349e91059120b0aafae6c5c241280145c65433"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_4997/summary.json",
+        "sha256": "6b049af185ffe49cfde245d8510ddf7fca499d44b6111a8e439dbbf82319eb1e"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_5074/summary.json",
+        "sha256": "8fdb0b0a6dcf995f54d1c3d75f948173c3e57b7e6bc0e62aed205d8156ddb40a"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/evidence-r2/evidence/working/full54/groups/sqlfluff_5206/summary.json",
+        "sha256": "6c090a346c096d6aff540862aa640938709b579e8206ce42c20f5b73c86d536a"
+      }
+    ],
+    "tasks": [
+      "marshmallow_1524",
+      "marshmallow_1702",
+      "marshmallow_1810",
+      "pvlib_1140",
+      "pvlib_1154",
+      "pvlib_1160",
+      "pvlib_1165",
+      "pvlib_1193",
+      "pvlib_1213",
+      "pvlib_1218",
+      "pvlib_1224",
+      "pvlib_1349",
+      "pvlib_1589",
+      "pvlib_1606",
+      "pvlib_1653",
+      "pvlib_1707",
+      "pvlib_1737",
+      "pvlib_1738",
+      "pvlib_1782",
+      "pvlib_1832",
+      "pvlib_1852",
+      "pydicom_1000",
+      "pydicom_1033",
+      "pydicom_1050",
+      "pydicom_1139",
+      "pydicom_1413",
+      "pydicom_793",
+      "pydicom_800",
+      "pydicom_816",
+      "pydicom_900",
+      "pydicom_901",
+      "pydicom_933",
+      "pydicom_938",
+      "pydicom_958",
+      "pydicom_965",
+      "pydicom_996",
+      "sqlfluff_2419",
+      "sqlfluff_2509",
+      "sqlfluff_2573",
+      "sqlfluff_2625",
+      "sqlfluff_2641",
+      "sqlfluff_2998",
+      "sqlfluff_3354",
+      "sqlfluff_3411",
+      "sqlfluff_3435",
+      "sqlfluff_4041",
+      "sqlfluff_4051",
+      "sqlfluff_4151",
+      "sqlfluff_4753",
+      "sqlfluff_4778",
+      "sqlfluff_4834",
+      "sqlfluff_4997",
+      "sqlfluff_5074",
+      "sqlfluff_5206"
+    ]
+  },
+  "c32_r3": {
+    "candidate": "v2-c32",
+    "scheduled_returned_rows": 108,
+    "distinct_tasks": 54,
+    "missing": [],
+    "duplicates": [],
+    "flagged": [
+      {
+        "task": "pydicom_901",
+        "arm": "v2-c32",
+        "test_exit_code": 2,
+        "status": "SUCCESS",
+        "exception": null,
+        "skipped": null
+      }
+    ],
+    "all": {
+      "n": 54,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 10,
+      "candidate_solved": 13,
+      "wins": [
+        "marshmallow_1524",
+        "pvlib_1193",
+        "pydicom_965",
+        "sqlfluff_4834"
+      ],
+      "losses": [
+        "pvlib_1606"
+      ],
+      "ties": 49,
+      "joint_solved": [
+        "marshmallow_1810",
+        "pvlib_1154",
+        "pvlib_1224",
+        "pvlib_1589",
+        "pydicom_1050",
+        "sqlfluff_2419",
+        "sqlfluff_2573",
+        "sqlfluff_4151",
+        "sqlfluff_4753"
+      ],
+      "net": 3,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 17615.712314018998,
+        "v2-c32": 18677.048664668
+      },
+      "time_change_pct": 6.024941437107634,
+      "joint_solved_time_ratio": 1.0741228398528164,
+      "wins_with_more_than_28_tool_calls": [
+        "marshmallow_1524",
+        "pydicom_965"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "marshmallow_1524",
+        "pydicom_965"
+      ]
+    },
+    "sensitivity_excluding_flagged_and_exposure": {
+      "n": 52,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 10,
+      "candidate_solved": 12,
+      "wins": [
+        "pvlib_1193",
+        "pydicom_965",
+        "sqlfluff_4834"
+      ],
+      "losses": [
+        "pvlib_1606"
+      ],
+      "ties": 48,
+      "joint_solved": [
+        "marshmallow_1810",
+        "pvlib_1154",
+        "pvlib_1224",
+        "pvlib_1589",
+        "pydicom_1050",
+        "sqlfluff_2419",
+        "sqlfluff_2573",
+        "sqlfluff_4151",
+        "sqlfluff_4753"
+      ],
+      "net": 2,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 16992.688743245995,
+        "v2-c32": 18060.347116533
+      },
+      "time_change_pct": 6.283045546346289,
+      "joint_solved_time_ratio": 1.0741228398528164,
+      "wins_with_more_than_28_tool_calls": [
+        "pydicom_965"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "pydicom_965"
+      ]
+    },
+    "sources": [
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/summary.json",
+        "sha256": "bc961fef331aa40db68b7f39765a7666a027225600331c39afcb2d0a959c6e18"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/results/ext-budgetaware-v2/traces/trace_marshmallow_1524.json",
+        "sha256": "aa2d8994373cb8a927dd20a819f323a201197e2f8260fcc525ce16902c2179da",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/results/v2-c32/traces/trace_marshmallow_1524.json",
+        "sha256": "41f8a536d205843a51b7962e987322aba72acebbcaec4e0d6ebfcf4070cc1ab4",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/results/v2-c32/traces/trace_marshmallow_1702.json",
+        "sha256": "00223d1a7834c1cb6728bfd1d322af5499bf877c679563efd6627385df4b20a9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/results/ext-budgetaware-v2/traces/trace_marshmallow_1702.json",
+        "sha256": "fcf328722a53559aa9de3faf471390b94341c6630a4f6be414d125ac896fcf92",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/results/ext-budgetaware-v2/traces/trace_marshmallow_1810.json",
+        "sha256": "ae7292f6443fe6a027e07418c7dd0204c97b895a172479a405b7e44c31c5091e",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/results/v2-c32/traces/trace_marshmallow_1810.json",
+        "sha256": "f3474b60914a07abaef87005d79dbe3461798ea8b7e83c08844cd405305795b9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/summary.json",
+        "sha256": "c6a6fc745bebd5be1a2a43f11d901c790dcff55b96903cb37d935c3060383bb4"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1140.json",
+        "sha256": "d6919cb5b6be5e10baba29a276fedfceaa08b271ed57a127cf1cea0b7c35e631",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1140.json",
+        "sha256": "d1fefd5053bb9349cab093a1b1bfcffc6a0bf8cc2b4a277376f3cb1b99de542b",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1154.json",
+        "sha256": "af39d4e90f8a88575b860c4cd32407d3f2898d6677acb27d6c041ae209a0fd7e",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1154.json",
+        "sha256": "78979973418b055480b6ce37cb1162d44b4b443e2e7e60e599b7ab82fd659159",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1160.json",
+        "sha256": "3feb5188a73b9d8c7965c5a43043fd30b01a96e8702b5c02d96553d9e9e8e864",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1160.json",
+        "sha256": "349ef1ff1f7dfac17e9d8a68e3d0a98b5a9a9038180c8178c76c94e3467643b9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1165.json",
+        "sha256": "69f4b688ed2a69460f57e7b1644622463d7d9cc45699597ccaa72041cb96bea1",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1165.json",
+        "sha256": "ab88e3902824abdff0365e4e7ddc19cb5b9531b8250dc347dc09ef0313e323cb",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1193.json",
+        "sha256": "d98a61f408abda2550769263c89b479fd04e4cefcf929b4a79765c5455e24ad0",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1193.json",
+        "sha256": "6fb8a1f67bb8ed8a967bbcc2995c9f44f85e7fa5b2c340ad68b26a5cead0f3ba",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1213.json",
+        "sha256": "24faa10faac246978c53b34bd6ebd34d679ac169f634fa7fc5c38dc45b971765",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1213.json",
+        "sha256": "dc4a88e6e6a7c84a4d266c2dc25ffd8726e9032de91a764e641a1e0266c2d522",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1218.json",
+        "sha256": "1b4b754462757629e6c01855a0dbd0ae484573f969b6d68e9f96ea837e8e9a2c",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1218.json",
+        "sha256": "617c0f1b2cdf56b1353aad76479700b8eafe6559b1252904846ce8286e870df0",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1224.json",
+        "sha256": "1c0be754d0e086e391d85a1e18235c11e870d65552865d45a29bd6f75b76a4aa",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1224.json",
+        "sha256": "aeb911d4ecda5538e56bb91999500650ab35d5de067238199b964da890fe11ab",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1349.json",
+        "sha256": "d67365a02d90b69536691d33d0ef75105a0c2b39180e4313c806fb349b77d465",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1349.json",
+        "sha256": "99a70a3ba3ecdceaab1f5a5becb659614c96a226b2ab3c15294e8c9e2c1dfe38",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1589.json",
+        "sha256": "d2ee72180deef8b44bc53ae8dfb9415b8257c69ff6cb195bc17a897efdff28e8",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1589.json",
+        "sha256": "cdd30f7dad56a4ec9e6479b203486e644389133084c95b2cea50b009ca0e55e5",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1606.json",
+        "sha256": "be5a447ffccbcbfa3d096f10b220bc9dade632580d9df4816340ac42396fc366",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1606.json",
+        "sha256": "b4cb14e22723968b9be0331acd80e24ee2d597579c76f2c4dfa423337daecd13",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1653.json",
+        "sha256": "49eaaff474270f03d258b00d88100cea974aa7b020e02dd8a6085b085eb1fca9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1653.json",
+        "sha256": "1941edff4aeaa7351e9691a1ed3cc8920889ef83200fb86ef54a8ebe49ce3038",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1707.json",
+        "sha256": "6f2ab0bb18207382d33a4ca0ea3a89a0f64b71c37e13511440a49967d7fc7091",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1707.json",
+        "sha256": "f9987171ac730e688df55f1ccc24003d0ebae8b08de4c0a3743b7d0b0b445390",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1737.json",
+        "sha256": "b7cad41afdaf2345ed5e0f359cb712f9bd07d75a226b91635c2890098e902fb2",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1737.json",
+        "sha256": "6bde35ce0f09ec05c4a9d8d79645881c277bfc4a0a46557292ee234c1b8a45d2",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1738.json",
+        "sha256": "07d6b8f8e8024b79e9527f31e1a56c68dfeed8d45a112abcff7c2ea9279b0a0e",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1738.json",
+        "sha256": "9dc7e09194f1733723eeef668041c17c6e517eff0d098a41e8399d6db136c50e",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1782.json",
+        "sha256": "ef4509d058ea297440383a27842b474880b0e67dd3298e3a26f797d54c7fb513",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1782.json",
+        "sha256": "9dce94f0e024cf919674192d12509c592eb0315fee95ef1439ecb9d761989194",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1832.json",
+        "sha256": "c4bc694e1c2a9699bfc9b8a4e7f42f6331009240064030d5b78777e9069c59b9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1832.json",
+        "sha256": "3f959177f4bed1de2ee2dee8109e7cc0c6b00dd25fd8bd529b190399e8c165b8",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/v2-c32/traces/trace_pvlib_1852.json",
+        "sha256": "a22e5fafab8135975f600d4d3ae02ef23f8360610a50281286d571883fff543e",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/results/ext-budgetaware-v2/traces/trace_pvlib_1852.json",
+        "sha256": "914018a3c3abac2fdda164c55bc03725c6e144cf67c9868eb9c07a38d1e6d224",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/summary.json",
+        "sha256": "4bfd10e0ee07d239f6ba8484336aa78c18fa1862fe696f949b5536ee7bb25db3"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_1000.json",
+        "sha256": "0290c947f71e3ca58ec8f97398882020722719262d65838945db1de9c0b9dc54",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_1000.json",
+        "sha256": "9c8c06279b65b03a73929055f75b8bcc9a6b0635152142a392f0cd2928395053",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_1033.json",
+        "sha256": "e73c87159a33656f35d5e3d4c3ff5b1e0be79f4b476dbdf5616fb53da0070ca3",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_1033.json",
+        "sha256": "51c89184242f932f99fec737297cb3b45efce5fa59e79911fd26c3a80fd7e0dc",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_1050.json",
+        "sha256": "8f2024182d1c25c737075b726e98b2f2b4193bb0027ecb3311dcef62ab2038bc",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_1050.json",
+        "sha256": "db519023c6f070dff9af442a1d5433b4f77f1b8f0275dc0e940d741dc4b3c058",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_1139.json",
+        "sha256": "f2f16093bd3d7aff754033be91ece1dc52d55c2c134546ca99e737a67bdc36e8",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_1139.json",
+        "sha256": "406963f01c45c588ec85fe892d04cdd38a2886a59f4190142fa531d524d9b469",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_1413.json",
+        "sha256": "4ced503e1ccf0f932d8fa9ca0136d43742fbc04ad42767f259caca0f30d5885a",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_1413.json",
+        "sha256": "20eb7cdbbc951bcae3cb725a9d60f358e5c457da49457b823b597ef8f0fb4f7f",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_793.json",
+        "sha256": "9bc4cc931a13e953324d495954890e557ce214352bc0b0d0959077ad20b7d8e8",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_793.json",
+        "sha256": "0ec37e124bf117dff6a62a4e6057480da273790d98691117237248e16c4b1ae1",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_800.json",
+        "sha256": "99e7721f2de0beef30d3723240998901cbb7818f5731959f346077b78cd0832e",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_800.json",
+        "sha256": "5f7e658d804f85960f27a04cf808a069a22694aa60f350bdcafdcf104549b8b6",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_816.json",
+        "sha256": "074615062e1c179b34e54455e234659b6d613afaecfc8b6675e1f553fedd135a",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_816.json",
+        "sha256": "48875b3a8a155982cef3a9a1996cd72427fe03640c7491bdb02af04e4c259618",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_900.json",
+        "sha256": "94bd27c136e7c09df3396f8ca7091c0b711e75da35cc9d2b37cfefdfaee3b69d",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_900.json",
+        "sha256": "3785b55c183f24616dee04b06b4b729f96ae8fe6cf3e4d0851ae78042cd1ed83",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_901.json",
+        "sha256": "83a41fa8d4be9c85348afc7df2a207902370356ee45362a6191eda30df739269",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_901.json",
+        "sha256": "ef3e3168141a25ee15802a9846b20fab183c05d93c52c595dbe7ebd9339676dc",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_933.json",
+        "sha256": "8ddc96491de08789b1ba324ed247ba7ea3f2d531d64bd067cfd3a391141db1af",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_933.json",
+        "sha256": "5d89701e172e2ea82bb4458a8cd760da7e0620f0b20caba566a9e419404b6412",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_938.json",
+        "sha256": "6df8388a689c20513665b6cd0b284dd4c82afb78eaf1c75968cdadfbfa0eaa43",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_938.json",
+        "sha256": "b7b40d061aceafd442698bfbaf883bcf0a0570a24f9a70fe170dcc311ead25f2",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_958.json",
+        "sha256": "b7aa206080cbe749ed0d983c5cfddfdd1dff30c2b449d6a96e862164e2d5eeb5",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_958.json",
+        "sha256": "35102fbaf15b0ee3f95fd6a51265d7b86d971d51954ddf3ed5610ce18b722e68",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_965.json",
+        "sha256": "4a48c71dd8836d5a30982ec261b09852cc5ce28c5a2b6d548089a04bc91bbc26",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_965.json",
+        "sha256": "a55a8e5dcd96e9b82104f6b36abfeb6ce28c3ee3fd4231ec2a3ceff0fb57c971",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/ext-budgetaware-v2/traces/trace_pydicom_996.json",
+        "sha256": "0ae620711913115199ff41a5a318707db1cfd9c7aed507d6f460c5d2e8f8c688",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/results/v2-c32/traces/trace_pydicom_996.json",
+        "sha256": "e48fbaa17b01232602a3ccff43243afa7fd5a14a4ae17fd52ad099bdba39f662",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2419/summary.json",
+        "sha256": "cd9be55221c2537829763df13f2ab626d092f71d2a40627e9309a00fe3178094"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2419/results/ext-budgetaware-v2/traces/trace_sqlfluff_2419.json",
+        "sha256": "d4a4b16d561ff41b7f0df8cf2bf56e0277d7f3c3ba0bbb36bf165007f86cf5aa",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2419/results/v2-c32/traces/trace_sqlfluff_2419.json",
+        "sha256": "a6ba3f604c9003479011d0bae07dab13d55f27cc4293188a096ee7d845c4d2d1",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2509/summary.json",
+        "sha256": "2fb8154fba46037bab6fd8a25287b1208345627b09d94e970f2d7f87498e9398"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2509/results/ext-budgetaware-v2/traces/trace_sqlfluff_2509.json",
+        "sha256": "d47b146229d8ba21b39e799e8fed4983699b85191c5a52fc4372321b489df6c3",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2509/results/v2-c32/traces/trace_sqlfluff_2509.json",
+        "sha256": "36da36debdaa5d8b283f31f99ad1cf117b57cc8470046a342644931d5258e250",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2573/summary.json",
+        "sha256": "aefa79ec8c4be4c6ca77f5291c05a37e99aa7cfbf65fda11e9d461173480505c"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2573/results/ext-budgetaware-v2/traces/trace_sqlfluff_2573.json",
+        "sha256": "aeef9a7b24d0241c7bac1f77546b21b4e4a62c605f1672f1ad825b346f97be97",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2573/results/v2-c32/traces/trace_sqlfluff_2573.json",
+        "sha256": "77d0913ab64ed0925d821ed5cc9f646a22142af4d39b032348d71d79f06caaa9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2625/summary.json",
+        "sha256": "a1f4032db99ad29110d9774ab6150a92e5ba833e7fec7617f9206a93cc7ad72e"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2625/results/ext-budgetaware-v2/traces/trace_sqlfluff_2625.json",
+        "sha256": "6d84ebbc323dbb3fa0dc72d18c7c841022c8f7e5639e52a916efa6e72fdc7286",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2625/results/v2-c32/traces/trace_sqlfluff_2625.json",
+        "sha256": "d94125cc068e2270483eefaf6ac5053520e0b52ecda0bd51dbcc05c981843fb9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2641/summary.json",
+        "sha256": "43c05eecf0c16b3001a2be6404d39445e4d72d0d1ab5c7c53ac772909558df93"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2641/results/ext-budgetaware-v2/traces/trace_sqlfluff_2641.json",
+        "sha256": "f23a0892c1dca92baa656643065b79c2c5d872fee0922419063dcf42b87a14ff",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2641/results/v2-c32/traces/trace_sqlfluff_2641.json",
+        "sha256": "5b41d303976dbcad602a22fa8368a960df93813f86acdb0fa70f8a8300fca49d",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2998/summary.json",
+        "sha256": "c99c219c0566539d4429d346483973a1245a3f64caef5f0ae09d4ad7fa761485"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2998/results/ext-budgetaware-v2/traces/trace_sqlfluff_2998.json",
+        "sha256": "efb67fcd6c227ff26dd08b547fb9b2b3099344902f7a6197966c537da1425e8a",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2998/results/v2-c32/traces/trace_sqlfluff_2998.json",
+        "sha256": "1a18f3a3defb0576c063e5b0d9aa7f38ac138b5f1dace506c54c5dcc4a8bafae",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3354/summary.json",
+        "sha256": "78ec0194c178efb1d7d2b73ca296eeb7ff2067122ab7e392d8b986af73b07186"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3354/results/ext-budgetaware-v2/traces/trace_sqlfluff_3354.json",
+        "sha256": "33c8b4dcc66f5ddb1959303108b2a4cd4bd0465f522a5eff3b19a0bb5f604bcc",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3354/results/v2-c32/traces/trace_sqlfluff_3354.json",
+        "sha256": "45ad765c54ae5fa53d493cd257eca61037c0ba181b7e2bcc37db7b2468e9666c",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3411/summary.json",
+        "sha256": "3ae40ad9b665bb450e6d4e3c4d793d93e9f5d91306fd733d14e280751f774154"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3411/results/ext-budgetaware-v2/traces/trace_sqlfluff_3411.json",
+        "sha256": "9bd3770ec662d8749232bc14fca34cf48990c8e0391bbd7750488b26b2789b51",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3411/results/v2-c32/traces/trace_sqlfluff_3411.json",
+        "sha256": "a0c96b3a5db737a9967b6987a0c12592c76edf991163b702eba34b99328b754a",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3435/summary.json",
+        "sha256": "fd0bd0b9dc3d154724d3e9fa0893a3e6595ee244a352d1a6077724bef7977d0b"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3435/results/ext-budgetaware-v2/traces/trace_sqlfluff_3435.json",
+        "sha256": "42bb297d34477faa4a7d429b4a839df4c5920f373fec4b6396d15cdbe024a74d",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_3435/results/v2-c32/traces/trace_sqlfluff_3435.json",
+        "sha256": "3ab6510e98b74572e869bd4c7d85585eadd1d87214d921848456c80b8b7a5e63",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4041/summary.json",
+        "sha256": "5b53b7a67a5411d9ce3e9ca690c4803d300d3d0751a6d9d2775cf9715ee1d6a1"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4041/results/ext-budgetaware-v2/traces/trace_sqlfluff_4041.json",
+        "sha256": "e5f2808c5a2224bf8e6334acf797dfde1a741c97fd992d8e638138bd9a87c683",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4041/results/v2-c32/traces/trace_sqlfluff_4041.json",
+        "sha256": "77052683f444329ac23a8f2772c1840e17adead0d159e2b0b0de5ff249190eb6",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4051/summary.json",
+        "sha256": "58529bc3a9ceecb33d7d8cdb24041dbba56b6263a78cf7dea889b80d51b84263"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4051/results/ext-budgetaware-v2/traces/trace_sqlfluff_4051.json",
+        "sha256": "b3ae8a74c593fafc3a33698482baa73af4ac285d2df2821e8823400da49195c9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4051/results/v2-c32/traces/trace_sqlfluff_4051.json",
+        "sha256": "b5c6b65d3bc50413353a2a9af5d0abbb5f5d42f27f336c9e84611ac1d0856416",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4151/summary.json",
+        "sha256": "1d8429a9e474f7ac32c78d41a25b05eecd5197c88b6e80e4b63eae636a1618de"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4151/results/ext-budgetaware-v2/traces/trace_sqlfluff_4151.json",
+        "sha256": "a6d9cdb51d4c7db5d3940bc6e15e7dc812512e20d81bda4f10a13ef9e1e2be28",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4151/results/v2-c32/traces/trace_sqlfluff_4151.json",
+        "sha256": "9e8773ac1fc1a26cf9fb36aa3824776cd83338349763d3484d3bfc5266439acf",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4753/summary.json",
+        "sha256": "7126b9cb41283cb35cefcca24a1415f7de7189f071ced77693c539e001796981"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4753/results/ext-budgetaware-v2/traces/trace_sqlfluff_4753.json",
+        "sha256": "9d45435a60abed65f5b0db4bf7c4eac67038273434873d31b8781bf5544ca1d4",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4753/results/v2-c32/traces/trace_sqlfluff_4753.json",
+        "sha256": "f4125f798c5a3ba1ea4ba0866ea17fc9a5a69e3b73d1fa2140ca1fdee0b203e8",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4778/summary.json",
+        "sha256": "4180fdda45f443fb969562628c4c12dd8eb4f65b5e474869fd579113aa8fb5e9"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4778/results/ext-budgetaware-v2/traces/trace_sqlfluff_4778.json",
+        "sha256": "25845716922e17ee0b6e5a36c948044dd98396fe49b8498ac9bfb82cd5495586",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4778/results/v2-c32/traces/trace_sqlfluff_4778.json",
+        "sha256": "cb8866e60ff6d86b9f996aea96cb0844a703bbfea1912d1b473ede9e7d75dc3f",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4834/summary.json",
+        "sha256": "ff4ae29cc240fb3e36585ac9568d97df86a1a07c4550b636c67e1b32d32135c9"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4834/results/ext-budgetaware-v2/traces/trace_sqlfluff_4834.json",
+        "sha256": "662606fbb4e0d067a0480c6d19eb213c865a9b40629fb2ee7b4900eb9797438d",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4834/results/v2-c32/traces/trace_sqlfluff_4834.json",
+        "sha256": "b89bade69ef398c497153ddda2eaa66fb0e00335ff7106f6e7fcd0c7ec5feeb7",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4997/summary.json",
+        "sha256": "2490c0f22b4996fe5c24068d2d6777dac44ddcf6397510ff2bf59a4f3d968f7a"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4997/results/ext-budgetaware-v2/traces/trace_sqlfluff_4997.json",
+        "sha256": "d4f7f583a33ec1d9ff24d3523806d71dfe05bfe3d4249815729ade23d136a31a",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4997/results/v2-c32/traces/trace_sqlfluff_4997.json",
+        "sha256": "31511e88cc571bae9e7be91d838973ee58f742dc203c725624bef287e0826dc3",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_5074/summary.json",
+        "sha256": "dc39195b444caf85b925a11a7e45e80015845e55553cbe3fa7c228dcfac2266f"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_5074/results/ext-budgetaware-v2/traces/trace_sqlfluff_5074.json",
+        "sha256": "816fc547ae13aa4f7da11c75efc6724d4ba37329180dd55cf36d8db6f1fef267",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_5074/results/v2-c32/traces/trace_sqlfluff_5074.json",
+        "sha256": "b5fb5be36a507f6e605464ea0e9c72959dc8245abd91a6470f35157f54cecda9",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_5206/summary.json",
+        "sha256": "b923d7d4534bc994ffa96b86e528d904d3189a6f7ba1555257641d12748520f5"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_5206/results/ext-budgetaware-v2/traces/trace_sqlfluff_5206.json",
+        "sha256": "3ba7c9d82cd65d1b1d8b500bfd7fabe2f7694ca9ba6002953bb18cd9affa119e",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_5206/results/v2-c32/traces/trace_sqlfluff_5206.json",
+        "sha256": "eb9a106dd4e86f61d2a61c3d1bcf9ba8a8d064e7836ffb74e500c7971095829c",
+        "projection": "extra.event_type, extra.elapsed_s only"
+      }
+    ],
+    "tasks": [
+      "marshmallow_1524",
+      "marshmallow_1702",
+      "marshmallow_1810",
+      "pvlib_1140",
+      "pvlib_1154",
+      "pvlib_1160",
+      "pvlib_1165",
+      "pvlib_1193",
+      "pvlib_1213",
+      "pvlib_1218",
+      "pvlib_1224",
+      "pvlib_1349",
+      "pvlib_1589",
+      "pvlib_1606",
+      "pvlib_1653",
+      "pvlib_1707",
+      "pvlib_1737",
+      "pvlib_1738",
+      "pvlib_1782",
+      "pvlib_1832",
+      "pvlib_1852",
+      "pydicom_1000",
+      "pydicom_1033",
+      "pydicom_1050",
+      "pydicom_1139",
+      "pydicom_1413",
+      "pydicom_793",
+      "pydicom_800",
+      "pydicom_816",
+      "pydicom_900",
+      "pydicom_901",
+      "pydicom_933",
+      "pydicom_938",
+      "pydicom_958",
+      "pydicom_965",
+      "pydicom_996",
+      "sqlfluff_2419",
+      "sqlfluff_2509",
+      "sqlfluff_2573",
+      "sqlfluff_2625",
+      "sqlfluff_2641",
+      "sqlfluff_2998",
+      "sqlfluff_3354",
+      "sqlfluff_3411",
+      "sqlfluff_3435",
+      "sqlfluff_4041",
+      "sqlfluff_4051",
+      "sqlfluff_4151",
+      "sqlfluff_4753",
+      "sqlfluff_4778",
+      "sqlfluff_4834",
+      "sqlfluff_4997",
+      "sqlfluff_5074",
+      "sqlfluff_5206"
+    ],
+    "timecap_projection": {
+      "configured_scale": 0.85,
+      "reported_delivered_hosted_equivalent_scale": 0.687,
+      "time_measure": "Max trace extra.elapsed_s minus first task_prompt extra.elapsed_s; excludes setup/verification duration in summary.duration_seconds; not proof of all termination/overrun time.",
+      "warning": "Naive clipping of observed trace spans only. Not a scored counterfactual, patch-state proof, scheduler simulation, or hosted-wall bound. In-flight work and non-agent overhead may persist after cutoff.",
+      "all": {
+        "ext-budgetaware-v2": {
+          "n": 54,
+          "solved": 10,
+          "original_trace_span_seconds": 16246.999334335327,
+          "last_event_types": {
+            "final": 40,
+            "thinking": 14
+          },
+          "cutoffs": {
+            "8.0": {
+              "effective_seconds": 408.0,
+              "naive_clipped_sum_seconds": 16246.999334335327,
+              "reduction_from_recorded_seconds": 0.0,
+              "reduction_from_recorded_pct": 0.0,
+              "episodes_beyond_cutoff": 0,
+              "solved_episodes_beyond_cutoff": [],
+              "solved_episodes_at_or_before_cutoff": 10
+            },
+            "7.5": {
+              "effective_seconds": 382.5,
+              "naive_clipped_sum_seconds": 16133.352159023285,
+              "reduction_from_recorded_seconds": 113.64717531204224,
+              "reduction_from_recorded_pct": 0.6994963991404091,
+              "episodes_beyond_cutoff": 9,
+              "solved_episodes_beyond_cutoff": [
+                "pvlib_1606"
+              ],
+              "solved_episodes_at_or_before_cutoff": 9
+            },
+            "7.0": {
+              "effective_seconds": 357.0,
+              "naive_clipped_sum_seconds": 15794.589889526367,
+              "reduction_from_recorded_seconds": 452.40944480895996,
+              "reduction_from_recorded_pct": 2.7845723108566145,
+              "episodes_beyond_cutoff": 16,
+              "solved_episodes_beyond_cutoff": [
+                "pvlib_1606"
+              ],
+              "solved_episodes_at_or_before_cutoff": 9
+            }
+          }
+        },
+        "v2-c32": {
+          "n": 54,
+          "solved": 13,
+          "original_trace_span_seconds": 17401.954660892487,
+          "last_event_types": {
+            "thinking": 22,
+            "final": 32
+          },
+          "cutoffs": {
+            "8.0": {
+              "effective_seconds": 408.0,
+              "naive_clipped_sum_seconds": 17401.954660892487,
+              "reduction_from_recorded_seconds": 0.0,
+              "reduction_from_recorded_pct": 0.0,
+              "episodes_beyond_cutoff": 0,
+              "solved_episodes_beyond_cutoff": [],
+              "solved_episodes_at_or_before_cutoff": 13
+            },
+            "7.5": {
+              "effective_seconds": 382.5,
+              "naive_clipped_sum_seconds": 17204.29156947136,
+              "reduction_from_recorded_seconds": 197.66309142112732,
+              "reduction_from_recorded_pct": 1.135867178560901,
+              "episodes_beyond_cutoff": 16,
+              "solved_episodes_beyond_cutoff": [
+                "marshmallow_1524",
+                "pvlib_1193",
+                "pvlib_1589",
+                "pydicom_965"
+              ],
+              "solved_episodes_at_or_before_cutoff": 9
+            },
+            "7.0": {
+              "effective_seconds": 357.0,
+              "naive_clipped_sum_seconds": 16619.183883428574,
+              "reduction_from_recorded_seconds": 782.770777463913,
+              "reduction_from_recorded_pct": 4.498177318109198,
+              "episodes_beyond_cutoff": 27,
+              "solved_episodes_beyond_cutoff": [
+                "marshmallow_1524",
+                "marshmallow_1810",
+                "pvlib_1193",
+                "pvlib_1589",
+                "pydicom_965",
+                "sqlfluff_4834"
+              ],
+              "solved_episodes_at_or_before_cutoff": 7
+            }
+          }
+        }
+      },
+      "sensitivity_excluding_flagged_and_exposure": {
+        "ext-budgetaware-v2": {
+          "n": 52,
+          "solved": 10,
+          "original_trace_span_seconds": 15637.727587938309,
+          "last_event_types": {
+            "final": 38,
+            "thinking": 14
+          },
+          "cutoffs": {
+            "8.0": {
+              "effective_seconds": 408.0,
+              "naive_clipped_sum_seconds": 15637.727587938309,
+              "reduction_from_recorded_seconds": 0.0,
+              "reduction_from_recorded_pct": 0.0,
+              "episodes_beyond_cutoff": 0,
+              "solved_episodes_beyond_cutoff": [],
+              "solved_episodes_at_or_before_cutoff": 10
+            },
+            "7.5": {
+              "effective_seconds": 382.5,
+              "naive_clipped_sum_seconds": 15524.080412626266,
+              "reduction_from_recorded_seconds": 113.64717531204224,
+              "reduction_from_recorded_pct": 0.7267499364786212,
+              "episodes_beyond_cutoff": 9,
+              "solved_episodes_beyond_cutoff": [
+                "pvlib_1606"
+              ],
+              "solved_episodes_at_or_before_cutoff": 9
+            },
+            "7.0": {
+              "effective_seconds": 357.0,
+              "naive_clipped_sum_seconds": 15208.820138692856,
+              "reduction_from_recorded_seconds": 428.9074492454529,
+              "reduction_from_recorded_pct": 2.742773506147256,
+              "episodes_beyond_cutoff": 15,
+              "solved_episodes_beyond_cutoff": [
+                "pvlib_1606"
+              ],
+              "solved_episodes_at_or_before_cutoff": 9
+            }
+          }
+        },
+        "v2-c32": {
+          "n": 52,
+          "solved": 12,
+          "original_trace_span_seconds": 16816.125404834747,
+          "last_event_types": {
+            "thinking": 21,
+            "final": 31
+          },
+          "cutoffs": {
+            "8.0": {
+              "effective_seconds": 408.0,
+              "naive_clipped_sum_seconds": 16816.125404834747,
+              "reduction_from_recorded_seconds": 0.0,
+              "reduction_from_recorded_pct": 0.0,
+              "episodes_beyond_cutoff": 0,
+              "solved_episodes_beyond_cutoff": [],
+              "solved_episodes_at_or_before_cutoff": 12
+            },
+            "7.5": {
+              "effective_seconds": 382.5,
+              "naive_clipped_sum_seconds": 16626.845092773438,
+              "reduction_from_recorded_seconds": 189.28031206130981,
+              "reduction_from_recorded_pct": 1.1255881334406026,
+              "episodes_beyond_cutoff": 15,
+              "solved_episodes_beyond_cutoff": [
+                "pvlib_1193",
+                "pvlib_1589",
+                "pydicom_965"
+              ],
+              "solved_episodes_at_or_before_cutoff": 9
+            },
+            "7.0": {
+              "effective_seconds": 357.0,
+              "naive_clipped_sum_seconds": 16067.237406730652,
+              "reduction_from_recorded_seconds": 748.8879981040955,
+              "reduction_from_recorded_pct": 4.453392086911922,
+              "episodes_beyond_cutoff": 26,
+              "solved_episodes_beyond_cutoff": [
+                "marshmallow_1810",
+                "pvlib_1193",
+                "pvlib_1589",
+                "pydicom_965",
+                "sqlfluff_4834"
+              ],
+              "solved_episodes_at_or_before_cutoff": 7
+            }
+          }
+        }
+      }
+    }
+  },
+  "c32_r4": {
+    "candidate": "v2-c32",
+    "scheduled_returned_rows": 32,
+    "distinct_tasks": 16,
+    "missing": [],
+    "duplicates": [],
+    "flagged": [],
+    "all": {
+      "n": 16,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 5,
+      "candidate_solved": 8,
+      "wins": [
+        "marshmallow_1810",
+        "pvlib_1193",
+        "pydicom_1050",
+        "sqlfluff_2998",
+        "sqlfluff_4151",
+        "sqlfluff_4834"
+      ],
+      "losses": [
+        "pvlib_1349",
+        "pvlib_1606",
+        "pydicom_965"
+      ],
+      "ties": 7,
+      "joint_solved": [
+        "pvlib_1154",
+        "pydicom_1000"
+      ],
+      "net": 3,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 5575.147895894001,
+        "v2-c32": 5220.476894871998
+      },
+      "time_change_pct": -6.361642913243815,
+      "joint_solved_time_ratio": 0.8875397596472879,
+      "wins_with_more_than_28_tool_calls": [
+        "sqlfluff_4151"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "sqlfluff_4151"
+      ]
+    },
+    "sensitivity_excluding_flagged_and_exposure": {
+      "n": 15,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 5,
+      "candidate_solved": 8,
+      "wins": [
+        "marshmallow_1810",
+        "pvlib_1193",
+        "pydicom_1050",
+        "sqlfluff_2998",
+        "sqlfluff_4151",
+        "sqlfluff_4834"
+      ],
+      "losses": [
+        "pvlib_1349",
+        "pvlib_1606",
+        "pydicom_965"
+      ],
+      "ties": 6,
+      "joint_solved": [
+        "pvlib_1154",
+        "pydicom_1000"
+      ],
+      "net": 3,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 5207.599933206001,
+        "v2-c32": 4852.778591085998
+      },
+      "time_change_pct": -6.813529200995294,
+      "joint_solved_time_ratio": 0.8875397596472879,
+      "wins_with_more_than_28_tool_calls": [
+        "sqlfluff_4151"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "sqlfluff_4151"
+      ]
+    },
+    "sources": [
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4-swing16/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/marshmallow/summary.json",
+        "sha256": "8b192b86871b656216fc3eaf9a9a66215fbfbaa56996bd9aa39b37f5ebc4a2cd"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4-swing16/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pvlib/summary.json",
+        "sha256": "61c8320064b617f6e8162e203dbe13c52e6cbee0751214c5c71b15b4d34671b6"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4-swing16/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/pydicom/summary.json",
+        "sha256": "4fdad54074f5b6d0547db2be080ea10645d25cc7c2ffc3aa8a5742f9e09db62b"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4-swing16/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_2998/summary.json",
+        "sha256": "9b266795f64d8d0f2aee6cf084d5a73b51789f741e4797f80abb98c8a2626dd7"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4-swing16/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4151/summary.json",
+        "sha256": "e37c3f4a10e682038bfaebf60f8fe347c18b215cd84999e8aa0acf77aa40e3a4"
+      },
+      {
+        "path": "eval/dev-loop/20261024-c32/kaggle-l4-swing16/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32/working/full54/groups/sqlfluff_4834/summary.json",
+        "sha256": "402eee2ad358fc1864a0490257db365e28f7c78ed78383dc0625724eb45ee4dc"
+      }
+    ],
+    "tasks": [
+      "marshmallow_1524",
+      "marshmallow_1702",
+      "marshmallow_1810",
+      "pvlib_1154",
+      "pvlib_1165",
+      "pvlib_1193",
+      "pvlib_1349",
+      "pvlib_1606",
+      "pvlib_1707",
+      "pydicom_1000",
+      "pydicom_1050",
+      "pydicom_800",
+      "pydicom_965",
+      "sqlfluff_2998",
+      "sqlfluff_4151",
+      "sqlfluff_4834"
+    ]
+  },
+  "lean_r1": {
+    "candidate": "v2-c32-lean",
+    "scheduled_returned_rows": 30,
+    "distinct_tasks": 15,
+    "missing": [],
+    "duplicates": [],
+    "flagged": [
+      {
+        "task": "pydicom_1000",
+        "arm": "ext-budgetaware-v2",
+        "test_exit_code": 2,
+        "status": "SUCCESS",
+        "exception": null,
+        "skipped": null
+      }
+    ],
+    "all": {
+      "n": 15,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 4,
+      "candidate_solved": 5,
+      "wins": [
+        "pvlib_1707",
+        "pydicom_1000",
+        "pydicom_800",
+        "sqlfluff_4151"
+      ],
+      "losses": [
+        "pvlib_1165",
+        "pvlib_1349",
+        "sqlfluff_4834"
+      ],
+      "ties": 8,
+      "joint_solved": [
+        "pvlib_1154"
+      ],
+      "net": 1,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 5312.343947579001,
+        "v2-c32-lean": 5201.384495400001
+      },
+      "time_change_pct": -2.08870986656593,
+      "joint_solved_time_ratio": 0.9999890805420255,
+      "wins_with_more_than_28_tool_calls": [
+        "pvlib_1707",
+        "pydicom_1000",
+        "sqlfluff_4151"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "sqlfluff_4151"
+      ]
+    },
+    "sensitivity_excluding_flagged_and_exposure": {
+      "n": 14,
+      "repos": [
+        "marshmallow",
+        "pvlib",
+        "pydicom",
+        "sqlfluff"
+      ],
+      "control_solved": 4,
+      "candidate_solved": 4,
+      "wins": [
+        "pvlib_1707",
+        "pydicom_800",
+        "sqlfluff_4151"
+      ],
+      "losses": [
+        "pvlib_1165",
+        "pvlib_1349",
+        "sqlfluff_4834"
+      ],
+      "ties": 8,
+      "joint_solved": [
+        "pvlib_1154"
+      ],
+      "net": 0,
+      "total_duration_seconds": {
+        "ext-budgetaware-v2": 4938.888810733001,
+        "v2-c32-lean": 4986.817366193
+      },
+      "time_change_pct": 0.9704319594286526,
+      "joint_solved_time_ratio": 0.9999890805420255,
+      "wins_with_more_than_28_tool_calls": [
+        "pvlib_1707",
+        "sqlfluff_4151"
+      ],
+      "wins_with_more_than_28_calls_and_control_at_28": [
+        "sqlfluff_4151"
+      ]
+    },
+    "sources": [
+      {
+        "path": "eval/dev-loop/20261025-c32lean/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-lean/working/full54/groups/marshmallow/summary.json",
+        "sha256": "16547fe458900d3a05f10769b46a7030423974703e2daaa13e45769c31a392cb"
+      },
+      {
+        "path": "eval/dev-loop/20261025-c32lean/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-lean/working/full54/groups/pvlib/summary.json",
+        "sha256": "4f763c945e48288ef3a75cb1b771cadc45f561ee4bc602c806252c8827402fe6"
+      },
+      {
+        "path": "eval/dev-loop/20261025-c32lean/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-lean/working/full54/groups/pydicom/summary.json",
+        "sha256": "e558414c8b5e487d922ed84aba5391d6132b85f61f7820e9173f35b7089ec9e1"
+      },
+      {
+        "path": "eval/dev-loop/20261025-c32lean/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-lean/working/full54/groups/sqlfluff_2998/summary.json",
+        "sha256": "31e2e7bf46e9cc82d1ac51aaab55f3513b28c75b3870f7a0d04478d8689e0d0b"
+      },
+      {
+        "path": "eval/dev-loop/20261025-c32lean/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-lean/working/full54/groups/sqlfluff_4151/summary.json",
+        "sha256": "c643f7e224230e41b734ee581fd4f9044a320f51220fe56478bea8a0278f032c"
+      },
+      {
+        "path": "eval/dev-loop/20261025-c32lean/kaggle-l4/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-lean/working/full54/groups/sqlfluff_4834/summary.json",
+        "sha256": "6249e6391a4812959182016021886a80550cfacdb1140a58e15d01e55b2d6ce5"
+      }
+    ],
+    "tasks": [
+      "marshmallow_1702",
+      "marshmallow_1810",
+      "pvlib_1154",
+      "pvlib_1165",
+      "pvlib_1193",
+      "pvlib_1349",
+      "pvlib_1606",
+      "pvlib_1707",
+      "pydicom_1000",
+      "pydicom_1050",
+      "pydicom_800",
+      "pydicom_965",
+      "sqlfluff_2998",
+      "sqlfluff_4151",
+      "sqlfluff_4834"
+    ]
+  },
+  "c32_descriptive_aggregate": {
+    "n": 178,
+    "control_solved": 38,
+    "candidate_solved": 49,
+    "ties": 149,
+    "net": 11,
+    "wins": 20,
+    "losses": 9,
+    "distinct_tasks": 54,
+    "distinct_won_tasks": [
+      "marshmallow_1524",
+      "marshmallow_1702",
+      "marshmallow_1810",
+      "pvlib_1165",
+      "pvlib_1193",
+      "pvlib_1606",
+      "pvlib_1707",
+      "pydicom_1050",
+      "pydicom_800",
+      "pydicom_965",
+      "sqlfluff_2998",
+      "sqlfluff_4151",
+      "sqlfluff_4834"
+    ],
+    "wins_with_more_than_28_tool_calls": 8,
+    "wins_with_more_than_28_calls_and_control_at_28": 5,
+    "stable_win_all_four": [],
+    "weighted_time_change_pct": 1.4488395319329994
+  }
+}

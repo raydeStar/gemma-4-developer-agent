@@ -1,0 +1,61 @@
+Gemma context diagnostic — 22 October 2026
+
+Decision: stop; no evidence justifying a repeat, GPU escalation or Vertex.
+
+Completed 8 Gemma 4 31B calls on 4 exposed tasks across 3 repositories.
+Free Kaggle API spend: $0.02943165; paid Vertex spend: $0.
+Generation took 19.61 minutes.
+No inference retries, competition submission, LoRA training or GPU allocation.
+
+Primary result
+Four responses were empty near the 6144-token output cap; four contained
+Markdown-fenced JSON. All eight fail the frozen JSON-only contract. Therefore
+there is no valid primary solve-rate comparison. The API/settings/transport
+smoke should have preceded this repository panel.
+
+Separate CPU payload audit (original verdicts preserved)
+Removed only one enclosing JSON Markdown fence from all four fenced responses.
+No source edit content was repaired. Applied each payload once with the same
+official tools and matched dependency locks, then used the normal verifier.
+
+Task                 Windows context       Whole function bodies
+click_2397           Empty response         Empty response
+werkzeug_2692        Abstention; FAIL       Empty response
+cfn-lint_3947        Empty response         Edit applied; FAIL
+cfn-lint_4023        PASS                   PASS — identical source patch
+
+Each arm has one verified pass per four scheduled cases. Only one pair has
+two verifier results, and it ties; the other three pairs are incomplete.
+Four verifier executions: two pass, two valid fail, zero collection or
+infrastructure errors. No observed rescue, and the historical Werkzeug
+control was not preserved under this one-shot protocol. Gate fails.
+
+Model and service receipts
+Downloaded run metadata identifies google/gemma-4-31b and marks the Python
+run completed. All eight downloaded outputs match the streamed receipts.
+The outer Kaggle registration was rejected because the source hard-coded
+Gemma instead of using kbench.llm; the default outer label was Gemini.
+This is a registration error, retained separately from actual model outputs.
+The private task and backing notebook remain unpublished. Do not use its
+numeric return value of 8 as a performance score: it is the number of calls.
+
+Resources
+Kaggle API remaining: $9.9706 today,
+$79.6821 this month, verified after completion.
+Colab Pro+: 186.98 compute units, disconnected; configured A100 High-RAM.
+Kaggle GPU: 5.90 quota-hours in this morning's authenticated observation.
+Local RTX4090: no model service started for this experiment.
+Earlier today: Cloud active credits $215.99; October bill net $0 after credits.
+Vertex ledger estimated $122.56–$136.59 against the separate $175 experiment
+cap, leaving conservative room of $38.41. Those views are not interchangeable.
+
+Next
+Keep Vertex and LoRA parked. Before any further paired repository inference,
+prove one tiny synthetic edit using the exact backend and generation controls.
+Handle the documented task-registration route and ordinary fenced-output
+transport before freezing a new test. Do not infer that context retrieval is
+disproved, or that a larger output cap alone is the correct fix. No additional
+research chat is needed. No further run is launched by this readout.
+
+Evidence: plan.json; generation-results.json; grade-results.json;
+fence-audit/grade-results.json; final-remote-state.json; adjudication.json.

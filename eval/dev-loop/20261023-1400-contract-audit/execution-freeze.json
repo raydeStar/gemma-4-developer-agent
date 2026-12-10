@@ -1,0 +1,1030 @@
+{
+  "utc": "2026-10-23T20:15:05.812266+00:00",
+  "selection_sha256": "15ea99ba3eacd0c9edf842f1b5de5b34a2b714fb23853b4fc7bf391e520fc3aa",
+  "runner_sha256": "68b9c4e1a67396bf3727407d76a0bedc9c9bf81fc6566a26f13c8413f104e400",
+  "observer_sha256": "156001fe8182da0a35fbfe76134b2e8208fcb9cd42723bb6661b8ec4b0170785",
+  "schedule": [
+    {
+      "run_id": "RDT_977--legacy_a--base",
+      "task": "RDT_977",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/RDT_977/base",
+      "targets": [
+        "tests/unit/test_hyper_transformer.py",
+        "tests/integration/test_transformers.py",
+        "tests/unit/transformers/test___init__.py"
+      ],
+      "package": "rdt",
+      "changed_files": [
+        "rdt/transformers/datetime.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/RDT_977--legacy_a--base.json"
+    },
+    {
+      "run_id": "RDT_977--issue_nodes--base",
+      "task": "RDT_977",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/RDT_977/base",
+      "targets": [
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_replacement_random",
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_generation_none",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_no_nulls",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_with_nulls",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_random_no_nulls",
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_from_manually_set_parameters_nans",
+        "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__fit_missing_value_generation",
+        "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_helper_nulls"
+      ],
+      "package": "rdt",
+      "changed_files": [
+        "rdt/transformers/datetime.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/RDT_977--issue_nodes--base.json"
+    },
+    {
+      "run_id": "RDT_977--legacy_a--a",
+      "task": "RDT_977",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/RDT_977/a",
+      "targets": [
+        "tests/unit/test_hyper_transformer.py",
+        "tests/integration/test_transformers.py",
+        "tests/unit/transformers/test___init__.py"
+      ],
+      "package": "rdt",
+      "changed_files": [
+        "rdt/transformers/datetime.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/RDT_977--legacy_a--a.json"
+    },
+    {
+      "run_id": "RDT_977--issue_nodes--a",
+      "task": "RDT_977",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/RDT_977/a",
+      "targets": [
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_replacement_random",
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_generation_none",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_no_nulls",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_with_nulls",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_random_no_nulls",
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_from_manually_set_parameters_nans",
+        "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__fit_missing_value_generation",
+        "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_helper_nulls"
+      ],
+      "package": "rdt",
+      "changed_files": [
+        "rdt/transformers/datetime.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/RDT_977--issue_nodes--a.json"
+    },
+    {
+      "run_id": "RDT_977--legacy_a--b",
+      "task": "RDT_977",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/RDT_977/b",
+      "targets": [
+        "tests/unit/test_hyper_transformer.py",
+        "tests/integration/test_transformers.py",
+        "tests/unit/transformers/test___init__.py"
+      ],
+      "package": "rdt",
+      "changed_files": [
+        "rdt/transformers/datetime.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/RDT_977--legacy_a--b.json"
+    },
+    {
+      "run_id": "RDT_977--issue_nodes--b",
+      "task": "RDT_977",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/RDT_977/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/RDT_977/b",
+      "targets": [
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_replacement_random",
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test_unixtimestampencoder_with_missing_value_generation_none",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_no_nulls",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_from_column_with_nulls",
+        "tests/unit/transformers/test_null.py::TestNullTransformer::test_reverse_transform__missing_value_generation_random_no_nulls",
+        "tests/integration/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_from_manually_set_parameters_nans",
+        "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__fit_missing_value_generation",
+        "tests/unit/transformers/test_datetime.py::TestUnixTimestampEncoder::test__reverse_transform_helper_nulls"
+      ],
+      "package": "rdt",
+      "changed_files": [
+        "rdt/transformers/datetime.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/RDT_977--issue_nodes--b.json"
+    },
+    {
+      "run_id": "cfn-lint_3965--legacy_a--base",
+      "task": "cfn-lint_3965",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/base",
+      "targets": [
+        "test/unit/rules/functions/test_ref_format.py",
+        "test/unit/module/rule/test_rule.py",
+        "test/unit/module/rule/test_rules.py"
+      ],
+      "package": "cfnlint",
+      "changed_files": [
+        "src/cfnlint/rules/functions/RefFormat.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/cfn-lint_3965--legacy_a--base.json"
+    },
+    {
+      "run_id": "cfn-lint_3965--issue_nodes--base",
+      "task": "cfn-lint_3965",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/base",
+      "targets": [
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_configured",
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules",
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_suppressed",
+        "test/unit/module/custom_rules/test_custom_rules.py::TestCustomRuleParsing::test_invalid_resource_type",
+        "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+        "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+        "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+        "test/unit/module/template/test_template.py::TestTemplate::test_is_cdk_bad_resource_props"
+      ],
+      "package": "cfnlint",
+      "changed_files": [
+        "src/cfnlint/rules/functions/RefFormat.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/cfn-lint_3965--issue_nodes--base.json"
+    },
+    {
+      "run_id": "cfn-lint_3965--legacy_a--a",
+      "task": "cfn-lint_3965",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a",
+      "targets": [
+        "test/unit/rules/functions/test_ref_format.py",
+        "test/unit/module/rule/test_rule.py",
+        "test/unit/module/rule/test_rules.py"
+      ],
+      "package": "cfnlint",
+      "changed_files": [
+        "src/cfnlint/rules/functions/RefFormat.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/cfn-lint_3965--legacy_a--a.json"
+    },
+    {
+      "run_id": "cfn-lint_3965--issue_nodes--a",
+      "task": "cfn-lint_3965",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/a",
+      "targets": [
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_configured",
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules",
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_suppressed",
+        "test/unit/module/custom_rules/test_custom_rules.py::TestCustomRuleParsing::test_invalid_resource_type",
+        "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+        "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+        "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+        "test/unit/module/template/test_template.py::TestTemplate::test_is_cdk_bad_resource_props"
+      ],
+      "package": "cfnlint",
+      "changed_files": [
+        "src/cfnlint/rules/functions/RefFormat.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/cfn-lint_3965--issue_nodes--a.json"
+    },
+    {
+      "run_id": "cfn-lint_3965--legacy_a--b",
+      "task": "cfn-lint_3965",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/b",
+      "targets": [
+        "test/unit/rules/functions/test_ref_format.py",
+        "test/unit/module/rule/test_rule.py",
+        "test/unit/module/rule/test_rules.py"
+      ],
+      "package": "cfnlint",
+      "changed_files": [
+        "src/cfnlint/rules/functions/RefFormat.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/cfn-lint_3965--legacy_a--b.json"
+    },
+    {
+      "run_id": "cfn-lint_3965--issue_nodes--b",
+      "task": "cfn-lint_3965",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/cfn-lint_3965/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/cfn-lint_3965/b",
+      "targets": [
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_configured",
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules",
+        "test/unit/module/rule/test_rule_child.py::TestCloudFormationRuleChild::test_child_rules_suppressed",
+        "test/unit/module/custom_rules/test_custom_rules.py::TestCustomRuleParsing::test_invalid_resource_type",
+        "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_config",
+        "test/unit/module/rule/test_rule.py::TestCloudFormationRule::test_experimental",
+        "test/unit/module/template/test_template.py::TestTemplate::test_build_graph",
+        "test/unit/module/template/test_template.py::TestTemplate::test_is_cdk_bad_resource_props"
+      ],
+      "package": "cfnlint",
+      "changed_files": [
+        "src/cfnlint/rules/functions/RefFormat.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/cfn-lint_3965--issue_nodes--b.json"
+    },
+    {
+      "run_id": "docformatter_177--legacy_a--base",
+      "task": "docformatter_177",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/docformatter_177/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/docformatter_177/base",
+      "targets": [
+        "tests/test_format_code.py",
+        "tests/test_format_docstring.py",
+        "tests/test_configuration_functions.py"
+      ],
+      "package": "docformatter",
+      "changed_files": [
+        "src/docformatter/format.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/docformatter_177--legacy_a--base.json"
+    },
+    {
+      "run_id": "docformatter_177--issue_nodes--base",
+      "task": "docformatter_177",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/docformatter_177/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/docformatter_177/base",
+      "targets": [
+        "tests/test_format_docstring.py::TestFormatDocstring::test_format_docstring_leave_blank_line_after_variable_def",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_extra_newline_following_comment",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_strip_blank_line_after_method_docstring",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_keep_blank_line",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_remove_blank_line",
+        "tests/test_format_docstring.py::TestFormatStyleOptions::test_format_docstring_with_no_post_description_blank",
+        "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_for_one_line_summary_alone_but_too_long",
+        "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_with_class_attributes"
+      ],
+      "package": "docformatter",
+      "changed_files": [
+        "src/docformatter/format.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/docformatter_177--issue_nodes--base.json"
+    },
+    {
+      "run_id": "docformatter_177--legacy_a--a",
+      "task": "docformatter_177",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/docformatter_177/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/docformatter_177/a",
+      "targets": [
+        "tests/test_format_code.py",
+        "tests/test_format_docstring.py",
+        "tests/test_configuration_functions.py"
+      ],
+      "package": "docformatter",
+      "changed_files": [
+        "src/docformatter/format.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/docformatter_177--legacy_a--a.json"
+    },
+    {
+      "run_id": "docformatter_177--issue_nodes--a",
+      "task": "docformatter_177",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/docformatter_177/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/docformatter_177/a",
+      "targets": [
+        "tests/test_format_docstring.py::TestFormatDocstring::test_format_docstring_leave_blank_line_after_variable_def",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_extra_newline_following_comment",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_strip_blank_line_after_method_docstring",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_keep_blank_line",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_remove_blank_line",
+        "tests/test_format_docstring.py::TestFormatStyleOptions::test_format_docstring_with_no_post_description_blank",
+        "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_for_one_line_summary_alone_but_too_long",
+        "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_with_class_attributes"
+      ],
+      "package": "docformatter",
+      "changed_files": [
+        "src/docformatter/format.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/docformatter_177--issue_nodes--a.json"
+    },
+    {
+      "run_id": "docformatter_177--legacy_a--b",
+      "task": "docformatter_177",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/docformatter_177/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/docformatter_177/b",
+      "targets": [
+        "tests/test_format_code.py",
+        "tests/test_format_docstring.py",
+        "tests/test_configuration_functions.py"
+      ],
+      "package": "docformatter",
+      "changed_files": [
+        "src/docformatter/format.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/docformatter_177--legacy_a--b.json"
+    },
+    {
+      "run_id": "docformatter_177--issue_nodes--b",
+      "task": "docformatter_177",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/docformatter_177/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/docformatter_177/b",
+      "targets": [
+        "tests/test_format_docstring.py::TestFormatDocstring::test_format_docstring_leave_blank_line_after_variable_def",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_extra_newline_following_comment",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_strip_blank_line_after_method_docstring",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_keep_blank_line",
+        "tests/test_format_code.py::TestFormatCode::test_format_code_class_docstring_remove_blank_line",
+        "tests/test_format_docstring.py::TestFormatStyleOptions::test_format_docstring_with_no_post_description_blank",
+        "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_for_one_line_summary_alone_but_too_long",
+        "tests/test_format_docstring.py::TestFormatWrap::test_format_docstring_with_class_attributes"
+      ],
+      "package": "docformatter",
+      "changed_files": [
+        "src/docformatter/format.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/docformatter_177--issue_nodes--b.json"
+    },
+    {
+      "run_id": "flask_4575--legacy_a--base",
+      "task": "flask_4575",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-public-20261013/envs/flask/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base",
+      "targets": [
+        "tests/test_signals.py",
+        "tests/test_testing.py",
+        "tests/test_cli.py"
+      ],
+      "package": "flask",
+      "changed_files": [
+        "src/flask/__init__.py",
+        "src/flask/app.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/flask_4575--legacy_a--base.json"
+    },
+    {
+      "run_id": "flask_4575--issue_nodes--base",
+      "task": "flask_4575",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-public-20261013/envs/flask/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/base",
+      "targets": [
+        "tests/test_testing.py::test_environbuilder_json_dumps",
+        "tests/test_basic.py::test_json_dump_dataclass",
+        "tests/test_json.py::test_blueprint_json_customization",
+        "tests/test_json.py::test_html_method",
+        "tests/test_json.py::test_json_as_unicode",
+        "tests/test_json.py::test_json_attr",
+        "tests/test_json.py::test_json_customization",
+        "tests/test_json.py::test_json_decimal"
+      ],
+      "package": "flask",
+      "changed_files": [
+        "src/flask/__init__.py",
+        "src/flask/app.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/flask_4575--issue_nodes--base.json"
+    },
+    {
+      "run_id": "flask_4575--legacy_a--a",
+      "task": "flask_4575",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-public-20261013/envs/flask/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/a",
+      "targets": [
+        "tests/test_signals.py",
+        "tests/test_testing.py",
+        "tests/test_cli.py"
+      ],
+      "package": "flask",
+      "changed_files": [
+        "src/flask/__init__.py",
+        "src/flask/app.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/flask_4575--legacy_a--a.json"
+    },
+    {
+      "run_id": "flask_4575--issue_nodes--a",
+      "task": "flask_4575",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-public-20261013/envs/flask/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/a",
+      "targets": [
+        "tests/test_testing.py::test_environbuilder_json_dumps",
+        "tests/test_basic.py::test_json_dump_dataclass",
+        "tests/test_json.py::test_blueprint_json_customization",
+        "tests/test_json.py::test_html_method",
+        "tests/test_json.py::test_json_as_unicode",
+        "tests/test_json.py::test_json_attr",
+        "tests/test_json.py::test_json_customization",
+        "tests/test_json.py::test_json_decimal"
+      ],
+      "package": "flask",
+      "changed_files": [
+        "src/flask/__init__.py",
+        "src/flask/app.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/flask_4575--issue_nodes--a.json"
+    },
+    {
+      "run_id": "flask_4575--legacy_a--b",
+      "task": "flask_4575",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-public-20261013/envs/flask/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/b",
+      "targets": [
+        "tests/test_signals.py",
+        "tests/test_testing.py",
+        "tests/test_cli.py"
+      ],
+      "package": "flask",
+      "changed_files": [
+        "src/flask/__init__.py",
+        "src/flask/app.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/flask_4575--legacy_a--b.json"
+    },
+    {
+      "run_id": "flask_4575--issue_nodes--b",
+      "task": "flask_4575",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-public-20261013/envs/flask/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/flask_4575/b",
+      "targets": [
+        "tests/test_testing.py::test_environbuilder_json_dumps",
+        "tests/test_basic.py::test_json_dump_dataclass",
+        "tests/test_json.py::test_blueprint_json_customization",
+        "tests/test_json.py::test_html_method",
+        "tests/test_json.py::test_json_as_unicode",
+        "tests/test_json.py::test_json_attr",
+        "tests/test_json.py::test_json_customization",
+        "tests/test_json.py::test_json_decimal"
+      ],
+      "package": "flask",
+      "changed_files": [
+        "src/flask/__init__.py",
+        "src/flask/app.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/flask_4575--issue_nodes--b.json"
+    },
+    {
+      "run_id": "jinja_1665--legacy_a--base",
+      "task": "jinja_1665",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/base",
+      "targets": [
+        "tests/test_idtracking.py"
+      ],
+      "package": "jinja",
+      "changed_files": [
+        "src/jinja2/idtracking.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/jinja_1665--legacy_a--base.json"
+    },
+    {
+      "run_id": "jinja_1665--issue_nodes--base",
+      "task": "jinja_1665",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/base",
+      "targets": [
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_elif",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_else",
+        "tests/test_api.py::TestExtendedAPI::test_get_template_undefined",
+        "tests/test_api.py::TestUndefined::test_logging_undefined",
+        "tests/test_debug.py::TestDebug::test_syntax_error",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_if",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_nested_if",
+        "tests/test_tests.py::TestTestsCase::test_defined"
+      ],
+      "package": "jinja",
+      "changed_files": [
+        "src/jinja2/idtracking.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/jinja_1665--issue_nodes--base.json"
+    },
+    {
+      "run_id": "jinja_1665--legacy_a--a",
+      "task": "jinja_1665",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/a",
+      "targets": [
+        "tests/test_idtracking.py"
+      ],
+      "package": "jinja",
+      "changed_files": [
+        "src/jinja2/idtracking.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/jinja_1665--legacy_a--a.json"
+    },
+    {
+      "run_id": "jinja_1665--issue_nodes--a",
+      "task": "jinja_1665",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/a",
+      "targets": [
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_elif",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_else",
+        "tests/test_api.py::TestExtendedAPI::test_get_template_undefined",
+        "tests/test_api.py::TestUndefined::test_logging_undefined",
+        "tests/test_debug.py::TestDebug::test_syntax_error",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_if",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_nested_if",
+        "tests/test_tests.py::TestTestsCase::test_defined"
+      ],
+      "package": "jinja",
+      "changed_files": [
+        "src/jinja2/idtracking.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/jinja_1665--issue_nodes--a.json"
+    },
+    {
+      "run_id": "jinja_1665--legacy_a--b",
+      "task": "jinja_1665",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/b",
+      "targets": [
+        "tests/test_idtracking.py"
+      ],
+      "package": "jinja",
+      "changed_files": [
+        "src/jinja2/idtracking.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/jinja_1665--legacy_a--b.json"
+    },
+    {
+      "run_id": "jinja_1665--issue_nodes--b",
+      "task": "jinja_1665",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/jinja_1665/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/jinja_1665/b",
+      "targets": [
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_elif",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_else",
+        "tests/test_api.py::TestExtendedAPI::test_get_template_undefined",
+        "tests/test_api.py::TestUndefined::test_logging_undefined",
+        "tests/test_debug.py::TestDebug::test_syntax_error",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_if",
+        "tests/test_filters.py::TestFilter::test_filter_undefined_in_nested_if",
+        "tests/test_tests.py::TestTestsCase::test_defined"
+      ],
+      "package": "jinja",
+      "changed_files": [
+        "src/jinja2/idtracking.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/jinja_1665--issue_nodes--b.json"
+    },
+    {
+      "run_id": "packaging_218--legacy_a--base",
+      "task": "packaging_218",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/base",
+      "targets": [
+        "tests/test_tags.py"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/tags.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_218--legacy_a--base.json"
+    },
+    {
+      "run_id": "packaging_218--issue_nodes--base",
+      "task": "packaging_218",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/base",
+      "targets": [
+        "tests/test_tags.py::test_pypy_tags",
+        "tests/test_tags.py::test_sys_tags_linux_cpython",
+        "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+        "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+        "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/tags.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_218--issue_nodes--base.json"
+    },
+    {
+      "run_id": "packaging_218--legacy_a--a",
+      "task": "packaging_218",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/a",
+      "targets": [
+        "tests/test_tags.py"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/tags.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_218--legacy_a--a.json"
+    },
+    {
+      "run_id": "packaging_218--issue_nodes--a",
+      "task": "packaging_218",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/a",
+      "targets": [
+        "tests/test_tags.py::test_pypy_tags",
+        "tests/test_tags.py::test_sys_tags_linux_cpython",
+        "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+        "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+        "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/tags.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_218--issue_nodes--a.json"
+    },
+    {
+      "run_id": "packaging_218--legacy_a--b",
+      "task": "packaging_218",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b",
+      "targets": [
+        "tests/test_tags.py"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/tags.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_218--legacy_a--b.json"
+    },
+    {
+      "run_id": "packaging_218--issue_nodes--b",
+      "task": "packaging_218",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_218/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b",
+      "targets": [
+        "tests/test_tags.py::test_pypy_tags",
+        "tests/test_tags.py::test_sys_tags_linux_cpython",
+        "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+        "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+        "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/tags.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_218--issue_nodes--b.json"
+    },
+    {
+      "run_id": "packaging_73--legacy_a--base",
+      "task": "packaging_73",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_73/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/base",
+      "targets": [
+        "tests/test_markers.py",
+        "tests/test_requirements.py"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/markers.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_73--legacy_a--base.json"
+    },
+    {
+      "run_id": "packaging_73--issue_nodes--base",
+      "task": "packaging_73",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_73/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/base",
+      "targets": [
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+        "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers",
+        "tests/test_markers.py::TestMarker::test_evaluates",
+        "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+        "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+        "tests/test_markers.py::TestMarker::test_parses_invalid"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/markers.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_73--issue_nodes--base.json"
+    },
+    {
+      "run_id": "packaging_73--legacy_a--a",
+      "task": "packaging_73",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_73/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a",
+      "targets": [
+        "tests/test_markers.py",
+        "tests/test_requirements.py"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/markers.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_73--legacy_a--a.json"
+    },
+    {
+      "run_id": "packaging_73--issue_nodes--a",
+      "task": "packaging_73",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_73/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/a",
+      "targets": [
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+        "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers",
+        "tests/test_markers.py::TestMarker::test_evaluates",
+        "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+        "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+        "tests/test_markers.py::TestMarker::test_parses_invalid"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/markers.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_73--issue_nodes--a.json"
+    },
+    {
+      "run_id": "packaging_73--legacy_a--b",
+      "task": "packaging_73",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_73/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/b",
+      "targets": [
+        "tests/test_markers.py",
+        "tests/test_requirements.py"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/markers.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_73--legacy_a--b.json"
+    },
+    {
+      "run_id": "packaging_73--issue_nodes--b",
+      "task": "packaging_73",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/packaging_73/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_73/b",
+      "targets": [
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+        "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+        "tests/test_markers.py::TestMarker::test_evaluate_pep345_markers",
+        "tests/test_markers.py::TestMarker::test_evaluates",
+        "tests/test_requirements.py::TestRequirements::test_complex_url_and_marker",
+        "tests/test_markers.py::TestMarker::test_extra_with_no_extra_in_environment",
+        "tests/test_markers.py::TestMarker::test_parses_invalid"
+      ],
+      "package": "packaging",
+      "changed_files": [
+        "packaging/markers.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/packaging_73--issue_nodes--b.json"
+    },
+    {
+      "run_id": "pystac_607--legacy_a--base",
+      "task": "pystac_607",
+      "suite": "legacy_a",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/pystac_607/base",
+      "targets": [
+        "tests/test_link.py",
+        "tests/test_catalog.py",
+        "tests/extensions/test_eo.py"
+      ],
+      "package": "pystac",
+      "changed_files": [
+        "pystac/link.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/pystac_607--legacy_a--base.json"
+    },
+    {
+      "run_id": "pystac_607--issue_nodes--base",
+      "task": "pystac_607",
+      "suite": "issue_nodes",
+      "version": "base",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/pystac_607/base",
+      "targets": [
+        "tests/test_link.py::LinkTest::test_resolve_stac_object_no_root_and_target_is_item",
+        "tests/test_link.py::LinkTest::test_get_target_str_no_href",
+        "tests/test_catalog.py::CatalogTest::test_generate_subcatalogs_does_not_change_item_count",
+        "tests/test_catalog.py::CatalogTest::test_normalize_hrefs_makes_absolute_href",
+        "tests/test_item_collection.py::TestItemCollection::test_identify_0_8_itemcollection_type",
+        "tests/test_item_collection.py::TestItemCollection::test_identify_0_9_itemcollection",
+        "tests/test_stac_io.py::StacIOTest::test_read_item_collection_raises_exception",
+        "tests/test_catalog.py::CatalogTest::test_full_copy_and_normalize_works_with_created_stac"
+      ],
+      "package": "pystac",
+      "changed_files": [
+        "pystac/link.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/pystac_607--issue_nodes--base.json"
+    },
+    {
+      "run_id": "pystac_607--legacy_a--a",
+      "task": "pystac_607",
+      "suite": "legacy_a",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/pystac_607/a",
+      "targets": [
+        "tests/test_link.py",
+        "tests/test_catalog.py",
+        "tests/extensions/test_eo.py"
+      ],
+      "package": "pystac",
+      "changed_files": [
+        "pystac/link.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/pystac_607--legacy_a--a.json"
+    },
+    {
+      "run_id": "pystac_607--issue_nodes--a",
+      "task": "pystac_607",
+      "suite": "issue_nodes",
+      "version": "a",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/pystac_607/a",
+      "targets": [
+        "tests/test_link.py::LinkTest::test_resolve_stac_object_no_root_and_target_is_item",
+        "tests/test_link.py::LinkTest::test_get_target_str_no_href",
+        "tests/test_catalog.py::CatalogTest::test_generate_subcatalogs_does_not_change_item_count",
+        "tests/test_catalog.py::CatalogTest::test_normalize_hrefs_makes_absolute_href",
+        "tests/test_item_collection.py::TestItemCollection::test_identify_0_8_itemcollection_type",
+        "tests/test_item_collection.py::TestItemCollection::test_identify_0_9_itemcollection",
+        "tests/test_stac_io.py::StacIOTest::test_read_item_collection_raises_exception",
+        "tests/test_catalog.py::CatalogTest::test_full_copy_and_normalize_works_with_created_stac"
+      ],
+      "package": "pystac",
+      "changed_files": [
+        "pystac/link.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/pystac_607--issue_nodes--a.json"
+    },
+    {
+      "run_id": "pystac_607--legacy_a--b",
+      "task": "pystac_607",
+      "suite": "legacy_a",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/pystac_607/b",
+      "targets": [
+        "tests/test_link.py",
+        "tests/test_catalog.py",
+        "tests/extensions/test_eo.py"
+      ],
+      "package": "pystac",
+      "changed_files": [
+        "pystac/link.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/pystac_607--legacy_a--b.json"
+    },
+    {
+      "run_id": "pystac_607--issue_nodes--b",
+      "task": "pystac_607",
+      "suite": "issue_nodes",
+      "version": "b",
+      "python": "/home/raydestar/gemma4-onpolicy-rebenchv2-20261013/envs/pystac_607/bin/python",
+      "tree": "/tmp/gemma-contract-audit-20261023-1400/pystac_607/b",
+      "targets": [
+        "tests/test_link.py::LinkTest::test_resolve_stac_object_no_root_and_target_is_item",
+        "tests/test_link.py::LinkTest::test_get_target_str_no_href",
+        "tests/test_catalog.py::CatalogTest::test_generate_subcatalogs_does_not_change_item_count",
+        "tests/test_catalog.py::CatalogTest::test_normalize_hrefs_makes_absolute_href",
+        "tests/test_item_collection.py::TestItemCollection::test_identify_0_8_itemcollection_type",
+        "tests/test_item_collection.py::TestItemCollection::test_identify_0_9_itemcollection",
+        "tests/test_stac_io.py::StacIOTest::test_read_item_collection_raises_exception",
+        "tests/test_catalog.py::CatalogTest::test_full_copy_and_normalize_works_with_created_stac"
+      ],
+      "package": "pystac",
+      "changed_files": [
+        "pystac/link.py"
+      ],
+      "result": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/dev-loop/20261023-1400-contract-audit/results/pystac_607--issue_nodes--b.json"
+    }
+  ],
+  "setup": [
+    {
+      "task": "RDT_977",
+      "copy_setup_seconds": 3.9984512759999995,
+      "python_exists": true
+    },
+    {
+      "task": "cfn-lint_3965",
+      "copy_setup_seconds": 515.697550199,
+      "python_exists": true
+    },
+    {
+      "task": "docformatter_177",
+      "copy_setup_seconds": 1.5060411230000454,
+      "python_exists": true
+    },
+    {
+      "task": "flask_4575",
+      "copy_setup_seconds": 8.090084765999904,
+      "python_exists": true
+    },
+    {
+      "task": "jinja_1665",
+      "copy_setup_seconds": 3.90349202099992,
+      "python_exists": true
+    },
+    {
+      "task": "packaging_218",
+      "copy_setup_seconds": 1.674375843000007,
+      "python_exists": true
+    },
+    {
+      "task": "packaging_73",
+      "copy_setup_seconds": 1.3076428940000824,
+      "python_exists": true
+    },
+    {
+      "task": "pystac_607",
+      "copy_setup_seconds": 27.838695540000003,
+      "python_exists": true
+    }
+  ],
+  "total_setup_seconds": 564.043470531,
+  "max_workers": 2,
+  "timeout_seconds": 30,
+  "attempts": 48,
+  "retries": 0
+}

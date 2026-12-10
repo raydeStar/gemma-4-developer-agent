@@ -1,0 +1,78 @@
+{
+  "at_utc": "2026-10-13T20:44:56.648745+00:00",
+  "state": "PREPARATION_PARTIAL_NOT_GENERATION_READY",
+  "teacher_pipeline": "STOPPED_NO_NEW_BUILDS_PULLS_PAID_CALLS",
+  "off_policy_sft": "STOPPED",
+  "first_source": {
+    "source": "SWE-bench train",
+    "rows": 19008,
+    "nonempty_test_patches": 0,
+    "attempted_repositories": 5,
+    "qualified": 0,
+    "state": "REJECTED_NO_VERIFIER",
+    "original_receipts_preserved": true
+  },
+  "current_source": {
+    "source": "Public SWE-bench test split assigned to training after reserve checks",
+    "candidate_count": 234,
+    "completed_control_summaries": 55,
+    "qualified": 14,
+    "target_qualified": [
+      200,
+      300
+    ],
+    "counts": {
+      "dropped:gold_validation_failed": 40,
+      "kept:gold_passes_twice_empty_fails_twice_offline": 14,
+      "dropped:infrastructure_error": 1
+    },
+    "qualified_by_repository": {
+      "pallets/flask": 5,
+      "psf/requests": 1,
+      "mwaskom/seaborn": 8
+    },
+    "remaining_controls_may_still_be_running": true
+  },
+  "prepared": {
+    "selector_synthetic_tests_passed": 6,
+    "admission_synthetic_tests_passed": 3,
+    "renderer_tokenizer_selftests_passed": 11,
+    "exact_deploy_schema_tools": 13,
+    "attempts_per_task": 3,
+    "maximum_kept_trajectories_per_task": 2,
+    "own_thoughts_in_loss": true,
+    "final_official_verification_required": true,
+    "all_attempts_accounted_for": true
+  },
+  "generation_cost": {
+    "original_budget_cu": 50,
+    "measurement": "Same-day 31B editguard, 54 tasks, 5.43008 summed task wall hours",
+    "assumed_rate_cu_per_hour": 6.77,
+    "assumed_setup_hours": 0.5,
+    "illustrative_range_cu": [
+      71.46215586419753,
+      207.61646759259256
+    ],
+    "caveat": "Different training tasks and concurrency may change throughput substantially. This is not a firm quote or launch."
+  },
+  "training_recipe": {
+    "rank": 16,
+    "learning_rate": 5e-05,
+    "epochs": 1,
+    "budget_cu": 20
+  },
+  "evaluation": {
+    "budget_cu": 20,
+    "gate": "Adapter beats base on paired heldout without more timeouts; report repeated/invalid calls and long generations"
+  },
+  "remaining_blockers": [
+    "200-300 qualified environments not yet obtained.",
+    "Pytest base-version metadata and pylint build dependencies need separately versioned forward-only preparation.",
+    "Exact request/response collector and artifact-hash verification are not integrated with the new selector.",
+    "Reserve check and freeze must be repeated on the final admitted roster.",
+    "A rejected locate-guard; choose deploy bundle before paid generation, without silently promoting it.",
+    "Reconcile generation cost with the owner before paid launch."
+  ],
+  "fresh_model_calls": 0,
+  "paid_generation_or_training_launched": false
+}

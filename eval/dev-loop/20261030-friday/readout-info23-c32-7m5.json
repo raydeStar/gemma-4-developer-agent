@@ -1,0 +1,306 @@
+{
+  "kind": "info23-c32-7m5",
+  "runs": [
+    {
+      "run_root": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54",
+      "time_scale": 0.75,
+      "complete": true,
+      "missing_rows": [],
+      "infrastructure_rows": [],
+      "flagged_tasks": [],
+      "sources": [
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/summary.json",
+          "sha256": "9fb76b27fc98fbb58246389416d9b4a96ceda2ebcfe89ae1f25e4a145726c715"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/marshmallow/summary.json",
+          "sha256": "fb97bd7adb9a186bdacedcff8a12a68da0db691bb02771997c46b63a8103e67c"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/pvlib/summary.json",
+          "sha256": "dd3c396970a60ce2d1eb66fcde65eb8316a9436ecf4dafb31ee5309b57acfea9"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/pydicom/summary.json",
+          "sha256": "f9a7ea9962944468678a1fcd646c1ce438f8d191dba8dcf885f4ec806aa25baa"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_2419/summary.json",
+          "sha256": "0ea0bf1bd6c4f18b5e95453bb2895a6c8d807187e93ea81cea35891a77cdce34"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_2573/summary.json",
+          "sha256": "d479139b141afb94a81236621937b23fcd3721280c293be3b5180e3d27a11c48"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_2998/summary.json",
+          "sha256": "de308ebbe866cf572b81349693c3572be6d8757dc35fb9e02fe64efe893d4cc2"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_4151/summary.json",
+          "sha256": "5a33c79d09dd5f4d86d717b1c1ae7e32eb9e499ddf90c7eb489ba25573813016"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_4753/summary.json",
+          "sha256": "3e080b230bf8db9c3acf0dd49086ea6d636a59e29832a7a771af32b389bb0614"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_4834/summary.json",
+          "sha256": "feccf6de36a1b139976c0e010382655ba49109410d9714e2ee5d0112673ef0e3"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v1/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_5206/summary.json",
+          "sha256": "baddc377e8bc48b45098b7d364c78621eea7e01e996d1b67e61f086dd3ea55ab"
+        }
+      ],
+      "all": {
+        "tasks": 23,
+        "ext-budgetaware-v2": {
+          "solved": 10,
+          "time_capped": 7,
+          "call_capped": 1
+        },
+        "v2-c32-7m5": {
+          "solved": 9,
+          "time_capped": 11,
+          "call_capped": 0
+        },
+        "net": -1,
+        "wins": [
+          "pvlib_1589",
+          "pydicom_1050",
+          "pydicom_965"
+        ],
+        "losses": [
+          "marshmallow_1810",
+          "pvlib_1606",
+          "pydicom_1000",
+          "sqlfluff_4834"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6765.9,
+          "v2-c32-7m5": 6550.1
+        },
+        "agent_time_change_pct": -3.19,
+        "duration_change_pct": -3.99
+      },
+      "sensitivity_without_flagged": {
+        "tasks": 23,
+        "ext-budgetaware-v2": {
+          "solved": 10,
+          "time_capped": 7,
+          "call_capped": 1
+        },
+        "v2-c32-7m5": {
+          "solved": 9,
+          "time_capped": 11,
+          "call_capped": 0
+        },
+        "net": -1,
+        "wins": [
+          "pvlib_1589",
+          "pydicom_1050",
+          "pydicom_965"
+        ],
+        "losses": [
+          "marshmallow_1810",
+          "pvlib_1606",
+          "pydicom_1000",
+          "sqlfluff_4834"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6765.9,
+          "v2-c32-7m5": 6550.1
+        },
+        "agent_time_change_pct": -3.19,
+        "duration_change_pct": -3.99
+      },
+      "stable_task_losses": [],
+      "late_edit_tasks": {
+        "marshmallow_1810": {
+          "ext-budgetaware-v2": true,
+          "v2-c32-7m5": false
+        },
+        "pvlib_1154": {
+          "ext-budgetaware-v2": true,
+          "v2-c32-7m5": true
+        },
+        "pvlib_1193": {
+          "ext-budgetaware-v2": false,
+          "v2-c32-7m5": false
+        },
+        "pydicom_965": {
+          "ext-budgetaware-v2": false,
+          "v2-c32-7m5": true
+        },
+        "sqlfluff_4834": {
+          "ext-budgetaware-v2": true,
+          "v2-c32-7m5": false
+        }
+      },
+      "duration_seconds": {
+        "ext-budgetaware-v2": 7418.7,
+        "v2-c32-7m5": 7123.0
+      }
+    },
+    {
+      "run_root": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54",
+      "time_scale": 0.75,
+      "complete": true,
+      "missing_rows": [],
+      "infrastructure_rows": [],
+      "flagged_tasks": [],
+      "sources": [
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/summary.json",
+          "sha256": "583a4216cb2874ab8d88cd3b791ba8193c0a5ef853451aefc1265d60b7e1c03f"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/marshmallow/summary.json",
+          "sha256": "daa4d1d4074ca94a460fd20cae751ab2872864974b69c7342c695f8775a61907"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/pvlib/summary.json",
+          "sha256": "54fe5f545ddbb07f294d60ff8d62b79486951a5329e4f4701b7f027b2a6d154c"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/pydicom/summary.json",
+          "sha256": "c89863f6854abf4d985e8accbbb02983deeb2776e04f687b5deaa2537cba09db"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_2419/summary.json",
+          "sha256": "defa6550008bbe0db8e853c2401c1c7132388203e010186c51cedc17d51baf18"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_2573/summary.json",
+          "sha256": "f2ea020a30324d1b0fa5b352f1a5db8715e8b09bd3111463dbf6e8edd290c90c"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_2998/summary.json",
+          "sha256": "88bdcbb8cc8e96ee1270088b67859f206db2b4711da8fdf541097998f210ac7c"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_4151/summary.json",
+          "sha256": "6aa20798cf085b62998371dbdf0809efc9e6daff5a40225971b9b84ccfb122d7"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_4753/summary.json",
+          "sha256": "4dca4a5c9611cb504841fa50f2722df4c7275895e637d4db6c8da0414820b2d8"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_4834/summary.json",
+          "sha256": "bcc885fac2bd883907036689ae197e455d48f6f0aff9a6db029550d31ab85ca1"
+        },
+        {
+          "path": "eval/dev-loop/20261030-friday/info23-c32-7m5-vs-v2/out-v2/kaggle-l4-ext-budgetaware-v2-vs-v2-c32-7m5/working/full54/groups/sqlfluff_5206/summary.json",
+          "sha256": "9d57c7fbbe50105a0f5c317c773f9072f4ee403547e44ad5eb3253aa912556ee"
+        }
+      ],
+      "all": {
+        "tasks": 23,
+        "ext-budgetaware-v2": {
+          "solved": 13,
+          "time_capped": 8,
+          "call_capped": 0
+        },
+        "v2-c32-7m5": {
+          "solved": 11,
+          "time_capped": 8,
+          "call_capped": 0
+        },
+        "net": -2,
+        "wins": [
+          "pvlib_1160",
+          "pvlib_1606",
+          "sqlfluff_2998"
+        ],
+        "losses": [
+          "marshmallow_1810",
+          "pvlib_1349",
+          "pydicom_965",
+          "sqlfluff_4151",
+          "sqlfluff_5206"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6909.2,
+          "v2-c32-7m5": 6752.7
+        },
+        "agent_time_change_pct": -2.27,
+        "duration_change_pct": -0.82
+      },
+      "sensitivity_without_flagged": {
+        "tasks": 23,
+        "ext-budgetaware-v2": {
+          "solved": 13,
+          "time_capped": 8,
+          "call_capped": 0
+        },
+        "v2-c32-7m5": {
+          "solved": 11,
+          "time_capped": 8,
+          "call_capped": 0
+        },
+        "net": -2,
+        "wins": [
+          "pvlib_1160",
+          "pvlib_1606",
+          "sqlfluff_2998"
+        ],
+        "losses": [
+          "marshmallow_1810",
+          "pvlib_1349",
+          "pydicom_965",
+          "sqlfluff_4151",
+          "sqlfluff_5206"
+        ],
+        "agent_time_missing": [],
+        "agent_seconds": {
+          "ext-budgetaware-v2": 6909.2,
+          "v2-c32-7m5": 6752.7
+        },
+        "agent_time_change_pct": -2.27,
+        "duration_change_pct": -0.82
+      },
+      "stable_task_losses": [],
+      "late_edit_tasks": {
+        "marshmallow_1810": {
+          "ext-budgetaware-v2": true,
+          "v2-c32-7m5": false
+        },
+        "pvlib_1154": {
+          "ext-budgetaware-v2": true,
+          "v2-c32-7m5": true
+        },
+        "pvlib_1193": {
+          "ext-budgetaware-v2": false,
+          "v2-c32-7m5": false
+        },
+        "pydicom_965": {
+          "ext-budgetaware-v2": true,
+          "v2-c32-7m5": false
+        },
+        "sqlfluff_4834": {
+          "ext-budgetaware-v2": false,
+          "v2-c32-7m5": false
+        }
+      },
+      "duration_seconds": {
+        "ext-budgetaware-v2": 7398.7,
+        "v2-c32-7m5": 7338.2
+      }
+    }
+  ],
+  "attempts": 2,
+  "complete": [
+    true,
+    true
+  ],
+  "pooled_net": -3,
+  "pooled_duration_ratio": 0.976,
+  "duration_at_or_under_wall_line": false,
+  "verdict": "PARK"
+}

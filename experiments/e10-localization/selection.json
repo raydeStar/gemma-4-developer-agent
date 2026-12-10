@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "name": "e10-sibling-scaffold-six-task-screen",
+  "status": "frozen-before-reference-patch-inspection",
+  "selected_at_utc": "2026-09-26T15:43:48.2489152Z",
+  "source": "official/competition/tasks.jsonl",
+  "source_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "split_source": "official/competition/experiment-split-v1.json",
+  "split_sha256": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559",
+  "selection_rule": "From the existing screen split, exclude every task identity already referenced by runs, experiments, probes, or reports; require an exact task snapshot; group by repository; select the two lowest lowercase SHA-256(instance_id) keys per repository. Do not filter on apparent task type or expected scaffold suitability.",
+  "reference_patch_read_before_freeze": false,
+  "test_patch_read_before_freeze": false,
+  "holdout_used": false,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14953",
+      "repo": "fastapi/fastapi",
+      "base_commit": "d2c17b603d2f986d5f3800d3bf24acba8e1f485b",
+      "selection_key": "0979b8c3cc5c1c665b28f746801a5114dbe7ddcd3bf8bc7f9e8ecbc5319e7cd4",
+      "snapshot_sha256": "1b8182237dd5583b8f2b80a1ed48e556ac104dc4deb289b848e4b1cbaa616da8"
+    },
+    {
+      "instance_id": "fastapi_15661",
+      "repo": "fastapi/fastapi",
+      "base_commit": "ee22a4b8ca46dcce26c8c183afc4992a888d8be2",
+      "selection_key": "0bcaf2b509b01a38e88205be3fe0550e36b50362e8996109f4f0a243aac5528c",
+      "snapshot_sha256": "765e6af89ca3388c17d70f6b00edf02598cb708e8f62d6d6d4ef4d6f8bc471e6"
+    },
+    {
+      "instance_id": "requests_6757",
+      "repo": "psf/requests",
+      "base_commit": "0e322af87745eff34caffe4df68456ebc20d9068",
+      "selection_key": "29ee9738005b9a2901a38a630e0ed33a60abbf97e1a85943891cb564c86a1cd3",
+      "snapshot_sha256": "dd2c178bb35c5aa3ad82ed8b4393fe087da0fa2fe30465bee4a4d3357475a44c"
+    },
+    {
+      "instance_id": "requests_6644",
+      "repo": "psf/requests",
+      "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086",
+      "selection_key": "52b391d9d57779324a2268364b37518b7733810b6a47fd3657f1ecf1ac60b704",
+      "snapshot_sha256": "1670706e5dd9eb9c83e36a5ddae23ecbf8cf1d5e77ee6cc50ecd1c66221397cc"
+    },
+    {
+      "instance_id": "rich_4076",
+      "repo": "Textualize/rich",
+      "base_commit": "9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+      "selection_key": "1200847e8717059719008e5432163bd7a5b88d54ea1d45ae34eba9c44fb4140f",
+      "snapshot_sha256": "ce4e70e99012038bd557bab4f677901f7a5da165f8ea661ad1cc72ebc18f4a58"
+    },
+    {
+      "instance_id": "rich_3905",
+      "repo": "Textualize/rich",
+      "base_commit": "96dd4b60e3a7c647c43a85ad375afa690b3bb85b",
+      "selection_key": "33bfc4b73a1b5a89c34f5190817d5eaf490a33b3d7fd409fc296575e34169353",
+      "snapshot_sha256": "ced2a0bc6fdd8e5b663f7f5cd078b609df2bf3666f8535263f0455f3679fad5f"
+    }
+  ]
+}

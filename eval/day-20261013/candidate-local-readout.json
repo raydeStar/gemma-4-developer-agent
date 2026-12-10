@@ -1,0 +1,122 @@
+{
+  "at_utc": "2026-10-13T18:18:07.047313+00:00",
+  "scope": "Completed local portion of owner day-A gates; Colab still running",
+  "archive_sha256": "4bc23efe926cb7568811c902505957af5d598d084a885b10ee6505e272136156",
+  "calibration": {
+    "valid_complete_panel": true,
+    "stats": {
+      "returned": 54,
+      "resolved": 13,
+      "unambiguous_passes": 13,
+      "outcomes": {
+        "FAIL_TIMEOUT": 3,
+        "FAIL": 38,
+        "PASS": 13
+      },
+      "error_counts": {
+        "Agent exceeded session timeout (3.2 min)": 3
+      }
+    },
+    "missing": [],
+    "unexpected": [],
+    "sources": {
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\run.json": "b1aa552c1e574cdc7ec60471c2697fb470b6ae25ae5b474e2142fe642fcbbf3e",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-marshmallow\\task_results.jsonl": "f8e2d0538e2390a27a3f604f3630bfb5b392d477ba6ea8d0e18707360d99d87a",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-pvlib\\task_results.jsonl": "692dca1e8c6c4b9736fb543202c3fa1d883b2b75166fdb6a26d5d078827cdd51",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-pydicom\\task_results.jsonl": "9c674f6d64075284d376d3352197de07ed7c611b39d4d1a483c8e855cc47fb36",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_2419\\task_results.jsonl": "2ab59b683e72fb6b5aa1a09921b4ae17892422d060d5067965f2feeb6c53491b",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_2509\\task_results.jsonl": "7535ce80a6ef1d2fee3a3e8b9089cb2d6c03df933c95c463526496ef236eeeaa",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_2573\\task_results.jsonl": "f69c09f025b4d31ef36caf8b31b5c829ad81b7f3d8870fda7d600304920a5982",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_2625\\task_results.jsonl": "7f4d9bf2161e70fd5847c24822fec38019c6a94c2461e0027cfd015b073b5042",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_2641\\task_results.jsonl": "281258afa1c47b96c102af89ec91092c8dad81232d1a9b231034ee20fc5860cf",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_2998\\task_results.jsonl": "f47f34766a988815897f5de65aa70c15fb7445cbed9a5caa8a14a8ab8bf6aee4",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_3354\\task_results.jsonl": "5fa0d2f3096fd5b95032dc3abe6722f93c8554c14cc8f5eb7b03b31139c45381",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_3411\\task_results.jsonl": "ace4bbb76c756430a2817f73db678d0583bf5d397779930dd4e3783ca10a5b33",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_3435\\task_results.jsonl": "5a839d207cd2481fbb596fe0e8d35835e853ed31795b5f4e21026792d288b3d6",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_4041\\task_results.jsonl": "cbead27335df10eb52a4cbc713f3c72b36377d3a7e97b82d674f075f860c10f5",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_4051\\task_results.jsonl": "226f976a2826e55718fd8547dbbdb2959c4a5606cf59393f86255123ebfdfbe6",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_4151\\task_results.jsonl": "fa909f4c5edb03884a3e0829bb14f1f2383e851d4b53e3ea489fa1801fe73970",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_4753\\task_results.jsonl": "1fecb9861e53f3161e3475caabcf4da24b3164f36bc4eea0ee2b5d33abff8382",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_4778\\task_results.jsonl": "f074c4156ef0a1dda3efc3f351690d757fe27db347d46841d28ecfb41cb96ac3",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_4834\\task_results.jsonl": "5e20f236550f662b9354aabb1369ddf623cbc3fb0ff81d701962bb75ea308ce3",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_4997\\task_results.jsonl": "d4d427ac1945c930d64e57f4869dbd1a8805bbe4d3aea92b62d57b9ffb794cb9",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_5074\\task_results.jsonl": "01dd9c26d3be0dff1d83031242216c3726bb603e99208b0d2417111129757e56",
+      "eval\\dev-loop\\20261013-1342-ts25-heldout-budgetfit-calibration-20261013\\heldout-sqlfluff_5206\\task_results.jsonl": "65f3b2d90438ecee68c73e56ffdd847c9e66e3cb2344dc494a3b5f528f2cc09e"
+    }
+  },
+  "candidate": {
+    "valid_complete_panel": false,
+    "stats": {
+      "returned": 54,
+      "resolved": 15,
+      "unambiguous_passes": 15,
+      "outcomes": {
+        "FAIL": 26,
+        "PASS": 15,
+        "FAIL_TIMEOUT": 11,
+        "ERROR_REQUIRES_REVIEW": 1,
+        "FAIL_TURN_BUDGET": 1
+      },
+      "error_counts": {
+        "Agent exceeded session timeout (3.2 min)": 11,
+        "Sandbox execution error: Unterminated string starting at: line 1 column 57 (char 56)": 1,
+        "Agent exceeded turns budget (80 turns)": 1
+      }
+    },
+    "missing": [],
+    "unexpected": [],
+    "sources": {
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\run.json": "4c1db601bbc3460662d80abdec9313f3ef1f9400908473f7d531fb9224cda937",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-marshmallow\\task_results.jsonl": "d2a79c3e33a423854ea2fbfb113078290075c642779913dddbfadf94e80842d1",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-pvlib\\task_results.jsonl": "0339d23cdfafcf7c92c05a015bb3586302c1900fb0e78a0e456f9eb630b28d06",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-pydicom\\task_results.jsonl": "03455ae081635a3a09fc27ae803c3fd65f637ec3b42d740265a5f401d7984ee2",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_2419\\task_results.jsonl": "86ee7b0002d8c5bdd5d7d761de7960844b0983c4d6bda234d483e922b1e0e0b1",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_2509\\task_results.jsonl": "0e7816de5ac42e7617768127af2b884870d17356ca0e91213df680fcc716ff58",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_2573\\task_results.jsonl": "ecbae751ee08fe47b93c7e5af9731508c4066e392d94a20842b7a09d6993538d",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_2625\\task_results.jsonl": "3d723d6e08c44d9888edd75560b84c84a0731a9947cd476aea908faf4f2cc7f4",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_2641\\task_results.jsonl": "5d327236cc0fb6a71c39f17463c9db5c1ac1ce6f7c5749e5c38bfc696c6eff60",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_2998\\task_results.jsonl": "4a91df6d77f7d6f44e547d3efbec22a04649bc9902cc7a0acc797f35cc0586da",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_3354\\task_results.jsonl": "432ca592e96afa380c1bb075ac517740bf261d84323e2be2c383c2bad6bc726f",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_3411\\task_results.jsonl": "29bb6027a3fe4a31b863f11ca54aae10b34ad49922f13e89e8d9cac947554702",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_3435\\task_results.jsonl": "3362689d8cd9c3c705ad033a4aa97ff5e33da71f98932ffa5fa43b05a645f09d",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_4041\\task_results.jsonl": "ec57c53c989edef36d6e0c9b3ee4f9a96729f62c2bcd3db80f66ea1158e2d4af",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_4051\\task_results.jsonl": "2d3ed31773c9ad3020b8fe39f8d276b6dd32d3155a386d71b30fd05734855e68",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_4151\\task_results.jsonl": "655a4c1f11a9ec6ed1f84466556b9c68fd9eb8d8f45a6309c477ea7501b45401",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_4753\\task_results.jsonl": "dfc92c589795b2468ddc39fac3dabb34e697cc9f2d9c341ed0f7a4803c33af5e",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_4778\\task_results.jsonl": "7c1d85d252a3594d16b2cd67492d4c9ef09f635fdeabeaee90a13b2389f05900",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_4834\\task_results.jsonl": "f11e12566f47ec1832405a2d292e0f6d03afdd674d670fb6ca4746ccfce2e675",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_4997\\task_results.jsonl": "5111db3c01f15baa46b94207ccde0cce50d30278f59777566b8bd75ff062dde6",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_5074\\task_results.jsonl": "e49c45a1323beb1bebaba87eb81c6edaf50a0035be4af48271db9d3a59e6b593",
+      "eval\\dev-loop\\20261013-1544-ts25-heldout-locate-guard-20261013\\heldout-sqlfluff_5206\\task_results.jsonl": "47ad45d210c5044f49943e6f66a63042d798f225a994b9c43806b02e6649f433"
+    }
+  },
+  "same_local_runtime_settings": true,
+  "frozen_bundles_and_archive_match": true,
+  "B_hours_unrounded": 13.639862268518518,
+  "maximum_candidate_hours_unrounded": 12.275876041666667,
+  "candidate_hours_unrounded_descriptive_all_54": {
+    "8": 16.304004243827162,
+    "7": 15.006057870370372,
+    "6": 13.78961574074074,
+    "5": 12.344686342592592
+  },
+  "projection_scope": "All 54 scheduled results retained, including protocol error. Descriptive only; clean-panel gate remains false. No error row excluded to improve timing.",
+  "margin_above_threshold_minutes": {
+    "8": 241.6876921296297,
+    "7": 163.81090972222228,
+    "6": 90.82438194444435,
+    "5": 4.128618055555506
+  },
+  "largest_arithmetically_fitting_cap_minutes": null,
+  "observed_resolved_meets_13": true,
+  "local_clean_panel_gate": false,
+  "relative_timing_gate": false,
+  "local_process_exit_code": 0,
+  "colab_gates_pending": true,
+  "upload_authorized": false,
+  "threshold_changed": false,
+  "error_adjudication": {
+    "path": "eval/day-20261013/candidate-local-error-adjudication.json",
+    "sha256": "4be76538008a79311a6ba4460aee6c569ff3c5b92e2501376cf7b1bde13ed482"
+  }
+}

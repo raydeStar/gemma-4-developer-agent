@@ -1,0 +1,28 @@
+623:                 )
+624:                 mm_encoder_tp_mode = "weights"
+625: 
+626:             mm_config_kwargs = dict(
+627:                 language_model_only=language_model_only,
+628:                 limit_per_prompt=limit_mm_per_prompt,
+629:                 enable_mm_embeds=enable_mm_embeds,
+630:                 media_io_kwargs=media_io_kwargs,
+631:                 mm_processor_kwargs=mm_processor_kwargs,
+632:                 mm_processor_cache_gb=mm_processor_cache_gb,
+633:                 mm_processor_cache_type=mm_processor_cache_type,
+634:                 mm_shm_cache_max_object_size_mb=mm_shm_cache_max_object_size_mb,
+635:                 mm_encoder_only=mm_encoder_only,
+636:                 mm_encoder_tp_mode=mm_encoder_tp_mode,
+637:                 mm_encoder_attn_backend=mm_encoder_attn_backend,
+638:                 interleave_mm_strings=interleave_mm_strings,
+639:                 skip_mm_profiling=skip_mm_profiling,
+640:                 video_pruning_rate=video_pruning_rate,
+641:                 mm_tensor_ipc=mm_tensor_ipc,
+642:             )
+643: 
+644:             mm_config_kwargs = {
+645:                 k: v for k, v in mm_config_kwargs.items() if v is not None
+646:             }
+647: 
+648:             self.multimodal_config = MultiModalConfig(**mm_config_kwargs)  # type: ignore[arg-type]
+649: 
+650:             if (

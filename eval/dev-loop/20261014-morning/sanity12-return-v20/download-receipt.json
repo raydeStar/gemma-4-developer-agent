@@ -1,0 +1,482 @@
+{
+  "at_utc": "2026-10-14T19:20:44.743108+00:00",
+  "source": "raydestar/gemma-colab-bench/20",
+  "attempt_label": "structural-sanity12-20261014",
+  "files": [
+    {
+      "name": "structural-attempt.json",
+      "size": 72,
+      "sha256": "6bcc04727b17880e8f340936d6c5dc57ac76891f4a86f949986abd5b163e584e"
+    },
+    {
+      "name": "error.txt",
+      "size": 348,
+      "sha256": "6b173ed27c2c5948255d32be0db420472820df2313cadb9e27d3d58596fa6ffb"
+    },
+    {
+      "name": "working/runtime-identity.json",
+      "size": 588,
+      "sha256": "3436b00dc89a0957fb263a6e11ff3f54e0736a4ee52988004513c85cbe346153"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/summary.json",
+      "size": 17505,
+      "sha256": "caa4c8c9e7f768286b7672166ba48aa19e6d1a1fff6fdcc6ec67f0f7fd49f591"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/summary.json",
+      "size": 6350,
+      "sha256": "ac294725dad6eb56db154a346ac7c8abc051f0f87d3c2b203b5e96221c6dcdb1"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/summary.json",
+      "size": 2111,
+      "sha256": "9ae5c5d84a2f26c6b3c918c104360478ec4c97f598c715379794f60834e8516d"
+    },
+    {
+      "name": "working/sanity12/summary.json",
+      "size": 20979,
+      "sha256": "3eb5788303bbf659dceac7db36e0ac14b3c7716a8a0249e04fc8a7cb90b8474f"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5a-guardplus/traces/trace_marshmallow_1524.json",
+      "size": 46373,
+      "sha256": "cc57c74e6f05cec8ce2564194bd7338149bb98783895fec6ade53656804dac3f"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5a-guardplus/traces/trace_marshmallow_1702.json",
+      "size": 10863,
+      "sha256": "c824fdb899b27c3f29927a4b38a4ac0fe59276052b93c21e1693a7efb12593b1"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5a-guardplus/traces/trace_marshmallow_1810.json",
+      "size": 13086,
+      "sha256": "300d64c0560b124c3600e3f7b9d0f01b20423bf218e1e3886cbb8efca3ce4524"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5b-g4edit/traces/trace_marshmallow_1524.json",
+      "size": 37278,
+      "sha256": "e3a061fc54a06714cc1dbbf414016ab3a632b585183725f91afd42991707eaac"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5b-g4edit/traces/trace_marshmallow_1702.json",
+      "size": 9297,
+      "sha256": "6485b4c128dfbde69f2ac0b936cab51dfd9dab46252f4144dd08c383e3e166a4"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5b-g4edit/traces/trace_marshmallow_1810.json",
+      "size": 11520,
+      "sha256": "a4fae0266338fc9908238b8f9f59f99d0dc28bb3d7c5ed6ff9616e5a9f24df5f"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5a-guardplus/traces/trace_pvlib_1140.json",
+      "size": 15180,
+      "sha256": "9ee3a9c29f0819de2183267ed34c18a7bad321cdabc9ee8b24660279de72a953"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5a-guardplus/traces/trace_pvlib_1154.json",
+      "size": 14204,
+      "sha256": "ea61552dff0271937715cf42158014292811bb8a5546bcc3fcc5a1a785c7eeeb"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5a-guardplus/traces/trace_pvlib_1160.json",
+      "size": 16333,
+      "sha256": "d87018093b5a8036a465048d5ec59af878eb19aafc2c13ce028402df6eb0bf2f"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5b-g4edit/traces/trace_pvlib_1140.json",
+      "size": 13613,
+      "sha256": "61d5051fb6362426f3a8f56088be296d629e8700b4e07d723d5939bf3e5da796"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5b-g4edit/traces/trace_pvlib_1154.json",
+      "size": 12635,
+      "sha256": "6ae78d199e700596ae88e96ffa1ed96708b9b33006d3ebb5fd1350244b6914be"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5b-g4edit/traces/trace_pvlib_1160.json",
+      "size": 14766,
+      "sha256": "0d222ecab588a81e3aa42a35459aba1a6bc0cd46a6958736b38b9b815e4ad266"
+    },
+    {
+      "name": "structural-sanity12.log",
+      "size": 3215,
+      "sha256": "1c6315f43a3b374f659829e2c4c95ccedbabaabf2f68736fee463d25716edf2b"
+    },
+    {
+      "name": "working/pip_freeze.txt",
+      "size": 8322,
+      "sha256": "239f9343f82ae8de4069bce55ef749c1cf364f0566427c331ffa80922c76ed27"
+    },
+    {
+      "name": "working/sanity12/agents/v5a-guardplus/agent.yaml",
+      "size": 275,
+      "sha256": "db60a7fa947a9e0069f4d3adddc9f44c643f547ca3a27054d19d9b8244168441"
+    },
+    {
+      "name": "working/sanity12/agents/v5a-guardplus/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/agents/v5a-guardplus/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/agents/v5a-guardplus/prompts/system.md",
+      "size": 6505,
+      "sha256": "5af2bafc95310c4ddf0f1d3ef416378c59b587ea7398f05e1320408a8c7e8db3"
+    },
+    {
+      "name": "working/sanity12/agents/v5a-guardplus/skills/verify-fix/SKILL.md",
+      "size": 2169,
+      "sha256": "9f8d0dcc4350825fda864695b26bcabc89feac7ccce9e21f1cfd3f3588aa832f"
+    },
+    {
+      "name": "working/sanity12/agents/v5a-guardplus/skills/verify-fix/scripts/diffcheck.py",
+      "size": 20353,
+      "sha256": "912df147cb182cb36fff841b5cb714355770bd20a0492d54058935bfa112f842"
+    },
+    {
+      "name": "working/sanity12/agents/v5b-g4edit/agent.yaml",
+      "size": 246,
+      "sha256": "0b110928181ebe88b39bd3c694b8f6070fe09faa9bc3fa2dc0769e6366d66b89"
+    },
+    {
+      "name": "working/sanity12/agents/v5b-g4edit/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/agents/v5b-g4edit/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/agents/v5b-g4edit/prompts/system.md",
+      "size": 4899,
+      "sha256": "01b5bd4f0c879de076891d76409c4e6b2c1c8221e9a3542dd61becc3d20bdd1b"
+    },
+    {
+      "name": "working/sanity12/agents/v5b-g4edit/skills/verify-fix/SKILL.md",
+      "size": 1463,
+      "sha256": "93338e8ca1cdde282654eae1099e1af20ecad8e58f99ccfcdd7228cefd2f30e6"
+    },
+    {
+      "name": "working/sanity12/agents/v5b-g4edit/skills/verify-fix/scripts/diffcheck.py",
+      "size": 19938,
+      "sha256": "78c9f07030c856549fd9977eda290a64745ab1d99d62f7f74f12ab46fb26fdfb"
+    },
+    {
+      "name": "working/sanity12/agents/v5b-g4edit/skills/verify-fix/scripts/g4edit.py",
+      "size": 9565,
+      "sha256": "9ffa60ee628a957cb11d86dd0bf80a934adc3d9cefbac0cd75d909762d245b1d"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5a-guardplus/agent.yaml",
+      "size": 275,
+      "sha256": "db60a7fa947a9e0069f4d3adddc9f44c643f547ca3a27054d19d9b8244168441"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5a-guardplus/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5a-guardplus/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5a-guardplus/prompts/system.md",
+      "size": 6505,
+      "sha256": "5af2bafc95310c4ddf0f1d3ef416378c59b587ea7398f05e1320408a8c7e8db3"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5a-guardplus/skills/verify-fix/SKILL.md",
+      "size": 2169,
+      "sha256": "9f8d0dcc4350825fda864695b26bcabc89feac7ccce9e21f1cfd3f3588aa832f"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5a-guardplus/skills/verify-fix/scripts/diffcheck.py",
+      "size": 20353,
+      "sha256": "912df147cb182cb36fff841b5cb714355770bd20a0492d54058935bfa112f842"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5b-g4edit/agent.yaml",
+      "size": 246,
+      "sha256": "0b110928181ebe88b39bd3c694b8f6070fe09faa9bc3fa2dc0769e6366d66b89"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5b-g4edit/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5b-g4edit/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5b-g4edit/prompts/system.md",
+      "size": 4899,
+      "sha256": "01b5bd4f0c879de076891d76409c4e6b2c1c8221e9a3542dd61becc3d20bdd1b"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5b-g4edit/skills/verify-fix/SKILL.md",
+      "size": 1463,
+      "sha256": "93338e8ca1cdde282654eae1099e1af20ecad8e58f99ccfcdd7228cefd2f30e6"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5b-g4edit/skills/verify-fix/scripts/diffcheck.py",
+      "size": 19938,
+      "sha256": "78c9f07030c856549fd9977eda290a64745ab1d99d62f7f74f12ab46fb26fdfb"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/agents/v5b-g4edit/skills/verify-fix/scripts/g4edit.py",
+      "size": 9565,
+      "sha256": "9ffa60ee628a957cb11d86dd0bf80a934adc3d9cefbac0cd75d909762d245b1d"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/bench_config.json",
+      "size": 958,
+      "sha256": "9d79a0aee124bdece026a884834f93a9cc8579b6c3df09b4accd1873e4e34a37"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/console.log",
+      "size": 117289,
+      "sha256": "baa7e6734b60fb72b350f1b5cbc486ffc7a7f49453fa44406cc017212341a0d8"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5a-guardplus/logs/marshmallow_1524.log",
+      "size": 4727,
+      "sha256": "a07dc2f6a722398d25a3ed13e864d84017a5c7aec37b0219ac3f94aec859e0c3"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5a-guardplus/logs/marshmallow_1702.log",
+      "size": 337,
+      "sha256": "51300f7ec15976e47cdde85f1ed68f95eac0aa5dcbd6d12d5b136a75dbaa2dc9"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5a-guardplus/logs/marshmallow_1810.log",
+      "size": 337,
+      "sha256": "51300f7ec15976e47cdde85f1ed68f95eac0aa5dcbd6d12d5b136a75dbaa2dc9"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5b-g4edit/logs/marshmallow_1524.log",
+      "size": 3618,
+      "sha256": "711b345c3608f66cb2907e98024b4a3268d0cbb484d4062c7a4675024b6bb9b8"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5b-g4edit/logs/marshmallow_1702.log",
+      "size": 337,
+      "sha256": "51300f7ec15976e47cdde85f1ed68f95eac0aa5dcbd6d12d5b136a75dbaa2dc9"
+    },
+    {
+      "name": "working/sanity12/groups/marshmallow/results/v5b-g4edit/logs/marshmallow_1810.log",
+      "size": 337,
+      "sha256": "51300f7ec15976e47cdde85f1ed68f95eac0aa5dcbd6d12d5b136a75dbaa2dc9"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5a-guardplus/agent.yaml",
+      "size": 275,
+      "sha256": "db60a7fa947a9e0069f4d3adddc9f44c643f547ca3a27054d19d9b8244168441"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5a-guardplus/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5a-guardplus/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5a-guardplus/prompts/system.md",
+      "size": 6505,
+      "sha256": "5af2bafc95310c4ddf0f1d3ef416378c59b587ea7398f05e1320408a8c7e8db3"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5a-guardplus/skills/verify-fix/SKILL.md",
+      "size": 2169,
+      "sha256": "9f8d0dcc4350825fda864695b26bcabc89feac7ccce9e21f1cfd3f3588aa832f"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5a-guardplus/skills/verify-fix/scripts/diffcheck.py",
+      "size": 20353,
+      "sha256": "912df147cb182cb36fff841b5cb714355770bd20a0492d54058935bfa112f842"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5b-g4edit/agent.yaml",
+      "size": 246,
+      "sha256": "0b110928181ebe88b39bd3c694b8f6070fe09faa9bc3fa2dc0769e6366d66b89"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5b-g4edit/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5b-g4edit/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5b-g4edit/prompts/system.md",
+      "size": 4899,
+      "sha256": "01b5bd4f0c879de076891d76409c4e6b2c1c8221e9a3542dd61becc3d20bdd1b"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5b-g4edit/skills/verify-fix/SKILL.md",
+      "size": 1463,
+      "sha256": "93338e8ca1cdde282654eae1099e1af20ecad8e58f99ccfcdd7228cefd2f30e6"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5b-g4edit/skills/verify-fix/scripts/diffcheck.py",
+      "size": 19938,
+      "sha256": "78c9f07030c856549fd9977eda290a64745ab1d99d62f7f74f12ab46fb26fdfb"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/agents/v5b-g4edit/skills/verify-fix/scripts/g4edit.py",
+      "size": 9565,
+      "sha256": "9ffa60ee628a957cb11d86dd0bf80a934adc3d9cefbac0cd75d909762d245b1d"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/bench_config.json",
+      "size": 940,
+      "sha256": "bc99bf1f3b1cadbf68a1b8fcb7b119984c9f1dc358e73ff9c797630692552211"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/console.log",
+      "size": 106641,
+      "sha256": "e31783b4ce88bb840f5eaf7fc103ffd3b35c3b3f5f88798bdff678dc6b2e1cf3"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5a-guardplus/logs/pvlib_1140.log",
+      "size": 327,
+      "sha256": "832837c6d01f10dfcd9a22600ec335e8ac8343dd37d9276eb4f09964d213cff7"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5a-guardplus/logs/pvlib_1154.log",
+      "size": 327,
+      "sha256": "832837c6d01f10dfcd9a22600ec335e8ac8343dd37d9276eb4f09964d213cff7"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5a-guardplus/logs/pvlib_1160.log",
+      "size": 327,
+      "sha256": "832837c6d01f10dfcd9a22600ec335e8ac8343dd37d9276eb4f09964d213cff7"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5b-g4edit/logs/pvlib_1140.log",
+      "size": 327,
+      "sha256": "832837c6d01f10dfcd9a22600ec335e8ac8343dd37d9276eb4f09964d213cff7"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5b-g4edit/logs/pvlib_1154.log",
+      "size": 327,
+      "sha256": "832837c6d01f10dfcd9a22600ec335e8ac8343dd37d9276eb4f09964d213cff7"
+    },
+    {
+      "name": "working/sanity12/groups/pvlib/results/v5b-g4edit/logs/pvlib_1160.log",
+      "size": 327,
+      "sha256": "832837c6d01f10dfcd9a22600ec335e8ac8343dd37d9276eb4f09964d213cff7"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5a-guardplus/agent.yaml",
+      "size": 275,
+      "sha256": "db60a7fa947a9e0069f4d3adddc9f44c643f547ca3a27054d19d9b8244168441"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5a-guardplus/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5a-guardplus/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5a-guardplus/prompts/system.md",
+      "size": 6505,
+      "sha256": "5af2bafc95310c4ddf0f1d3ef416378c59b587ea7398f05e1320408a8c7e8db3"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5a-guardplus/skills/verify-fix/SKILL.md",
+      "size": 2169,
+      "sha256": "9f8d0dcc4350825fda864695b26bcabc89feac7ccce9e21f1cfd3f3588aa832f"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5a-guardplus/skills/verify-fix/scripts/diffcheck.py",
+      "size": 20353,
+      "sha256": "912df147cb182cb36fff841b5cb714355770bd20a0492d54058935bfa112f842"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5b-g4edit/agent.yaml",
+      "size": 246,
+      "sha256": "0b110928181ebe88b39bd3c694b8f6070fe09faa9bc3fa2dc0769e6366d66b89"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5b-g4edit/configs/sampling.yaml",
+      "size": 119,
+      "sha256": "c31b8d09d489b765090d269b3f4cdd7e43d6e52583eac1b261bb37466f741b6a"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5b-g4edit/eval_config.yaml",
+      "size": 94,
+      "sha256": "3e89e9c6cf3f7c3620b37eba728de2d0055439d69a09aa5fa0ec7d2678297aae"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5b-g4edit/prompts/system.md",
+      "size": 4899,
+      "sha256": "01b5bd4f0c879de076891d76409c4e6b2c1c8221e9a3542dd61becc3d20bdd1b"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5b-g4edit/skills/verify-fix/SKILL.md",
+      "size": 1463,
+      "sha256": "93338e8ca1cdde282654eae1099e1af20ecad8e58f99ccfcdd7228cefd2f30e6"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5b-g4edit/skills/verify-fix/scripts/diffcheck.py",
+      "size": 19938,
+      "sha256": "78c9f07030c856549fd9977eda290a64745ab1d99d62f7f74f12ab46fb26fdfb"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/agents/v5b-g4edit/skills/verify-fix/scripts/g4edit.py",
+      "size": 9565,
+      "sha256": "9ffa60ee628a957cb11d86dd0bf80a934adc3d9cefbac0cd75d909762d245b1d"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/bench_config.json",
+      "size": 946,
+      "sha256": "3f175a7cb989db13e729daf935ee0e26c5fd7738587a0af2a32c516987959afb"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/console.log",
+      "size": 3736,
+      "sha256": "315b88fa8b8aab90620c5e06298c95bac9b4d00fc49e436479c6420a26c43250"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/results/v5a-guardplus/logs/pydicom_1000.log",
+      "size": 324,
+      "sha256": "da3a9a270a0b8f67ba181d23cae8cde2ac863bf9b6d488b576dbcad1c280035b"
+    },
+    {
+      "name": "working/sanity12/groups/pydicom/results/v5b-g4edit/logs/pydicom_1000.log",
+      "size": 324,
+      "sha256": "da3a9a270a0b8f67ba181d23cae8cde2ac863bf9b6d488b576dbcad1c280035b"
+    },
+    {
+      "name": "working/sanity12/operator-stop.json",
+      "size": 149,
+      "sha256": "1c063130a24ad7237394d4ea8badc05d1ea5d5d690e1e88af88674eb3f19fdb2"
+    },
+    {
+      "name": "working/sanity12/stall_dumps.txt",
+      "size": 5142,
+      "sha256": "137d1dc990717a3fe07a7cbcbd3e1f6189928431379d486a572b2bc30ef8f3b7"
+    }
+  ]
+}

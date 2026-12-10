@@ -1,0 +1,25 @@
+{
+  "at_utc": "2026-10-12T18:03:53.787396+00:00",
+  "active_goal": true,
+  "active_controller_exec_session": 24000,
+  "live_handle_verified": "write_stdin returned live session24000 at18:03UTC",
+  "run": "eval/dev-loop/20261012-1725-ts25-heldout-locate-r1",
+  "saved": 13,
+  "scheduled": 54,
+  "finished": null,
+  "aborted": null,
+  "frozen_candidate_and_control_members_verified": true,
+  "preparation": "eval/handoff-20261012/locate-guard-readout-preparation-20261012.json",
+  "interim_requirements_audit": "eval/handoff-20261012/requirements-audit-20261012-interim.json",
+  "remaining": [
+    "Wait for this existing run; no duplicate launch or retry.",
+    "Inspect automatic primary locate-readout against pass2.",
+    "Run read_locate_guard_comparison.py --run ts25-heldout-locate-r1 after completion.",
+    "Check errors, missing rows and model-service shutdown; append final evidence/status.",
+    "Full upload objective remains unmet: both declared caps failed timing, no upload authorized."
+  ],
+  "timing_closeout": "eval/handoff-20261012/timing-closeout-20261012.json",
+  "colab": "Completed negative v9 comparison; A100deleted; no cloud compute queued.",
+  "new_experiments_queued": false,
+  "upload_authorized": false
+}

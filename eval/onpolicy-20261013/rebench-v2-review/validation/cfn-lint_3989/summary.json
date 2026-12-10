@@ -1,0 +1,84 @@
+{
+  "instance_id": "cfn-lint_3989",
+  "source_instance_id": "aws-cloudformation__cfn-lint-3989",
+  "repo": "aws-cloudformation/cfn-lint",
+  "base_commit": "0bf11821383308bd259aae93ea4cb081b479ef32",
+  "created_at": "2025-03-05 15:59:36",
+  "version": "unspecified",
+  "environment": "cfn-lint",
+  "status": "dropped",
+  "reason": "empty_collection_rejected",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "cfn-lint_3989",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 5.356879003000017,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.4355,
+      "targeted_test_files": [
+        "test/unit/rules/resources/apigateway/test_rest_api_mixing_definition.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532339]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.289,
+      "artifact": "validation/cfn-lint_3989/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "cfn-lint_3989",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 5.762549614000022,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "aws-cloudformation/cfn-lint",
+      "test_exit_code": 2,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 5.8376,
+      "targeted_test_files": [
+        "test/unit/rules/resources/apigateway/test_rest_api_mixing_definition.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532229]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 8.6912,
+      "artifact": "validation/cfn-lint_3989/empty-1"
+    }
+  ],
+  "snapshot_commit_count": 3001,
+  "snapshot_sha256": "7535b03d1412d55c84e22dc5e2fe02ad895517109d22e96f95216f1c5dbe20e1"
+}

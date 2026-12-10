@@ -1,0 +1,71 @@
+{
+  "at_utc": "2026-10-12T14:45:52.347879+00:00",
+  "goal": "ACTIVE; timing, v9 and locate still required",
+  "local_guard": {
+    "state": "complete",
+    "run": "eval/dev-loop/20261012-1156-ts25-heldout-editguard-r1",
+    "readout": "eval/handoff-20261012/editguard-readout.json",
+    "all_returned": 54,
+    "resolved": 13,
+    "matched_returned": 53,
+    "matched_resolved": 12,
+    "baseline_matched_resolved": 11,
+    "timeouts": 9,
+    "baseline_timeouts": 7,
+    "prepared_rule": false,
+    "selection_note": "Meets newer owner brief rule. Older no-timeout-increase criterion is reported but does not control the revised brief."
+  },
+  "local_controller": {
+    "session_id": 95175,
+    "script": "eval/handoff-20261012/continue_corrected_priority_sequence.py",
+    "journal": "eval/handoff-20261012/corrected-priority-sequence-events.jsonl",
+    "state": "guard-fit5 timing active; original locate follows; do not manually duplicate",
+    "stopped_session": 35081
+  },
+  "local_timing": {
+    "run": "eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1",
+    "bundle": "submissions\\v4-guard-fit5",
+    "started_utc": "2026-10-12T14:38:51.012104+00:00",
+    "scheduled_tasks": 54,
+    "returned_so_far": 2,
+    "settings_and_21_runtime_identities_verified": true,
+    "plan": "eval/handoff-20261012/timeout-fit-owner-corrected-plan.json",
+    "selection": "eval/handoff-20261012/timeout-fit-owner-corrected-selection.json",
+    "review_command": "python eval/handoff-20261012/review_timeout_fit.py --run eval/dev-loop/20261012-1438-ts25-heldout-guard-timefit5-r1"
+  },
+  "colab": {
+    "notebook": "https://colab.research.google.com/drive/1Mp_FzGC_t4-0LhJDOUIvqlEMx4vPwTpl",
+    "tab_id": "1286687916",
+    "browser_id": "4",
+    "cell_id": "kOnBKOHFezjL",
+    "state": "Runtime UI reconnecting after Chrome connection identifier changed3->4. Fresh blocking-cell output advanced to18/64at14:44UTC, so observation loss is not treated as terminal. Do not rerun any cell. Notebook was reloaded once; no runtime restart performed.",
+    "benchmark_pid": 18132,
+    "vllm_pid": 18211,
+    "engine_pid": 18403,
+    "start_utc_approx": "2026-10-12T13:14:00Z",
+    "benchmark_start_utc_approx": "2026-10-12T14:19:00Z",
+    "cleanup_target_utc": "2026-10-12T16:55:00Z",
+    "revised_study_estimate_units": [
+      20,
+      25.1
+    ],
+    "prior_probe_units_estimate": 6.7,
+    "recovery_receipt": "eval/handoff-20261012/exact-engine-preparation/launch-recovery-20261012T1420.json",
+    "last_output_utc": "2026-10-12T14:44:00Z",
+    "last_output_completed_rows": 18,
+    "kaggle_recovery_auth": "Bare CLI did not use cached OAuth. Capture subprocess kaggle auth print-access-token without logging its stdout, then set KAGGLE_API_TOKEN only in child process environment for CLI calls. Confirmed listing succeeds; current dataset still contains probe2 outputs. Never expose or write the token."
+  },
+  "heldout_v2": "READY82/13, no inference/upload",
+  "next": [
+    "Monitor corrected controller95175, not stopped35081. Do not manually duplicate timing or locate.",
+    "Colab current notebook cellkOnBKOHFezjL: new browserid4. Rebind only if genuinely stale; preserve current tab. Current UI terminal may be disconnected; cell outputs can still advance.",
+    "Recover v9 outputs on private upload and delete own A100 on completion/by16:55UTC. Do not restart inference due observation loss.",
+    "After timing complete run corrected review_timeout_fit.py; audit54 outcomes, incomplete/errors and unrounded10.5h129-task2min-overhead gate.",
+    "If5min fails, mechanical sameguardcandidate4min fallback; existing timing projection only, no extra inference.",
+    "Prepare exact archive/missinggates/cost/learningquestion before separate upload approval.",
+    "Close original locate and decide conditional v9-heldout followup within remaining budget."
+  ],
+  "upload_authorized": false,
+  "mistaken_timing_attempt": "20261012-1423-ts25-heldout-timefit5-r1 interrupted after5returned rows; preserve all files, never resume or use as completed timing evidence. timeout-selection-correction.json.",
+  "graph_variant": "Considered and deferred: similarity top5 misses exact qualified target in4/4 existing queries; subgraph confirms target exists. ranking-adjudication-20261012.json; no new inference."
+}

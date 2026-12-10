@@ -1,0 +1,167 @@
+{
+  "ready": true,
+  "rows": [
+    {
+      "task": "synthetic_compaction_ranges_20261022",
+      "arm": "compacted",
+      "state": "FAIL",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 2.2303475460000044,
+      "agent_error": null,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "patch_nonempty": false,
+      "verdict": {
+        "resolved": false,
+        "test_exit_code": 1,
+        "has_error": false,
+        "summary_counts": [
+          "5 failed",
+          "1 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "0b05457d9724c569cb87a67517a5bdb20eb67d05b79d9cef97cfa1bc1db6331b"
+      },
+      "seconds": 3.765218361999999,
+      "condition": "control",
+      "scripted_backend_requests": 3,
+      "actual_compaction_requests": 1,
+      "setup_calls": 20,
+      "source_tool_ids_in_first_request": [],
+      "visible_source_paths": [
+        "notes/compat_10.txt",
+        "notes/compat_11.txt",
+        "notes/compat_12.txt",
+        "notes/compat_13.txt"
+      ],
+      "first_carry_paths": [],
+      "first_carry_ranges": [],
+      "max_carry_chars": 0,
+      "max_blocks_per_request": 0,
+      "stale_carry_absent_after_mutation": true,
+      "transport_errors": 0,
+      "fake_errors": [],
+      "inference_calls": 0,
+      "gpu_minutes": 0,
+      "api_usd": 0,
+      "vertex_usd": 0,
+      "process_exit_code": 0
+    },
+    {
+      "task": "synthetic_compaction_ranges_20261022",
+      "arm": "compacted",
+      "state": "PASS",
+      "attempt": 1,
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "adk-eval-core": "0.1.0",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4"
+      },
+      "agent_seconds": 2.512057048999999,
+      "agent_error": null,
+      "patch_sha256": "2148ae6f8e8685200ece79796bcbb4175caf7995b69015917c73e321b7fe31d1",
+      "patch_nonempty": true,
+      "verdict": {
+        "resolved": true,
+        "test_exit_code": 0,
+        "has_error": false,
+        "summary_counts": [
+          "6 passed"
+        ],
+        "collection_error": false,
+        "test_output_sha256": "6feaddecf0a5c2717327494302196721aa8b2c24cd52bad83a2742dd89741361"
+      },
+      "seconds": 3.9774363800000003,
+      "condition": "bounded",
+      "scripted_backend_requests": 6,
+      "actual_compaction_requests": 1,
+      "setup_calls": 20,
+      "source_tool_ids_in_first_request": [],
+      "visible_source_paths": [
+        "advisory.py",
+        "channels.py",
+        "notes/compat_10.txt",
+        "notes/compat_11.txt",
+        "notes/compat_12.txt",
+        "notes/compat_13.txt",
+        "packets.py",
+        "tests/test_delivery.py"
+      ],
+      "first_carry_paths": [
+        "packets.py",
+        "packets.py",
+        "channels.py",
+        "advisory.py",
+        "tests/test_delivery.py"
+      ],
+      "first_carry_ranges": [
+        {
+          "path": "packets.py",
+          "start_line": 166,
+          "end_line": 170,
+          "total_lines": 345,
+          "extent": "range",
+          "sha256": "46d0e5243b9dc33cec260eddf7130027f64fcf3749f1034383f442a51d3e374e"
+        },
+        {
+          "path": "packets.py",
+          "start_line": 173,
+          "end_line": 185,
+          "total_lines": 345,
+          "extent": "range",
+          "sha256": "05521d5fb05d5ce783b48bc58e631b195934e028e23c25b972b6bf5c51a211d1"
+        },
+        {
+          "path": "channels.py",
+          "start_line": 165,
+          "end_line": 174,
+          "total_lines": 334,
+          "extent": "range",
+          "sha256": "f1489a47b75cdf7eb39ceef02919cefb0b2547783058e950b4204e187fa45fd7"
+        },
+        {
+          "path": "advisory.py",
+          "start_line": 1,
+          "end_line": 14,
+          "total_lines": 14,
+          "extent": "whole_file",
+          "sha256": "8286fd872dc20096359a8c84f7988a8a1be62129c0c871810f8499bfcbcfc78f"
+        },
+        {
+          "path": "tests/test_delivery.py",
+          "start_line": 1,
+          "end_line": 45,
+          "total_lines": 45,
+          "extent": "whole_file",
+          "sha256": "1efc5ec4c0b4e7eb7ab2848d8d515cef94a730c1160723d17cdd39110c584335"
+        }
+      ],
+      "max_carry_chars": 3662,
+      "max_blocks_per_request": 1,
+      "stale_carry_absent_after_mutation": true,
+      "transport_errors": 0,
+      "fake_errors": [],
+      "inference_calls": 0,
+      "gpu_minutes": 0,
+      "api_usd": 0,
+      "vertex_usd": 0,
+      "process_exit_code": 0,
+      "all_carried_text_exact": true,
+      "no_unseen_padding_carried": true,
+      "packets_disjoint_ranges_preserved": true
+    }
+  ],
+  "meaning": "Scripted source-availability contract only; no inference, no model win/loss claim",
+  "all_owned_cpu_endpoints_closed": true,
+  "inference_calls": 0,
+  "owned_gpu_minutes": 0,
+  "vertex_usd": 0
+}

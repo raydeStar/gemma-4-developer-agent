@@ -1,0 +1,91 @@
+{
+ "config": {
+  "mode": "bench",
+  "task_source": "heldout",
+  "patch_validation": true,
+  "tasks": [
+   "sqlfluff_3411"
+  ],
+  "bundles": [
+   "gold",
+   "empty"
+  ],
+  "max_bench_minutes": 90,
+  "heldout_work": "/content/heldout-runtime",
+  "sandbox_root": "/content/heldout-sandboxes",
+  "note": "2026-10-14 CPU control of the .pth src-shim fix: gold must resolve, empty must not. No model.",
+  "patch_network_isolation": true,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true
+ },
+ "runs": [
+  {
+   "task_id": "sqlfluff_3411",
+   "resolved": true,
+   "status": "SUCCESS",
+   "duration_seconds": 42.98411751000003,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "sqlfluff/sqlfluff",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 0,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "sqlfluff_3411",
+   "bundle": "gold",
+   "wall_seconds": 43.09565868699997,
+   "observations": [
+    {
+     "tests": 112,
+     "failures": 0,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/sqlfluff_3411/bin/python"
+  },
+  {
+   "task_id": "sqlfluff_3411",
+   "resolved": false,
+   "status": "SUCCESS",
+   "duration_seconds": 43.71227269400015,
+   "cost_usd": 0.0,
+   "total_tokens": 0,
+   "total_llm_calls": 0,
+   "error_message": null,
+   "trace_path": null,
+   "metadata": {},
+   "repo": "sqlfluff/sqlfluff",
+   "test_output": "[removed: competition task data]",
+   "test_exit_code": 1,
+   "trace": null,
+   "tool_calls": 0,
+   "task_index": null,
+   "task": "sqlfluff_3411",
+   "bundle": "empty",
+   "wall_seconds": 43.92397237,
+   "observations": [
+    {
+     "tests": 112,
+     "failures": 2,
+     "errors": 0,
+     "command": "[removed: competition task data]"
+    }
+   ],
+   "host_python": "/content/heldout-runtime/envs/sqlfluff_3411/bin/python"
+  }
+ ],
+ "cpu_only": true,
+ "python": "/content/heldout-runtime/envs/sqlfluff_3411/bin/python",
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ }
+}

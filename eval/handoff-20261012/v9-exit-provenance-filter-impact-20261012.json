@@ -1,0 +1,43 @@
+{
+  "at_utc": "2026-10-12T18:38:21.751811+00:00",
+  "state": "COUNTERFACTUAL_DATA_QUALITY_IMPACT_ONLY",
+  "groups": {
+    "requires_exit_provenance_review": {
+      "examples": 124,
+      "explicit_edit_error_observations": 6,
+      "examples_with_edit_errors": 5,
+      "simple_search_exit1_empty_observations": 2,
+      "examples_with_empty_search": 2,
+      "by_source": {
+        "scale": 124
+      }
+    },
+    "unaffected_by_this_specific_filter": {
+      "examples": 103,
+      "explicit_edit_error_observations": 4,
+      "examples_with_edit_errors": 2,
+      "simple_search_exit1_empty_observations": 0,
+      "examples_with_empty_search": 0,
+      "by_source": {
+        "own": 31,
+        "oswe": 70,
+        "scale": 2
+      }
+    }
+  },
+  "caveats": [
+    "No rows were removed, relabeled or admitted into a new training dataset.",
+    "Unaffected by this filter does not mean verified training quality; own-source provenance and unmatched directory conversions need separate review.",
+    "Removing uncertain rows may worsen recovery coverage; recover authoritative metadata or gather verified replacement trajectories instead of assuming the smaller subset is a finished dataset."
+  ],
+  "inputs": [
+    {
+      "path": "eval/handoff-20261012/v9-source-exit-code-audit-20261012.json",
+      "sha256": "0e8f6bbf7372ffca1dcaeef97f3c06c5d4d4f66fa38b958cea791dd802c5b643"
+    },
+    {
+      "path": "eval/handoff-20261012/v9-recovery-transition-audit-20261012-r2.json",
+      "sha256": "b37a9657052d9fb751548cb58e96634258a42b4f083ef89ecf5a1e2a0f69c06c"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "at_utc": "2026-10-12T22:02:41.305432+00:00",
+  "state": "PREFLIGHT_CODE_ERROR_ADJUDICATED_NO_TASK_RETRY",
+  "instance_id": "frictionlessdata_frictionless-py_pr1047",
+  "failure_stage": "Image identity check before any task container",
+  "cause": "Frozen runner assumed Docker Id equals the config digest. This engine returns the manifest digest.",
+  "historical_attempt_unchanged": true,
+  "corrected_metadata_check": {
+    "state": "PULLED_IMAGE_METADATA_MATCHES",
+    "docker_image_id": "sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+    "image_id_kind": "manifest",
+    "manifest_digest": "sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+    "config_digest": "sha256:a567c7a6d72891ab8e61fdae7047554ac7858d89894377b811a01cf8665e752a",
+    "rootfs_diff_ids": [
+      "sha256:0e9c0d844f6d4a687f708198121d012754eb997e0726b7a8cfb8e2ba888bf98f"
+    ],
+    "reported_bytes": 1033309329,
+    "reported_size_is_not_a_physical_disk_bound": true,
+    "environment_controls_verified": false
+  },
+  "unit_tests": {
+    "environment_control_patch_filter": 3,
+    "new_image_identity_check": 3,
+    "failures": 0
+  },
+  "scheduled_control_arms": 2,
+  "started_control_arms": 0,
+  "task_test_invocations": 0,
+  "containers_created": 0,
+  "remaining_owned_containers": [],
+  "registry_layers_downloaded": 1,
+  "compressed_layer_bytes": 1033307580,
+  "free_c_drive_bytes": 100663160832,
+  "gpu_calls": 0,
+  "model_calls": 0,
+  "paid_calls": 0,
+  "training": false,
+  "owner_gpu_hold": "Active until affirmative owner release. No timer restart.",
+  "environment_verified": false,
+  "campaign_launchable": false,
+  "next": "Use corrected image identity binding in a separately frozen runner for untouched scheduled tasks. Preserve this stopped attempt; no automatic retry or replacement.",
+  "bindings": {
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/plan.json": "fb3152ef6d9674d038b1c1122f1ad0a8f095f6e8f629f8b500c00e6ad9c33213",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/execution-start.json": "96362216eaa9ff456b83bb6aac08dce9c0944ffb422037284ce5a96d43857208",
+    "eval/lora/recovery-review-20261012/prospective-roster/initial-controls-frictionless1047-r1/failure.json": "37b6eea3850b8a0373a6a5368b7a9fcbe8b2a203bb3cfe94cd5de340c540ecbc",
+    "eval/lora/recovery-review-20261012/prospective-roster/image-identities/frictionlessdata_frictionless-py_pr1047.manifest.json": "1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+    "eval/lora/recovery-review-20261012/prospective-roster/environment-metadata/frictionlessdata_frictionless-py_pr1047.json": "e82458330b2735ae99ea7801214a538662adf0d9177b73262d0629acd5471950",
+    "dev/lora/adjudicate_initial_control_20261012.py": "b8cf8054999995a43d2790672163f3a567e7359bf39085903cae385feaf46c68",
+    "dev/lora/collection_image_identity.py": "88a6fd94633f3b5f8edf7a95601221a216ce0bdbec30b417c7652868e7ccd8ac",
+    "dev/lora/test_collection_image_identity.py": "60a8928bb42f49b87a6a2264c76033e4e21aeaa2f497427fcd91be73c648aa75"
+  }
+}

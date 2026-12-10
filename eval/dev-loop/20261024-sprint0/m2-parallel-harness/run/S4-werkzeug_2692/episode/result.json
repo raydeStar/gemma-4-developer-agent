@@ -1,0 +1,43 @@
+{
+  "task": "werkzeug_2692",
+  "scenario": "S4-werkzeug_2692",
+  "state": "PASS",
+  "budget": {
+    "timeout_seconds": 240,
+    "max_tool_calls": 48,
+    "max_time_minutes": 8,
+    "max_turns": 120
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "litellm": "1.82.4"
+  },
+  "agent_start_epoch": 1792853298.253744,
+  "agent_end_epoch": 1792853466.3990307,
+  "agent_seconds": 175.8401819679999,
+  "agent_error": null,
+  "live_tasks_at_return": [
+    "<coroutine object LoggingWorker._worker_loop at 0x7e71e7ea1e40>"
+  ],
+  "live_tasks_after_20s": [
+    "<coroutine object LoggingWorker._worker_loop at 0x7e71e7ea1e40>"
+  ],
+  "trace_saved": true,
+  "patch_sha256": "945549e0d5478d1943af4c738a777ba583db334399551f6671a6139634a75633",
+  "patch_nonempty": true,
+  "patch_files": [
+    "src/werkzeug/urls.py"
+  ],
+  "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+      "72 passed"
+    ]
+  },
+  "seconds": 199.406445835
+}

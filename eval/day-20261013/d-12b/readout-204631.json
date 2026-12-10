@@ -1,0 +1,918 @@
+{
+  "at_utc": "2026-10-13T20:46:03.763361+00:00",
+  "task_count": 54,
+  "definitions": {
+    "repeated": "Every exact tool-name/argument duplicate after the first within a task, including legitimate repeated diagnostics.",
+    "invalid": "Unknown tool or arguments rejected by the exact exported schema. Not every runtime tool failure is an invalid call; trace-missing/protocol-only events are not silently counted as zero."
+  },
+  "limitations": [
+    "31B preserved from A, not contemporaneous with D.",
+    "Single 12B arm reduces serving load from up to 6 to 3 requests; single-task SQL groups from 2 to 1.",
+    "54-task roster may not finish within the cap; all missing/incomplete/error rows remain visible.",
+    "Reused development panel, not untouched validation; no training from these traces.",
+    "A100 results do not establish hosted L4 timing or promotion."
+  ],
+  "control_31b": {
+    "bundle": "v4-editguard",
+    "scheduled": 54,
+    "returned": 54,
+    "missing": [],
+    "resolved": 9,
+    "timeouts": 13,
+    "outcomes": {
+      "FAIL": 32,
+      "FAIL_TIMEOUT": 13,
+      "PASS": 9
+    },
+    "trace_coverage": 54,
+    "trace_calls": 1567,
+    "schema_invalid_calls": 88,
+    "identical_repeated_calls": 216,
+    "rows": [
+      {
+        "task": "marshmallow_1702",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 309.6,
+        "llm_calls": 27,
+        "trace_counters": {
+          "trace_calls": 26,
+          "identical_repeated_calls": 2,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "765634deb2d046936c130a5aee103144d2df1015d6c9be4728727902321307da"
+      },
+      {
+        "task": "marshmallow_1810",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 417.2,
+        "llm_calls": 41,
+        "trace_counters": {
+          "trace_calls": 40,
+          "identical_repeated_calls": 8,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "158fec15cae289c938395b973cdd9ddf86eb81a963152ffe288d8a4d5879c339"
+      },
+      {
+        "task": "marshmallow_1524",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 490.0,
+        "llm_calls": 55,
+        "trace_counters": {
+          "trace_calls": 55,
+          "identical_repeated_calls": 25,
+          "schema_invalid_calls": 25,
+          "invalid_reasons": {
+            "argument_schema": 25
+          }
+        },
+        "trace_sha256": "d3ae91f08e99a28ed624aa24f5710629938d4ce229c6e7929e7cafdbccb42aad"
+      },
+      {
+        "task": "pvlib_1160",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 368.6,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "d53edf30d0abb3b4c596568bec1ecc61bb1324d12dd5a429a965106fc694f9d2"
+      },
+      {
+        "task": "pvlib_1140",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 437.5,
+        "llm_calls": 38,
+        "trace_counters": {
+          "trace_calls": 37,
+          "identical_repeated_calls": 4,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "ba6b9db025baa8557600d864e56495e69a171e262e8e323ba30636863a4a84cc"
+      },
+      {
+        "task": "pvlib_1154",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 498.5,
+        "llm_calls": 36,
+        "trace_counters": {
+          "trace_calls": 36,
+          "identical_repeated_calls": 14,
+          "schema_invalid_calls": 15,
+          "invalid_reasons": {
+            "argument_schema": 15
+          }
+        },
+        "trace_sha256": "527517c2838fbb60cc1f589382436257c8005822edb174bc6ea339fa7b34abcd"
+      },
+      {
+        "task": "pvlib_1165",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 410.9,
+        "llm_calls": 38,
+        "trace_counters": {
+          "trace_calls": 37,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "d6121e16cc5758ec063f97b6f8f250025701cbcfd6e023bbdc9a08ca568add2f"
+      },
+      {
+        "task": "pvlib_1193",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 493.8,
+        "llm_calls": 18,
+        "trace_counters": {
+          "trace_calls": 18,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "c7af9da935b5062a2d8a68cead59dc40be6c637118c920dc49160f2597e80ff6"
+      },
+      {
+        "task": "pvlib_1213",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 491.5,
+        "llm_calls": 14,
+        "trace_counters": {
+          "trace_calls": 14,
+          "identical_repeated_calls": 2,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "651ee378d8bdb4a54c6c157d4fddccf1489e49417285de0e15b8498b5cec9a8e"
+      },
+      {
+        "task": "pvlib_1224",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 108.6,
+        "llm_calls": 8,
+        "trace_counters": {
+          "trace_calls": 7,
+          "identical_repeated_calls": 0,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "572248485a519d4736742cb2e8caf92827669b9cac527d0d4b5a7335d27cbbd3"
+      },
+      {
+        "task": "pvlib_1349",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 320.8,
+        "llm_calls": 20,
+        "trace_counters": {
+          "trace_calls": 19,
+          "identical_repeated_calls": 3,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "ea361593273d57b0dad6e636f22639960a578fac51a470867aef3565958582d1"
+      },
+      {
+        "task": "pvlib_1218",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 496.8,
+        "llm_calls": 33,
+        "trace_counters": {
+          "trace_calls": 33,
+          "identical_repeated_calls": 2,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "13e2ab1b707bac3513052beb943b13bad8c073540da9c21850a3056c7791633b"
+      },
+      {
+        "task": "pvlib_1589",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 311.2,
+        "llm_calls": 20,
+        "trace_counters": {
+          "trace_calls": 19,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "709e475c239e9eac10e3f8c596737bddf6424c0a5ade8ff9839fce658da4a33f"
+      },
+      {
+        "task": "pvlib_1653",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 311.1,
+        "llm_calls": 8,
+        "trace_counters": {
+          "trace_calls": 7,
+          "identical_repeated_calls": 0,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "1e51a976e3226893d9c06d047903f027ce1d79f7e5d69c88bf54a5bb67e8fbf1"
+      },
+      {
+        "task": "pvlib_1606",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 491.2,
+        "llm_calls": 11,
+        "trace_counters": {
+          "trace_calls": 11,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "723d48b035b34d02ebcfe835836bdeca1f2a5d24ca7900a295ed9705565a9bd2"
+      },
+      {
+        "task": "pvlib_1707",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 485.8,
+        "llm_calls": 13,
+        "trace_counters": {
+          "trace_calls": 13,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "afbbcaef7b61fc3e117348bebfef669001de5811b08f05e17dc1a9bcd5a17b66"
+      },
+      {
+        "task": "pvlib_1737",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 493.2,
+        "llm_calls": 19,
+        "trace_counters": {
+          "trace_calls": 19,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "11b32f3d701d3d10098fabbc4a364e8e90424a7a4dc9d3a96a8f3b8436815ac8"
+      },
+      {
+        "task": "pvlib_1738",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 485.6,
+        "llm_calls": 14,
+        "trace_counters": {
+          "trace_calls": 14,
+          "identical_repeated_calls": 0,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "32620ab5e4ad60082f75737b0f8e8216b3014da3459210f68421fb1b08e563d9"
+      },
+      {
+        "task": "pvlib_1782",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 493.5,
+        "llm_calls": 52,
+        "trace_counters": {
+          "trace_calls": 52,
+          "identical_repeated_calls": 29,
+          "schema_invalid_calls": 28,
+          "invalid_reasons": {
+            "argument_schema": 28
+          }
+        },
+        "trace_sha256": "bc5220163954a9101a542bec6baff2dd150a5f6c2f3627824564650f9ccd9ac7"
+      },
+      {
+        "task": "pvlib_1832",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 449.3,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 6,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "9a57ceeb8bdff606138e33e19c93409f904924281c45e89d6501c9cd56e14ea8"
+      },
+      {
+        "task": "pvlib_1852",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 333.5,
+        "llm_calls": 30,
+        "trace_counters": {
+          "trace_calls": 29,
+          "identical_repeated_calls": 0,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "461188a32ed45b7ed967f0cda4ab8d861b252bda0117587c6e3d36d3664a4a46"
+      },
+      {
+        "task": "pydicom_1050",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 341.7,
+        "llm_calls": 28,
+        "trace_counters": {
+          "trace_calls": 27,
+          "identical_repeated_calls": 6,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "f2dba9e9c2f90e4e0fea579b85d71251be1be57f445f5d42847b5fe24d593c9e"
+      },
+      {
+        "task": "pydicom_1000",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 433.4,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 3,
+          "schema_invalid_calls": 1,
+          "invalid_reasons": {
+            "argument_schema": 1
+          }
+        },
+        "trace_sha256": "9808fa40329191050bdc9db8e12124edc66eca130102dd1eac4b8db89c38dc61"
+      },
+      {
+        "task": "pydicom_1033",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 491.8,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 5,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "1e2daa6c211adb5b2a8907c93381c6884ede287a69240036ab7d5be053eb005a"
+      },
+      {
+        "task": "pydicom_1139",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 343.7,
+        "llm_calls": 30,
+        "trace_counters": {
+          "trace_calls": 29,
+          "identical_repeated_calls": 8,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "8a7de7ccdba2a4d98c27c8905b035cdb4827493f7430f0d3fcf75e6c42e409c9"
+      },
+      {
+        "task": "pydicom_1413",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 412.7,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 37,
+          "identical_repeated_calls": 3,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "a8fce01d49c9ee3272b9721d7f3f92382435c165d2c5658ef93e465a786ac2be"
+      },
+      {
+        "task": "pydicom_800",
+        "outcome": "PASS",
+        "resolved": true,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 309.9,
+        "llm_calls": 13,
+        "trace_counters": {
+          "trace_calls": 12,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "be77c513dc56067fc88c5187fe0487c7c3631419d4d1d8da77d0cab4b29d855b"
+      },
+      {
+        "task": "pydicom_793",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 434.6,
+        "llm_calls": 31,
+        "trace_counters": {
+          "trace_calls": 30,
+          "identical_repeated_calls": 3,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "f0d97eb9b26b5f171fd41530f7c5b03caa0c3c637bd4386e0188482549a1f09a"
+      },
+      {
+        "task": "pydicom_900",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 258.2,
+        "llm_calls": 20,
+        "trace_counters": {
+          "trace_calls": 19,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "ab72be9eee2f40fcd16e77fbe708269878e23e5944576f5c5e582a976623911e"
+      },
+      {
+        "task": "pydicom_901",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 175.1,
+        "llm_calls": 13,
+        "trace_counters": {
+          "trace_calls": 12,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "dfebd24c92320247df0a6240ef9f3455fdf223120a9e8052db314546c34d5b72"
+      },
+      {
+        "task": "pydicom_816",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 489.2,
+        "llm_calls": 35,
+        "trace_counters": {
+          "trace_calls": 35,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "4b23c7625a19ccf858db01da0695e075f921fdafc15e8952ded04e43b1d47872"
+      },
+      {
+        "task": "pydicom_933",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 484.0,
+        "llm_calls": 43,
+        "trace_counters": {
+          "trace_calls": 42,
+          "identical_repeated_calls": 13,
+          "schema_invalid_calls": 12,
+          "invalid_reasons": {
+            "argument_schema": 12
+          }
+        },
+        "trace_sha256": "24f727d0a3d434d730522dfe8f7689130e6d117d65a8eab00a68f9c8404d8bb2"
+      },
+      {
+        "task": "pydicom_938",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 489.1,
+        "llm_calls": 38,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 2,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "79bc769cf96f15e48d2a440cf6c993cf4f5abd0651be272168a0c9c2ee16ba61"
+      },
+      {
+        "task": "pydicom_958",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 489.3,
+        "llm_calls": 23,
+        "trace_counters": {
+          "trace_calls": 23,
+          "identical_repeated_calls": 0,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "bd81f67bd26c00ccc05a4b0e23c041a681abf2002e21816cb698d30fc81e9632"
+      },
+      {
+        "task": "pydicom_965",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 276.9,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 2,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "a186f2dfbb5154649481965c46b7d2bd24cf21aa63ca0bf0fa37d3dc3eb8745b"
+      },
+      {
+        "task": "pydicom_996",
+        "outcome": "FAIL_TIMEOUT",
+        "resolved": false,
+        "timeout": true,
+        "error_message": "Agent exceeded session timeout (8.0 min)",
+        "wall_seconds": 489.7,
+        "llm_calls": 33,
+        "trace_counters": {
+          "trace_calls": 32,
+          "identical_repeated_calls": 3,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "192b98ee66e4b97b8d7099545171b2e4d0e69901a801bdc2f3a0964ed1ad0174"
+      },
+      {
+        "task": "sqlfluff_2419",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 123.8,
+        "llm_calls": 17,
+        "trace_counters": {
+          "trace_calls": 16,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "2c557e4368c12b7b12d6f38dd6c1a484c578e73c754be8e67d374a8773b98886"
+      },
+      {
+        "task": "sqlfluff_2509",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 255.0,
+        "llm_calls": 37,
+        "trace_counters": {
+          "trace_calls": 36,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "f36dd93d40183375c1057c690a7e4277ea5cad7e33425255f7df7624fbcbd5b4"
+      },
+      {
+        "task": "sqlfluff_2573",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 472.7,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 5,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "e2a2c9d7aa67a7bac47ce28b6da5e3f45eaa3987660d0199b2f272221fd6e429"
+      },
+      {
+        "task": "sqlfluff_2625",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 308.9,
+        "llm_calls": 33,
+        "trace_counters": {
+          "trace_calls": 32,
+          "identical_repeated_calls": 3,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "1ef8014a3a661c0c09f194077bb9846970e1e030f9837da2cb3e716c3b624b94"
+      },
+      {
+        "task": "sqlfluff_2641",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 301.7,
+        "llm_calls": 38,
+        "trace_counters": {
+          "trace_calls": 37,
+          "identical_repeated_calls": 4,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "202dbbaf657c81d4aff86ee81d798047856c521a44082e8824a939b390ffb98a"
+      },
+      {
+        "task": "sqlfluff_2998",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 388.7,
+        "llm_calls": 36,
+        "trace_counters": {
+          "trace_calls": 35,
+          "identical_repeated_calls": 4,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "e260cf8190184d9fc882fd23af0af637bcd48a9ee2be733bee6b4c6a1e3b06f6"
+      },
+      {
+        "task": "sqlfluff_3354",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 338.7,
+        "llm_calls": 36,
+        "trace_counters": {
+          "trace_calls": 35,
+          "identical_repeated_calls": 9,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "030244fdb0cd5182759669aaf7a2324fc75695ae0f1025cea35c644bf989e81b"
+      },
+      {
+        "task": "sqlfluff_3411",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 118.5,
+        "llm_calls": 18,
+        "trace_counters": {
+          "trace_calls": 17,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "4a1333b511d8df22a1ef9a1812e3e0b8d533af612eec1d0c19d86b430fe20959"
+      },
+      {
+        "task": "sqlfluff_3435",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 344.9,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 6,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "a9add49db18c05a15feb69a653ee8a59b434eca6884d668fca8b803b1eea5247"
+      },
+      {
+        "task": "sqlfluff_4041",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 251.0,
+        "llm_calls": 29,
+        "trace_counters": {
+          "trace_calls": 28,
+          "identical_repeated_calls": 2,
+          "schema_invalid_calls": 1,
+          "invalid_reasons": {
+            "argument_schema": 1
+          }
+        },
+        "trace_sha256": "7758e475374ce4d33d24d2b23f396955d01538b45ffd227ac338d2ba9efaea1f"
+      },
+      {
+        "task": "sqlfluff_4051",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 293.5,
+        "llm_calls": 29,
+        "trace_counters": {
+          "trace_calls": 28,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "c312e65f1b61648c4c575a39922a4a714bc086fcbc63da0e14cba8192141b7f1"
+      },
+      {
+        "task": "sqlfluff_4151",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 84.5,
+        "llm_calls": 14,
+        "trace_counters": {
+          "trace_calls": 13,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "1aa585d0ba3997884247417353ce27d53ad789c003253a0c634c19356ed90a64"
+      },
+      {
+        "task": "sqlfluff_4753",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 82.5,
+        "llm_calls": 20,
+        "trace_counters": {
+          "trace_calls": 19,
+          "identical_repeated_calls": 2,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "e3fcce405cc36330432b1d373f7cc50d161cf7d7fd7fcd72705cc911eb935a35"
+      },
+      {
+        "task": "sqlfluff_4778",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 280.9,
+        "llm_calls": 44,
+        "trace_counters": {
+          "trace_calls": 43,
+          "identical_repeated_calls": 6,
+          "schema_invalid_calls": 5,
+          "invalid_reasons": {
+            "argument_schema": 5
+          }
+        },
+        "trace_sha256": "6a6f0506b22c1788ae42454a66c1ee5318dc288e6147c7f31dddd6ced63f458d"
+      },
+      {
+        "task": "sqlfluff_4834",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 326.7,
+        "llm_calls": 27,
+        "trace_counters": {
+          "trace_calls": 26,
+          "identical_repeated_calls": 4,
+          "schema_invalid_calls": 1,
+          "invalid_reasons": {
+            "argument_schema": 1
+          }
+        },
+        "trace_sha256": "db2325f230a597617f21818742755c6c0664a0cc349b1935b6cfaf6bdbadb53e"
+      },
+      {
+        "task": "sqlfluff_4997",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 437.2,
+        "llm_calls": 38,
+        "trace_counters": {
+          "trace_calls": 37,
+          "identical_repeated_calls": 8,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "2e329569571d2760465a7a2329557e1c9fadcf4c75c47632bff15f330e5196f9"
+      },
+      {
+        "task": "sqlfluff_5074",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 249.2,
+        "llm_calls": 40,
+        "trace_counters": {
+          "trace_calls": 39,
+          "identical_repeated_calls": 1,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "1a5e5ac5b0ec08c3ebe01f39e4ff500d0bbc844fbfb92403cb9cf89651d92ec6"
+      },
+      {
+        "task": "sqlfluff_5206",
+        "outcome": "FAIL",
+        "resolved": false,
+        "timeout": false,
+        "error_message": null,
+        "wall_seconds": 272.4,
+        "llm_calls": 39,
+        "trace_counters": {
+          "trace_calls": 38,
+          "identical_repeated_calls": 3,
+          "schema_invalid_calls": 0,
+          "invalid_reasons": {}
+        },
+        "trace_sha256": "63fb5a8c9e24a93c53d67b869ca8d6cb0c8a6f863698b9c23542068dd7810e57"
+      }
+    ],
+    "source_hashes": {
+      "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/day-20261013/colab-attempt2-return-v12/summary.json": "d9135cbd6cc048ae927ceb046500fe9b4ccadb83dbba1ab343bec727a36fd664",
+      "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/eval/day-20261013/colab-completion-evidence-v13/summary.json": "1a56fc082d2b98e31791d7268222b0154defcc9621855ff2ea3bc3958133d5d3"
+    }
+  }
+}

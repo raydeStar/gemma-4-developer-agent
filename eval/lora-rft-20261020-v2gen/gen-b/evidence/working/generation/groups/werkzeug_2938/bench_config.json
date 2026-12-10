@@ -1,0 +1,27 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-lora-rft-v2gen-20261020",
+  "heldout_dir": "/content/lora-pool",
+  "heldout_work": "/content/heldout-runtime",
+  "tasks": [
+    "werkzeug_2938"
+  ],
+  "bundles": [
+    "v2-b"
+  ],
+  "concurrency": 2,
+  "task_parallel": 3,
+  "group_parallel": 6,
+  "time_scale": 1.6,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "max_bench_minutes": 460,
+  "note": "LoRA RFT generation with ext-budgetaware-v2 (Igor Zharov, Apache 2.0, public 0.22), 2 attempts/task via byte-identical copies v2-a/v2-b. Volume run, not parity; no promotion. Each Vertex job runs one copy (launch_a.py / launch_b.py override bundles and group_parallel=6: 6 tasks x 1 arm = 6 streams). Both copies together (group_parallel 3 x 2 arms) is also 6 streams.",
+  "vllm_extra_args": [],
+  "_bench_deadline": 1792565988.9530919,
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2"
+  }
+}

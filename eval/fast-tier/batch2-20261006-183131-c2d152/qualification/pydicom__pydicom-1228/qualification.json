@@ -1,0 +1,134 @@
+{
+  "instance_id": "pydicom__pydicom-1228",
+  "repo": "pydicom/pydicom",
+  "base_commit": "8112bb69bfc0423c3a08cb89e7960defbe7237bf",
+  "version": "2.0",
+  "image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1228:latest",
+  "validation_eligible": false,
+  "exclusion_reason": null,
+  "qualification": "CONTROL_ERROR",
+  "preparation_error": null,
+  "conditions": {
+    "gold": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pydicom__pydicom-1228",
+      "condition": "gold",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T02:00:26.501483+00:00",
+      "image_id": "sha256:7eaae4035199b99f58cc02fbb4ef459e505aee432fc2531c3a876134572d5b01",
+      "root_causes": [
+        "NO_TEST_COMMAND_RECEIPT",
+        "NO_JUNIT_CASES",
+        "MISSING_REQUIRED_TEST_IDENTITIES_UNDERLYING_CAUSE_UNRESOLVED"
+      ],
+      "resolved": null,
+      "test_exit_code": 1,
+      "executed_cases": 0,
+      "missing_required_count": 22,
+      "required_f2p_statuses": [
+        null
+      ],
+      "required_p2p_statuses": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "error_sha256": "b1ab60e9c5b38ad1c546987e9fd7fcc6a410547bd93ba6f07248889384d224cd",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "framework_formatter_sha256": "d37f635e80d83ad5dff096a66daebdf737b0c2e7bf09839526fa90d1afe1c119",
+      "failure_details": {
+        "test_exit_code": 1,
+        "pytest_events": [],
+        "junit_present": false,
+        "missing_required": 22
+      },
+      "verifier_sha256": "5602f33acb49062de8e99073199745679d86445297be9dd075ccec60c41b60dd",
+      "cleanup_verified": true
+    },
+    "empty": {
+      "label": "TIER1-PROXY",
+      "instance_id": "pydicom__pydicom-1228",
+      "condition": "empty",
+      "status": "ERROR",
+      "model_calls": 0,
+      "started_utc": "2026-10-07T02:00:46.005646+00:00",
+      "image_id": "sha256:7eaae4035199b99f58cc02fbb4ef459e505aee432fc2531c3a876134572d5b01",
+      "root_causes": [
+        "NO_TEST_COMMAND_RECEIPT",
+        "NO_JUNIT_CASES",
+        "MISSING_REQUIRED_TEST_IDENTITIES_UNDERLYING_CAUSE_UNRESOLVED"
+      ],
+      "resolved": null,
+      "test_exit_code": -1,
+      "executed_cases": 0,
+      "missing_required_count": 22,
+      "required_f2p_statuses": [
+        null
+      ],
+      "required_p2p_statuses": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "error_sha256": "9447e3c52c858e49e76f602d1f021043207823d25d4fa6fa474ddff42aa877a3",
+      "failure_class": "QUALIFICATION_PLUMBING",
+      "framework_formatter_sha256": "d37f635e80d83ad5dff096a66daebdf737b0c2e7bf09839526fa90d1afe1c119",
+      "failure_details": {
+        "test_exit_code": -1,
+        "pytest_events": [],
+        "junit_present": false,
+        "missing_required": 22
+      },
+      "verifier_sha256": "5602f33acb49062de8e99073199745679d86445297be9dd075ccec60c41b60dd",
+      "cleanup_verified": true
+    }
+  },
+  "binding": {
+    "image_id": "sha256:7eaae4035199b99f58cc02fbb4ef459e505aee432fc2531c3a876134572d5b01",
+    "registry_digests": [
+      "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1228@sha256:7eaae4035199b99f58cc02fbb4ef459e505aee432fc2531c3a876134572d5b01"
+    ],
+    "source_sha256": "06720ac53b8db1cd373e32cf55d3135b1d3385d0a3086a28ca788d9feb2f75e6",
+    "control_sha256": "1dc2fa3e286a93dde0ada4c11304522c6cd5004826ab940d5b2227165a808ab7",
+    "source_tree": "5ade8be33002242440fa35e08cf85f609d6cb1b5",
+    "error_code": null,
+    "error_type": null
+  }
+}

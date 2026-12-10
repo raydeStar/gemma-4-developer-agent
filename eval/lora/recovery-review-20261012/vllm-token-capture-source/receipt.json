@@ -1,0 +1,22 @@
+{
+  "at_utc": "2026-10-12T21:14:22.590000+00:00",
+  "tag": "v0.19.1",
+  "commit": "b1388b1fbf5aaef47937fabe98931211684666a6",
+  "sources": [
+    {
+      "path": "vllm/entrypoints/openai/chat_completion/protocol.py",
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/b1388b1fbf5aaef47937fabe98931211684666a6/vllm/entrypoints/openai/chat_completion/protocol.py",
+      "sha256": "1a2492bdb99e944ca177853496408a2a00d578bb2fa51c6e49241567d6601a82",
+      "bytes": 34428
+    },
+    {
+      "path": "vllm/entrypoints/openai/chat_completion/serving.py",
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/b1388b1fbf5aaef47937fabe98931211684666a6/vllm/entrypoints/openai/chat_completion/serving.py",
+      "sha256": "1f60379d22c80bbea2580ff6674ea679f932af401c7934c786ded98682e91f24",
+      "bytes": 81311
+    }
+  ],
+  "finding": "Request return_token_ids selects prompt_token_ids and per-choice output.token_ids in upstream chat completion response, including automatic tool parsing branches.",
+  "boundary": "Source inspection only. Exact deployed wheel and transport preservation still need verification; no server started or live generation made.",
+  "next_test": "Capture provider response body before ADK/LiteLLM normalizes it; require nonempty prompt/output token-id arrays and bind them to the exact request and tokenizer."
+}

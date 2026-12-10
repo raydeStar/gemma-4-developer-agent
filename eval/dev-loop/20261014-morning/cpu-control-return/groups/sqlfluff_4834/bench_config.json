@@ -1,0 +1,19 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "patch_validation": true,
+  "tasks": [
+    "sqlfluff_4834"
+  ],
+  "bundles": [
+    "gold",
+    "empty"
+  ],
+  "max_bench_minutes": 90,
+  "heldout_work": "/content/heldout-runtime",
+  "sandbox_root": "/content/heldout-sandboxes",
+  "note": "2026-10-14 CPU control of the .pth src-shim fix: gold must resolve, empty must not. No model.",
+  "patch_network_isolation": true,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true
+}

@@ -1,0 +1,140 @@
+[
+ {
+  "at": "2026-11-20 15:33:43 UTC",
+  "step": "quota",
+  "left": 11.96,
+  "need": 6.43,
+  "cap_minutes": 185
+ },
+ {
+  "at": "2026-11-20 15:33:44 UTC",
+  "step": "idle",
+  "running": []
+ },
+ {
+  "at": "2026-11-20 15:33:45 UTC",
+  "step": "check",
+  "command": "python eval/dev-loop/20261109-grid/stage_confirm.py v2r-t1024-c60 --check-only",
+  "returncode": 0,
+  "last_line": "8/8 ALL PASS"
+ },
+ {
+  "at": "2026-11-20 15:34:23 UTC",
+  "step": "publish",
+  "returncode": 0,
+  "tail": "[removed: competition task data]"
+ },
+ {
+  "at": "2026-11-20 15:34:28 UTC",
+  "step": "verify",
+  "attempt": 1,
+  "same": {
+   "queue.json": true,
+   "members.json": true
+  }
+ },
+ {
+  "at": "2026-11-20 15:34:32 UTC",
+  "step": "push",
+  "returncode": 0,
+  "version": 1,
+  "tail": "[removed: competition task data]"
+ },
+ {
+  "at": "2026-11-20 15:34:32 UTC",
+  "step": "status",
+  "state": "QUEUED",
+  "message": ""
+ },
+ {
+  "at": "2026-11-20 15:36:33 UTC",
+  "step": "status",
+  "state": "RUNNING",
+  "message": ""
+ },
+ {
+  "at": "2026-11-20 17:53:26 UTC",
+  "step": "status",
+  "state": "COMPLETE",
+  "message": ""
+ },
+ {
+  "at": "2026-11-20 17:56:47 UTC",
+  "step": "fetch",
+  "returncode": 0,
+  "folder": "eval\\dev-loop\\20261109-grid\\confirm-v2r-t1024-c60\\out-v1",
+  "run_roots": [
+   "eval\\dev-loop\\20261109-grid\\confirm-v2r-t1024-c60\\out-v1\\kaggle-l4-v2-reads60-vs-v2r-t1024-c60\\working\\full54"
+  ],
+  "tail": "[removed: competition task data]"
+ },
+ {
+  "at": "2026-11-20 17:57:21 UTC",
+  "step": "quota",
+  "left": 7.41,
+  "need": 6.43,
+  "cap_minutes": 185
+ },
+ {
+  "at": "2026-11-20 17:57:22 UTC",
+  "step": "idle",
+  "running": []
+ },
+ {
+  "at": "2026-11-20 17:57:27 UTC",
+  "step": "check",
+  "command": "python eval/dev-loop/20261109-grid/stage_confirm.py v2r-t1024-c60 --check-only",
+  "returncode": 0,
+  "last_line": "8/8 ALL PASS"
+ },
+ {
+  "at": "2026-11-20 17:58:06 UTC",
+  "step": "publish",
+  "returncode": 0,
+  "tail": "[removed: competition task data]"
+ },
+ {
+  "at": "2026-11-20 17:58:11 UTC",
+  "step": "verify",
+  "attempt": 1,
+  "same": {
+   "queue.json": true,
+   "members.json": true
+  }
+ },
+ {
+  "at": "2026-11-20 17:58:14 UTC",
+  "step": "push",
+  "returncode": 0,
+  "version": 2,
+  "tail": "[removed: competition task data]"
+ },
+ {
+  "at": "2026-11-20 17:58:15 UTC",
+  "step": "status",
+  "state": "QUEUED",
+  "message": ""
+ },
+ {
+  "at": "2026-11-20 18:00:15 UTC",
+  "step": "status",
+  "state": "RUNNING",
+  "message": ""
+ },
+ {
+  "at": "2026-11-20 20:17:03 UTC",
+  "step": "status",
+  "state": "COMPLETE",
+  "message": ""
+ },
+ {
+  "at": "2026-11-20 20:20:15 UTC",
+  "step": "fetch",
+  "returncode": 0,
+  "folder": "eval\\dev-loop\\20261109-grid\\confirm-v2r-t1024-c60\\out-v2",
+  "run_roots": [
+   "eval\\dev-loop\\20261109-grid\\confirm-v2r-t1024-c60\\out-v2\\kaggle-l4-v2-reads60-vs-v2r-t1024-c60\\working\\full54"
+  ],
+  "tail": "[removed: competition task data]"
+ }
+]

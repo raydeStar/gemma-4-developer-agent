@@ -1,0 +1,30 @@
+{
+  "verified_utc": "2026-10-12T13:26:23.111546+00:00",
+  "sources": {
+    "staff": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748428#3537307",
+    "cpu_kit": "https://www.kaggle.com/code/kimdonggyu1255/gemma-4-agent-instruments-kit",
+    "ceiling_guess": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748051#3537187"
+  },
+  "verified_browser_facts": [
+    "Ryan Holbrook 2026-10-12 11:05:43 UTC: scoring sees submitted patches, verification pytest fixed300s; same sandbox/different wheels.",
+    "Ryan Holbrook follow-up 12:36:41 UTC: eval_config applies while agent runs.",
+    "Ryan Holbrook 13:01:03 UTC: no network timeout delay during container setup; agent can run pytest.",
+    "Staff: tasks gold-fail/pass filtered and strong commercial agent solved or failed one assertion; no hidden content or identities disclosed.",
+    "Public CPU kit Version3 of3, published successful259.3s run; intro describes fingerprint/replay, not a controlled repair improvement. Code not executed.",
+    "Prompt ceiling author says guess; no controlled LoRA comparison supplied."
+  ],
+  "local_findings": {
+    "historical_archive_check": "morning-research-archive-check.json",
+    "live_verification": "swegemma.harness.verification verify_task uses config.harness.command_timeout_seconds at source line638",
+    "live_config": "EvalConfig maps timeout_seconds into HarnessLimits.command_timeout_seconds at lines179-192",
+    "current_proxy_verification_seconds": 240,
+    "heldout_v2_admission_seconds": 280,
+    "hosted_verification_seconds": 300
+  },
+  "decision": "Preserve active comparisons unchanged and explicitly report timeout/OS/wheels/hardware fidelity gaps. Inspect verification timeout outcomes in completed results. Separate verifier300s from agent command cap in the next independently frozen study; do not regrade or retry current outcomes automatically. Current guard, locate and probe-selected v9 priorities unchanged. No new GPU/research task requested.",
+  "unknown": [
+    "Causal explanation of B00 0.12 versus grounded0.05",
+    "Exact hosted thinking settings",
+    "Unfinished-task patch policy"
+  ]
+}

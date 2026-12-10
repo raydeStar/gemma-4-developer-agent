@@ -1,0 +1,65 @@
+{
+  "state": "INITIAL_CONTROLS_FINISHED",
+  "at_utc": "2026-10-12T22:45:47.055212+00:00",
+  "instance_id": "dbt-labs_dbt-common_pr323",
+  "rows": [
+    {
+      "arm": "empty",
+      "state": "FAIL",
+      "stage": "verification",
+      "passed": 74,
+      "failed": 8,
+      "expected": 82,
+      "subtest_counts": {
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0
+      },
+      "subtest_reports": 0,
+      "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+      "f2p_failed": 8,
+      "p2p_passed": 74,
+      "process_exit_code": 1,
+      "opaque_verdict_sha256": "cb588e6e610b403ecebd1225419eaf690c1210013d82d91b66707ac2f79eada1",
+      "container_id": "ff231cc942875ae5bac27a9a0c1883f14235c78865fcc25b0a18d269f2d7f94a",
+      "container_removed": true
+    },
+    {
+      "arm": "reference",
+      "state": "PASS",
+      "stage": "verification",
+      "passed": 82,
+      "failed": 0,
+      "expected": 82,
+      "subtest_counts": {
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0
+      },
+      "subtest_reports": 0,
+      "reason": "ALL_EXPECTED_TESTS_ACCOUNTED_FOR",
+      "f2p_failed": 0,
+      "p2p_passed": 74,
+      "process_exit_code": 0,
+      "opaque_verdict_sha256": "41b1f49ebaf9794944b7fa54bac2e5f52a4dda87208de6d5f056193ba2276d03",
+      "combined_control": {
+        "state": "INITIAL_CONTROLS_PASS",
+        "f2p_count": 8,
+        "p2p_count": 74,
+        "repeat_stability_verified": false
+      },
+      "container_id": "e5a250bf4d99fb4514450d728a43213ac2b8350bb689a20a5914338579a4e0de",
+      "container_removed": true
+    }
+  ],
+  "scheduled_arms": 2,
+  "started_arms": 2,
+  "unstarted_arms": [],
+  "controls_passed": true,
+  "seconds": 52.615742481983034,
+  "model_calls": 0,
+  "gpu_devices": 0,
+  "paid_calls": 0,
+  "remaining_owned_containers": [],
+  "campaign_launchable": false
+}

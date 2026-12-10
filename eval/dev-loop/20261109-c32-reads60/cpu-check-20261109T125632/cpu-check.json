@@ -1,0 +1,134 @@
+{
+ "archive_sha256": "b13b1a0d4c9879532c7f557edbd0b4667012ec1711f42ec360ff7d6fad252816",
+ "as_specified": {
+  "agent.yaml": true,
+  "eval_config.yaml": true,
+  "configs/sampling.yaml": true,
+  "prompts/system.md": true
+ },
+ "parser": "parser-safe: no list-shaped tool-argument examples",
+ "result": {
+  "interface-c32": {
+   "state": "PASS",
+   "agent_error": null,
+   "patch_files": [
+    "textkit/slug.py"
+   ],
+   "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+     "6 passed"
+    ]
+   },
+   "tool_sets_offered": [
+    "[\"edit_file\", \"get_code_neighbors\", \"get_code_subgraph\", \"get_status\", \"read_file\", \"run_command\", \"search_similar_code\", \"submit_patch\", \"write_file\"]"
+   ],
+   "requests": 8,
+   "calls": [
+    "run_command",
+    "read_file",
+    "read_file",
+    "edit_file",
+    "run_command",
+    "get_status",
+    "submit_patch"
+   ],
+   "observation_chars": [
+    271,
+    469,
+    649,
+    797,
+    319,
+    454,
+    206
+   ],
+   "observations": [
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"stdout\\\": \\\"textkit/slug.py:4:def slugify(text, sep=\\\\\\\"-\\\\\\\"):\\\\n\\\", \\\"stderr\\\": \\\"\\\", \\\"exit_code\\\": 0}\", \"extra\": {\"tool_name\": \"run_command\", \"elapsed_s\": 1.2603952884674072, \"timestamp\": 1794254199.5090947, \"author\": \"swe_agent\"}}",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"filepath\\\": \\\"textkit/slug.py\\\", \\\"content\\\": \\\"\\\\\\\"\\\\\\\"\\\\\\\"URL slugs.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n\\\\n\\\\ndef slugify(text, sep=\\\\\\\"-\\\\\\\"):\\\\n    \\\\\\\"\\\\\\\"\\\\\\\"Lower-case ``text`` and join its alphanumeric words with ``sep``.\\\\\\\"\\\\\\\"\\\\\\\"\\\", \\\"start_line\\\": 1, \\\"end_line\\\": 5, \\\"to",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"filepath\\\": \\\"textkit/slug.py\\\", \\\"content\\\": \\\"\\\\\\\"\\\\\\\"\\\\\\\"URL slugs.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n\\\\n\\\\ndef slugify(text, sep=\\\\\\\"-\\\\\\\"):\\\\n    \\\\\\\"\\\\\\\"\\\\\\\"Lower-case ``text`` and join its alphanumeric words with ``sep``.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n    out = []\\\\n    for ch in text.lower()",
+    "[removed: competition task data]",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"stdout\\\": \\\"......                                                                   [100%]\\\\n6 passed in 0.01s\\\\n\\\", \\\"stderr\\\": \\\"\\\", \\\"exit_code\\\": 0}\", \"extra\": {\"tool_name\": \"run_command\", \"elapsed_s\": 1.5287554264068604, \"timestamp\": 1794254199.7774549, \"aut",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"tool_calls_used\\\": 5, \\\"patch_submitted\\\": false, \\\"patch_size\\\": 0, \\\"tool_calls_remaining\\\": 27, \\\"max_tool_calls\\\": 32, \\\"time_seconds_remaining\\\": 479.14147087, \\\"max_time_minutes\\\": 8, \\\"agent_elapsed_seconds\\\": 0.8585300260000004, \\\"max_turns\\\": 80, \\\"comman",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"patch_size\\\": 521, \\\"files_changed\\\": 1}\", \"extra\": {\"tool_name\": \"submit_patch\", \"elapsed_s\": 1.567103385925293, \"timestamp\": 1794254199.8158028, \"author\": \"swe_agent\"}}"
+   ],
+   "system_has_reads_line": false
+  },
+  "interface": {
+   "state": "PASS",
+   "agent_error": null,
+   "patch_files": [
+    "textkit/slug.py"
+   ],
+   "verdict": {
+    "resolved": true,
+    "test_exit_code": 0,
+    "has_error": false,
+    "summary_counts": [
+     "6 passed"
+    ]
+   },
+   "tool_sets_offered": [
+    "[\"edit_file\", \"get_code_neighbors\", \"get_code_subgraph\", \"get_status\", \"read_file\", \"run_command\", \"search_similar_code\", \"submit_patch\", \"write_file\"]"
+   ],
+   "requests": 8,
+   "calls": [
+    "run_command",
+    "read_file",
+    "read_file",
+    "edit_file",
+    "run_command",
+    "get_status",
+    "submit_patch"
+   ],
+   "observation_chars": [
+    271,
+    469,
+    648,
+    796,
+    318,
+    455,
+    205
+   ],
+   "observations": [
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"stdout\\\": \\\"textkit/slug.py:4:def slugify(text, sep=\\\\\\\"-\\\\\\\"):\\\\n\\\", \\\"stderr\\\": \\\"\\\", \\\"exit_code\\\": 0}\", \"extra\": {\"tool_name\": \"run_command\", \"elapsed_s\": 0.9623708724975586, \"timestamp\": 1794254233.7598364, \"author\": \"swe_agent\"}}",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"filepath\\\": \\\"textkit/slug.py\\\", \\\"content\\\": \\\"\\\\\\\"\\\\\\\"\\\\\\\"URL slugs.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n\\\\n\\\\ndef slugify(text, sep=\\\\\\\"-\\\\\\\"):\\\\n    \\\\\\\"\\\\\\\"\\\\\\\"Lower-case ``text`` and join its alphanumeric words with ``sep``.\\\\\\\"\\\\\\\"\\\\\\\"\\\", \\\"start_line\\\": 1, \\\"end_line\\\": 5, \\\"to",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"filepath\\\": \\\"textkit/slug.py\\\", \\\"content\\\": \\\"\\\\\\\"\\\\\\\"\\\\\\\"URL slugs.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n\\\\n\\\\ndef slugify(text, sep=\\\\\\\"-\\\\\\\"):\\\\n    \\\\\\\"\\\\\\\"\\\\\\\"Lower-case ``text`` and join its alphanumeric words with ``sep``.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n    out = []\\\\n    for ch in text.lower()",
+    "[removed: competition task data]",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"stdout\\\": \\\"......                                                                   [100%]\\\\n6 passed in 0.01s\\\\n\\\", \\\"stderr\\\": \\\"\\\", \\\"exit_code\\\": 0}\", \"extra\": {\"tool_name\": \"run_command\", \"elapsed_s\": 1.171379804611206, \"timestamp\": 1794254233.9688454, \"auth",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"tool_calls_used\\\": 5, \\\"patch_submitted\\\": false, \\\"patch_size\\\": 0, \\\"tool_calls_remaining\\\": 27, \\\"max_tool_calls\\\": 32, \\\"time_seconds_remaining\\\": 479.425009779, \\\"max_time_minutes\\\": 8, \\\"agent_elapsed_seconds\\\": 0.5749912030000033, \\\"max_turns\\\": 80, \\\"comma",
+    "{\"content\": \"{\\\"status\\\": \\\"ok\\\", \\\"patch_size\\\": 521, \\\"files_changed\\\": 1}\", \"extra\": {\"tool_name\": \"submit_patch\", \"elapsed_s\": 1.2116644382476807, \"timestamp\": 1794254234.00913, \"author\": \"swe_agent\"}}"
+   ],
+   "system_has_reads_line": true
+  },
+  "cap-c32": {
+   "state": "FAIL",
+   "agent_error": "Agent exceeded tool call budget (32 calls)",
+   "echo_calls_seen": 34,
+   "executed": 32,
+   "first_warning_call": 22,
+   "first_refused_call": 33
+  },
+  "cap": {
+   "state": "FAIL",
+   "agent_error": "Agent exceeded tool call budget (32 calls)",
+   "echo_calls_seen": 34,
+   "executed": 32,
+   "first_warning_call": 22,
+   "first_refused_call": 33
+  }
+ },
+ "checks": {
+  "bundle == v2-c32 plus exactly the one HARD LIMITS line (agent, eval_config, sampling byte-identical)": true,
+  "prompt == v2-reads60 prompt byte for byte": true,
+  "packaged archive == bundle files == package.json": true,
+  "parser-safe": true,
+  "both bundles are offered the same tool set on every request": true,
+  "system prompts differ by exactly the new line": true,
+  "harness task prompt identical for both bundles": true,
+  "ranged read_file served and shorter than the open-ended one (rule is prompt-only)": true,
+  "the scripted calls run in order and the edit resolves the task on both bundles": true,
+  "cap: 32 calls execute, refusal from 33, budget_warning at the same call as v2-c32 run alongside": true
+ }
+}

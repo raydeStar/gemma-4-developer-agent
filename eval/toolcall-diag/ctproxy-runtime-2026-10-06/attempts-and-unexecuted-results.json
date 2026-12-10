@@ -1,0 +1,43 @@
+{
+  "attempt_label": "CT-PROXY",
+  "status": "NOT_EXECUTED_SETUP_BLOCKED",
+  "A1": {
+    "max_num_seqs": 1,
+    "enforce_eager": true,
+    "dtype": "bfloat16",
+    "tensor_parallel_size": 1,
+    "gpu_memory_utilization": 0.9,
+    "max_model_len_rule": "longest newly CT-rendered selected prefix + 512",
+    "max_model_len": "UNKNOWN_NOT_RENDERED",
+    "cpu_offload_gb": 0,
+    "model_load_attempts": 0
+  },
+  "optional_A1_text_only_retry": {
+    "model_load_attempts": 0,
+    "source_flag_exists": "source-v25/vllm/engine/arg_utils.py:1072",
+    "source_semantics": "source-v25/vllm/config/multimodal.py:76 disables modalities; no evidence here proves Gemma4 vision-weight omission or numeric equivalence",
+    "numeric_equivalence": "UNMEASURED"
+  },
+  "A2": {
+    "model_load_attempts": 0,
+    "finite_search": "integer 1..8GiB, monotonic, stop first success or resource/budget limit",
+    "smallest_offload": "UNKNOWN_UNTESTED"
+  },
+  "replay": {
+    "requested_rows": 17,
+    "completed": 0,
+    "primary_failure_originals": 7,
+    "derived_C01_sensitivity": 5,
+    "clean_originals": 5,
+    "per_case_status": "See exact-cohort-inventory-17.json; every CT row NOT_EXECUTED"
+  },
+  "viability": {
+    "16k_prefill_1k_generation": "NOT_EXECUTED",
+    "prefill_tokens_per_second": null,
+    "decode_tokens_per_second": null,
+    "peak_VRAM": null,
+    "maximum_achievable_context": null,
+    "episode": "NOT_EXECUTED"
+  },
+  "excluded": "No A3/B, FP8 KV, unquantized fallback, MTP, episode, grader, candidate edit or submission"
+}

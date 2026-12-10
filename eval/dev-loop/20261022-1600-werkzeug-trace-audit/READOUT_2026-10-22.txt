@@ -1,0 +1,80 @@
+Werkzeug trace audit — October 22, 2026
+
+Finding: the control failed to execute a valid source edit. The candidate's
+grader win is real, but one exposed-task win does not establish locator lift.
+The existing PARK/no-repeat decision remains correct.
+
+What happened to the control
+1. Call 2 found both relevant files; call 8 read the actual url_parse body.
+2. A compaction at physical request 18 removed that earlier literal source from
+   the active tool-message context. The summary retained the proposed repair.
+3. Call 21 tried an exact replacement containing a nonexistent _url_parse call.
+   That old_string has ZERO matches in the previously returned source; the tool
+   correctly rejected it. The first edit request no longer contained the real
+   function return in its tool messages. This establishes the sequence, not a
+   controlled proof that compaction caused the fabrication.
+4. Calls 22–28 were more reads/searches. The final write at call 29 was rejected
+   after 28 counted actions. The submitted patch was empty.
+5. Existing grader receipt: 1 failed / 71 passed, normal exit 1, no collection,
+   transport or infrastructure failure. Agent time: 110.53 s.
+
+Giving that exact fallback another call would not fix this failure: bash -n
+rejects its quoting with exit 2. This was a static CPU syntax check, not script
+execution, a repository replay, or a regrade. No hidden assertions were opened.
+
+What the candidate did differently
+The locator returned complete relevant bodies at trace call 4. The candidate
+then made 18 read_file calls and compacted twice. Its call-28 rewrite failed
+shell parsing; call 29 (counted action 28) successfully removed catch_warnings
+blocks using a line-based Python writelines transformation. The last attempt
+had exact source recently re-read in context. No action remained for its git
+diff or an agent-side verification. The independent grader passed all 72 tests.
+Patch: 2 source files, 9 removed catch_warnings blocks,
+9 hunks; no test edits. It is broad, not a demonstrated minimal repair.
+
+Comparison on this pair                         Control       Candidate
+read_file calls                                     17              18
+grep search calls                                    9               5
+compactions                                          1               2
+physical model requests                             32              34
+input tokens                                    279335          307993
+output tokens                                     7747            8078
+agent seconds                                   110.53          114.92
+resolved                                             no             yes
+
+The locator replaced four grep calls with installation/lookup and one extra
+read, leaving one more counted action for editing. That is a plausible small
+contribution. It did not demonstrate less reading, delayed compaction, faster
+completion or reduced token use on Werkzeug. The successful edit strategy also
+changed, and no repeat was earned. The evidence cannot separate locator effect
+from downstream sampling and a last-action rewrite that happened to execute.
+
+Earlier local counterexamples
+The earlier exact comparator also failed: a late partial wsgi edit, followed by
+a malformed batch rewrite, left 1 failed / 71 passed. The earlier locator bundle
+did not activate and made no source patch; it also failed 1/72. These are repeat
+observations of ONE exposed task, not independent task wins. A historically
+solved label does not make this local control reliably solved. No new grading
+or comparison with protected/hidden material was performed.
+
+Meaning and cheapest useful next step
+Keep the activation fix as a working capability; keep the performance candidate
+parked. The immediate failure mode is source-grounded edit execution after long
+reading/compaction, not inability to find the files or lack of eight-minute time.
+
+Spend zero GPU next: fix the offline first-edit detector's writelines blind spot
+and prepare a tiny synthetic edit-recovery fixture covering retained source,
+compacted source, apostrophes/newlines, and a rejected old-string match. Check
+the fixture and editing path on CPU. A later short local synthetic comparison
+should require a real edit AND one successful check within eight model requests.
+That is a new mechanism diagnostic, not a selective repeat of the winning task.
+Do not repeat the repository panel or escalate to Vertex from this result.
+This audit did not edit candidate bundles or implement that proposed experiment.
+
+Evidence and accounting
+audit.json contains event indices, grounding checks, unchanged source verdicts,
+compaction records, syntax-check hashes, patch scope and alternative explanations.
+source-hashes.json binds 16 original trace/transport/patch/result files; their
+hashes were checked against the original completed-run manifests.
+Added model requests 0; GPU 0; API $0; Vertex $0. Only three CPU shell parse checks.
+The butler found a broken pen, not a missing library.

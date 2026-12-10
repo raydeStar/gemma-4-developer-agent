@@ -1,0 +1,203 @@
+{
+  "scope": "Exact completed original screen metadata; no raw traces, source, patches or task prompts.",
+  "runtime_scope": "Historical local quantized proxy; not hosted trajectories.",
+  "files": [
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Marketing-bot\\coding-manager\\.data\\coding-manager\\development\\evidence\\e650b8c43b4745178fad10e3f278caaa\\screen\\frozen.json",
+      "status": "EXACT_HASH_MATCH",
+      "sha256": "c9d1e626a554f516fe6453400fd7a86b1c727cef61a5852dc5ceee577592dee5",
+      "top_level_keys": [
+        "planDigest",
+        "arms",
+        "at",
+        "servicePid",
+        "schedule"
+      ],
+      "permitted_projection": {}
+    },
+    {
+      "path": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Marketing-bot\\coding-manager\\.data\\coding-manager\\development\\evidence\\e650b8c43b4745178fad10e3f278caaa\\screen\\results.json",
+      "status": "EXACT_HASH_MATCH",
+      "sha256": "e19b8cc2e4f2c5b00c6ae17c98dacf4e6d6542a7c1f19633ae2dd7eb299aea8b",
+      "top_level_keys": [
+        "score",
+        "rows",
+        "details"
+      ],
+      "permitted_projection": {
+        "score": {
+          "metric": "clean-repair-solve-rate",
+          "unit": "fraction",
+          "fidelity": "live Gemma exposed development repairs",
+          "baseline": 0.5,
+          "candidate": 1.0,
+          "pairs": 4,
+          "valid": true,
+          "repeated": true,
+          "earlyRejection": false,
+          "inputDigest": "c9d1e626a554f516fe6453400fd7a86b1c727cef61a5852dc5ceee577592dee5"
+        },
+        "rows": [
+          {
+            "task": "fastapi_14786",
+            "arm": "baseline",
+            "trial": 1,
+            "passed": true,
+            "prompt_tokens": 272099,
+            "cached_prompt_tokens": 255335,
+            "completion_tokens": 7243,
+            "model_calls_from_trace": 27,
+            "actual_tool_events": 26,
+            "tests_invoked": [
+              "pytest tests/test_security/",
+              "pytest tests/test_security*",
+              "pytest tests/test_security_http_bearer.py",
+              "pytest tests/test_security_http_base.py"
+            ],
+            "continuation_events": 0,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 130.59631558298133,
+            "decodeMedian": 113.21,
+            "decodeCalls": 27
+          },
+          {
+            "task": "fastapi_14786",
+            "arm": "candidate",
+            "trial": 1,
+            "passed": true,
+            "prompt_tokens": 69064,
+            "cached_prompt_tokens": 62751,
+            "completion_tokens": 1304,
+            "model_calls_from_trace": 13,
+            "actual_tool_events": 12,
+            "tests_invoked": [
+              "pytest tests/test/security/test_http_bearer.py",
+              "pytest tests/test_security_http_bearer.py",
+              "pytest tests/test_security_http_base.py"
+            ],
+            "continuation_events": 0,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 67.41919587602024,
+            "decodeMedian": 98.22,
+            "decodeCalls": 13
+          },
+          {
+            "task": "rich_4077",
+            "arm": "candidate",
+            "trial": 1,
+            "passed": true,
+            "prompt_tokens": 515655,
+            "cached_prompt_tokens": 498060,
+            "completion_tokens": 6848,
+            "model_calls_from_trace": 40,
+            "actual_tool_events": 40,
+            "tests_invoked": [],
+            "continuation_events": 0,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 117.39168711900129,
+            "decodeMedian": 98.96000000000001,
+            "decodeCalls": 40
+          },
+          {
+            "task": "rich_4077",
+            "arm": "baseline",
+            "trial": 1,
+            "passed": false,
+            "prompt_tokens": 496781,
+            "cached_prompt_tokens": 478029,
+            "completion_tokens": 7686,
+            "model_calls_from_trace": 37,
+            "actual_tool_events": 36,
+            "tests_invoked": [],
+            "continuation_events": 0,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 123.97347786501632,
+            "decodeMedian": 98.01,
+            "decodeCalls": 37
+          },
+          {
+            "task": "fastapi_14786",
+            "arm": "candidate",
+            "trial": 2,
+            "passed": true,
+            "prompt_tokens": 64259,
+            "cached_prompt_tokens": 57732,
+            "completion_tokens": 1299,
+            "model_calls_from_trace": 12,
+            "actual_tool_events": 11,
+            "tests_invoked": [
+              "pytest tests/test_security_http_bearer.py",
+              "pytest tests/test_security_http_base.py"
+            ],
+            "continuation_events": 0,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 68.23762871700455,
+            "decodeMedian": 100.635,
+            "decodeCalls": 12
+          },
+          {
+            "task": "fastapi_14786",
+            "arm": "baseline",
+            "trial": 2,
+            "passed": true,
+            "prompt_tokens": 102479,
+            "cached_prompt_tokens": 94142,
+            "completion_tokens": 2879,
+            "model_calls_from_trace": 17,
+            "actual_tool_events": 16,
+            "tests_invoked": [
+              "pytest tests/test_security_http_bearer.py"
+            ],
+            "continuation_events": 0,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 91.80722051899647,
+            "decodeMedian": 90.89,
+            "decodeCalls": 17
+          },
+          {
+            "task": "rich_4077",
+            "arm": "baseline",
+            "trial": 2,
+            "passed": false,
+            "prompt_tokens": 510813,
+            "cached_prompt_tokens": 491418,
+            "completion_tokens": 7239,
+            "model_calls_from_trace": 40,
+            "actual_tool_events": 39,
+            "tests_invoked": [],
+            "continuation_events": 1,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 151.13159642901155,
+            "decodeMedian": 90.19999999999999,
+            "decodeCalls": 40
+          },
+          {
+            "task": "rich_4077",
+            "arm": "candidate",
+            "trial": 2,
+            "passed": true,
+            "prompt_tokens": 333883,
+            "cached_prompt_tokens": 319475,
+            "completion_tokens": 5666,
+            "model_calls_from_trace": 31,
+            "actual_tool_events": 30,
+            "tests_invoked": [],
+            "continuation_events": 0,
+            "recovery_event_types": {},
+            "incomplete_tool_cycles": 0,
+            "fullSeconds": 105.76338010901236,
+            "decodeMedian": 96.75,
+            "decodeCalls": 31
+          }
+        ]
+      }
+    }
+  ]
+}

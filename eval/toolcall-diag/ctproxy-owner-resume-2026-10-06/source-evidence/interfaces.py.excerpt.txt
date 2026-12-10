@@ -1,0 +1,56 @@
+244:                 yield
+245: 
+246:         self._language_model_names = children_names
+247: 
+248:     @contextmanager
+249:     def _mark_tower_model(
+250:         self,
+251:         vllm_config: VllmConfig,
+252:         modalities: set[str] | str,
+253:         *,
+254:         targets: type[nn.Module] | tuple[type[nn.Module], ...] | None = None,
+255:     ):
+256:         """
+257:         Mark each child module that was assigned to this model during this context
+258:         as a tower model component.
+259: 
+260:         Tower model components are automatically skipped when `--limit-mm-per-prompt`
+261:         is set to zero for all of their modalities.
+262: 
+263:         If `targets` is set, instead include descendants that are an instance
+264:         of `targets`, even if they aren't direct children.
+265:         """
+266:         from .utils import StageMissingLayer, collect_children, no_init_weights
+267: 
+268:         if isinstance(modalities, str):
+269:             modalities = {modalities}
+270: 
+271:         if modalities == {"image", "video"}:
+280:                 no_init_weights(
+281:                     self,
+282:                     lambda mod: StageMissingLayer(stage_name, mod),
+283:                     targets=targets,
+284:                 )
+285:                 if all(mm_config.get_limit_per_prompt(m) == 0 for m in modalities)
+286:                 else nullcontext()
+287:             ):
+288:                 yield
+289: 
+290:         self._tower_model_names = children_names
+291: 
+292:     @contextmanager
+293:     def _mark_composite_model(
+294:         self,
+295:         vllm_config: VllmConfig,
+296:         *,
+297:         language_targets: type[nn.Module] | tuple[type[nn.Module], ...],
+298:         tower_targets: dict[str, type[nn.Module] | tuple[type[nn.Module], ...]],
+299:     ):
+300:         """
+301:         Composite wrapper over `_mark_language_model` and
+302:         `_mark_tower_model` by modality.
+303:         """
+304:         with ExitStack() as stack:
+305:             stack.enter_context(
+306:                 self._mark_language_model(
+307:                     vllm_config,

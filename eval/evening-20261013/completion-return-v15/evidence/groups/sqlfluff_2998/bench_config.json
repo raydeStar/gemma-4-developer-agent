@@ -1,0 +1,29 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261013",
+  "tasks": [
+    "sqlfluff_2998"
+  ],
+  "bundles": [
+    "v4-editguard-12b-day20261013"
+  ],
+  "max_bench_minutes": 78,
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 3,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2",
+  "note": "Owner evening command: one missing-task completion, <=10 additional CU. Original returned results preserved; no automatic retry.",
+  "vllm_extra_args": [
+    "--hf-overrides",
+    "{\"architectures\": [\"Gemma4ForCausalLM\"], \"model_type\": \"gemma4\"}"
+  ],
+  "_bench_deadline": 1791937127.4564939,
+  "heldout_dir": "/content/kaggle_input/datasets/raydestar/gemma-heldout/heldout/heldout",
+  "_heldout_worker": true,
+  "_external_server": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "/content/kaggle_input/models/google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2"
+  }
+}

@@ -1,0 +1,264 @@
+{
+ "label": "CT-PROXY",
+ "name": "03-A2-offload04-ctx17408",
+ "owner_pid": 8387,
+ "started_utc": "2026-10-06T22:15:40.064340+00:00",
+ "offload_GiB": 4,
+ "context": 17408,
+ "baseline": {
+  "at_utc": "2026-10-06T22:15:39.956817+00:00",
+  "exit_code": 0,
+  "raw_NVML": "24564, 716, 23423, 5",
+  "total_MiB": 24564.0,
+  "used_MiB": 716.0,
+  "free_MiB": 23423.0,
+  "utilization_percent": 5.0,
+  "Linux_compute_processes_raw": "",
+  "Windows_GPU_owners_table": "Tue Oct  6 16:15:40 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 596.21                 Driver Version: 596.21         CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090      WDDM  |   00000000:01:00.0  On |                  Off |\n|  0%   43C    P5             23W /  450W |     716MiB /  24564MiB |      5%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A           10396    C+G   ...8bbwe\\PhoneExperienceHost.exe      N/A      |\n|    0   N/A  N/A           12640    C+G   ...xyewy\\ShellExperienceHost.exe      N/A      |\n|    0   N/A  N/A           14556    C+G   C:\\Windows\\explorer.exe               N/A      |\n|    0   N/A  N/A           14696    C+G   ...indows\\System32\\ShellHost.exe      N/A      |\n|    0   N/A  N/A           15040    C+G   ...2txyewy\\CrossDeviceResume.exe      N/A      |\n|    0   N/A  N/A           15088    C+G   ...cw5n1h2txyewy\\WidgetBoard.exe      N/A      |\n|    0   N/A  N/A           16092    C+G   ..._cw5n1h2txyewy\\SearchHost.exe      N/A      |\n|    0   N/A  N/A           16232    C+G   ...y\\StartMenuExperienceHost.exe      N/A      |\n|    0   N/A  N/A           18780    C+G   ....0.4258.53\\msedgewebview2.exe      N/A      |\n|    0   N/A  N/A           20108    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           20344    C+G   ...r\\frontend\\Docker Desktop.exe      N/A      |\n|    0   N/A  N/A           21496    C+G   ...5n1h2txyewy\\TextInputHost.exe      N/A      |\n|    0   N/A  N/A           22352    C+G   ...__kzh8wxbdkxb8p\\DCv2\\DCv2.exe      N/A      |\n|    0   N/A  N/A           22612    C+G   ...cord\\app-1.0.9261\\Discord.exe      N/A      |\n|    0   N/A  N/A           22988    C+G   ...grams\\Greenshot\\Greenshot.exe      N/A      |\n|    0   N/A  N/A           26416    C+G   ..._pzs8sxrjxfjjc\\app\\claude.exe      N/A      |\n|    0   N/A  N/A           31856    C+G   ...\\codex-computer-use-swift.exe      N/A      |\n|    0   N/A  N/A           32560    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n",
+  "Windows_owners": [
+   {
+    "pid": 10396,
+    "type": "C+G",
+    "name": "...8bbwe\\PhoneExperienceHost.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 12640,
+    "type": "C+G",
+    "name": "...xyewy\\ShellExperienceHost.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 14556,
+    "type": "C+G",
+    "name": "C:\\Windows\\explorer.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 14696,
+    "type": "C+G",
+    "name": "...indows\\System32\\ShellHost.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 15040,
+    "type": "C+G",
+    "name": "...2txyewy\\CrossDeviceResume.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 15088,
+    "type": "C+G",
+    "name": "...cw5n1h2txyewy\\WidgetBoard.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 16092,
+    "type": "C+G",
+    "name": "..._cw5n1h2txyewy\\SearchHost.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 16232,
+    "type": "C+G",
+    "name": "...y\\StartMenuExperienceHost.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 18780,
+    "type": "C+G",
+    "name": "....0.4258.53\\msedgewebview2.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 20108,
+    "type": "C+G",
+    "name": "..._pzs8sxrjxfjjc\\app\\claude.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 20344,
+    "type": "C+G",
+    "name": "...r\\frontend\\Docker Desktop.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 21496,
+    "type": "C+G",
+    "name": "...5n1h2txyewy\\TextInputHost.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 22352,
+    "type": "C+G",
+    "name": "...__kzh8wxbdkxb8p\\DCv2\\DCv2.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 22612,
+    "type": "C+G",
+    "name": "...cord\\app-1.0.9261\\Discord.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 22988,
+    "type": "C+G",
+    "name": "...grams\\Greenshot\\Greenshot.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 26416,
+    "type": "C+G",
+    "name": "..._pzs8sxrjxfjjc\\app\\claude.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 31856,
+    "type": "C+G",
+    "name": "...\\codex-computer-use-swift.exe",
+    "MiB": "N/A"
+   },
+   {
+    "pid": 32560,
+    "type": "C+G",
+    "name": "...2p2nqsd0c76g0\\app\\ChatGPT.exe",
+    "MiB": "N/A"
+   }
+  ],
+  "owner_memory_limit": "WDDM owner MiB may be N/A; no per-process attribution inferred."
+ },
+ "state": {
+  "label": "CT-PROXY",
+  "stage": "LOAD_EXCEPTION",
+  "runner_pid": 8813,
+  "started_utc": "2026-10-06T22:15:40.112097+00:00",
+  "rows": [],
+  "viability": "NOT_RUN",
+  "offload_GiB": 4,
+  "context": 17408,
+  "task_episodes": 0,
+  "graders": 0,
+  "model_load_attempts": 1,
+  "receipt_files_written": 0,
+  "coverage_hook": "REMOVED_ENTIRELY",
+  "config": {
+   "model": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-execution-2026-10-06/checkpoint-v2",
+   "tokenizer": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-06/task/ctproxy-execution-2026-10-06/checkpoint-v2",
+   "dtype": "bfloat16",
+   "tensor_parallel_size": 1,
+   "max_model_len": 17408,
+   "max_num_seqs": 1,
+   "enforce_eager": true,
+   "enable_prefix_caching": false,
+   "enable_chunked_prefill": true,
+   "max_num_batched_tokens": 2048,
+   "gpu_memory_utilization": 0.97,
+   "cpu_offload_gb": 4,
+   "kv_cache_dtype": "auto",
+   "speculative_config": null,
+   "enable_lora": true,
+   "max_loras": 8,
+   "max_lora_rank": 128,
+   "max_logprobs": -1,
+   "logprobs_mode": "raw_logprobs",
+   "trust_remote_code": false,
+   "limit_mm_per_prompt": {
+    "image": 0,
+    "video": 0
+   }
+  },
+  "torch_build": "2.10.0+cu128",
+  "cuda_version": "12.8",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "framework_free_total_before_bytes": [
+   24104665088,
+   25756696576
+  ],
+  "load_started_utc": "2026-10-06T22:15:43.646279+00:00",
+  "error_type": "RuntimeError",
+  "error": "Engine core initialization failed. See root cause above. Failed core proc(s): {}",
+  "traceback": "[removed: competition task data]",
+  "finished_utc": "2026-10-06T22:15:54.320086+00:00"
+ },
+ "physical_GPU_samples": [
+  {
+   "at_utc": "2026-10-06T22:15:40.120998+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 716, 23423, 4",
+   "total_MiB": 24564.0,
+   "used_MiB": 716.0,
+   "free_MiB": 23423.0,
+   "utilization_percent": 4.0
+  },
+  {
+   "at_utc": "2026-10-06T22:15:42.223404+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 716, 23423, 7",
+   "total_MiB": 24564.0,
+   "used_MiB": 716.0,
+   "free_MiB": 23423.0,
+   "utilization_percent": 7.0
+  },
+  {
+   "at_utc": "2026-10-06T22:15:44.293459+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 1100, 23039, 1",
+   "total_MiB": 24564.0,
+   "used_MiB": 1100.0,
+   "free_MiB": 23039.0,
+   "utilization_percent": 1.0
+  },
+  {
+   "at_utc": "2026-10-06T22:15:46.394776+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 1100, 23039, 2",
+   "total_MiB": 24564.0,
+   "used_MiB": 1100.0,
+   "free_MiB": 23039.0,
+   "utilization_percent": 2.0
+  },
+  {
+   "at_utc": "2026-10-06T22:15:48.456826+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 1099, 23040, 2",
+   "total_MiB": 24564.0,
+   "used_MiB": 1099.0,
+   "free_MiB": 23040.0,
+   "utilization_percent": 2.0
+  },
+  {
+   "at_utc": "2026-10-06T22:15:50.532786+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 1099, 23040, 2",
+   "total_MiB": 24564.0,
+   "used_MiB": 1099.0,
+   "free_MiB": 23040.0,
+   "utilization_percent": 2.0
+  },
+  {
+   "at_utc": "2026-10-06T22:15:52.602254+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 1099, 23040, 7",
+   "total_MiB": 24564.0,
+   "used_MiB": 1099.0,
+   "free_MiB": 23040.0,
+   "utilization_percent": 7.0
+  },
+  {
+   "at_utc": "2026-10-06T22:15:54.677247+00:00",
+   "exit_code": 0,
+   "raw_NVML": "24564, 1093, 23046, 1",
+   "total_MiB": 24564.0,
+   "used_MiB": 1093.0,
+   "free_MiB": 23046.0,
+   "utilization_percent": 1.0
+  }
+ ],
+ "status": "RUNNING",
+ "memory_failure": true,
+ "actual_OOM_established": false,
+ "authoritative_writer": "sole ladder manager; worker/runner writes no receipts",
+ "initialization_limit_seconds": 900,
+ "runner_pid": 8813,
+ "owned_pgid": 8813
+}

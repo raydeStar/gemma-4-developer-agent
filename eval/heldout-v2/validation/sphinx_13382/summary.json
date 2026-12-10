@@ -1,0 +1,158 @@
+{
+  "instance_id": "sphinx_13382",
+  "source_instance_id": "sphinx-doc__sphinx-13382",
+  "repo": "sphinx-doc/sphinx",
+  "base_commit": "8ef07089eeb3082f23338f18519d8cc96fd38b43",
+  "created_at": "2025-02-21 21:06:26",
+  "version": "8.2",
+  "environment": "sphinx",
+  "gold_files": [
+    "CHANGES.rst",
+    "sphinx/ext/napoleon/__init__.py"
+  ],
+  "changed_lines": 49,
+  "swe_rebench_filtered": true,
+  "status": "kept",
+  "reason": "gold_passes_twice_empty_fails_twice_offline",
+  "prefilter_reasons": [],
+  "validations": [
+    {
+      "arm": "gold",
+      "repetition": 1,
+      "task_id": "sphinx_13382",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.806615667999722,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.8345,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_napoleon.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.2378,
+      "artifact": "validation/sphinx_13382/gold-1"
+    },
+    {
+      "arm": "empty",
+      "repetition": 1,
+      "task_id": "sphinx_13382",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.7711813960049767,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.7996,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_napoleon.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532437]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.2786,
+      "artifact": "validation/sphinx_13382/empty-1"
+    },
+    {
+      "arm": "gold",
+      "repetition": 2,
+      "task_id": "sphinx_13382",
+      "resolved": true,
+      "status": "SUCCESS",
+      "duration_seconds": 2.802402945992071,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 0,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.8295,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_napoleon.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532417]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.3755,
+      "artifact": "validation/sphinx_13382/gold-2"
+    },
+    {
+      "arm": "empty",
+      "repetition": 2,
+      "task_id": "sphinx_13382",
+      "resolved": false,
+      "status": "SUCCESS",
+      "duration_seconds": 2.7335424989869352,
+      "cost_usd": 0.0,
+      "total_tokens": 0,
+      "total_llm_calls": 0,
+      "error_message": null,
+      "trace_path": null,
+      "metadata": {},
+      "repo": "sphinx-doc/sphinx",
+      "test_exit_code": 1,
+      "tool_calls": 0,
+      "task_index": null,
+      "wall_seconds": 2.7659,
+      "targeted_test_files": [
+        "tests/test_extensions/test_ext_napoleon.py"
+      ],
+      "runtime": {
+        "swegemma": "0.2.11",
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "litellm": "1.82.4",
+        "pytest": "8.3.5"
+      },
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "network_namespace": "net:[4026532418]",
+      "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+      "process_wall_seconds": 5.226,
+      "artifact": "validation/sphinx_13382/empty-2"
+    }
+  ],
+  "snapshot_commit_count": 21901,
+  "snapshot_sha256": "964397754eb6daf87b4cbd1dc889469023342ca07c2c223f2c87e2b6c43538ce"
+}

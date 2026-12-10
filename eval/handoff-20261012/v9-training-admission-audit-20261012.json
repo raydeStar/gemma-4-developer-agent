@@ -1,0 +1,530 @@
+{
+  "at_utc": "2026-10-12T18:21:54.556049+00:00",
+  "kind": "CPU_METADATA_AND_TOKEN_ARRAY_AUDIT",
+  "splits": {
+    "train": {
+      "selected_examples_including_reserved": 303,
+      "selected_currently_eligible_metadata": 299,
+      "rendered_currently_eligible_only": {
+        "examples": 299,
+        "distinct_tasks": 279,
+        "distinct_repositories_as_recorded": 260,
+        "input_tokens": 4020308,
+        "supervised_tokens_after_causal_shift": 360061,
+        "zero_supervised_token_rows": 0,
+        "recorded_edit_recovery_events": 27,
+        "examples_with_recorded_edit_recovery": 21,
+        "by_source": {
+          "oswe": {
+            "examples": 77,
+            "input_tokens": 831284,
+            "supervised_tokens": 83027,
+            "recorded_edit_recovery_events": 2,
+            "examples_with_recorded_edit_recovery": 2
+          },
+          "own": {
+            "examples": 41,
+            "input_tokens": 557451,
+            "supervised_tokens": 44239,
+            "recorded_edit_recovery_events": 9,
+            "examples_with_recorded_edit_recovery": 4
+          },
+          "scale": {
+            "examples": 181,
+            "input_tokens": 2631573,
+            "supervised_tokens": 232795,
+            "recorded_edit_recovery_events": 16,
+            "examples_with_recorded_edit_recovery": 15
+          }
+        },
+        "by_engine_label": {
+          "kaggle": {
+            "examples": 11,
+            "input_tokens": 144514,
+            "supervised_tokens": 12504,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "local": {
+            "examples": 30,
+            "input_tokens": 412937,
+            "supervised_tokens": 31735,
+            "recorded_edit_recovery_events": 9,
+            "examples_with_recorded_edit_recovery": 4
+          },
+          "public": {
+            "examples": 258,
+            "input_tokens": 3462857,
+            "supervised_tokens": 315822,
+            "recorded_edit_recovery_events": 18,
+            "examples_with_recorded_edit_recovery": 17
+          }
+        }
+      },
+      "trainer_admitted": {
+        "examples": 227,
+        "distinct_tasks": 212,
+        "distinct_repositories_as_recorded": 198,
+        "input_tokens": 2596032,
+        "supervised_tokens_after_causal_shift": 233238,
+        "zero_supervised_token_rows": 0,
+        "recorded_edit_recovery_events": 10,
+        "examples_with_recorded_edit_recovery": 7,
+        "by_source": {
+          "oswe": {
+            "examples": 70,
+            "input_tokens": 693351,
+            "supervised_tokens": 65588,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "own": {
+            "examples": 31,
+            "input_tokens": 358715,
+            "supervised_tokens": 28820,
+            "recorded_edit_recovery_events": 4,
+            "examples_with_recorded_edit_recovery": 2
+          },
+          "scale": {
+            "examples": 126,
+            "input_tokens": 1543966,
+            "supervised_tokens": 138830,
+            "recorded_edit_recovery_events": 6,
+            "examples_with_recorded_edit_recovery": 5
+          }
+        },
+        "by_engine_label": {
+          "kaggle": {
+            "examples": 9,
+            "input_tokens": 108409,
+            "supervised_tokens": 9377,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "local": {
+            "examples": 22,
+            "input_tokens": 250306,
+            "supervised_tokens": 19443,
+            "recorded_edit_recovery_events": 4,
+            "examples_with_recorded_edit_recovery": 2
+          },
+          "public": {
+            "examples": 196,
+            "input_tokens": 2237317,
+            "supervised_tokens": 204418,
+            "recorded_edit_recovery_events": 6,
+            "examples_with_recorded_edit_recovery": 5
+          }
+        }
+      },
+      "trainer_length_skipped": {
+        "examples": 72,
+        "distinct_tasks": 68,
+        "distinct_repositories_as_recorded": 64,
+        "input_tokens": 1424276,
+        "supervised_tokens_after_causal_shift": 126823,
+        "zero_supervised_token_rows": 0,
+        "recorded_edit_recovery_events": 17,
+        "examples_with_recorded_edit_recovery": 14,
+        "by_source": {
+          "oswe": {
+            "examples": 7,
+            "input_tokens": 137933,
+            "supervised_tokens": 17439,
+            "recorded_edit_recovery_events": 2,
+            "examples_with_recorded_edit_recovery": 2
+          },
+          "own": {
+            "examples": 10,
+            "input_tokens": 198736,
+            "supervised_tokens": 15419,
+            "recorded_edit_recovery_events": 5,
+            "examples_with_recorded_edit_recovery": 2
+          },
+          "scale": {
+            "examples": 55,
+            "input_tokens": 1087607,
+            "supervised_tokens": 93965,
+            "recorded_edit_recovery_events": 10,
+            "examples_with_recorded_edit_recovery": 10
+          }
+        },
+        "by_engine_label": {
+          "kaggle": {
+            "examples": 2,
+            "input_tokens": 36105,
+            "supervised_tokens": 3127,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "local": {
+            "examples": 8,
+            "input_tokens": 162631,
+            "supervised_tokens": 12292,
+            "recorded_edit_recovery_events": 5,
+            "examples_with_recorded_edit_recovery": 2
+          },
+          "public": {
+            "examples": 62,
+            "input_tokens": 1225540,
+            "supervised_tokens": 111404,
+            "recorded_edit_recovery_events": 12,
+            "examples_with_recorded_edit_recovery": 12
+          }
+        }
+      },
+      "selection_absent_from_rendered_count": 0,
+      "selection_absent_from_rendered_by_source": {},
+      "selection_absent_from_rendered_reason": null,
+      "v8b_v9_input_sequences_identical": true,
+      "v9_newly_supervised_positions": 0,
+      "v9_positions_removed_from_loss": 453344,
+      "staged_gzip_decompresses_to_current_rendered_file": true,
+      "current_exclusion_metadata_collisions": 4,
+      "reserved_metadata_only": {
+        "selected": 4,
+        "rendered": 4,
+        "by_source": {
+          "nebius": 4
+        },
+        "within_trainer_cap_by_stored_length": 0,
+        "over_trainer_cap_by_stored_length": 4,
+        "token_arrays_inspected_or_decoded": false,
+        "length_verified_against_token_array": false
+      }
+    },
+    "val": {
+      "selected_examples_including_reserved": 43,
+      "selected_currently_eligible_metadata": 43,
+      "rendered_currently_eligible_only": {
+        "examples": 42,
+        "distinct_tasks": 40,
+        "distinct_repositories_as_recorded": 39,
+        "input_tokens": 592213,
+        "supervised_tokens_after_causal_shift": 62437,
+        "zero_supervised_token_rows": 0,
+        "recorded_edit_recovery_events": 3,
+        "examples_with_recorded_edit_recovery": 3,
+        "by_source": {
+          "oswe": {
+            "examples": 9,
+            "input_tokens": 98742,
+            "supervised_tokens": 9038,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "own": {
+            "examples": 5,
+            "input_tokens": 73889,
+            "supervised_tokens": 8928,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "scale": {
+            "examples": 28,
+            "input_tokens": 419582,
+            "supervised_tokens": 44471,
+            "recorded_edit_recovery_events": 3,
+            "examples_with_recorded_edit_recovery": 3
+          }
+        },
+        "by_engine_label": {
+          "local": {
+            "examples": 5,
+            "input_tokens": 73889,
+            "supervised_tokens": 8928,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "public": {
+            "examples": 37,
+            "input_tokens": 518324,
+            "supervised_tokens": 53509,
+            "recorded_edit_recovery_events": 3,
+            "examples_with_recorded_edit_recovery": 3
+          }
+        }
+      },
+      "trainer_admitted": {
+        "examples": 32,
+        "distinct_tasks": 31,
+        "distinct_repositories_as_recorded": 30,
+        "input_tokens": 392902,
+        "supervised_tokens_after_causal_shift": 37373,
+        "zero_supervised_token_rows": 0,
+        "recorded_edit_recovery_events": 1,
+        "examples_with_recorded_edit_recovery": 1,
+        "by_source": {
+          "oswe": {
+            "examples": 8,
+            "input_tokens": 79884,
+            "supervised_tokens": 7248,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "own": {
+            "examples": 4,
+            "input_tokens": 57206,
+            "supervised_tokens": 7484,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "scale": {
+            "examples": 20,
+            "input_tokens": 255812,
+            "supervised_tokens": 22641,
+            "recorded_edit_recovery_events": 1,
+            "examples_with_recorded_edit_recovery": 1
+          }
+        },
+        "by_engine_label": {
+          "local": {
+            "examples": 4,
+            "input_tokens": 57206,
+            "supervised_tokens": 7484,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "public": {
+            "examples": 28,
+            "input_tokens": 335696,
+            "supervised_tokens": 29889,
+            "recorded_edit_recovery_events": 1,
+            "examples_with_recorded_edit_recovery": 1
+          }
+        }
+      },
+      "trainer_length_skipped": {
+        "examples": 10,
+        "distinct_tasks": 10,
+        "distinct_repositories_as_recorded": 10,
+        "input_tokens": 199311,
+        "supervised_tokens_after_causal_shift": 25064,
+        "zero_supervised_token_rows": 0,
+        "recorded_edit_recovery_events": 2,
+        "examples_with_recorded_edit_recovery": 2,
+        "by_source": {
+          "oswe": {
+            "examples": 1,
+            "input_tokens": 18858,
+            "supervised_tokens": 1790,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "own": {
+            "examples": 1,
+            "input_tokens": 16683,
+            "supervised_tokens": 1444,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "scale": {
+            "examples": 8,
+            "input_tokens": 163770,
+            "supervised_tokens": 21830,
+            "recorded_edit_recovery_events": 2,
+            "examples_with_recorded_edit_recovery": 2
+          }
+        },
+        "by_engine_label": {
+          "local": {
+            "examples": 1,
+            "input_tokens": 16683,
+            "supervised_tokens": 1444,
+            "recorded_edit_recovery_events": 0,
+            "examples_with_recorded_edit_recovery": 0
+          },
+          "public": {
+            "examples": 9,
+            "input_tokens": 182628,
+            "supervised_tokens": 23620,
+            "recorded_edit_recovery_events": 2,
+            "examples_with_recorded_edit_recovery": 2
+          }
+        }
+      },
+      "selection_absent_from_rendered_count": 1,
+      "selection_absent_from_rendered_by_source": {
+        "scale": 1
+      },
+      "selection_absent_from_rendered_reason": "not inferred; rendering exclusion log not bound here",
+      "v8b_v9_input_sequences_identical": true,
+      "v9_newly_supervised_positions": 0,
+      "v9_positions_removed_from_loss": 66133,
+      "staged_gzip_decompresses_to_current_rendered_file": true,
+      "current_exclusion_metadata_collisions": 0,
+      "reserved_metadata_only": {
+        "selected": 0,
+        "rendered": 0,
+        "by_source": {},
+        "within_trainer_cap_by_stored_length": 0,
+        "over_trainer_cap_by_stored_length": 0,
+        "token_arrays_inspected_or_decoded": false,
+        "length_verified_against_token_array": false
+      }
+    }
+  },
+  "training_log": {
+    "args": {
+      "rank": 64,
+      "alpha": 64,
+      "lr": 0.0001,
+      "epochs": 2.0,
+      "grad_accum": 8,
+      "max_len": 16384,
+      "no_4bit": false,
+      "seed": 0,
+      "attention": "banded",
+      "attn": "sdpa",
+      "base_name": "google/gemma-4-31b-it-qat-w4a16-ct"
+    },
+    "planned_steps": 57,
+    "recorded_optimizer_steps": 57,
+    "epochs": [
+      {
+        "epoch": 1,
+        "val_loss": 0.16454364408520392,
+        "step": 28
+      },
+      {
+        "epoch": 2,
+        "val_loss": 0.15581106477970344,
+        "step": 57
+      }
+    ],
+    "val_loss_start": 0.42792532149880436,
+    "val_loss_end_field": null
+  },
+  "caveats": [
+    "No raw task text, source patch, thought text or token decoding in this report.",
+    "Current input hashes and saved training arguments are consistent evidence, not a historical per-example optimizer receipt.",
+    "Source engine labels alone do not establish scorer parity.",
+    "Recorded edit-recovery counts come from sanitization metadata, not an independently replayed behavior audit.",
+    "No training, inference, held-out content inspection, candidate edit or artifact upload occurred.",
+    "Loss-token shares measure label volume, not exact gradient contribution: trainer averages loss per example.",
+    "Exact token-sequence overlap is checked; repository alias and near-duplicate semantic coverage are not fully proven.",
+    "Reserved-row lengths are stored metadata only; their token arrays are neither validated nor decoded. The original strict admission stop remains valid; this historical review does not admit the source for training."
+  ],
+  "split_checks": {
+    "admitted_task_overlap": 0,
+    "admitted_exact_input_sequence_overlap": 0,
+    "public_repository_overlap_as_recorded": 0,
+    "own_data_repository_overlap_as_recorded": [
+      "fastapi",
+      "rich"
+    ]
+  },
+  "optimizer_accounting": {
+    "recomputed_planned_steps": 57,
+    "matches_saved_step_count": true,
+    "epoch_one_completed_updates_expected": 28,
+    "epoch_one_completed_updates_recorded": 28,
+    "epoch_one_examples_after_last_completed_update": 3,
+    "checkpoint_boundary_note": "Trainer saves epoch one without flushing a partial accumulation; these last examples have not contributed an optimizer update to that checkpoint. Their row identities are not established by this report."
+  },
+  "state": "HISTORICAL_AUDIT_ONLY_SOURCE_CONTAINS_CURRENTLY_RESERVED_ROWS",
+  "training_release_approved": false,
+  "inputs": [
+    {
+      "path": "experiments/process-v1/policy.json",
+      "bytes": 1084,
+      "sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4"
+    },
+    {
+      "path": "official/competition/experiment-split-v1.json",
+      "bytes": 8251,
+      "sha256": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559"
+    },
+    {
+      "path": "eval/heldout/training-exclusions.json",
+      "bytes": 11562,
+      "sha256": "80407d6583f51811666fd9df02fa9bba55ead3c0263afdbd426d2d2ad1c31efc"
+    },
+    {
+      "path": "eval/heldout-v2/training-exclusions.json",
+      "bytes": 1131856,
+      "sha256": "f4c87230ac15aa5041a8ea4b2b94904a728e65ce6831a00026d3ecb0e9e87900"
+    },
+    {
+      "path": "dev/lora/heldout_exclusions.py",
+      "bytes": 2173,
+      "sha256": "fe67c2d5ed302895cdd9299d056fcfa99f52ebd722e4506d22a10f923c887c89"
+    },
+    {
+      "path": "dev/lora/train_qlora.py",
+      "bytes": 21843,
+      "sha256": "39f56b00138289000083ac93df5048131669c4a562b430a39349690bc20ac44b"
+    },
+    {
+      "path": "dev/lora/render_sft.py",
+      "bytes": 10478,
+      "sha256": "7f5074f71f282063cfb1007804d0d844dbef7d7447b41d070b52b057a0ac58d0"
+    },
+    {
+      "path": "dev/lora/select_sft.py",
+      "bytes": 9279,
+      "sha256": "2ad8b8694e96adf6ad8c9440dd87fcb1e484821ac5ffd6c55aa21cc32e7790cd"
+    },
+    {
+      "path": "eval/lora/sft_v8b_manifest.json",
+      "bytes": 2564,
+      "sha256": "b9e69052ba3dac918592879996f6debbdf4f05d1833b14aded0463578e16fe90"
+    },
+    {
+      "path": "eval/lora/adapters-v9/sft_v9_r64__train_log.json",
+      "bytes": 8612,
+      "sha256": "e9288049290e08cdbfa62fdaf9f724c303f43fe4d3bea0f811527bfc4548bb07"
+    },
+    {
+      "path": "eval/heldout-v2/source/expansion-20261012/training-exclusions.json",
+      "bytes": 21284,
+      "sha256": "e63b03f83800275ec216c7788474c05bdc4d97ddae9828e772a4650572ebba26"
+    },
+    {
+      "path": "eval/heldout-v2/source/repository-alias-exclusions-20261012.json",
+      "bytes": 615,
+      "sha256": "20c352c22ee65cf71b9507b079d9a0ec38c4ae81da89dc1ae1df29fd11c24d55"
+    },
+    {
+      "path": "eval/lora/sft_v8b_train.jsonl",
+      "bytes": 13765677,
+      "sha256": "19ef9cb1ed266f2ef65e7cc868d7a26a6317a0f2da2ed88137179c90c5241e0a"
+    },
+    {
+      "path": "eval/lora/rendered_sft_v9_train.jsonl",
+      "bytes": 52305322,
+      "sha256": "d243d1c91181b3e9bba721f95f5d140cbb1510b3da14ef846ac22784a783ceec"
+    },
+    {
+      "path": "eval/lora/rendered_sft_v8b_train.jsonl",
+      "bytes": 52475226,
+      "sha256": "ae8e8a45627ed052dec56a677a2b34165a9a545c81e05de80e9c921cf47dc91c"
+    },
+    {
+      "path": "dev/colab/kaggle_data/rendered_sft_v9_train.jsonl.gz",
+      "bytes": 4871022,
+      "sha256": "5310c7da7f68ca6546ebf5eb0f158c59030c6e310a346bbf47a0b7bf4e912663"
+    },
+    {
+      "path": "eval/lora/sft_v8b_val.jsonl",
+      "bytes": 2121018,
+      "sha256": "9a829bf5bff8cb07085c5b667d02bbb2b7c46e87850696d415f0d1ac79364386"
+    },
+    {
+      "path": "eval/lora/rendered_sft_v9_val.jsonl",
+      "bytes": 7521315,
+      "sha256": "95721b03361eadcf1c957d04c8ce149b128dabfaa17664574d2710b2eeb1228f"
+    },
+    {
+      "path": "eval/lora/rendered_sft_v8b_val.jsonl",
+      "bytes": 7544465,
+      "sha256": "1e07993bacd14e392a78d52568aeb53aa6fc2b3c0158a0467baa3b3c948f4fc8"
+    },
+    {
+      "path": "dev/colab/kaggle_data/rendered_sft_v9_val.jsonl.gz",
+      "bytes": 697222,
+      "sha256": "5ae832311920b3dc0257743b9927b8aca4611581a8fcdc43bb8b9208ddb71281"
+    }
+  ],
+  "audit_script_sha256": "11135263950330f651834755e4e40d20bbae07cdcfb34bafba055b4e0380f03d"
+}

@@ -1,0 +1,53 @@
+{
+  "at_utc": "2026-10-22T20:18:25.397180+00:00",
+  "state": "FROZEN_CPU_READY_PENDING_SCREEN_DEADLINE_DECISION",
+  "candidate_manifest_sha256": "cec0eb2904fdb358c06907fc84126e3e326cdc2a1a3bfcbcb5ce6cbeb8d2512e",
+  "cpu_preflight_ready": true,
+  "eligible_tasks": [
+    "click_2397",
+    "werkzeug_2692",
+    "cfn-lint_3947",
+    "cfn-lint_4023"
+  ],
+  "schedule": [
+    {
+      "task": "click_2397",
+      "arm": "control"
+    },
+    {
+      "task": "click_2397",
+      "arm": "candidate"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "candidate"
+    },
+    {
+      "task": "werkzeug_2692",
+      "arm": "control"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "control"
+    },
+    {
+      "task": "cfn-lint_3947",
+      "arm": "candidate"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "candidate"
+    },
+    {
+      "task": "cfn-lint_4023",
+      "arm": "control"
+    }
+  ],
+  "screen_cutoff_utc": "2026-10-22T21:00:00Z",
+  "remaining_seconds_to_cutoff": 2494.60282,
+  "full_panel_reserve_seconds": 7200,
+  "local_gpu_remaining_seconds": 13166.763732910156,
+  "inference_calls": 0,
+  "new_gpu_allocation_seconds": 0,
+  "vertex_usd": 0
+}

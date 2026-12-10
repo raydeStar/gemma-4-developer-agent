@@ -1,0 +1,60 @@
+{
+  "at_utc": "2026-10-12T19:41:00.809699+00:00",
+  "state": "CPU_REPRESENTATION_REVIEW_ONLY",
+  "question": "Can complete prefixes ending at the first reported same-path corrective edit fit16K while retaining every prior message?",
+  "pool": "Exactly the prior nine-example pool; no fresh source cohort, refill or paid calls.",
+  "selection": "All explicit edit/write errors followed by the first same-path reported success. Multiple preceding errors share one target. Exclude targets already marked train=False.",
+  "construction": "Copy messages0 through target inclusive, change only train flags to supervise the last action, keep thought loss disabled. Future target observation is evidence only, never model input.",
+  "token_limit": 16384,
+  "no_context_deletion_or_token_truncation": true,
+  "quality_scope": "Reported local tool recovery only. Historical cleanup may have omitted context; this does not establish raw-trajectory causal integrity or final repair verification.",
+  "checks": [
+    "original message contents/order retained",
+    "only final target action supervised",
+    "future observation absent from input",
+    "complete target retained at actual token cap",
+    "all generated targets reported including overlength and judge-rejected examples"
+  ],
+  "inputs": [
+    {
+      "path": "eval/lora/recovery-review-20261012/candidates.jsonl",
+      "sha256": "a72d2e66c823bf90abee3006df2e8cc8618b97ce746c0b362a287e2db8fb2a92"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/plan.json",
+      "sha256": "31194c931832c78f6663839828de2f68280c8c4caeb12a5ee3c2c7613ef97edd"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/selection-receipt.json",
+      "sha256": "48d5e9cc16e40c9aca165ea7bc897485c954ec3633eba0ff9ef78bdada1c57c7"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/review.json",
+      "sha256": "ec70f876107d66b389eb365db6b4c8c89dfb8fe4bc2bb7c48652ed07eb706e30"
+    },
+    {
+      "path": "dev/lora/review_recovery_prefixes.py",
+      "sha256": "cf8cc83343d8333621bc50240ee18059da06af5f6e74946ce1bffb86a5601a14"
+    },
+    {
+      "path": "dev/lora/recovery_prefixes.py",
+      "sha256": "3e0a3e229735391589efe0472265ebe9993d4e74f7de21d82890f28330bcbae0"
+    },
+    {
+      "path": "dev/lora/render_sft.py",
+      "sha256": "7f5074f71f282063cfb1007804d0d844dbef7d7447b41d070b52b057a0ac58d0"
+    },
+    {
+      "path": "official/model/weights-v2/tokenizer.json",
+      "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+    },
+    {
+      "path": "official/model/weights-v2/tokenizer_config.json",
+      "sha256": "a284d1243b62be31faa9c13e1c28cece940c4abaa7bd9ad87b94f61b40687200"
+    },
+    {
+      "path": "official/model/weights-v2/chat_template.jinja",
+      "sha256": "94899c0f917d93f6fe81c95744d1e8ddab2d21d39228d2e4aec1fb2a25bff413"
+    }
+  ]
+}

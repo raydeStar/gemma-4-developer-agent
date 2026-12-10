@@ -1,0 +1,35 @@
+{
+  "status": "CPU_PREPARED_GPU_HELD",
+  "cpu_preflight_command": ".\\.venv-kaggle\\Scripts\\python.exe experiments/replay-adherence-2026-10-03-r2/launch.py",
+  "launch_command_after_user_gpu_ready": ".\\.venv-kaggle\\Scripts\\python.exe experiments/replay-adherence-2026-10-03-r2/launch.py --execute --gpu-ready-authorized",
+  "launch_conditions": [
+    "Explicit user GPU-ready signal",
+    "At least 21500 MiB free VRAM",
+    "Identity and current-ledger preflight still passes",
+    "No previous r2 attempt directory"
+  ],
+  "bounds": {
+    "requests_first_panel": 12,
+    "requests_conditional_repeat": 12,
+    "aggregate_request_seconds": 480,
+    "setup_seconds": 120,
+    "cleanup_seconds": 30,
+    "max_completion_tokens": 384,
+    "maximum_completion_tokens": 9216,
+    "provider_retries": 0
+  },
+  "gates": {
+    "strict_paired_wins_min": 1,
+    "paired_losses_max": 0,
+    "invalid_outputs_max": 0,
+    "infrastructure_errors_max": 0,
+    "truncated_outputs_max": 0,
+    "repeat_entire_panel_only_after_first_pass": true,
+    "repeated_win_fixture_required": true
+  },
+  "output_directory": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-03-r2\\runs",
+  "results_file": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\experiments\\replay-adherence-2026-10-03-r2\\results.json",
+  "no_automatic_retries": true,
+  "failure_handling": "Retain every attempt and unrun continuation; finish owned cleanup. Investigate evidence before any separately specified replacement.",
+  "after_result": "Reassess the unchanged rubric; synthetic adherence does not establish repository repair or leaderboard benefit. Stop for research if admission remains unsupported."
+}

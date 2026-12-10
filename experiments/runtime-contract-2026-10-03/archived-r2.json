@@ -1,0 +1,389 @@
+{
+ "profile": "archived",
+ "run_at_utc": "2026-10-03T13:33:35.919961+00:00",
+ "plan_sha256": "f464cc3a43afea696570fd7212bb5d30b8dab5f3bba684b01ce168d27b421e21",
+ "addendum_sha256": "5dd7f2327eadea780ba2a4589ac5b630e7105ae90f066ee11fc90b595aa6523d",
+ "probe_sha256": "9a0bf9e41a9b6bc3bbd6fae19a99ac41203eb71827527ff383cde56743ecb05e",
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "loaded_bridge": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/official/wheelhouse/adk_submission-0.2.11-py3-none-any.whl/adk_submission/resolvers/generation.py",
+ "loaded_harness": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/official/wheelhouse/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/agent_runner.py",
+ "profile_wheels": [
+  {
+   "path": "official/wheelhouse/adk_submission-0.2.11-py3-none-any.whl",
+   "sha256": "215303ef0c2b784252a357742106a107d822f02e8ab02ad5b8e328d1ffd69857"
+  },
+  {
+   "path": "official/wheelhouse/swegemma-0.2.7-py3-none-any.whl",
+   "sha256": "d6f438cd6777089ac948b423a79310f2aca6decabfd031c43855594b7726a3a5"
+  }
+ ],
+ "dependencies": {
+  "google-adk": "1.36.1",
+  "google-genai": "2.11.0",
+  "litellm": "1.102.1",
+  "pydantic": "2.13.5",
+  "adk-eval-core": "0.1.0"
+ },
+ "cases": [
+  {
+   "id": "compile_b00",
+   "boundary": "Actual compiler, fake registered model, unchanged YAML",
+   "status": "PASS",
+   "observed": {
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "tools": [
+     "run_command",
+     "read_file",
+     "edit_file",
+     "write_file",
+     "get_status",
+     "submit_patch"
+    ],
+    "generation": {
+     "temperature": 0.2,
+     "top_p": 0.95,
+     "top_k": 64.0,
+     "max_output_tokens": 16384,
+     "thinking_config": {
+      "include_thoughts": true,
+      "thinking_budget": 4096
+     }
+    },
+    "instruction": "Resolve the supplied repository issue. Make the necessary code changes, then call submit_patch."
+   }
+  },
+  {
+   "id": "thinking_enabled_no_mutation",
+   "boundary": "Actual bridge function, plain cloned model",
+   "status": "PASS",
+   "observed": {
+    "args": {
+     "extra_body": {
+      "sentinel": "unchanged",
+      "chat_template_kwargs": {
+       "enable_thinking": true
+      }
+     }
+    },
+    "input_unchanged": true,
+    "cloned": true
+   }
+  },
+  {
+   "id": "thinking_disabled",
+   "boundary": "Actual bridge function",
+   "status": "PASS",
+   "observed": {
+    "args": {
+     "extra_body": {
+      "sentinel": "unchanged",
+      "chat_template_kwargs": {
+       "enable_thinking": false
+      }
+     }
+    },
+    "input_unchanged": true,
+    "cloned": true
+   }
+  },
+  {
+   "id": "numeric_thinking_budget",
+   "boundary": "Actual bridge forwards a positive budget",
+   "status": "FAIL",
+   "observed": {
+    "args": {
+     "extra_body": {
+      "sentinel": "unchanged"
+     }
+    },
+    "input_unchanged": true,
+    "cloned": false
+   }
+  },
+  {
+   "id": "private_thought_semantics",
+   "boundary": "Positive budget with thoughts hidden should still generate",
+   "status": "FAIL",
+   "observed": {
+    "args": {
+     "extra_body": {
+      "sentinel": "unchanged",
+      "chat_template_kwargs": {
+       "enable_thinking": false
+      }
+     }
+    },
+    "input_unchanged": true,
+    "cloned": true
+   }
+  },
+  {
+   "id": "reasoning_text_roundtrip",
+   "boundary": "Actual ADK response/request conversion, synthetic completion",
+   "status": "FAIL",
+   "observed": {
+    "parts": [
+     {
+      "text": "reasoning-marker",
+      "thought": true
+     },
+     {
+      "text": "visible-answer"
+     }
+    ],
+    "outgoing": {
+     "role": "assistant",
+     "content": "visible-answer",
+     "tool_calls": null,
+     "reasoning_content": "reasoning-marker"
+    }
+   }
+  },
+  {
+   "id": "reasoning_tool_roundtrip",
+   "boundary": "Actual conversion retains call ID/args and thought alias",
+   "status": "FAIL",
+   "observed": {
+    "parts": [
+     {
+      "text": "reasoning-marker",
+      "thought": true
+     },
+     {
+      "function_call": {
+       "id": "fixture-call",
+       "args": {
+        "filepath": "toy.py"
+       },
+       "name": "read_file"
+      }
+     }
+    ],
+    "outgoing": {
+     "role": "assistant",
+     "content": null,
+     "tool_calls": [
+      {
+       "type": "function",
+       "id": "fixture-call",
+       "function": {
+        "name": "read_file",
+        "arguments": "{\"filepath\": \"toy.py\"}"
+       }
+      }
+     ],
+     "reasoning_content": "reasoning-marker"
+    }
+   }
+  },
+  {
+   "id": "completion_inputs_and_nullable_schema",
+   "boundary": "Actual ADK completion-input/schema serialization",
+   "status": "FAIL",
+   "observed": {
+    "messages": "[removed: competition task data]",
+    "generation_parameters": null,
+    "nullable_schema": {
+     "any_of": [
+      {
+       "type": "INTEGER"
+      },
+      {
+       "type": "NULL"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "normal_tool_and_patch",
+   "boundary": "Full public harness + actual ADK, fake model/sandbox",
+   "status": "PASS",
+   "observed": {
+    "returned_patch": "[removed: competition task data]",
+    "error": null,
+    "context_patch": "[removed: competition task data]",
+    "patch_submitted": true,
+    "tool_calls_used": 1,
+    "counted_llm_calls": 3,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "numeric_string_tool_argument",
+   "boundary": "Actual ADK tool dispatch and official read_file wrapper",
+   "status": "FAIL",
+   "observed": {
+    "returned_patch": "[removed: competition task data]",
+    "error": null,
+    "context_patch": "[removed: competition task data]",
+    "patch_submitted": true,
+    "tool_calls_used": 1,
+    "counted_llm_calls": 3,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "malformed_optional_argument_recovers",
+   "boundary": "Actual tool validation; error followed by successful submit",
+   "status": "FAIL",
+   "observed": {
+    "returned_patch": "[removed: competition task data]",
+    "error": null,
+    "context_patch": "[removed: competition task data]",
+    "patch_submitted": true,
+    "tool_calls_used": 1,
+    "counted_llm_calls": 3,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "missing_required_argument_recovers",
+   "boundary": "Actual ADK missing-parameter handling",
+   "status": "PASS",
+   "observed": {
+    "returned_patch": "[removed: competition task data]",
+    "error": null,
+    "context_patch": "[removed: competition task data]",
+    "patch_submitted": true,
+    "tool_calls_used": 0,
+    "counted_llm_calls": 3,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "unknown_tool_recovers",
+   "boundary": "Actual undeclared-tool exception handling",
+   "status": "FAIL",
+   "observed": {
+    "returned_patch": "",
+    "error": "[removed: competition task data]",
+    "context_patch": null,
+    "patch_submitted": false,
+    "tool_calls_used": 0,
+    "counted_llm_calls": 1,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "submitted_patch_survives_exception",
+   "boundary": "Actual harness capture/exception boundary",
+   "status": "FAIL",
+   "observed": {
+    "returned_patch": "",
+    "error": "[removed: competition task data]",
+    "context_patch": "[removed: competition task data]",
+    "patch_submitted": true,
+    "tool_calls_used": 0,
+    "counted_llm_calls": 2,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "turn_budget_terminates",
+   "boundary": "Actual harness RunConfig and exception fallback",
+   "status": "PASS",
+   "observed": {
+    "returned_patch": "[removed: competition task data]",
+    "error": "Agent exceeded turns budget (2 turns)",
+    "context_patch": null,
+    "patch_submitted": false,
+    "tool_calls_used": 1,
+    "counted_llm_calls": 2,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "tool_budget_terminates_promptly",
+   "boundary": "Actual harness loop plus official tool budget gate",
+   "status": "FAIL",
+   "observed": {
+    "returned_patch": "[removed: competition task data]",
+    "error": "Agent exceeded tool call budget (2 calls)",
+    "context_patch": null,
+    "patch_submitted": false,
+    "tool_calls_used": 2,
+    "counted_llm_calls": 5,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 0
+   }
+  },
+  {
+   "id": "compaction_and_tool_continuation",
+   "boundary": "Actual ADK manager and fake LLM summarizer; synthetic token counts",
+   "status": "FAIL",
+   "observed": {
+    "returned_patch": "[removed: competition task data]",
+    "error": null,
+    "context_patch": "[removed: competition task data]",
+    "patch_submitted": true,
+    "tool_calls_used": 4,
+    "counted_llm_calls": 6,
+    "sandbox_stop_calls": 1,
+    "trace": [],
+    "simulated_commands": [
+     "cd /workspace && find . -maxdepth 3 -not -path \"./.git/*\" -not -name \"*.pyc\" -not -name \"__pycache__\" | sort | head -150",
+     "cd /workspace && git add -N .",
+     "cd /workspace && (git diff --binary _swegemma_baseline 2>/dev/null || git diff --binary HEAD)"
+    ],
+    "summary_calls": 5
+   }
+  }
+ ],
+ "blocked_operations": [],
+ "inference_calls": 0,
+ "real_sandbox_commands": 0
+}

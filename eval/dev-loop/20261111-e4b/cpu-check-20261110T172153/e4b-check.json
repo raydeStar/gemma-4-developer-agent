@@ -1,0 +1,119 @@
+{
+ "checks": {
+  "e4b-v2r-c28: v2-reads60 with only the model line (and the call cap) changed": true,
+  "e4b-v2r-c28: packaged archive == bundle == bundles.json; parser-safe": true,
+  "e4b-v2r-c60: v2-reads60 with only the model line (and the call cap) changed": true,
+  "e4b-v2r-c60: packaged archive == bundle == bundles.json; parser-safe": true,
+  "run: both arms in the dataset are byte-identical to their packaged archives": true,
+  "run: the 23 tasks of the finished v2-reads60 screen, in order; none excluded or flagged": true,
+  "run: two concurrent arms; other config as the reviewed screen; cap 185/190; bench_config == queue config": true,
+  "run: model_handle is the E4B handle, one the bench accepts, and matches what the bundles declare": true,
+  "run: members.json hashes every dataset file": true,
+  "run: other dataset files equal the reviewed screen; launch.py differs only in a label and evidence slug no other run uses": true,
+  "run: kernel is the reviewed screen kernel but for line 1 and MODEL_HANDLE; metadata but for id, title, code file, model source": true,
+  "v2-reads60: 28 calls execute, refusal from 29, thinking on at 4096 (the reference episode)": true,
+  "e4b-v2r-c28: admitted under the E4B alias; every request names that model": true,
+  "e4b-v2r-c28: 28 calls execute, refusal from 29, warning 0 calls after the anchor": true,
+  "e4b-v2r-c28: thinking on at 4096 and earlier thoughts re-sent in every later request": true,
+  "e4b-v2r-c28: same tools and system prompt as v2-reads60; other request parameters equal but for the model": true,
+  "e4b-v2r-c60: admitted under the E4B alias; every request names that model": true,
+  "e4b-v2r-c60: 60 calls execute, refusal from 61, warning 32 calls after the anchor": true,
+  "e4b-v2r-c60: thinking on at 4096 and earlier thoughts re-sent in every later request": true,
+  "e4b-v2r-c60: same tools and system prompt as v2-reads60; other request parameters equal but for the model": true
+ },
+ "result": {
+  "v2-reads60": {
+   "state": "FAIL",
+   "agent_error": "Agent exceeded tool call budget (28 calls)",
+   "executed": 28,
+   "first_warning_call": 18,
+   "first_refused_call": 29,
+   "agent_requests": 67,
+   "thinking_seen": [
+    [
+     true,
+     4096
+    ]
+   ],
+   "other_params": [
+    "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-31b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+   ],
+   "later_requests": 64,
+   "later_requests_carrying_thoughts": 64,
+   "tools": [
+    "edit_file",
+    "get_code_neighbors",
+    "get_code_subgraph",
+    "get_status",
+    "read_file",
+    "run_command",
+    "search_similar_code",
+    "submit_patch",
+    "write_file"
+   ],
+   "system_sha256": "c28405aeb435d73c18011f7e2400cc8e196c4cea86e78f4ea1282f796aa8042c"
+  },
+  "e4b-v2r-c28": {
+   "state": "FAIL",
+   "agent_error": "Agent exceeded tool call budget (28 calls)",
+   "executed": 28,
+   "first_warning_call": 18,
+   "first_refused_call": 29,
+   "agent_requests": 67,
+   "thinking_seen": [
+    [
+     true,
+     4096
+    ]
+   ],
+   "other_params": [
+    "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-e4b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+   ],
+   "later_requests": 64,
+   "later_requests_carrying_thoughts": 64,
+   "tools": [
+    "edit_file",
+    "get_code_neighbors",
+    "get_code_subgraph",
+    "get_status",
+    "read_file",
+    "run_command",
+    "search_similar_code",
+    "submit_patch",
+    "write_file"
+   ],
+   "system_sha256": "c28405aeb435d73c18011f7e2400cc8e196c4cea86e78f4ea1282f796aa8042c"
+  },
+  "e4b-v2r-c60": {
+   "state": "FAIL",
+   "agent_error": "Agent exceeded tool call budget (60 calls)",
+   "executed": 60,
+   "first_warning_call": 50,
+   "first_refused_call": 61,
+   "agent_requests": 67,
+   "thinking_seen": [
+    [
+     true,
+     4096
+    ]
+   ],
+   "other_params": [
+    "{\"max_completion_tokens\": 8192, \"model\": \"gemma-4-e4b-it-qat-w4a16-ct\", \"temperature\": 0.2, \"top_p\": 0.95}"
+   ],
+   "later_requests": 64,
+   "later_requests_carrying_thoughts": 64,
+   "tools": [
+    "edit_file",
+    "get_code_neighbors",
+    "get_code_subgraph",
+    "get_status",
+    "read_file",
+    "run_command",
+    "search_similar_code",
+    "submit_patch",
+    "write_file"
+   ],
+   "system_sha256": "c28405aeb435d73c18011f7e2400cc8e196c4cea86e78f4ea1282f796aa8042c"
+  }
+ }
+}

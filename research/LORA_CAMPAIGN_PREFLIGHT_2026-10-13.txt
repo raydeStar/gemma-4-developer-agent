@@ -1,0 +1,71 @@
+Recovery collection campaign preflight
+2026-10-13 UTC
+
+The campaign preflight now checks the frozen sixteen-task order, environment
+readiness, clean initial-image receipts and shared physical-host capacity before
+its checked constructor creates a campaign ledger. Thirteen CPU tests passed on
+the first run.
+
+This is a prerequisite check, not permission to allocate a GPU. Even a passing
+metadata result explicitly has launchable=false. The complete campaign driver
+still must establish authorization, exact compiled settings, live engine/provider
+fidelity, current price/quota and confirmed runtime deletion.
+
+The live read-only application to current metadata reports four blockers:
+
+- Five initial-control environments remain unresolved.
+- No real initial learner images have been prepared. Eleven passing environment
+  checks produced preparation plans, not eleven prepared images.
+- Bounds for prepared/checkpoint image additions, temporary import/write space
+  and other evidence remain unknown. Unknown values do not become zero.
+- About 93.621 GiB is currently free on the shared host volume, below the
+  proposed 160 GiB export-plus-reserve allowance before those extra components.
+
+The observer verifies the C: drvfs mount before reading /mnt/c capacity. It also
+checks that the previously bound Docker/Ubuntu VHDX paths still exist on that
+host-volume mapping. It does not use Ubuntu's 773 GiB virtual free-space value.
+An observation more than thirty seconds old, in the future, or with a different
+volume mapping cannot pass the check.
+
+The tests cover:
+- Ordered sixteen-task/eight-repository metadata reaching one empty SQLite
+  ledger without task claims or launch authority.
+- Roster shrink/reorder, unresolved controls, missing prepared images and a
+  dirty recovery checkpoint falsely offered as the initial image.
+- Unknown, negative or boolean storage bounds; cumulative component accounting
+  on one volume; virtual or stale capacity observations.
+- A ledger task order differing from the checked order.
+- The actual observer's mount/path checks before sampling free space.
+
+The real metadata check found no initial-image success receipt among the public
+result receipts in this collection workspace. It created no live ledger and
+claimed no task. It reverified 223 prior workspace bindings, 16 installed source
+identities and graph dependencies.
+
+Limitations
+
+This is neither a physical disk reservation nor a complete detector for a future
+Docker data-location change. Owner/other-process writes can consume disk after a
+check. The live driver needs fresh capacity checks before large writes and spend,
+and a reviewed mapping if storage locations change.
+
+The full ordered campaign and authenticated remote lifecycle remain unfinished.
+Lower-level primitives can be called directly; this helper is not a security
+boundary against a caller bypassing it. Proper orchestration must use it and
+must still check the actual initial image through the episode controller.
+
+No task/evaluator bodies, reference patches or hidden tests were opened. No
+container, image pull/export, model, paid allocation or GPU operation occurred.
+No new training examples were admitted. The owner GPU hold remains active.
+
+Next: bind the exact constructed learner configuration, complete the concrete
+bounded live-fidelity entrypoint/proposal (including storage measurements), and
+then finish the ordered campaign's authenticated remote lifecycle.
+
+Evidence:
+eval/lora/recovery-review-20261012/campaign-preflight-20261013/preflight.json
+eval/lora/recovery-review-20261012/campaign-preflight-20261013/result.json
+eval/lora/recovery-review-20261012/campaign-preflight-first-check-20261013.log
+dev/lora/recovery_campaign_preflight.py
+
+The gate now checks the actual cupboard. It still cannot enlarge the house.

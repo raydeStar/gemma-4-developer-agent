@@ -1,0 +1,8 @@
+# Local verifier compatibility layer only; the official sandbox image is preserved.
+FROM swebench-sandbox:recon
+
+LABEL gemma4.local.compat="fastapi-imports-v1"
+COPY typing_inspection-0.4.4-py3-none-any.whl /tmp/compat-wheels/
+COPY dirty_equals-0.11-py3-none-any.whl /tmp/compat-wheels/
+RUN python3 -m pip install --no-index --no-deps /tmp/compat-wheels/*.whl \
+    && python3 -c "import typing_inspection, dirty_equals; print('The missing guests have arrived.')"

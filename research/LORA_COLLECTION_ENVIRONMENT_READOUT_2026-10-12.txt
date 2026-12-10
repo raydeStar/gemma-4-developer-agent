@@ -1,0 +1,44 @@
+Initial recovery-data environment screen: 2026-10-12
+
+Six of the original sixteen tasks passed their initial baseline/reference controls, covering four of the eight selected repositories. This is an environment check, not agent performance, repeat stability, a training release or evidence that the LoRA regression is fixed. No model inference, paid API call, training or GPU use occurred.
+
+Passed both initial controls
+- dbader_schedule_pr15
+- livekit_python-sdks_pr194
+- pallets-eco_flask-debugtoolbar_pr242 and pr250
+- h5io_h5io_pr79 and pr69
+
+Remaining original slots
+- frictionlessdata_frictionless-py_pr1047: stopped before a container because our first runner assumed Docker Id must equal the configuration digest. The corrected metadata check accepts this engine's manifest ID with independent digest/rootfs bindings. The failed attempt was preserved and not retried.
+- frictionlessdata_frictionless-py_pr806: baseline exactly matched the declared two failures and 365 passing regressions. Reference application failed because the published final hunk declares seven lines on each side but contains six. Staged and published patch bytes match.
+- fetchai_cosmpy_pr1 and pr2: source image unavailable; reconstruction not yet verified.
+- dbader_schedule_pr64: source image unavailable and reference patch syntax rejected.
+- livekit_python-sdks_pr163: reference patch syntax rejected; no environment run.
+- more-itertools_more-itertools_pr1095 and pr503: named-test collection matched, but 38 and 18 node/call-phase groups respectively had multiple events. Our strict collector rejected these. It did not retain report class/subtest metadata, so it cannot distinguish subtest reporting from duplicate runs. These are verification errors, not established repair failures or bad source labels.
+- dbt-labs_dbt-common_pr314 and pr323: Git parses the patches, but one header in each produces eight shlex fields rather than the four our filter supports. Separate synthetic fixtures establish that Git accepts unquoted spaces, rename paths with spaces and quoted tabs that our current filter rejects. This is a tooling limitation; no runtime attempt or automatic retry followed.
+
+The original sixteen-task denominator is retained. Error categories overlap: schedule_pr64 has both an unavailable image and malformed reference patch. The seven-task runtime batch also retained its two rejected preparation slots, accounting for all nine originally scheduled batch slots.
+
+Why independent labels remain necessary
+The pinned upstream patch helper tries several application strategies and can convert git apply --reject exit1 into exit0. An extracted, unchanged method with a synthetic fake session returned success after four failed strategies. This establishes a code path, not the frequency of wrong historical labels, not that any particular original example was mislabeled, and not the cause of the LoRA regression. Our controls continue to require complete patch application and exact named-test outcomes.
+Pinned source: https://raw.githubusercontent.com/AweAI-Team/AweAgent/b38414e5dc9c7c51f2ec48318b718af0c8852060/aweagent/core/runtime/protocol.py
+
+Verification and resource accounting
+Fifteen task-test invocations ran across nine distinct tasks. Sixteen owned containers were created and removed. Fourteen CPU unit tests passed, plus one upstream synthetic patch-application case and three synthetic Git path cases. All 141 frozen source bindings checked at closeout match. The first structural audit used unsupported --allow-empty with Git2.34.1; its 32 exit129 results are preserved as tool errors and superseded by the corrected read-only audit, not counted as patch failures. Three reference patches fail the corrected parse check; no test patch fails it. Task container limits were one CPU core,4GiB memory, no network, no GPU and300seconds per test invocation. Image downloads/extraction use Docker daemon resources. Batch session79742 and worker221447 exited; no owned container remains. C: free81.19GB at closeout.
+
+Next work
+1. Correct patch-path handling and preserve pytest report/subtest provenance, with synthetic CPU tests. Keep frozen attempts unchanged.
+2. Bind complete container environment capture/restore, including state outside the repository and a verifiable absence of leftover tool processes.
+3. Prepare concrete CPU remediation plans for unavailable or failed environments. The no-automatic-retry rule still applies; do not refill this cohort to improve the denominator.
+4. Bind the collection engine, teacher/provider and hard total cost before generating any new examples. The proposed collection still needs eight eligible reproducible repositories; six passing tasks in four repositories do not meet that condition.
+
+The owner retains the local GPU until affirmative release. There is no need to request it yet.
+
+Primary evidence
+eval/lora/recovery-review-20261012/collection-environment-closeout-20261012.json
+eval/lora/recovery-review-20261012/collection-environment-checkpoint-20261012T222106.json
+eval/lora/recovery-review-20261012/prospective-roster/remaining-environment-batch-20261012-r2/result.json
+eval/lora/recovery-review-20261012/prospective-roster/patch-framing-audit-20261012-r2/result.json
+eval/lora/recovery-review-20261012/prospective-roster/opaque-diagnostics-20261012.json
+eval/lora/recovery-review-20261012/prospective-roster/source-environment-docs/patch-application-audit-20261012.json
+eval/lora/recovery-review-20261012/git-patch-path-probe-20261012.json

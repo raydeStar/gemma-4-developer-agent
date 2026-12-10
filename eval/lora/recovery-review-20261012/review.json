@@ -1,0 +1,550 @@
+{
+  "at_utc": "2026-10-12T19:28:02.945498+00:00",
+  "state": "CPU_REVIEW_NOT_TRAINING_ADMISSION",
+  "totals": {
+    "examples": 9,
+    "contract_clean": 9,
+    "within_actual_token_cap": 1,
+    "both_historical_judge_rules_pass": 5,
+    "both_judge_saved_inputs_match": 7,
+    "retained_explicit_edit_recovery_examples": 4,
+    "within_cap_explicit_edit_recovery_examples": 0,
+    "within_cap_and_both_rating_rules": 1,
+    "within_cap_both_ratings_retained_recovery": 0
+  },
+  "examples": [
+    {
+      "task": "imageio_imageio_pr162",
+      "run": "oswe:d1154937-23d8-4c63-adcf-2bc04f91fa17",
+      "repo": "imageio/imageio",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 36,
+        "tool_run_command": 27,
+        "tool_edit_file": 8,
+        "explicit_edit_error_observations": 1,
+        "edit_error_action_train_flag_enabled": 0,
+        "edit_error_followed_by_later_same_path_success_observation": 1,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 27
+      },
+      "n_tokens": 32556,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 5641,
+      "input_ids_sha256": "6bdde229757b99354f4b924149a05729ee134ed866abe212441ac5ba0432e2f9",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 5,
+          "missing_context_count": 0,
+          "wasted_step_count": 0,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        },
+        {
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "overall": 5,
+          "missing_context_count": 0,
+          "wasted_step_count": 0,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery_second.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        }
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 0,
+        "masked_failed_edits": 1,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "bufbuild_protovalidate-python_pr364",
+      "run": "oswe:2b29a024-35bf-4720-8866-5da912c6b2ef",
+      "repo": "bufbuild/protovalidate-python",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 34,
+        "tool_run_command": 27,
+        "tool_edit_file": 6,
+        "explicit_edit_error_observations": 1,
+        "edit_error_action_train_flag_enabled": 0,
+        "edit_error_followed_by_later_same_path_success_observation": 1,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 27
+      },
+      "n_tokens": 26578,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 4368,
+      "input_ids_sha256": "3d647782889445380b92fb9440553f0f273eb7aef51859b3840e935d6a181152",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 5,
+          "missing_context_count": 0,
+          "wasted_step_count": 0,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        },
+        {
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "overall": 3,
+          "missing_context_count": 0,
+          "wasted_step_count": 15,
+          "broad_test_run_count": 2,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery_second.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        }
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 0,
+        "masked_failed_edits": 1,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "app-sre_qontract-reconcile_pr1105",
+      "run": "oswe:04d8b4ab-1101-4cdf-9f9b-abbbc4ec3789",
+      "repo": "app-sre/qontract-reconcile",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 32,
+        "tool_run_command": 30,
+        "tool_edit_file": 1,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 30
+      },
+      "n_tokens": 21771,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 2351,
+      "input_ids_sha256": "985bc1461f93d4650a2eef32c14089fb60d8db37cc29b1168bdcb449b994f5e0",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 5,
+          "missing_context_count": 0,
+          "wasted_step_count": 0,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        },
+        {
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "overall": 5,
+          "missing_context_count": 0,
+          "wasted_step_count": 0,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery_second.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        }
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 1,
+        "masked_failed_edits": 0,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "auth0_auth0-python_pr159",
+      "run": "oswe:999443bd-a25b-4c8b-b174-7a3e699cace1",
+      "repo": "auth0/auth0-python",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 15,
+        "tool_run_command": 14,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 14
+      },
+      "n_tokens": 16529,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 3125,
+      "input_ids_sha256": "754bd37b66d9d554a1cf78b1d17d7f97d5592fd0523225ad25db7e1e99feb1dc",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 2,
+          "missing_context_count": 0,
+          "wasted_step_count": 5,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": false,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": false
+        },
+        null
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 2,
+        "masked_failed_edits": 0,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "canonical_operator_pr191",
+      "run": "oswe:18833155-d330-46e6-b0fe-b97c955682ae",
+      "repo": "canonical/operator",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 20,
+        "tool_run_command": 17,
+        "tool_edit_file": 2,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 17
+      },
+      "n_tokens": 12900,
+      "within_16384_cap": true,
+      "supervised_tokens_after_shift": 1823,
+      "input_ids_sha256": "e03f8c4b5e0845efda8eab412a7a953b4735dd5ffe1d6071bc2fdcb96225f543",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 5,
+          "missing_context_count": 0,
+          "wasted_step_count": 0,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        },
+        {
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "overall": 5,
+          "missing_context_count": 0,
+          "wasted_step_count": 0,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery_second.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        }
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 2,
+        "masked_failed_edits": 0,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "blackducksoftware_hub-rest-api-python_pr121",
+      "run": "oswe:ae19b3d3-6318-402b-b96b-2ce1e2583c3b",
+      "repo": "blackducksoftware/hub-rest-api-python",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 20,
+        "tool_run_command": 19,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 19
+      },
+      "n_tokens": 25258,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 6081,
+      "input_ids_sha256": "382638f1861ef6711e0f13c0c5df6f6786bcbf8d8efef21d7a3ebdc4378f2f9d",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 3,
+          "missing_context_count": 0,
+          "wasted_step_count": 5,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        },
+        {
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "overall": 3,
+          "missing_context_count": 0,
+          "wasted_step_count": 7,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery_second.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        }
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 2,
+        "masked_failed_edits": 0,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "mcu-tools_mcuboot_pr327",
+      "run": "oswe:5f22b286-f1db-4524-9b88-8e986add33a9",
+      "repo": "mcu-tools/mcuboot",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 34,
+        "tool_run_command": 28,
+        "tool_edit_file": 4,
+        "explicit_edit_error_observations": 1,
+        "edit_error_action_train_flag_enabled": 0,
+        "edit_error_followed_by_later_same_path_success_observation": 1,
+        "tool_read_file": 1,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 28
+      },
+      "n_tokens": 35497,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 3373,
+      "input_ids_sha256": "35e402c342ce8b7ea7b9e4646238e5a608b45ab7edf4452fe2d543375ee57517",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 2,
+          "missing_context_count": 0,
+          "wasted_step_count": 14,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": false,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": false
+        },
+        null
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 0,
+        "masked_failed_edits": 1,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "durandtibo_feu_pr139",
+      "run": "oswe:f39d7153-a981-4d11-91a0-87980f3418f1",
+      "repo": "durandtibo/feu",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 20,
+        "tool_run_command": 14,
+        "tool_edit_file": 5,
+        "explicit_edit_error_observations": 1,
+        "edit_error_action_train_flag_enabled": 0,
+        "edit_error_followed_by_later_same_path_success_observation": 1,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 14
+      },
+      "n_tokens": 20541,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 1724,
+      "input_ids_sha256": "d1b0bc45764ca4fce31b98b7e51d54df898912c961bf6f9ac8cdf0580af2ca98",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 3,
+          "missing_context_count": 0,
+          "wasted_step_count": 2,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": false,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        },
+        {
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "overall": 2,
+          "missing_context_count": 1,
+          "wasted_step_count": 7,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": false,
+          "file": "eval/lora/to_judge_recovery_second.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": false
+        }
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 0,
+        "masked_failed_edits": 1,
+        "renamed": {}
+      }
+    },
+    {
+      "task": "alteryx__woodwork-1199",
+      "run": "oswe:55b2e385-5c98-41c5-8577-c45d9bacde64",
+      "repo": "alteryx/woodwork",
+      "contract_errors": [],
+      "transition_counts": {
+        "tool_calls": 19,
+        "tool_run_command": 18,
+        "tool_submit_patch": 1,
+        "ambiguous_tool_calls": 0
+      },
+      "source_command_provenance": {
+        "explicit_recognized_exit_footer": 18
+      },
+      "n_tokens": 17503,
+      "within_16384_cap": false,
+      "supervised_tokens_after_shift": 2088,
+      "input_ids_sha256": "bfa0bff0c91b4623d8170c6629be919734b30b0bff3720660f7be65e17cbce74",
+      "judge_ratings": [
+        {
+          "model": "deepseek/deepseek-v3.2",
+          "overall": 3,
+          "missing_context_count": 0,
+          "wasted_step_count": 11,
+          "broad_test_run_count": 0,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": true
+        },
+        {
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "overall": 2,
+          "missing_context_count": 0,
+          "wasted_step_count": 10,
+          "broad_test_run_count": 3,
+          "judge_claims_verified": true,
+          "file": "eval/lora/to_judge_recovery_second.jsonl",
+          "saved_input_messages_match_current": true,
+          "historical_rating_rule_pass": false
+        }
+      ],
+      "historical_cleanup": {
+        "folded_invalid": 0,
+        "folded_submits": 0,
+        "folded_failed_edits": 1,
+        "masked_failed_edits": 0,
+        "renamed": {}
+      }
+    }
+  ],
+  "source": {
+    "path": "eval/lora/oswe_stage1.jsonl",
+    "sha256": "5ca49d6d8b2941c53f0a2224822e25787fe4869aacc3794663695dfbc00bc545",
+    "metadata_rows_scanned": 9636,
+    "eligible_bodies_read": 9,
+    "missing_eligible_sources": 0
+  },
+  "inputs": [
+    {
+      "path": "eval/lora/recovery-review-20261012/plan.json",
+      "sha256": "31194c931832c78f6663839828de2f68280c8c4caeb12a5ee3c2c7613ef97edd"
+    },
+    {
+      "path": "eval/lora/recovery-review-20261012/candidates.jsonl",
+      "sha256": "a72d2e66c823bf90abee3006df2e8cc8618b97ce746c0b362a287e2db8fb2a92"
+    },
+    {
+      "path": "dev/lora/review_recovery_pilot.py",
+      "sha256": "c88df4f610c98852d9a8758adb10b6a28290cd8abda44323ff96d853b149ba97"
+    },
+    {
+      "path": "dev/lora/render_sft.py",
+      "sha256": "7f5074f71f282063cfb1007804d0d844dbef7d7447b41d070b52b057a0ac58d0"
+    },
+    {
+      "path": "dev/lora/audit_sft_recovery.py",
+      "sha256": "3bb2839a93b0883ac0e5160d2da8633d809fc9059780adc83c39505f646de9db"
+    },
+    {
+      "path": "dev/lora/audit_source_exit_codes.py",
+      "sha256": "1d3b6588449b07460d3e689cb0a97f375496be01d8482dbad4a4b3496a00aba3"
+    },
+    {
+      "path": "dev/lora/convert_openhands.py",
+      "sha256": "8a59b887c23805f62d6428c47337622b0ffc90afe47a772baa566447cb39d37c"
+    },
+    {
+      "path": "dev/lora/validate_sft.py",
+      "sha256": "6fd15a92d7f651cb05eb1be81d18c655ff31a6ebaaec47dcd5cd1cb2b062e51b"
+    },
+    {
+      "path": "official/model/weights-v2/tokenizer.json",
+      "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+    },
+    {
+      "path": "official/model/weights-v2/tokenizer_config.json",
+      "sha256": "a284d1243b62be31faa9c13e1c28cece940c4abaa7bd9ad87b94f61b40687200"
+    },
+    {
+      "path": "official/model/weights-v2/chat_template.jinja",
+      "sha256": "94899c0f917d93f6fe81c95744d1e8ddab2d21d39228d2e4aec1fb2a25bff413"
+    },
+    {
+      "path": "eval/lora/tools_bf-tools36.json",
+      "sha256": "6fd81fd1692d97eb4cee1035e17a185d62b3e9c4e67056364dc8fecb72dceb66"
+    },
+    {
+      "path": "eval/lora/tools_bf-verifyskill4.json",
+      "sha256": "baba5f75a55d8d51dffbe6b6be7b35dde25d0beae8baf36ba9048943f0c7f59a"
+    },
+    {
+      "path": "eval/lora/judgments_recovery.jsonl",
+      "sha256": "90cdd157b0d8e8897e5df0ce14e3b92b0402cb46b70c1589a266b96aa8e9a71e"
+    },
+    {
+      "path": "eval/lora/judgments_second_recovery.jsonl",
+      "sha256": "6140549a7172acdf6897700fb21dcbfbe1b4fd405a3e30323a7b292232dbe102"
+    },
+    {
+      "path": "eval/lora/to_judge_recovery.jsonl",
+      "sha256": "139a881e87111d1b70de0f948a49bf4c4fe0978770045de963aed5c74abb1a0c"
+    },
+    {
+      "path": "eval/lora/to_judge_recovery_second.jsonl",
+      "sha256": "11375b7e092105e47716d979da558fab39da432003e0849396bbcd7f54719bb3"
+    }
+  ],
+  "caveats": [
+    "Existing judges rate process quality, not independently executed repair correctness.",
+    "Saved judged-input equality does not recover missing historical input hashes.",
+    "Reported edit success is not filesystem replay.",
+    "No silent refill, truncation, split change, new training, inference or paid calls.",
+    "Counts are observations across this frozen small pool, not an improvement claim."
+  ]
+}

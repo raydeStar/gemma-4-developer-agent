@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-10-23T02:54:23.413687+00:00",
+  "decision": "PARK",
+  "scheduled": 2,
+  "completed": 2,
+  "distinct_synthetic_tasks": 1,
+  "paired_wins": 0,
+  "paired_losses": 0,
+  "paired_ties": 1,
+  "repeated_wins": 0,
+  "candidate_skill_activations": 0,
+  "identical_final_patch": true,
+  "model_requests": 20,
+  "output_tokens": 6355,
+  "input_tokens": 184695,
+  "candidate_to_control_ratios": {
+    "agent_seconds": 0.516962281165931,
+    "model_calls": 0.8181818181818182,
+    "output_tokens": 0.3593582887700535
+  },
+  "availability_evidence": [
+    {
+      "condition": "control",
+      "refresh_instruction_visible": false,
+      "refresh_skill_named": false,
+      "load_skill_available": false,
+      "run_skill_script_available": false
+    },
+    {
+      "condition": "refresh",
+      "refresh_instruction_visible": true,
+      "refresh_skill_named": true,
+      "load_skill_available": true,
+      "run_skill_script_available": true
+    }
+  ],
+  "interpretation": "Both solve after source loss; candidate uses grep/sed and never activates the skill. Efficiency difference is descriptive only: fixed order, stochastic generation and cache warmth confound attribution. No solve gain, no demonstrated refresh mechanism, no repeat or full panel.",
+  "next_action": "Finish today with saved evidence. Any later experiment should be separately scoped; simpler batched source recovery merits consideration before another installation-heavy skill test.",
+  "vertex_usd_added": 0,
+  "api_usd_added": 0
+}

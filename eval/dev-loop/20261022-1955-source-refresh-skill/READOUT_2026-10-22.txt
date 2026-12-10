@@ -1,0 +1,119 @@
+2026-10-22 20:08 MDT — Supported source-refresh skill, CPU closeout
+
+DECISION: CPU READY; MODEL ACTIVATION UNTESTED. Full panel remains PARK.
+
+The separately versioned v2-source-refresh-20261022 candidate works through
+the released submission compiler and ordinary tools after actual compaction.
+It recovers fresh source on request; it does not automatically preserve source
+inside compaction. No custom App, callback, plugin or summarizer injection is
+part of the candidate. Nothing was uploaded, submitted or promoted.
+
+RESULTS
+
+All 12 CPU tests passed on the first execution. The two scripted episodes each
+triggered one actual ADK compaction and lost the target source before their
+continuation. Control finished with an empty patch and 1/6 fixture tests passing.
+Refresh finished with a source-only patch and 6/6 passing independent grading.
+Neither episode had a transport, collection or agent error. No retry occurred.
+
+                         Control           Refresh
+Scripted backend requests   3/12              9/12
+Conservative tool calls    20/28             26/28
+Actual compactions          1                 1
+Source absent beforehand   yes               yes
+Custom source blocks        0                 0
+Independent fixture tests  1/6               6/6
+Real model requests         0                 0
+
+Following 20 ordinary scripted reading/search calls, the refresh arm used:
+21 load_skill; 22 run_skill_script to install; 23 run_command to retrieve;
+24 run_command to repair; 25 targeted pytest; 26 git diff; then submit_patch.
+The external diagnostic cap counts load_skill even if the host treats it as
+free. Installation and retrieval are charged. submit_patch remains exempt.
+First use costs three calls; later retrievals cost one. No free setup was used.
+
+The retrieval returned five complete function bodies from two known files,
+with exact line ranges and hashes, in 1,826 characters. The cap is 4,800 total
+characters including JSON and the terminal newline, below the normal 5,000
+character command output limit and the earlier 8,000-character design bound.
+The repair used only the fresh tool response and changed packets.py/channels.py.
+Patch SHA-256:
+2148ae6f8e8685200ece79796bcbb4175caf7995b69015917c73e321b7fe31d1
+
+WHAT CHANGED
+
+Candidate: submissions/v2-source-refresh-20261022
+Comparator: submissions/ext-budgetaware-v2, verified byte-for-byte unchanged.
+The candidate adds a declarative skill to agent.yaml, appends a short activation
+instruction to the existing system prompt, and adds the skill plus installer.
+The original tool declarations, model, sampling and eval_config are preserved.
+B00 and historical evidence were not modified. plan.json records exact hashes
+of the seven candidate files, five baseline files, fixture, runner and runtime.
+
+The helper accepts known Python symbols, including nested/decorated/async
+definitions, or explicit inclusive line ranges for text files. It does not
+search the repository. It reads current bytes on every invocation, decodes
+strict UTF-8, preserves CRLF and terminal newlines, and returns whole entries.
+Oversized results are omitted explicitly with their range rather than silently
+truncated. Limits: eight selectors, 1 MiB per file, workspace-contained paths,
+no network access, no source writes and no persistent source cache.
+The installer writes the helper outside the repository, is idempotent for
+identical contents, and refuses to overwrite a different existing helper.
+
+TEST COVERAGE AND COMPATIBILITY
+
+12 CPU checks cover exact text, Unicode/CRLF/newlines, decorated/nested/async
+symbols, fresh reads after edits, disjoint ranges, oversized and aggregate
+output limits, boundaries/symlinks, missing/ambiguous/invalid selectors,
+file/selector caps, compiler exposure, installer behavior, and the 28-call cap.
+
+Both episodes use swegemma 0.2.11, adk-submission 0.2.13, adk-eval-core 0.1.0,
+google-adk 1.36.1 and litellm 1.82.4. Compaction: interval 15, threshold 14,336,
+retention 5, overlap 2. Diagnostic limits: 28 tools, eight minutes, 40 turns,
+12 scripted upstream requests, concurrency one, automatic retries zero.
+These CPU episodes use a deterministic local HTTP responder, not model serving.
+The 40-turn diagnostic limit is not a claim of full competition runtime parity.
+
+The earlier compatibility audit found that automatic source injection required
+an unsupported submission hook. Its official-document snapshot and compiler
+receipts remain under ../20261022-1838-source-ranges/. This implementation uses
+the allowed declarative skill and script route. Successful local compilation
+and execution are compatibility evidence, not hosted acceptance or qualification.
+
+WHAT THIS DOES NOT PROVE
+
+The responder deliberately chooses the skill and constructs the repair. This
+proves the tool path, output contract and budget accounting, not that Gemma will
+activate the skill or make a better edit. The control deliberately submits when
+source is absent; ordinary re-reading could also recover it. The 6/6 versus 1/6
+contrast therefore does not establish an advantage over competent normal reads.
+All six assertions belong to one synthetic fixture, not six distinct tasks.
+No leaderboard improvement, broad solve-rate gain or promotion is established.
+The owner's best reported competition result remains 0.15.
+
+RESOURCES AND RELEASE
+
+This stage: zero model requests, zero owned GPU minutes, $0 API and $0 Vertex.
+Recorded cumulative owned GPU use remains 48.13004846/240 minutes; arithmetic
+room is 191.86995154 minutes, subject to the earlier time-of-day cutoff. Cloud
+credit balances were not refreshed because no cloud allocation was used.
+Both owned CPU endpoints are closed, agent sandboxes released and no global
+helper remains. No model service was launched. Unrelated jobs were untouched.
+Closeout verified 10 frozen prototype files, seven candidate files, five
+baseline files, three fixture files, two runtime files and all 47 files in the
+prior evidence manifest. The candidate was not edited after the tests.
+
+NEXT JUSTIFIED ACTION
+
+A separately authorized small local synthetic pair can test whether Gemma
+naturally chooses this frozen skill after source loss and edits successfully
+within the unchanged call/time limits. Refresh host availability and remaining
+time first; retain the same backend and disable inference retries. Use the
+normal baseline as comparator, preserve failures, and inspect activation and
+re-reading as well as grading. The full repository panel remains parked.
+No additional research chat, Vertex allocation or overnight work is needed.
+
+Evidence: plan.json, cpu-unit-results.json, cpu-fixture-proof.json,
+closeout-verification.json, cpu-fixture/*/{metrics.json,episode/,transport/},
+and evidence-hashes.json. A scripted butler can open the right cupboard;
+the model must still show that it knows when to reach for the key.

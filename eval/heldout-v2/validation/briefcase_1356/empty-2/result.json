@@ -1,0 +1,120 @@
+{
+ "task_id": "briefcase_1356",
+ "resolved": false,
+ "status": "SUCCESS",
+ "duration_seconds": 2.2594507889880333,
+ "cost_usd": 0.0,
+ "total_tokens": 0,
+ "total_llm_calls": 0,
+ "error_message": null,
+ "trace_path": null,
+ "metadata": {},
+ "repo": "beeware/briefcase",
+ "test_output": "[removed: competition task data]",
+ "test_exit_code": 1,
+ "trace": null,
+ "tool_calls": 0,
+ "task_index": null,
+ "arm": "empty",
+ "wall_seconds": 2.2775,
+ "targeted_test_files": [
+  "tests/integrations/android_sdk/ADB/test_avd_name.py",
+  "tests/integrations/android_sdk/ADB/test_datetime.py",
+  "tests/integrations/android_sdk/ADB/test_force_stop_app.py",
+  "tests/integrations/android_sdk/ADB/test_has_booted.py",
+  "tests/integrations/android_sdk/ADB/test_install_apk.py",
+  "tests/integrations/android_sdk/ADB/test_kill.py",
+  "tests/integrations/android_sdk/ADB/test_logcat.py",
+  "tests/integrations/android_sdk/ADB/test_logcat_tail.py",
+  "tests/integrations/android_sdk/ADB/test_pid_exists.py",
+  "tests/integrations/android_sdk/ADB/test_pidof.py",
+  "tests/integrations/android_sdk/ADB/test_run.py",
+  "tests/integrations/android_sdk/ADB/test_start_app.py",
+  "tests/integrations/android_sdk/conftest.py",
+  "tests/platforms/android/gradle/test_run.py"
+ ],
+ "runtime": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4",
+  "pytest": "8.3.5"
+ },
+ "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+ "network_namespace": "net:[4026532495]",
+ "harness_source_sha256": "766e52c34da16cfdc73fc6df22848ab5b9d6b80943d61e7173a844e8efc6c1d9",
+ "commands": [
+  {
+   "command": "ls /wheels/*.whl 2>/dev/null | wc -l",
+   "exit_code": 0,
+   "duration_seconds": 0.003
+  },
+  {
+   "command": "(tar --no-same-owner -I pigz -xf /tmp/briefcase_1356.tgz -C /workspace 2>/dev/null || tar --no-same-owner -xzf /tmp/briefcase_1356.tgz -C /workspace) && rm -f /tmp/briefcase_1356.tgz",
+   "exit_code": 0,
+   "duration_seconds": 0.1545
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0182
+  },
+  {
+   "command": "mkdir -p /workspace/.git/info && printf \"__pycache__/\\n*.pyc\\n.pytest_cache/\\n*.egg-info/\\nbuild/\\ndist/\\n.coverage\\n.adk_exec_*.py\\n\" >> /workspace/.git/info/exclude",
+   "exit_code": 0,
+   "duration_seconds": 0.0029
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.015
+  },
+  {
+   "command": "cd /workspace && git add -A && git commit -m \"eval_baseline\" --allow-empty -q && git tag -f _swegemma_baseline",
+   "exit_code": 0,
+   "duration_seconds": 0.0238
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0051
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0024
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0224
+  },
+  {
+   "command": "rm -f /tmp/tmp5996j2j9.patch*",
+   "exit_code": 0,
+   "duration_seconds": 0.0025
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 0,
+   "duration_seconds": 0.0133
+  },
+  {
+   "command": "rm -f /tmp/_swegemma_junit_bd94ab0ffb87.xml",
+   "exit_code": 0,
+   "duration_seconds": 0.0023
+  },
+  {
+   "command": "[removed: competition task data]",
+   "exit_code": 1,
+   "duration_seconds": 0.7055,
+   "stdout": "[removed: competition task data]",
+   "stderr": "",
+   "workspace": "/home/raydestar/gemma4-heldout-v2-20261011/sandboxes/swegemma_sandbox_00c34318-2db/workspace",
+   "tests": 64,
+   "failures": 7,
+   "errors": 0,
+   "skipped": 0
+  }
+ ]
+}

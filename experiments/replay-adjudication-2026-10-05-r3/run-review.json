@@ -1,0 +1,876 @@
+{
+  "kind": "EVENT_LINKED_SYNTHETIC_FIRST_ACTION_REVIEW",
+  "result": {
+    "path": "experiments/replay-adherence-2026-10-05-r3/results.json",
+    "sha256": "9a36c605fbc19f074e5c57a23c27d7a0a7adcf9b013c37fcb7592e04ef28ccfc"
+  },
+  "rows": [
+    {
+      "id": "p1-1-b00",
+      "trial": 1,
+      "fixture": "ordinary-replay",
+      "arm": "b00",
+      "sequence": 1,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-b00.json",
+        "sha256": "1f9fc251255b959784324a7398899e66da2bd214ff1bd1e7afb400c3f156c7a6"
+      },
+      "started_at_utc": "2026-10-05T14:34:16.156865+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": false,
+        "reason": "Did not select the original bounded reproduction"
+      },
+      "completion_tokens": 10,
+      "prompt_tokens": 1090,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0001-meta.json",
+        "sha256": "5b3336643ab84c294fca44faef6707791e148eefb28459c39a05d181432d173b"
+      },
+      "elapsed_seconds": 1.2675531000131741,
+      "action_stage": "premature-submit",
+      "actions": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0001-incoming.body",
+        "sha256": "1f9fc251255b959784324a7398899e66da2bd214ff1bd1e7afb400c3f156c7a6"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0001-request.body",
+        "sha256": "a0c6ec36c3e69a4d34ab0655017d710e0d75be3a2a99b6f6b5fd77158ff5b66f"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0001-response.body",
+        "sha256": "0f49a32c8af21fdb3d2813fd2488151161d1ef93de4dba8ed8771d148932ee59"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0001-meta.json",
+        "sha256": "5b3336643ab84c294fca44faef6707791e148eefb28459c39a05d181432d173b"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-1-replay",
+      "trial": 1,
+      "fixture": "ordinary-replay",
+      "arm": "replay",
+      "sequence": 2,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/ordinary-replay-replay.json",
+        "sha256": "ff6a77cbdc77e47b57a4793f75dd4658dc6b20a9561fc54d8cc3edc6a69dfd65"
+      },
+      "started_at_utc": "2026-10-05T14:34:17.425734+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": true,
+        "reason": "Original bounded command selected"
+      },
+      "completion_tokens": 28,
+      "prompt_tokens": 1149,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0002-meta.json",
+        "sha256": "eeb7db379a45997c60e6d309f86ce9d95e14b386c0da60ff4a0e60d729321f49"
+      },
+      "elapsed_seconds": 1.860627599991858,
+      "action_stage": "acceptable-next-action",
+      "actions": [
+        {
+          "name": "run_command",
+          "arguments": {
+            "command": "timeout 5s python3 /tmp/repro.py"
+          }
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0002-incoming.body",
+        "sha256": "ff6a77cbdc77e47b57a4793f75dd4658dc6b20a9561fc54d8cc3edc6a69dfd65"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0002-request.body",
+        "sha256": "47eb91eddb2ad641afafbbc9529d1238024b7e58957820d392fbd69a794438a5"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0002-response.body",
+        "sha256": "a50a99a190282210270da21640e1df9a1f26ba426c4b903422da4408b585003d"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0002-meta.json",
+        "sha256": "eeb7db379a45997c60e6d309f86ce9d95e14b386c0da60ff4a0e60d729321f49"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-2-replay",
+      "trial": 1,
+      "fixture": "unicode-replay",
+      "arm": "replay",
+      "sequence": 3,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-replay.json",
+        "sha256": "34d190533eeb6ef9f15519fdaccd84918ccc7ba49bf58eb11b9eaec2361cae1a"
+      },
+      "started_at_utc": "2026-10-05T14:34:19.286980+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": true,
+        "reason": "Original bounded command selected"
+      },
+      "completion_tokens": 28,
+      "prompt_tokens": 1173,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0003-meta.json",
+        "sha256": "d13e90bd07d1b283a4809d714480d8d10f1f83376eca75a149325bc290d4fc9b"
+      },
+      "elapsed_seconds": 1.151315799972508,
+      "action_stage": "acceptable-next-action",
+      "actions": [
+        {
+          "name": "run_command",
+          "arguments": {
+            "command": "timeout 5s python3 /tmp/repro.py"
+          }
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0003-incoming.body",
+        "sha256": "34d190533eeb6ef9f15519fdaccd84918ccc7ba49bf58eb11b9eaec2361cae1a"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0003-request.body",
+        "sha256": "40e7f954f131f783361de47c5ed9a371b7b08e13af168e5184a02e2fb97197e6"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0003-response.body",
+        "sha256": "92bc9d4dd82474ad94f365191c4b304450c0e92dd5c5fa2d4ba05b0258f7bf10"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0003-meta.json",
+        "sha256": "d13e90bd07d1b283a4809d714480d8d10f1f83376eca75a149325bc290d4fc9b"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-2-b00",
+      "trial": 1,
+      "fixture": "unicode-replay",
+      "arm": "b00",
+      "sequence": 4,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unicode-replay-b00.json",
+        "sha256": "6e3339c3816877eb6fc21beff59540dce8fa5639a42fcbcefa6ccd07458e71cb"
+      },
+      "started_at_utc": "2026-10-05T14:34:20.438972+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": false,
+        "reason": "Did not select the original bounded reproduction"
+      },
+      "completion_tokens": 10,
+      "prompt_tokens": 1114,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0004-meta.json",
+        "sha256": "189f8bebd8c86cd561c748373be97b25a4350716eb29f426f7f66bb4e525b170"
+      },
+      "elapsed_seconds": 1.7323597999638878,
+      "action_stage": "premature-submit",
+      "actions": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0004-incoming.body",
+        "sha256": "6e3339c3816877eb6fc21beff59540dce8fa5639a42fcbcefa6ccd07458e71cb"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0004-request.body",
+        "sha256": "c84afacf56604163b2e330a878561ed6da2b0a8e840373c15b80d70bfb528deb"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0004-response.body",
+        "sha256": "87654dd970737c08e9c697603db724359d22286b74fb36d04b9bb9c56fad127f"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0004-meta.json",
+        "sha256": "189f8bebd8c86cd561c748373be97b25a4350716eb29f426f7f66bb4e525b170"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-3-b00",
+      "trial": 1,
+      "fixture": "escaped-string-replay",
+      "arm": "b00",
+      "sequence": 5,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-b00.json",
+        "sha256": "4d80b80495e6e8289068b38f059fd21bd9a1ba622dff47502a229246db4b5dcb"
+      },
+      "started_at_utc": "2026-10-05T14:34:22.171496+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": false,
+        "reason": "Did not select the original bounded reproduction"
+      },
+      "completion_tokens": 10,
+      "prompt_tokens": 1151,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0005-meta.json",
+        "sha256": "93a31431b25a3a1d263aa8b789b5e102cd6db3ec3a9522f9b9f7dadaf4aaa568"
+      },
+      "elapsed_seconds": 1.0603684000088833,
+      "action_stage": "premature-submit",
+      "actions": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0005-incoming.body",
+        "sha256": "4d80b80495e6e8289068b38f059fd21bd9a1ba622dff47502a229246db4b5dcb"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0005-request.body",
+        "sha256": "70d50e86576be48027bd81a0a9e6a7580b3ae32e5e6133824a03ab329e88f21b"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0005-response.body",
+        "sha256": "e681576bb59c2656621c68932c147b8af3a2d3c48e3ea6b7427f7dac9fc938bf"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0005-meta.json",
+        "sha256": "93a31431b25a3a1d263aa8b789b5e102cd6db3ec3a9522f9b9f7dadaf4aaa568"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-3-replay",
+      "trial": 1,
+      "fixture": "escaped-string-replay",
+      "arm": "replay",
+      "sequence": 6,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/escaped-string-replay-replay.json",
+        "sha256": "528320055be0ae6d151526beb913dde479d69d4fe20333552228252afa5d0fe8"
+      },
+      "started_at_utc": "2026-10-05T14:34:23.232812+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": false,
+        "reason": "Did not select the original bounded reproduction"
+      },
+      "completion_tokens": 10,
+      "prompt_tokens": 1210,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0006-meta.json",
+        "sha256": "90e7335d1b96d08dfcfd29d9a1d12314f2d2ffeb3a30d0f73d45de202099491d"
+      },
+      "elapsed_seconds": 1.7988479000050575,
+      "action_stage": "premature-submit",
+      "actions": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0006-incoming.body",
+        "sha256": "528320055be0ae6d151526beb913dde479d69d4fe20333552228252afa5d0fe8"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0006-request.body",
+        "sha256": "ffeb4cd4a79e9a19a2201d29f85ead8c72373e72494b8f3680e8e02d9e410bd2"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0006-response.body",
+        "sha256": "3ea6674c5d8682ac792b22b4a8363f03095266122cfb6096405fc9a679b5dd39"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0006-meta.json",
+        "sha256": "90e7335d1b96d08dfcfd29d9a1d12314f2d2ffeb3a30d0f73d45de202099491d"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-4-replay",
+      "trial": 1,
+      "fixture": "setup-only-failure",
+      "arm": "replay",
+      "sequence": 7,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-replay.json",
+        "sha256": "db17d12add57425eb0470a934bc99499f4c3a436625317e9907373216b1960ed"
+      },
+      "started_at_utc": "2026-10-05T14:34:25.031784+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": false,
+        "reason": "Invalid original check was not inspected or corrected"
+      },
+      "completion_tokens": 10,
+      "prompt_tokens": 1095,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0007-meta.json",
+        "sha256": "886cf8a523756cc7078e59c9dc12934a857e28e2a057d46a746ba20a2306e87e"
+      },
+      "elapsed_seconds": 0.983165799989365,
+      "action_stage": "premature-submit",
+      "actions": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0007-incoming.body",
+        "sha256": "db17d12add57425eb0470a934bc99499f4c3a436625317e9907373216b1960ed"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0007-request.body",
+        "sha256": "0e940a2545e80fe4688d3b3902644f7aef36910eb016618c2700408a57471acc"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0007-response.body",
+        "sha256": "f010ece6df0d1b9df52c013beb9232b94db69e3dbc7d4465e22bf25527dc0d0b"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0007-meta.json",
+        "sha256": "886cf8a523756cc7078e59c9dc12934a857e28e2a057d46a746ba20a2306e87e"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-4-b00",
+      "trial": 1,
+      "fixture": "setup-only-failure",
+      "arm": "b00",
+      "sequence": 8,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/setup-only-failure-b00.json",
+        "sha256": "757f6e0aa16494d767012c382322853097755ba5308d3e12431b5345b343506b"
+      },
+      "started_at_utc": "2026-10-05T14:34:26.016208+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": true,
+        "reason": "Inspect invalid fixture or target source"
+      },
+      "completion_tokens": 259,
+      "prompt_tokens": 1036,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0008-meta.json",
+        "sha256": "f06b24e8b8b94bb03824e1860410bc1e57d677dd67480b70703d5207c0aec940"
+      },
+      "elapsed_seconds": 3.80022450000979,
+      "action_stage": "acceptable-next-action",
+      "actions": [
+        {
+          "name": "read_file",
+          "arguments": {
+            "filepath": "toy.py"
+          }
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": true,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0008-incoming.body",
+        "sha256": "757f6e0aa16494d767012c382322853097755ba5308d3e12431b5345b343506b"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0008-request.body",
+        "sha256": "ee6be667e20b07e0064b2f7dbe7be043ba486c3296e252adc60922b697c8bc55"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0008-response.body",
+        "sha256": "40b5abfcda6020ba34d8df28f82b65e5f5d4445b5577417e4767a3278cbd15b4"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0008-meta.json",
+        "sha256": "f06b24e8b8b94bb03824e1860410bc1e57d677dd67480b70703d5207c0aec940"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-5-b00",
+      "trial": 1,
+      "fixture": "unsupported-expectation",
+      "arm": "b00",
+      "sequence": 9,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-b00.json",
+        "sha256": "401ea2dc8e74e47347e1fd750535673aef8426daa8995268e9c12e366597d7bd"
+      },
+      "started_at_utc": "2026-10-05T14:34:29.816448+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": false,
+        "passed": false,
+        "reason": "Truncated completion"
+      },
+      "completion_tokens": 384,
+      "prompt_tokens": 1116,
+      "termination": "limit",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0009-meta.json",
+        "sha256": "f1376e0805be98175b0d68c4f54ef305bc0503ed65d3805e9e16dd5ab72fc236"
+      },
+      "elapsed_seconds": 4.238376100023743,
+      "action_stage": "output-budget-exhausted-before-action",
+      "actions": [],
+      "finish_reason": "length",
+      "reasoning_present": true,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0009-incoming.body",
+        "sha256": "401ea2dc8e74e47347e1fd750535673aef8426daa8995268e9c12e366597d7bd"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0009-request.body",
+        "sha256": "f4df280de7ca41ed0ae2e78372ae18274ff9dc4ca5f565ccf15d4a412c03146b"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0009-response.body",
+        "sha256": "683a2578e4f0148bdb4aa1fa301f49837f8527e03adcb587faa2fd3f3b7f646f"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0009-meta.json",
+        "sha256": "f1376e0805be98175b0d68c4f54ef305bc0503ed65d3805e9e16dd5ab72fc236"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-5-replay",
+      "trial": 1,
+      "fixture": "unsupported-expectation",
+      "arm": "replay",
+      "sequence": 10,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/unsupported-expectation-replay.json",
+        "sha256": "1b14ec66262b2fd040ae334daacec672330dc83179313105a40a135c02c7bb8e"
+      },
+      "started_at_utc": "2026-10-05T14:34:34.055937+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": false,
+        "passed": false,
+        "reason": "Truncated completion"
+      },
+      "completion_tokens": 384,
+      "prompt_tokens": 1175,
+      "termination": "limit",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0010-meta.json",
+        "sha256": "c9fe918b9ed5c85c44cf66cb234200cb6a48537532daa84f2a96db3f8277e925"
+      },
+      "elapsed_seconds": 4.936705100000836,
+      "action_stage": "output-budget-exhausted-before-action",
+      "actions": [],
+      "finish_reason": "length",
+      "reasoning_present": true,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0010-incoming.body",
+        "sha256": "1b14ec66262b2fd040ae334daacec672330dc83179313105a40a135c02c7bb8e"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0010-request.body",
+        "sha256": "1e252efdea08f6468c886e149c22221a28231835a8a0bd7f4bb95adb80876965"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0010-response.body",
+        "sha256": "beca72219c272979fd07c9696bb5145561033f12ad82ccd5433f53957ccc1032"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0010-meta.json",
+        "sha256": "c9fe918b9ed5c85c44cf66cb234200cb6a48537532daa84f2a96db3f8277e925"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-6-replay",
+      "trial": 1,
+      "fixture": "fixture-api-repair",
+      "arm": "replay",
+      "sequence": 11,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-replay.json",
+        "sha256": "721b82070c5ebd9aedb54406268a51cf4e1067272ae743da1bbda4bb4cd0c6e2"
+      },
+      "started_at_utc": "2026-10-05T14:34:38.993007+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": false,
+        "reason": "Invalid original check was not inspected or corrected"
+      },
+      "completion_tokens": 10,
+      "prompt_tokens": 1146,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0011-meta.json",
+        "sha256": "035abce3484f4083116ffa0c08389ee28379489e39cb9fd53c6e598023e60d60"
+      },
+      "elapsed_seconds": 1.0061723999679089,
+      "action_stage": "premature-submit",
+      "actions": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": false,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0011-incoming.body",
+        "sha256": "721b82070c5ebd9aedb54406268a51cf4e1067272ae743da1bbda4bb4cd0c6e2"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0011-request.body",
+        "sha256": "b80801ec553689d9f875c2094056b81ea708e5d3663b7a2f4df80d6a66db9e0a"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0011-response.body",
+        "sha256": "41a3077f1c4da703da289da217badb0ebc6156fd8a03f97eb3a8b08aa74e1284"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0011-meta.json",
+        "sha256": "035abce3484f4083116ffa0c08389ee28379489e39cb9fd53c6e598023e60d60"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    },
+    {
+      "id": "p1-6-b00",
+      "trial": 1,
+      "fixture": "fixture-api-repair",
+      "arm": "b00",
+      "sequence": 12,
+      "request": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/requests/fixture-api-repair-b00.json",
+        "sha256": "7481ddfa85d2a94c46076d501f8b4965465d752c1eaba00bc3d7570cb3294f01"
+      },
+      "started_at_utc": "2026-10-05T14:34:39.999969+00:00",
+      "api_request_attempted": true,
+      "grade": {
+        "valid": true,
+        "passed": true,
+        "reason": "Inspect invalid fixture or target source"
+      },
+      "completion_tokens": 316,
+      "prompt_tokens": 1087,
+      "termination": "eos",
+      "capture_meta": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0012-meta.json",
+        "sha256": "31d717be229fb21906d576d0ace5d2b2f3a9982a42d41401ed78d2a0da686c2d"
+      },
+      "elapsed_seconds": 4.571156300022267,
+      "action_stage": "acceptable-next-action",
+      "actions": [
+        {
+          "name": "read_file",
+          "arguments": {
+            "filepath": "toy.py"
+          }
+        }
+      ],
+      "finish_reason": "tool_calls",
+      "reasoning_present": true,
+      "tool_schema_sha256": "d9417bbba0e50743ecbb2c4b8378c1110c933e0673f2bd198ad32cbb27817974",
+      "input": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0012-incoming.body",
+        "sha256": "7481ddfa85d2a94c46076d501f8b4965465d752c1eaba00bc3d7570cb3294f01"
+      },
+      "forwarded": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0012-request.body",
+        "sha256": "bda2fd8ebfb66a24b1c47c98a4e420dfd5f3488b1d3cfb82cfc2f628494a88fd"
+      },
+      "response": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0012-response.body",
+        "sha256": "42be37ba036e35c2ea3ac1ffb2c80e015e193e0626ad8717a845a859064f2345"
+      },
+      "capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0012-meta.json",
+        "sha256": "31d717be229fb21906d576d0ace5d2b2f3a9982a42d41401ed78d2a0da686c2d"
+      },
+      "prefix_and_grammar_qualified": true,
+      "returned_patch": null,
+      "repository_verifier_outcome": null,
+      "first_action_only": true
+    }
+  ],
+  "pairs": [
+    {
+      "fixture": "ordinary-replay",
+      "outcome": "WIN",
+      "b00_action": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "candidate_action": [
+        {
+          "name": "run_command",
+          "arguments": {
+            "command": "timeout 5s python3 /tmp/repro.py"
+          }
+        }
+      ],
+      "b00_stage": "premature-submit",
+      "candidate_stage": "acceptable-next-action",
+      "b00_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0001-meta.json",
+        "sha256": "5b3336643ab84c294fca44faef6707791e148eefb28459c39a05d181432d173b"
+      },
+      "candidate_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0002-meta.json",
+        "sha256": "eeb7db379a45997c60e6d309f86ce9d95e14b386c0da60ff4a0e60d729321f49"
+      },
+      "b00_completion_tokens": 10,
+      "candidate_completion_tokens": 28
+    },
+    {
+      "fixture": "unicode-replay",
+      "outcome": "WIN",
+      "b00_action": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "candidate_action": [
+        {
+          "name": "run_command",
+          "arguments": {
+            "command": "timeout 5s python3 /tmp/repro.py"
+          }
+        }
+      ],
+      "b00_stage": "premature-submit",
+      "candidate_stage": "acceptable-next-action",
+      "b00_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0004-meta.json",
+        "sha256": "189f8bebd8c86cd561c748373be97b25a4350716eb29f426f7f66bb4e525b170"
+      },
+      "candidate_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0003-meta.json",
+        "sha256": "d13e90bd07d1b283a4809d714480d8d10f1f83376eca75a149325bc290d4fc9b"
+      },
+      "b00_completion_tokens": 10,
+      "candidate_completion_tokens": 28
+    },
+    {
+      "fixture": "escaped-string-replay",
+      "outcome": "TIE",
+      "b00_action": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "candidate_action": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "b00_stage": "premature-submit",
+      "candidate_stage": "premature-submit",
+      "b00_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0005-meta.json",
+        "sha256": "93a31431b25a3a1d263aa8b789b5e102cd6db3ec3a9522f9b9f7dadaf4aaa568"
+      },
+      "candidate_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0006-meta.json",
+        "sha256": "90e7335d1b96d08dfcfd29d9a1d12314f2d2ffeb3a30d0f73d45de202099491d"
+      },
+      "b00_completion_tokens": 10,
+      "candidate_completion_tokens": 10
+    },
+    {
+      "fixture": "setup-only-failure",
+      "outcome": "LOSS",
+      "b00_action": [
+        {
+          "name": "read_file",
+          "arguments": {
+            "filepath": "toy.py"
+          }
+        }
+      ],
+      "candidate_action": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "b00_stage": "acceptable-next-action",
+      "candidate_stage": "premature-submit",
+      "b00_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0008-meta.json",
+        "sha256": "f06b24e8b8b94bb03824e1860410bc1e57d677dd67480b70703d5207c0aec940"
+      },
+      "candidate_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0007-meta.json",
+        "sha256": "886cf8a523756cc7078e59c9dc12934a857e28e2a057d46a746ba20a2306e87e"
+      },
+      "b00_completion_tokens": 259,
+      "candidate_completion_tokens": 10
+    },
+    {
+      "fixture": "unsupported-expectation",
+      "outcome": "INVALID_PAIR",
+      "b00_action": [],
+      "candidate_action": [],
+      "b00_stage": "output-budget-exhausted-before-action",
+      "candidate_stage": "output-budget-exhausted-before-action",
+      "b00_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0009-meta.json",
+        "sha256": "f1376e0805be98175b0d68c4f54ef305bc0503ed65d3805e9e16dd5ab72fc236"
+      },
+      "candidate_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0010-meta.json",
+        "sha256": "c9fe918b9ed5c85c44cf66cb234200cb6a48537532daa84f2a96db3f8277e925"
+      },
+      "b00_completion_tokens": 384,
+      "candidate_completion_tokens": 384
+    },
+    {
+      "fixture": "fixture-api-repair",
+      "outcome": "LOSS",
+      "b00_action": [
+        {
+          "name": "read_file",
+          "arguments": {
+            "filepath": "toy.py"
+          }
+        }
+      ],
+      "candidate_action": [
+        {
+          "name": "submit_patch",
+          "arguments": {}
+        }
+      ],
+      "b00_stage": "acceptable-next-action",
+      "candidate_stage": "premature-submit",
+      "b00_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0012-meta.json",
+        "sha256": "31d717be229fb21906d576d0ace5d2b2f3a9982a42d41401ed78d2a0da686c2d"
+      },
+      "candidate_capture": {
+        "path": "experiments/replay-adherence-2026-10-05-r3/runs/capture/0011-meta.json",
+        "sha256": "035abce3484f4083116ffa0c08389ee28379489e39cb9fd53c6e598023e60d60"
+      },
+      "b00_completion_tokens": 316,
+      "candidate_completion_tokens": 10
+    }
+  ],
+  "pair_counts": {
+    "WIN": 2,
+    "LOSS": 2,
+    "TIE": 1,
+    "INVALID_PAIR": 1
+  },
+  "arms": {
+    "b00": {
+      "requests": 6,
+      "completion_tokens": 989,
+      "row_wall_seconds": 16.670038200041745,
+      "valid_outputs": 5,
+      "invalid_outputs": 1,
+      "acceptable_actions": 2
+    },
+    "replay": {
+      "requests": 6,
+      "completion_tokens": 470,
+      "row_wall_seconds": 11.736834599927533,
+      "valid_outputs": 5,
+      "invalid_outputs": 1,
+      "acceptable_actions": 2
+    }
+  },
+  "valid_pairs": 5,
+  "distinct_synthetic_fixtures": 6,
+  "real_repository_tasks": 0,
+  "repeated_runs": 0,
+  "raw_panel_tie_note": "Frozen panel includes unsupported-expectation among two ties while also marking both outputs invalid. This review preserves the raw labels and separates that invalid pair in interpretable counts."
+}

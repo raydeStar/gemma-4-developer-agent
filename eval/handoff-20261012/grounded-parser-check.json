@@ -1,0 +1,1875 @@
+{
+  "created_utc": "2026-10-12T13:50:09.766249+00:00",
+  "model_calls": 0,
+  "scope": "Eight historical local llama.cpp runs: two exposed public development tasks, repeated twice per arm. Not hosted traces or independent validation.",
+  "eligibility": {
+    "tasks": [
+      "fastapi_14786",
+      "rich_4077"
+    ],
+    "policy_sha256": "5aaa45358c653f6a4ab26dcc24cd19b67af3596fdabc04eafe37a040243febd4",
+    "split_sha256": "171718c96da2eeb634b6e0a8396e371753e2061fba310ec5495f7980f1e30559"
+  },
+  "frozen_manifest_sha256": "c9d1e626a554f516fe6453400fd7a86b1c727cef61a5852dc5ceee577592dee5",
+  "results_sha256": "e19b8cc2e4f2c5b00c6ae17c98dacf4e6d6542a7c1f19633ae2dd7eb299aea8b",
+  "parser_extraction": {
+    "wheel": "official\\wheelhouse\\vllm-0.19.1-cp38-abi3-manylinux_2_31_x86_64.whl",
+    "wheel_sha256": "73153384a59d385c53860abb85f9875da35980a12f6b6613ed78d79a7b039bea",
+    "member": "vllm/tool_parsers/gemma4_tool_parser.py",
+    "member_sha256": "682b2152b76c031df9c58c3ffbb5b243945be5d8957ebdce00faef1b9de6b889",
+    "functions": {
+      "_parse_gemma4_value": "945bfcb104e2b3db074e4c02c81ca1d0905ea3803740c1739ecfad8761f32ea8",
+      "_parse_gemma4_args": "b1018c1c482f3843c32bd34c6234cf0ca09e056b7a5165623fc24bd5d311a175",
+      "_parse_gemma4_array": "0b2278184051a948b177a49d55f8195f444335ca592e8f8ad8f2b3dfefeca2d4"
+    },
+    "extracted_sha256": "67ef03d700f66bf4561bec3a7da4c5f13b9a17af2bec252829fced74eb55a9c9",
+    "scope": "Exact local wheelhouse artifact; no claim that a future same-version wheel has these bytes.",
+    "current_extracted_file_sha256": "1139bd15d8157437c3bdbf6fd011b92df311866679d4bf4ef84bfea6137e9f10",
+    "receipt_hash_scope": "LF source text before Windows write_text CRLF conversion; current raw file hash recorded separately.",
+    "initial_cpu_attempt": "Stopped before trace replay on raw-byte hash mismatch; verified mismatch was CRLF conversion only."
+  },
+  "aggregate": {
+    "baseline": {
+      "runs": 4,
+      "distinct_tasks": 2,
+      "tools": {
+        "read_file": 31,
+        "write_file": 27,
+        "run_command": 49,
+        "edit_file": 6,
+        "submit_patch": 4
+      },
+      "edit_write_calls": 33,
+      "edit_write_argument_chars": 39251,
+      "median_edit_write_argument_chars": 1523,
+      "edit_write_missing_parameter": 17,
+      "runs_with_spiral": 2,
+      "wasted_retry_calls": 14
+    },
+    "candidate": {
+      "runs": 4,
+      "distinct_tasks": 2,
+      "tools": {
+        "run_command": 46,
+        "write_file": 12,
+        "read_file": 25,
+        "edit_file": 6,
+        "submit_patch": 4
+      },
+      "edit_write_calls": 18,
+      "edit_write_argument_chars": 14396,
+      "median_edit_write_argument_chars": 807.5,
+      "edit_write_missing_parameter": 3,
+      "runs_with_spiral": 1,
+      "wasted_retry_calls": 2
+    }
+  },
+  "rows": [
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 1,
+      "trace": "runs\\manager-cycle-fastapi_14786-baseline-20260927t03571801\\smoke\\traces\\trace_fastapi_14786.json",
+      "sha256": "9670e4bf72ed2085829b7a0bdebb7feec446449b65469ab706697f0939b184cd",
+      "resolved": true,
+      "calls": 26,
+      "tools": {
+        "read_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "write_file": {
+          "calls": 13,
+          "missing_parameter": 13,
+          "failed": 13,
+          "rejected": 13
+        },
+        "run_command": {
+          "calls": 10,
+          "ok": 7,
+          "failed": 3,
+          "rejected": 3,
+          "tool_error": 3
+        },
+        "edit_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "submit_patch": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 14,
+      "edit_write_argument_chars": 19932,
+      "edit_write_argument_lengths": [
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        133
+      ],
+      "edit_write_missing_parameter": 13,
+      "spirals": [
+        {
+          "first_call": 1,
+          "last_call": 13,
+          "first_step": 3,
+          "last_step": 15,
+          "tool": "write_file",
+          "failed_calls": 13,
+          "wasted_retry_calls": 12,
+          "call_sha256": "98f6adb94a1afd8c69b3dab532357d76223401bc06978ccba108ba2348cde94e",
+          "error_kinds": {
+            "missing_parameter": 13
+          }
+        }
+      ],
+      "wasted_retry_calls": 12,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 1,
+      "trace": "runs\\manager-cycle-fastapi_14786-candidate-20260927t03571802\\smoke\\traces\\trace_fastapi_14786.json",
+      "sha256": "1b090f3baf86703c2acd17de8f0f62e483b9ddd4192c7b0696c1c1a877c0c8db",
+      "resolved": true,
+      "calls": 12,
+      "tools": {
+        "run_command": {
+          "calls": 8,
+          "ok": 6,
+          "failed": 2,
+          "rejected": 2,
+          "tool_error": 2
+        },
+        "write_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "read_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "edit_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "submit_patch": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 2,
+      "edit_write_argument_chars": 1717,
+      "edit_write_argument_lengths": [
+        1584,
+        133
+      ],
+      "edit_write_missing_parameter": 0,
+      "spirals": [],
+      "wasted_retry_calls": 0,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "trace": "runs\\manager-cycle-rich_4077-candidate-20260927t03571803\\smoke\\traces\\trace_rich_4077.json",
+      "sha256": "78e13e812b1a708391d659fe3b680a560f10a8a008d18b5b6db083b55b8384ed",
+      "resolved": true,
+      "calls": 40,
+      "tools": {
+        "run_command": {
+          "calls": 21,
+          "ok": 10,
+          "failed": 11,
+          "rejected": 11,
+          "tool_error": 11
+        },
+        "read_file": {
+          "calls": 11,
+          "ok": 10,
+          "failed": 1,
+          "rejected": 1,
+          "tool_error": 1
+        },
+        "write_file": {
+          "calls": 7,
+          "ok": 6,
+          "failed": 1,
+          "rejected": 1,
+          "tool_error": 1
+        },
+        "edit_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 8,
+      "edit_write_argument_chars": 6785,
+      "edit_write_argument_lengths": [
+        1299,
+        1299,
+        1292,
+        148,
+        158,
+        398,
+        1292,
+        899
+      ],
+      "edit_write_missing_parameter": 0,
+      "spirals": [],
+      "wasted_retry_calls": 0,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "trace": "runs\\manager-cycle-rich_4077-baseline-20260927t03571804\\smoke\\traces\\trace_rich_4077.json",
+      "sha256": "05c4fa4f901fe9a446fb72006fdb5dc01a4da60d5e748b3c737db132f5093509",
+      "resolved": false,
+      "calls": 36,
+      "tools": {
+        "run_command": {
+          "calls": 14,
+          "ok": 13,
+          "failed": 1,
+          "rejected": 1,
+          "tool_error": 1
+        },
+        "read_file": {
+          "calls": 15,
+          "ok": 15,
+          "failed": 0,
+          "rejected": 0
+        },
+        "write_file": {
+          "calls": 4,
+          "ok": 4,
+          "failed": 0,
+          "rejected": 0
+        },
+        "edit_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "submit_patch": {
+          "calls": 2,
+          "ok": 2,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 5,
+      "edit_write_argument_chars": 7002,
+      "edit_write_argument_lengths": [
+        917,
+        1193,
+        1191,
+        1886,
+        1815
+      ],
+      "edit_write_missing_parameter": 0,
+      "spirals": [],
+      "wasted_retry_calls": 0,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 2,
+      "trace": "runs\\manager-cycle-fastapi_14786-candidate-20260927t03571805\\smoke\\traces\\trace_fastapi_14786.json",
+      "sha256": "4d8c275d2b6bd1807f0a1b08d9667c6db25ea914d1494590ac78952edb410df2",
+      "resolved": true,
+      "calls": 11,
+      "tools": {
+        "run_command": {
+          "calls": 7,
+          "ok": 6,
+          "failed": 1,
+          "rejected": 1,
+          "tool_error": 1
+        },
+        "read_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "write_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "edit_file": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        },
+        "submit_patch": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 2,
+      "edit_write_argument_chars": 1313,
+      "edit_write_argument_lengths": [
+        1044,
+        269
+      ],
+      "edit_write_missing_parameter": 0,
+      "spirals": [],
+      "wasted_retry_calls": 0,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "trace": "runs\\manager-cycle-fastapi_14786-baseline-20260927t03571806\\smoke\\traces\\trace_fastapi_14786.json",
+      "sha256": "2e47b6985558ba9810bcdb0835b9ff7336d10f433640fb65c6a6b437c86a679d",
+      "resolved": true,
+      "calls": 16,
+      "tools": {
+        "run_command": {
+          "calls": 6,
+          "ok": 5,
+          "failed": 1,
+          "rejected": 1,
+          "tool_error": 1
+        },
+        "read_file": {
+          "calls": 2,
+          "ok": 2,
+          "failed": 0,
+          "rejected": 0
+        },
+        "write_file": {
+          "calls": 3,
+          "ok": 3,
+          "failed": 0,
+          "rejected": 0
+        },
+        "edit_file": {
+          "calls": 4,
+          "missing_parameter": 4,
+          "failed": 4,
+          "rejected": 4
+        },
+        "submit_patch": {
+          "calls": 1,
+          "ok": 1,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 7,
+      "edit_write_argument_chars": 6419,
+      "edit_write_argument_lengths": [
+        1542,
+        104,
+        104,
+        104,
+        366,
+        963,
+        3236
+      ],
+      "edit_write_missing_parameter": 4,
+      "spirals": [
+        {
+          "first_call": 4,
+          "last_call": 6,
+          "first_step": 6,
+          "last_step": 8,
+          "tool": "edit_file",
+          "failed_calls": 3,
+          "wasted_retry_calls": 2,
+          "call_sha256": "3c35e206b5137c7ab796d21452c79b6e76c91c922f654c234a2dfcdd0d29ee40",
+          "error_kinds": {
+            "missing_parameter": 3
+          }
+        }
+      ],
+      "wasted_retry_calls": 2,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "trace": "runs\\manager-cycle-rich_4077-baseline-20260927t03571807\\smoke\\traces\\trace_rich_4077.json",
+      "sha256": "1db9e6a890f16afa04afe7ce215551ee02e664a48de2656a84eee210bc37fe06",
+      "resolved": false,
+      "calls": 39,
+      "tools": {
+        "run_command": {
+          "calls": 19,
+          "ok": 10,
+          "failed": 9,
+          "rejected": 9,
+          "tool_error": 9
+        },
+        "read_file": {
+          "calls": 13,
+          "ok": 11,
+          "failed": 2,
+          "rejected": 2,
+          "tool_error": 2
+        },
+        "write_file": {
+          "calls": 7,
+          "ok": 7,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 7,
+      "edit_write_argument_chars": 5898,
+      "edit_write_argument_lengths": [
+        696,
+        451,
+        868,
+        967,
+        971,
+        971,
+        974
+      ],
+      "edit_write_missing_parameter": 0,
+      "spirals": [],
+      "wasted_retry_calls": 0,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "trace": "runs\\manager-cycle-rich_4077-candidate-20260927t03571808\\smoke\\traces\\trace_rich_4077.json",
+      "sha256": "4d03089d566f66d41e16d9bb4fee0e141f4a146a517cdaa126f8008a011136ae",
+      "resolved": true,
+      "calls": 30,
+      "tools": {
+        "run_command": {
+          "calls": 10,
+          "ok": 8,
+          "failed": 2,
+          "rejected": 2,
+          "tool_error": 2
+        },
+        "read_file": {
+          "calls": 12,
+          "ok": 12,
+          "failed": 0,
+          "rejected": 0
+        },
+        "write_file": {
+          "calls": 3,
+          "ok": 3,
+          "failed": 0,
+          "rejected": 0
+        },
+        "edit_file": {
+          "calls": 3,
+          "missing_parameter": 3,
+          "failed": 3,
+          "rejected": 3
+        },
+        "submit_patch": {
+          "calls": 2,
+          "ok": 2,
+          "failed": 0,
+          "rejected": 0
+        }
+      },
+      "edit_write_calls": 6,
+      "edit_write_argument_chars": 4581,
+      "edit_write_argument_lengths": [
+        1237,
+        716,
+        238,
+        238,
+        238,
+        1914
+      ],
+      "edit_write_missing_parameter": 3,
+      "spirals": [
+        {
+          "first_call": 16,
+          "last_call": 18,
+          "first_step": 18,
+          "last_step": 20,
+          "tool": "edit_file",
+          "failed_calls": 3,
+          "wasted_retry_calls": 2,
+          "call_sha256": "1b3d5e94633cadee8923e11dac3145e0f5a66910a2538ffb554b9ed148bdc1fc",
+          "error_kinds": {
+            "missing_parameter": 3
+          }
+        }
+      ],
+      "wasted_retry_calls": 2,
+      "extra_keys": [
+        "author",
+        "elapsed_s",
+        "event_type",
+        "timestamp"
+      ]
+    }
+  ],
+  "replay_scope": "Counterfactual re-serialization of complete already-decoded calls only, deduplicated by arm and call identity. Original malformed calls excluded because missing arguments cannot be recovered. No observed raw token quoting or hosted failure rate inferred.",
+  "replay_summary": [
+    {
+      "arm": "baseline",
+      "encoding": "gemma-delimiters",
+      "unique_complete_decoded_calls": 15,
+      "exact_roundtrips": 15,
+      "required_key_loss_cases": 0,
+      "timeouts": 0
+    },
+    {
+      "arm": "baseline",
+      "encoding": "json-values",
+      "unique_complete_decoded_calls": 15,
+      "exact_roundtrips": 0,
+      "required_key_loss_cases": 6,
+      "timeouts": 0
+    },
+    {
+      "arm": "baseline",
+      "encoding": "json-object",
+      "unique_complete_decoded_calls": 15,
+      "exact_roundtrips": 0,
+      "required_key_loss_cases": 15,
+      "timeouts": 0
+    },
+    {
+      "arm": "candidate",
+      "encoding": "gemma-delimiters",
+      "unique_complete_decoded_calls": 13,
+      "exact_roundtrips": 13,
+      "required_key_loss_cases": 0,
+      "timeouts": 0
+    },
+    {
+      "arm": "candidate",
+      "encoding": "json-values",
+      "unique_complete_decoded_calls": 13,
+      "exact_roundtrips": 0,
+      "required_key_loss_cases": 6,
+      "timeouts": 0
+    },
+    {
+      "arm": "candidate",
+      "encoding": "json-object",
+      "unique_complete_decoded_calls": 13,
+      "exact_roundtrips": 0,
+      "required_key_loss_cases": 13,
+      "timeouts": 0
+    }
+  ],
+  "replay": [
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "e7c51c0759e84b18871b61384582437a4d83c7169030e287966ff554d9718f28",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "e7c51c0759e84b18871b61384582437a4d83c7169030e287966ff554d9718f28",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "old_string"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "e7c51c0759e84b18871b61384582437a4d83c7169030e287966ff554d9718f28",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "69617ab58ad2b9faeecd85f94e1391e9cb5851afd6f6c99e78e13c45705e84de",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "69617ab58ad2b9faeecd85f94e1391e9cb5851afd6f6c99e78e13c45705e84de",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "69617ab58ad2b9faeecd85f94e1391e9cb5851afd6f6c99e78e13c45705e84de",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "e7c51c0759e84b18871b61384582437a4d83c7169030e287966ff554d9718f28",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "e7c51c0759e84b18871b61384582437a4d83c7169030e287966ff554d9718f28",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "old_string"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "e7c51c0759e84b18871b61384582437a4d83c7169030e287966ff554d9718f28",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "c62651cdd1bd29a414f5470b5364f71230c0895b138c0e877170519bd4706412",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "c62651cdd1bd29a414f5470b5364f71230c0895b138c0e877170519bd4706412",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "c62651cdd1bd29a414f5470b5364f71230c0895b138c0e877170519bd4706412",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "1d20a622427d1cec2a0041e12ddf0a4ab3e9f15ad01c71974d6cdd93077cb616",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "1d20a622427d1cec2a0041e12ddf0a4ab3e9f15ad01c71974d6cdd93077cb616",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "1d20a622427d1cec2a0041e12ddf0a4ab3e9f15ad01c71974d6cdd93077cb616",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "fb70bb8a55d3d1734115031e456439053fb76883b838581e66435265c1e77876",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "fb70bb8a55d3d1734115031e456439053fb76883b838581e66435265c1e77876",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "fb70bb8a55d3d1734115031e456439053fb76883b838581e66435265c1e77876",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "466be8b1656e3ece4622bbc67cae92200e4d30f47908e9ca885e362bddaed1c0",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "466be8b1656e3ece4622bbc67cae92200e4d30f47908e9ca885e362bddaed1c0",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "466be8b1656e3ece4622bbc67cae92200e4d30f47908e9ca885e362bddaed1c0",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "32820f61b2172fc7ce8a86bd57648d498286ddd322e6a0cf16183e29c9e69f35",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "32820f61b2172fc7ce8a86bd57648d498286ddd322e6a0cf16183e29c9e69f35",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "32820f61b2172fc7ce8a86bd57648d498286ddd322e6a0cf16183e29c9e69f35",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "9df0911ccd8eafa9e494c853a1725280ced9905660184f2150ba4ae95a79b911",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "9df0911ccd8eafa9e494c853a1725280ced9905660184f2150ba4ae95a79b911",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "9df0911ccd8eafa9e494c853a1725280ced9905660184f2150ba4ae95a79b911",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "548cfbdd5fdc759efc200ddabc528f1cf5b788e0a961ec158b6a1ee499e9e624",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "548cfbdd5fdc759efc200ddabc528f1cf5b788e0a961ec158b6a1ee499e9e624",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "548cfbdd5fdc759efc200ddabc528f1cf5b788e0a961ec158b6a1ee499e9e624",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "fcbdeccded4fb1c80114519047e20b0246baca96db1ce93fdbf86f4b533110a3",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "fcbdeccded4fb1c80114519047e20b0246baca96db1ce93fdbf86f4b533110a3",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "fcbdeccded4fb1c80114519047e20b0246baca96db1ce93fdbf86f4b533110a3",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "0818f4a54bb5195e334d0e703e1880bca93a5f5965f561931ed4700239fa7340",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "0818f4a54bb5195e334d0e703e1880bca93a5f5965f561931ed4700239fa7340",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "edit_file",
+      "call_sha256": "0818f4a54bb5195e334d0e703e1880bca93a5f5965f561931ed4700239fa7340",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "22a393b18ecd0cd7bfe10278785fa573cafb408290ce19ffea397dbfc709ab01",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "22a393b18ecd0cd7bfe10278785fa573cafb408290ce19ffea397dbfc709ab01",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "22a393b18ecd0cd7bfe10278785fa573cafb408290ce19ffea397dbfc709ab01",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "7c1853e77c93e5b511348cb6da974afd0342448073fa98744f2a36aaa3d890e6",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "7c1853e77c93e5b511348cb6da974afd0342448073fa98744f2a36aaa3d890e6",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 1,
+      "tool": "write_file",
+      "call_sha256": "7c1853e77c93e5b511348cb6da974afd0342448073fa98744f2a36aaa3d890e6",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "f9a6dd3435e4c29c5377518c101e49ddac0c06f6d415991f380f6cf244be8df6",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "f9a6dd3435e4c29c5377518c101e49ddac0c06f6d415991f380f6cf244be8df6",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "f9a6dd3435e4c29c5377518c101e49ddac0c06f6d415991f380f6cf244be8df6",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "edit_file",
+      "call_sha256": "613642864372d8a3120da7c12884a4cd909e1eb3dc1e1f832ed89811d66ed89b",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "edit_file",
+      "call_sha256": "613642864372d8a3120da7c12884a4cd909e1eb3dc1e1f832ed89811d66ed89b",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "old_string"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "edit_file",
+      "call_sha256": "613642864372d8a3120da7c12884a4cd909e1eb3dc1e1f832ed89811d66ed89b",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ],
+      "required_keys_lost": [
+        "filepath",
+        "new_string",
+        "old_string"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c6368c0ada836024d933cfb3ad46b4a4f00496950a2bbe7f4980b5949aa059c4",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c6368c0ada836024d933cfb3ad46b4a4f00496950a2bbe7f4980b5949aa059c4",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c6368c0ada836024d933cfb3ad46b4a4f00496950a2bbe7f4980b5949aa059c4",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "e860082f85b0832023d51a31fc6258246998176f15ca827c400c19d3cd6320dc",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "e860082f85b0832023d51a31fc6258246998176f15ca827c400c19d3cd6320dc",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "e860082f85b0832023d51a31fc6258246998176f15ca827c400c19d3cd6320dc",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "ce57d7dbbb3b8867be80b530a53274f2d31026e1154931f9ed94cdef723fb121",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "ce57d7dbbb3b8867be80b530a53274f2d31026e1154931f9ed94cdef723fb121",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "filepath"
+      ]
+    },
+    {
+      "task": "fastapi_14786",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "ce57d7dbbb3b8867be80b530a53274f2d31026e1154931f9ed94cdef723fb121",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c72d81c63240dcb1dce97e89774d3a638e72a1fa285cc41f948efcda1432920e",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c72d81c63240dcb1dce97e89774d3a638e72a1fa285cc41f948efcda1432920e",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c72d81c63240dcb1dce97e89774d3a638e72a1fa285cc41f948efcda1432920e",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c89a4cf7911d1a5a01eea7b52571ea77f49ecde21823ad0a7d94abc7496363c9",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c89a4cf7911d1a5a01eea7b52571ea77f49ecde21823ad0a7d94abc7496363c9",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "c89a4cf7911d1a5a01eea7b52571ea77f49ecde21823ad0a7d94abc7496363c9",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "030759eb7bdb5fa8ab12f80e39ffc8dccfbe257bff49b29fb863d16f9621824d",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "030759eb7bdb5fa8ab12f80e39ffc8dccfbe257bff49b29fb863d16f9621824d",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "030759eb7bdb5fa8ab12f80e39ffc8dccfbe257bff49b29fb863d16f9621824d",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "5ba7b17cd48cedc5a773411f4dc32c5c293c0e98d5b0b1624812d2bfee40ba54",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "5ba7b17cd48cedc5a773411f4dc32c5c293c0e98d5b0b1624812d2bfee40ba54",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "5ba7b17cd48cedc5a773411f4dc32c5c293c0e98d5b0b1624812d2bfee40ba54",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "6a0afe5672d38796e4a2fbc9448fd47df909c43d5cab034886ec191395e359fa",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "6a0afe5672d38796e4a2fbc9448fd47df909c43d5cab034886ec191395e359fa",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "6a0afe5672d38796e4a2fbc9448fd47df909c43d5cab034886ec191395e359fa",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "0049a2926d75ba0bf1e663df3893e9a8d51cd6cc3a07288af9a5b081f14efa12",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "0049a2926d75ba0bf1e663df3893e9a8d51cd6cc3a07288af9a5b081f14efa12",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "baseline",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "0049a2926d75ba0bf1e663df3893e9a8d51cd6cc3a07288af9a5b081f14efa12",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "f0d1459dd08928c3d17c7c47eb820eabcf207ff46f3f2db9b561431b6e93937f",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "f0d1459dd08928c3d17c7c47eb820eabcf207ff46f3f2db9b561431b6e93937f",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "f0d1459dd08928c3d17c7c47eb820eabcf207ff46f3f2db9b561431b6e93937f",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "77b5ea3ab82c19368ea00d6d53f1134a8756857b03d52982a9def84480260681",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "77b5ea3ab82c19368ea00d6d53f1134a8756857b03d52982a9def84480260681",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "77b5ea3ab82c19368ea00d6d53f1134a8756857b03d52982a9def84480260681",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "5275aef5a483b46891e812fba0d92a4c841079286ce1d5bb6b21e96c1daa747b",
+      "encoding": "gemma-delimiters",
+      "status": "RETURNED",
+      "roundtrip": true,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "5275aef5a483b46891e812fba0d92a4c841079286ce1d5bb6b21e96c1daa747b",
+      "encoding": "json-values",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [],
+      "required_keys_lost": []
+    },
+    {
+      "task": "rich_4077",
+      "arm": "candidate",
+      "trial": 2,
+      "tool": "write_file",
+      "call_sha256": "5275aef5a483b46891e812fba0d92a4c841079286ce1d5bb6b21e96c1daa747b",
+      "encoding": "json-object",
+      "status": "RETURNED",
+      "roundtrip": false,
+      "missing_keys": [
+        "content",
+        "filepath"
+      ],
+      "required_keys_lost": [
+        "content",
+        "filepath"
+      ]
+    }
+  ],
+  "interpretation": "This tiny local panel does not support increased write/edit volume under grounded: candidate counts are lower. Both arms already have missing-parameter failures locally. Parser sensitivity remains real, but does not identify the historical hosted-score cause."
+}

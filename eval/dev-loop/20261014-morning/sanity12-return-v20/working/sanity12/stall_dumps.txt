@@ -1,0 +1,111 @@
+19:03:43 stall: no new tokens for 240s, metrics failures 3
+0 %, 73658 MiB
+top - 19:03:44 up 36 min,  0 user,  load average: 1.10, 1.52, 1.36
+Tasks:  26 total,   2 running,  23 sleeping,   0 stopped,   1 zombie
+%Cpu(s):  8.9 us,  0.0 sy,  0.0 ni, 91.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem : 171061.0 total,  50418.7 free,  11558.1 used, 110708.7 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used. 159502.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7494 root      20   0   13.4g   4.7g 372964 R 100.0   2.8   4:14.83 python
+      1 root      20   0     988    564    508 S   0.0   0.0   0:00.07 docker-+
+      7 root      20   0 1171700  64072  42000 S   0.0   0.0   0:05.56 node
+      9 root      20   0    7348   3656   3344 S   0.0   0.0   0:01.23 oom_mon+
+     11 root      20   0    7348   2136   1840 S   0.0   0.0   0:00.00 run.sh
+     12 root      20   0 1288252  34800  22364 S   0.0   0.0   0:00.84 kernel_+
+     49 root      20   0    5724   2348   2232 S   0.0   0.0   0:00.10 tail
+     55 root      20   0    5724   2288   2172 S   0.0   0.0   0:00.09 tail
+
+== pid 7494
+Process 7494: /content/py312/bin/python -m vllm.entrypoints.openai.api_server --model /content/kaggle_input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2 --host 127.0.0.1 --port 8000 --max-model-len 32768 --dtype bfloat16 --gpu-memory-utilization 0.9 --enable-auto-tool-choice --tool-call-parser gemma4 --reasoning-parser gemma4 --reasoning-config {"reasoning_start_str": "<|channel>", "reasoning_end_str": "<channel|>"} --default-chat-template-kwargs {"enable_thinking": true} --no-scheduler-reserve-full-isl
+Python v3.12.3 (/usr/bin/python3.12)
+
+Thread 7494 (active+gil): "MainThread"
+    _parse_gemma4_array (vllm/tool_parsers/gemma4_tool_parser.py:225)
+    _parse_gemma4_args (vllm/tool_parsers/gemma4_tool_parser.py:194)
+    extract_tool_calls (vllm/tool_parsers/gemma4_tool_parser.py:427)
+    _parse_tool_calls_from_content (vllm/entrypoints/openai/engine/serving.py:936)
+    chat_completion_full_generator (vllm/entrypoints/openai/chat_completion/serving.py:1389)
+    create_chat_completion (vllm/entrypoints/openai/chat_completion/serving.py:343)
+    create_chat_completion (vllm/entrypoints/openai/chat_completion/api_router.py:61)
+    wrapper (vllm/entrypoints/utils.py:116)
+    run (asyncio/runners.py:118)
+    run (asyncio/runners.py:194)
+    run (uvloop/__init__.py:96)
+    <module> (vllm/entrypoints/openai/api_server.py:712)
+    _run_code (<frozen runpy>:88)
+    _run_module_as_main (<frozen runpy>:198)
+Thread 8635 (idle): "MPClientEngineMonitor"
+    select (selectors.py:415)
+    wait (multiprocessing/connection.py:1136)
+    monitor_engine_cores (vllm/v1/engine/core_client.py:659)
+    run (threading.py:1010)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+Thread 8636 (idle): "ThreadPoolExecutor-1_0"
+    _worker (concurrent/futures/thread.py:89)
+    run (threading.py:1010)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+Thread 8780 (idle): "AnyIO worker thread"
+    wait (threading.py:355)
+    get (queue.py:171)
+    run (anyio/_backends/_asyncio.py:991)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+
+
+== pid 7694
+Process 7694: VLLM::EngineCore
+Python v3.12.3 (/usr/bin/python3.12)
+
+Thread 7694 (idle): "MainThread"
+    wait (threading.py:355)
+    get (queue.py:171)
+    _process_input_queue (vllm/v1/engine/core.py:1162)
+    run_busy_loop (vllm/v1/engine/core.py:1140)
+    run_engine_core (vllm/v1/engine/core.py:1101)
+    run (multiprocessing/process.py:108)
+    _bootstrap (multiprocessing/process.py:314)
+    _main (multiprocessing/spawn.py:135)
+    spawn_main (multiprocessing/spawn.py:122)
+    <module> (<string>:1)
+Thread 7829 (idle): "Thread-1"
+    wait (threading.py:359)
+    wait (threading.py:655)
+    run (tqdm/_monitor.py:60)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+Thread 8128 (idle): "Thread-2"
+    wait (threading.py:359)
+    wait (threading.py:655)
+    run (tqdm/_monitor.py:60)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+Thread 8628 (idle): "Thread-3 (process_input_sockets)"
+    poll (zmq/sugar/poll.py:106)
+    process_input_sockets (vllm/v1/engine/core.py:1399)
+    run (threading.py:1010)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+Thread 8629 (idle): "Thread-4 (process_output_sockets)"
+    wait (threading.py:355)
+    get (queue.py:171)
+    process_output_sockets (vllm/v1/engine/core.py:1466)
+    run (threading.py:1010)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+Thread 8634 (idle): "signal-callback"
+    wait (threading.py:355)
+    wait (threading.py:655)
+    _run (vllm/v1/engine/utils.py:191)
+    run (threading.py:1010)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+Thread 8924 (idle): "WorkerAsyncOutput_0"
+    _worker (concurrent/futures/thread.py:89)
+    run (threading.py:1010)
+    _bootstrap_inner (threading.py:1073)
+    _bootstrap (threading.py:1030)
+
+

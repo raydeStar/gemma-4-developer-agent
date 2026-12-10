@@ -1,0 +1,558 @@
+{
+ "label": "TIER1-PROXY",
+ "batch_id": "amended-20261006-174243-718b19",
+ "started_utc": "2026-10-06T23:42:43.539101+00:00",
+ "budget_origin_utc": "2026-10-06T23:14:22.268994+00:00",
+ "deadline_utc": "2026-10-07T11:14:22.268994+00:00",
+ "prior_seconds_separate": 46.84300000000076,
+ "budget_hours": 12.0,
+ "status": "STOPPED",
+ "completed_stages": [
+  "TIER0",
+  "PARALLELISM_WITH_FALLBACKS"
+ ],
+ "episodes": [],
+ "no_submission": true,
+ "tier0": {
+  "label": "TIER0-MOCK",
+  "status": "PASS",
+  "wall_seconds": 1.6624427560018376,
+  "inference_calls": 0,
+  "fixtures_sha256": "c35d319b5a63d6fae668e959d93995c10a33797f2c7c63f4a1761e8cc2e0a4b2",
+  "cases": [
+   {
+    "case": "slot-01-C01-pylint-dev__astroid-1196",
+    "model_calls": 45,
+    "recorded_responses": 41,
+    "responses_consumed": 41,
+    "error": "Agent exceeded turns budget (45 turns)",
+    "patch_bytes": 2973,
+    "cleanup_verified": true,
+    "recorded_shell_commands_executed": 0
+   },
+   {
+    "case": "slot-02-C02-pylint-dev__astroid-1196",
+    "model_calls": 45,
+    "recorded_responses": 41,
+    "responses_consumed": 41,
+    "error": "Agent exceeded turns budget (45 turns)",
+    "patch_bytes": 2945,
+    "cleanup_verified": true,
+    "recorded_shell_commands_executed": 0
+   },
+   {
+    "case": "slot-03-C02-pydicom__pydicom-1694",
+    "model_calls": 45,
+    "recorded_responses": 41,
+    "responses_consumed": 41,
+    "error": "Agent exceeded turns budget (45 turns)",
+    "patch_bytes": 1833,
+    "cleanup_verified": true,
+    "recorded_shell_commands_executed": 0
+   },
+   {
+    "case": "slot-04-C01-pydicom__pydicom-1694",
+    "model_calls": 20,
+    "recorded_responses": 20,
+    "responses_consumed": 20,
+    "error": null,
+    "patch_bytes": 1689,
+    "cleanup_verified": true,
+    "recorded_shell_commands_executed": 0
+   },
+   {
+    "case": "explicit-submit",
+    "model_calls": 6,
+    "recorded_responses": 6,
+    "responses_consumed": 6,
+    "error": null,
+    "patch_bytes": 135,
+    "cleanup_verified": true,
+    "recorded_shell_commands_executed": 0
+   },
+   {
+    "case": "fallback-recovery",
+    "model_calls": 8,
+    "recorded_responses": 5,
+    "responses_consumed": 5,
+    "error": null,
+    "patch_bytes": 135,
+    "cleanup_verified": true,
+    "recorded_shell_commands_executed": 0
+   }
+  ],
+  "invalid_edits_rejected": 31,
+  "real_dispatch": true,
+  "real_recovery": true,
+  "real_patch_extraction": true,
+  "real_submit_path": true,
+  "recorded_shell_commands_executed": 0
+ },
+ "compile_preflight": {
+  "status": "PASS",
+  "label": "TIER1-PROXY",
+  "model_calls": 0,
+  "runtime": {
+   "agent_runner": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/agent_runner.py",
+   "verifier": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/verification.py",
+   "compiler": "/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/runtime-assets/adk_submission-0.2.12-py3-none-any.whl/adk_submission/compiler.py",
+   "versions": {
+    "google-adk": "1.36.1",
+    "swegemma": "0.2.7",
+    "adk-submission": "0.2.12"
+   }
+  },
+  "sampling": {
+   "temperature": 0.2,
+   "top_p": 0.95,
+   "top_k": 64.0,
+   "max_output_tokens": 16384,
+   "thinking_config": {
+    "include_thoughts": true,
+    "thinking_budget": 4096
+   }
+  },
+  "tools": [
+   "run_command",
+   "read_file",
+   "edit_file",
+   "write_file",
+   "get_status",
+   "submit_patch"
+  ],
+  "budget": {
+   "time_minutes": 1,
+   "tool_calls": 10,
+   "turns": 50,
+   "cost_usd": null,
+   "total_tokens": null
+  },
+  "compiled_instruction_sha256": "3e57dc807badb255691edcb75821621c7fe549b39a0ec012a9ca851b223c1468",
+  "synthetic_prompt_sha256": "3d4f427bed29b3514baa53ba58b3cf6756e1b1b380325c25ce3136670dd2791f",
+  "source": {
+   "sample_evaluation": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/official/competition/sample_submission/eval_config.yaml",
+   "retained_B00": "/mnt/c/Users/Ayric/Documents/ChatGPT/Gemma 4 31B harness comp/tools/fast_tier_v2/B00/agent.yaml"
+  },
+  "cleanup_verified": true
+ },
+ "transport_preflight": {
+  "status": "PASS",
+  "label": "TIER1-PROXY",
+  "real_inference_calls": 0,
+  "pinned_ADK_LiteLLM_transport": true,
+  "asserted_sampling_tools_cache_seed": true,
+  "request": {
+   "model": "openai/gemma-4-31b-it-qat-w4a16-ct",
+   "messages": "[removed: competition task data]",
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "run_command",
+      "description": "Execute a shell command inside the repository sandbox.\n\n        You can run any shell command (Python scripts, tests, git commands, etc.).\n        The command runs in the repository workspace. No network access.\n\n        Args:\n            command: Shell command to execute (e.g., \"pytest tests/\", \"python3 script.py\").\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "command": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "command"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "description": "Read the contents of a file from the repository workspace.\n\n        Supports reading specific line ranges using start_line and end_line (1-indexed).\n        To avoid overwhelming the context window, large files are automatically truncated\n        to a maximum number of lines (default: 150 lines).\n\n        Args:\n            filepath: Relative path within the workspace directory (e.g., \"fastapi/main.py\", \"pyproject.toml\").\n            start_line: Optional starting line number (1-indexed, inclusive).\n            end_line: Optional ending line number (1-indexed, inclusive).\n\n        Returns:\n            Dictionary containing file content, line range, and truncation status.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "filepath": {
+         "type": "string"
+        },
+        "start_line": {
+         "nullable": true,
+         "type": "integer"
+        },
+        "end_line": {
+         "nullable": true,
+         "type": "integer"
+        }
+       },
+       "required": [
+        "filepath"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "edit_file",
+      "description": "Replace a contiguous block of text in an existing file.\n\n        More token-efficient than write_file for targeted changes. Provide 2-4 lines of unique\n        surrounding context in old_string to ensure an unambiguous match.\n\n        Args:\n            filepath: Relative path to the target file.\n            old_string: Text block to replace.\n            new_string: Replacement text block.\n            allow_multiple: Replace all occurrences of old_string if True.\n\n        Returns:\n            Dictionary containing file status, occurrences count, match strategy, and unified diff.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "filepath": {
+         "type": "string"
+        },
+        "old_string": {
+         "type": "string"
+        },
+        "new_string": {
+         "type": "string"
+        },
+        "allow_multiple": {
+         "default": false,
+         "type": "boolean"
+        }
+       },
+       "required": [
+        "filepath",
+        "old_string",
+        "new_string"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "write_file",
+      "description": "Create or overwrite a file in the workspace.\n\n        Args:\n            filepath: Relative path to the file to create or overwrite.\n            content: Full content of the file.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "filepath": {
+         "type": "string"
+        },
+        "content": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "filepath",
+        "content"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_status",
+      "description": "Check active budget details (time, tool calls) and active patch details.",
+      "parameters": {
+       "type": "object",
+       "properties": {}
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "submit_patch",
+      "description": "Capture the current working tree modifications as the agent's submission.\n\n        This generates a unified git diff against the baseline commit. The agent\n        can submit multiple times; only the final submission is evaluated.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {}
+      }
+     }
+    }
+   ],
+   "generation": {
+    "response_format": null,
+    "api_base": "http://127.0.0.1:18342/v1",
+    "num_retries": 0,
+    "seed": 17,
+    "extra_body": {
+     "cache_prompt": true,
+     "reasoning_budget_tokens": 4096,
+     "top_k": 64
+    },
+    "temperature": 0.2,
+    "max_completion_tokens": 16384,
+    "top_p": 0.95,
+    "top_k": 64.0
+   }
+  },
+  "Windows_observed_request": {
+   "messages": "[removed: competition task data]",
+   "model": "gemma-4-31b-it-qat-w4a16-ct",
+   "max_completion_tokens": 16384,
+   "seed": 17,
+   "temperature": 0.2,
+   "tools": [
+    {
+     "type": "function",
+     "function": {
+      "name": "run_command",
+      "description": "Execute a shell command inside the repository sandbox.\n\n        You can run any shell command (Python scripts, tests, git commands, etc.).\n        The command runs in the repository workspace. No network access.\n\n        Args:\n            command: Shell command to execute (e.g., \"pytest tests/\", \"python3 script.py\").\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "command": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "command"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "description": "Read the contents of a file from the repository workspace.\n\n        Supports reading specific line ranges using start_line and end_line (1-indexed).\n        To avoid overwhelming the context window, large files are automatically truncated\n        to a maximum number of lines (default: 150 lines).\n\n        Args:\n            filepath: Relative path within the workspace directory (e.g., \"fastapi/main.py\", \"pyproject.toml\").\n            start_line: Optional starting line number (1-indexed, inclusive).\n            end_line: Optional ending line number (1-indexed, inclusive).\n\n        Returns:\n            Dictionary containing file content, line range, and truncation status.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "filepath": {
+         "type": "string"
+        },
+        "start_line": {
+         "nullable": true,
+         "type": "integer"
+        },
+        "end_line": {
+         "nullable": true,
+         "type": "integer"
+        }
+       },
+       "required": [
+        "filepath"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "edit_file",
+      "description": "Replace a contiguous block of text in an existing file.\n\n        More token-efficient than write_file for targeted changes. Provide 2-4 lines of unique\n        surrounding context in old_string to ensure an unambiguous match.\n\n        Args:\n            filepath: Relative path to the target file.\n            old_string: Text block to replace.\n            new_string: Replacement text block.\n            allow_multiple: Replace all occurrences of old_string if True.\n\n        Returns:\n            Dictionary containing file status, occurrences count, match strategy, and unified diff.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "filepath": {
+         "type": "string"
+        },
+        "old_string": {
+         "type": "string"
+        },
+        "new_string": {
+         "type": "string"
+        },
+        "allow_multiple": {
+         "default": false,
+         "type": "boolean"
+        }
+       },
+       "required": [
+        "filepath",
+        "old_string",
+        "new_string"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "write_file",
+      "description": "Create or overwrite a file in the workspace.\n\n        Args:\n            filepath: Relative path to the file to create or overwrite.\n            content: Full content of the file.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {
+        "filepath": {
+         "type": "string"
+        },
+        "content": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "filepath",
+        "content"
+       ]
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "get_status",
+      "description": "Check active budget details (time, tool calls) and active patch details.",
+      "parameters": {
+       "type": "object",
+       "properties": {}
+      }
+     }
+    },
+    {
+     "type": "function",
+     "function": {
+      "name": "submit_patch",
+      "description": "Capture the current working tree modifications as the agent's submission.\n\n        This generates a unified git diff against the baseline commit. The agent\n        can submit multiple times; only the final submission is evaluated.\n        ",
+      "parameters": {
+       "type": "object",
+       "properties": {}
+      }
+     }
+    }
+   ],
+   "top_p": 0.95,
+   "cache_prompt": true,
+   "reasoning_budget_tokens": 4096,
+   "top_k": 64.0
+  }
+ },
+ "dataset": {
+  "label": "TIER1-PROXY",
+  "dataset": "SWE-bench/SWE-bench",
+  "revision": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+  "dataset_sha256": "7812438935be9cbe36049b93c73412d523fb07251bd255813168c38c5fc92454",
+  "count": 225,
+  "burned": [
+   "marshmallow-code__marshmallow-1343",
+   "pydicom__pydicom-1256",
+   "pydicom__pydicom-1694",
+   "pylint-dev__astroid-1196"
+  ],
+  "eligible_before_qualification": 221,
+  "source_url": "https://huggingface.co/datasets/SWE-bench/SWE-bench/resolve/c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2/data/dev-00000-of-00001.parquet"
+ },
+ "freeze_sha256": "9b2851b8b94dba89b8151ae1fb67baf6118a043a435c768dc818aa559b83b930",
+ "parallelism": {
+  "label": "TIER1-PROXY",
+  "known_limitation": "Multi-slot MTP draft load: invalid vector subscript",
+  "prior_crash_report": "C:\\Users\\Ayric\\Documents\\ChatGPT\\Gemma 4 31B harness comp\\eval\\fast-tier\\b00-20261006-171422-63495b\\batch-report.json",
+  "prior_seconds_preserved": 46.84300000000076,
+  "attempts": [
+   {
+    "label": "TIER1-PROXY",
+    "slots": 1,
+    "MTP": true,
+    "context_each": 32768,
+    "outcome": "READY",
+    "wall_seconds": 11.453000000001339,
+    "observed_peak_MiB": 21813
+   },
+   {
+    "label": "TIER1-PROXY",
+    "slots": 2,
+    "MTP": false,
+    "context_each": 32768,
+    "outcome": "READY",
+    "wall_seconds": 12.093999999997322,
+    "observed_peak_MiB": 23875
+   },
+   {
+    "label": "TIER1-PROXY",
+    "slots": 3,
+    "MTP": false,
+    "context_each": 32768,
+    "outcome": "READY",
+    "wall_seconds": 15.812000000005355,
+    "observed_peak_MiB": 23916
+   },
+   {
+    "label": "TIER1-PROXY",
+    "slots": 4,
+    "MTP": false,
+    "context_each": 32768,
+    "outcome": "READY",
+    "wall_seconds": 19.562999999994645,
+    "observed_peak_MiB": 23884
+   }
+  ],
+  "MTP_off_max_ready_slots": 4,
+  "memory_ceiling_established": false
+ },
+ "exact_blocker": "{\"label\": \"TIER1-PROXY\", \"instance_id\": \"marshmallow-code__marshmallow-1252\", \"seed\": 29, \"status\": \"ERROR\", \"error\": \"Agent exceeded tool call budget (10 calls)\", \"returned_patch_sha256\": \"0ba1ce3fc7af1d8ec7aabefe7c8263137a7b64f6ab49199fab67a4eea1bb3741\", \"patch_bytes\": 3025, \"patch_kind\": \"RECOVERED\", \"tool_calls\": 11, \"invalid_calls\": 0, \"turns\": 13, \"budget_exhaustion\": true, \"model_runtime\": {\"agent_runner\": \"/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/agent_runner.py\", \"verifier\": \"/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/wheels/swegemma-0.2.7-py3-none-any.whl/swegemma/harness/verification.py\", \"compiler\": \"/mnt/c/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05/pinned/runtime-assets/adk_submission-0.2.12-py3-none-any.whl/adk_submission/compiler.py\", \"versions\": {\"google-adk\": \"1.36.1\", \"swegemma\": \"0.2.7\", \"adk-submission\": \"0.2.12\"}}, \"cleanup_verified\": true, \"wall_seconds\": 49.83260895800049}",
+ "cleanup": {
+  "owned_ids_remaining": [],
+  "cleanup_verified": true,
+  "retained_files": true
+ },
+ "qualification": {
+  "label": "TIER1-PROXY",
+  "dataset": "SWE-bench/SWE-bench",
+  "revision": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+  "dataset_sha256": "7812438935be9cbe36049b93c73412d523fb07251bd255813168c38c5fc92454",
+  "count": 225,
+  "burned": [
+   "marshmallow-code__marshmallow-1343",
+   "pydicom__pydicom-1256",
+   "pydicom__pydicom-1694",
+   "pylint-dev__astroid-1196"
+  ],
+  "eligible_before_qualification": 221,
+  "source_url": "https://huggingface.co/datasets/SWE-bench/SWE-bench/resolve/c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2/data/dev-00000-of-00001.parquet",
+  "status": "INCOMPLETE",
+  "classifications": {
+   "QUALIFIED": 4,
+   "CONTROL_ERROR": 8,
+   "PREPARATION_ERROR": 2,
+   "NOT_RUN": 211
+  },
+  "per_repo": {
+   "marshmallow-code/marshmallow": {
+    "tasks": 9,
+    "classifications": {
+     "QUALIFIED": 4,
+     "CONTROL_ERROR": 5
+    },
+    "validation_eligible": 3
+   },
+   "pvlib/pvlib-python": {
+    "tasks": 63,
+    "classifications": {
+     "CONTROL_ERROR": 3,
+     "PREPARATION_ERROR": 2,
+     "NOT_RUN": 58
+    },
+    "validation_eligible": 0
+   },
+   "pydicom/pydicom": {
+    "tasks": 56,
+    "classifications": {
+     "NOT_RUN": 56
+    },
+    "validation_eligible": 0
+   },
+   "pylint-dev/astroid": {
+    "tasks": 31,
+    "classifications": {
+     "NOT_RUN": 31
+    },
+    "validation_eligible": 0
+   },
+   "pyvista/pyvista": {
+    "tasks": 16,
+    "classifications": {
+     "NOT_RUN": 16
+    },
+    "validation_eligible": 0
+   },
+   "sqlfluff/sqlfluff": {
+    "tasks": 50,
+    "classifications": {
+     "NOT_RUN": 50
+    },
+    "validation_eligible": 0
+   }
+  },
+  "completed_controls": 24,
+  "qualified_count": 4,
+  "validation_eligible_count": 3
+ },
+ "wall_seconds": 632.6869999999981,
+ "episodes_per_hour": null,
+ "frozen_files_unchanged": true
+}

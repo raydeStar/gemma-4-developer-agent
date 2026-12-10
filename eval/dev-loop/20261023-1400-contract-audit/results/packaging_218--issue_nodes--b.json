@@ -1,0 +1,274 @@
+{
+  "run_id": "packaging_218--issue_nodes--b",
+  "pytest_exit": 0,
+  "pytest_seconds": 0.31758306699998684,
+  "reports": [
+    {
+      "node": "tests/test_tags.py::test_pypy_tags",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0004385039999306173,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_pypy_tags",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00018744800001968542,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_pypy_tags",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.000152279999952043,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_linux_cpython",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00017163500001515786,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_linux_cpython",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.0028016710000429157,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_linux_cpython",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001436969999986104,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00016031799998472707,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00031687599994256743,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00017184299997552444,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00015857599998980731,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00027489199999308767,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00026777400000810303,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.0001617020000139746,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00032682599999134254,
+      "failure": null
+    },
+    {
+      "node": "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00012222000009387557,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+      "phase": "setup",
+      "outcome": "passed",
+      "duration": 0.00016649600001983345,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration": 0.00013198499993904989,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.0001430610000170418,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration": 0.0001111970000238216,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00010911599997598387,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration": 9.954299991932203e-05,
+      "failure": null
+    },
+    {
+      "node": "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation",
+      "phase": "teardown",
+      "outcome": "passed",
+      "duration": 0.00011554800005342258,
+      "failure": null
+    }
+  ],
+  "collection_errors": [],
+  "observed_changed_functions": {
+    "tests/test_tags.py::test_pypy_tags": [
+      "packaging/tags.py:203:_pypy_tags",
+      "packaging/tags.py:205:<genexpr>",
+      "packaging/tags.py:207:<genexpr>",
+      "packaging/tags.py:52:__init__",
+      "packaging/tags.py:58:interpreter",
+      "packaging/tags.py:63:abi",
+      "packaging/tags.py:68:platform",
+      "packaging/tags.py:73:__eq__"
+    ],
+    "tests/test_tags.py::test_sys_tags_linux_cpython": [
+      "packaging/tags.py:108:_get_config_var",
+      "packaging/tags.py:118:_normalize_string",
+      "packaging/tags.py:123:_cpython_interpreter",
+      "packaging/tags.py:129:_cpython_abis",
+      "packaging/tags.py:165:_cpython_tags",
+      "packaging/tags.py:170:<genexpr>",
+      "packaging/tags.py:172:<genexpr>",
+      "packaging/tags.py:221:_py_interpreter_range",
+      "packaging/tags.py:235:_independent_tags",
+      "packaging/tags.py:322:_is_manylinux_compatible",
+      "packaging/tags.py:336:_glibc_version_string",
+      "packaging/tags.py:342:_glibc_version_string_confstr",
+      "packaging/tags.py:393:_check_glibc_version",
+      "packaging/tags.py:415:_have_compatible_glibc",
+      "packaging/tags.py:423:_linux_platforms",
+      "packaging/tags.py:452:_interpreter_name",
+      "packaging/tags.py:471:sys_tags",
+      "packaging/tags.py:52:__init__",
+      "packaging/tags.py:58:interpreter",
+      "packaging/tags.py:63:abi",
+      "packaging/tags.py:68:platform",
+      "packaging/tags.py:73:__eq__"
+    ],
+    "tests/test_tags.py::test_sys_tags_on_mac_cpython": [
+      "packaging/tags.py:108:_get_config_var",
+      "packaging/tags.py:123:_cpython_interpreter",
+      "packaging/tags.py:129:_cpython_abis",
+      "packaging/tags.py:165:_cpython_tags",
+      "packaging/tags.py:170:<genexpr>",
+      "packaging/tags.py:172:<genexpr>",
+      "packaging/tags.py:221:_py_interpreter_range",
+      "packaging/tags.py:235:_independent_tags",
+      "packaging/tags.py:452:_interpreter_name",
+      "packaging/tags.py:471:sys_tags",
+      "packaging/tags.py:52:__init__",
+      "packaging/tags.py:58:interpreter",
+      "packaging/tags.py:63:abi",
+      "packaging/tags.py:68:platform",
+      "packaging/tags.py:73:__eq__"
+    ],
+    "tests/test_tags.py::test_sys_tags_on_mac_pypy": [
+      "packaging/tags.py:118:_normalize_string",
+      "packaging/tags.py:194:_generic_abi",
+      "packaging/tags.py:203:_pypy_tags",
+      "packaging/tags.py:205:<genexpr>",
+      "packaging/tags.py:207:<genexpr>",
+      "packaging/tags.py:221:_py_interpreter_range",
+      "packaging/tags.py:235:_independent_tags",
+      "packaging/tags.py:452:_interpreter_name",
+      "packaging/tags.py:471:sys_tags",
+      "packaging/tags.py:52:__init__",
+      "packaging/tags.py:58:interpreter",
+      "packaging/tags.py:63:abi",
+      "packaging/tags.py:68:platform",
+      "packaging/tags.py:73:__eq__"
+    ],
+    "tests/test_tags.py::test_sys_tags_on_windows_cpython": [
+      "packaging/tags.py:108:_get_config_var",
+      "packaging/tags.py:123:_cpython_interpreter",
+      "packaging/tags.py:129:_cpython_abis",
+      "packaging/tags.py:165:_cpython_tags",
+      "packaging/tags.py:170:<genexpr>",
+      "packaging/tags.py:172:<genexpr>",
+      "packaging/tags.py:221:_py_interpreter_range",
+      "packaging/tags.py:235:_independent_tags",
+      "packaging/tags.py:452:_interpreter_name",
+      "packaging/tags.py:471:sys_tags",
+      "packaging/tags.py:52:__init__",
+      "packaging/tags.py:58:interpreter",
+      "packaging/tags.py:63:abi",
+      "packaging/tags.py:68:platform",
+      "packaging/tags.py:73:__eq__"
+    ]
+  },
+  "loaded_project_modules": {
+    "packaging.__about__": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/__about__.py",
+    "packaging": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/__init__.py",
+    "packaging._typing": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/_typing.py",
+    "packaging._structures": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/_structures.py",
+    "packaging.version": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/version.py",
+    "packaging.utils": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/utils.py",
+    "packaging._compat": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/_compat.py",
+    "packaging.specifiers": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/specifiers.py",
+    "packaging.markers": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/markers.py",
+    "packaging.requirements": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/requirements.py",
+    "packaging.tags": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b/packaging/tags.py"
+  },
+  "wrong_source_modules": {},
+  "blocked_operations": [],
+  "targets": [
+    "tests/test_tags.py::test_pypy_tags",
+    "tests/test_tags.py::test_sys_tags_linux_cpython",
+    "tests/test_tags.py::test_sys_tags_on_mac_cpython",
+    "tests/test_tags.py::test_sys_tags_on_mac_pypy",
+    "tests/test_tags.py::test_sys_tags_on_windows_cpython",
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_deleted_sys_implementation",
+    "tests/test_markers.py::TestDefaultEnvironment::test_matches_expected_no_sys_implementation",
+    "tests/test_markers.py::TestDefaultEnvironment::test_monkeypatch_sys_implementation"
+  ],
+  "tree": "/tmp/gemma-contract-audit-20261023-1400/packaging_218/b"
+}

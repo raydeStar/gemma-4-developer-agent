@@ -1,0 +1,38 @@
+{
+  "label": "TIER1-PROXY",
+  "contract_root": "C:/Users/Ayric/Documents/Codex/2026-10-05/task-2/gemma-eval-contract-2026-10-05",
+  "linux_python": "/home/raydestar/gemma4-recon/.venv-harness/bin/python",
+  "data_dir": "/home/raydestar/gemma4-fast-tier/data",
+  "dataset": "SWE-bench/SWE-bench",
+  "dataset_revision": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+  "dataset_sha256": "7812438935be9cbe36049b93c73412d523fb07251bd255813168c38c5fc92454",
+  "expected_tasks": 225,
+  "server": "official/local-compat-bundle/e03i-live-key-runtime/llama-server.exe",
+  "model": "official/gguf-standin/gemma-4-31B_q4_0-it.gguf",
+  "draft": "official/gguf-standin/qat-assistant-q4_0.gguf",
+  "context_per_slot": 32768,
+  "capacity_slot_ceiling": 8,
+  "port": 18341,
+  "seeds": [
+    17,
+    29
+  ],
+  "budget_hours": 12,
+  "halfway_deficit_margin": 0.1,
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "top_k": 64,
+    "max_output_tokens": 16384,
+    "thinking_budget": 4096
+  },
+  "hosted_fidelity": {
+    "turns": "Candidate eval_config.yaml; hosted override/clamping UNKNOWN",
+    "thinking_budget": "VERIFIED retained starter sampling 4096",
+    "max_output_tokens": "VERIFIED retained starter sampling 16384",
+    "tools": "Candidate eval_config.yaml; no runner budget override"
+  },
+  "disk_free_reserve_GiB": 30,
+  "episode_budget_source": "CANDIDATE_BUNDLE_EVAL_CONFIG_ONLY",
+  "probe_bundle": "PROBE-tier0"
+}

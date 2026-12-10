@@ -1,0 +1,102 @@
+{
+  "at_utc": "2026-11-04T15:06:55.316863+00:00",
+  "archive_sha256": "306cbf423ea82a627edc642056d001b058bebe1ab270aaa7d35261a816ae15f9",
+  "message": "exploratory v2-c32 | exact repeat 4 of 57605562 | queue: repeat archive by owner exception 29 Oct (policy D) | c32 = v2 + 32 calls, 8-min cap; timed out once (57605562), P(finish) ~0.30 | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: does a c32 run finish the wall, hosted score | archive 306cbf423ea82a627edc642056d001b058bebe1ab270aaa7d35261a816ae15f9",
+  "remote_before": [
+    {
+      "ref": "57890111",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "",
+      "error_description": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+      "description": "exploratory v2-c32 | exact repeat 3 of 57605562 | queue: repeat archive by owner exception 29 Oct (policy D) | c32 = v2 + 32 calls, 8-min cap; timed out once (57605562), P(finish) ~0.30 | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: does a c32 run finish the wall, hosted score | archive 306cbf423ea82a627edc642056d001b058bebe1ab270aaa7d35261a816ae15f9",
+      "date": "2026-11-02 01:02:44.693000"
+    },
+    {
+      "ref": "57821241",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "",
+      "error_description": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+      "description": "exploratory v2-c32 | exact repeat 2 of 57605562 | queue: repeat archive by owner exception 29 Oct (policy D) | c32 = v2 + 32 calls, 8-min cap; timed out once (57605562), P(finish) ~0.30 | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: does a c32 run finish the wall, hosted score | archive 306cbf423ea82a627edc642056d001b058bebe1ab270aaa7d35261a816ae15f9",
+      "date": "2026-10-31 00:25:55.717000"
+    },
+    {
+      "ref": "57787070",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "",
+      "error_description": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+      "description": "exploratory v2-c32 | exact repeat 1 of 57605562 | queue: repeat archive by owner exception 29 Oct (policy D) | c32 = v2 + 32 calls, 8-min cap; timed out once (57605562), P(finish) ~0.30 | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: does a c32 run finish the wall, hosted score | archive 306cbf423ea82a627edc642056d001b058bebe1ab270aaa7d35261a816ae15f9",
+      "date": "2026-10-30 00:32:50.590000"
+    },
+    {
+      "ref": "57749966",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.15",
+      "error_description": "",
+      "description": "exploratory v2-c32-7m | exact repeat 1 of 57711443 | queue: leader repeat for the pick pool (owner standing OK 27 Oct) | c32-7m = v2 + 32 calls + 7-min cap | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: another hosted draw (wall finish rate, score spread) | archive 12034feb341912684c63cea492ffc29e18d0fd2e3b5f727961ca8ac9eca20b6d",
+      "date": "2026-10-28 22:15:18.993000"
+    },
+    {
+      "ref": "57711443",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.15",
+      "error_description": "",
+      "description": "exploratory v2-c32-7m | c32-7m = v2 + max_tool_calls 32 + max_time_minutes 7 | L4 swing20 screen 12 vs v2 12, agent time -7% (ADVANCE) | v2 anchor 57671612 = 0.18 | owner OK 2026-10-26 iff ADVANCE and anchor finishes (both met) | missing: B00 screen/repeat, disjoint validation, promotion gate | learn: does c32-7m finish the 12 h wall; hosted score vs v2 0.18 | archive 12034feb341912684c63cea492ffc29e18d0fd2e3b5f727961ca8ac9eca20b6d",
+      "date": "2026-10-27 19:25:19.200000"
+    },
+    {
+      "ref": "57671612",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.18",
+      "error_description": "",
+      "description": "exploratory ext-budgetaware-v2 | v2 anchor: byte-exact author V10 output zip (Igor Zharov, Apache 2.0; his public 0.22 is best of 23) | owner OK 2026-10-26 | missing: B00 screen/repeat, disjoint validation, promotion gate (external reference, not a candidate) | learn: does v2 28/8 finish the 12 h wall on our account (cliff est. 0.925-0.96 of v2 bench); same-account v2 score (expect 0.13-0.16) | archive 6ff73d104725cc31deadd18787f3f55e5ce534889cec82387e3b280637d34887",
+      "date": "2026-10-26 15:56:24.280000"
+    },
+    {
+      "ref": "57639992",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "",
+      "error_description": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+      "description": "exploratory v2-c32-lean | v2-c32 + v2-tidy wall offset (stop after BudgetExceeded; edit_file arg formatting; no retry after missing old_string) | c32 bench +11 over 4 paired runs (z 2.57) but hosted 57605562 timed out; c32 traces: post-budget 4.0% + missing-old_string 4.1% of time | owner standing rule 2026-10-24 | missing: B00 screen/repeat, disjoint validation, promotion gate; lean lines untested on bench | learn: does c32-lean finish the 12 h wall, hosted score | archive 750a08683062eb19dce5b",
+      "date": "2026-10-25 18:45:38.643000"
+    },
+    {
+      "ref": "57605562",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "",
+      "error_description": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+      "description": "exploratory v2-c32 | v2 + max_tool_calls 32 only | Vertex full54 x2: c32 28 vs v2 23 (10W/5L; r1 -3, r2 +8), task time +0.3% | owner OK 2026-10-24 (any gain -> submit) | missing: B00 screen/repeat, disjoint validation, promotion gate; hosted wall margin unmeasured | learn: does 32-call v2 finish the 12 h wall, hosted score | archive 306cbf423ea82a627edc642056d001b058bebe1ab270aaa7d35261a816ae15f9",
+      "date": "2026-10-24 19:59:40.167000"
+    },
+    {
+      "ref": "57312769",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.12",
+      "error_description": "",
+      "description": "exploratory ext-budgetfit-v5 | scorer speed probe: exact re-upload of budget-fit 56967114 (finished 10-08) after 3 timeouts; owner OK 2026-10-17 | archive 99155bc8cb5ba45d2c6d30ca8c91508fa737fa65ffb7bcf11e4b3a25e05985c8",
+      "date": "2026-10-17 13:28:25.850000"
+    },
+    {
+      "ref": "57278072",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "",
+      "error_description": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+      "description": "exploratory v5l-bflimits | full54 16 vs budget-fit 16, 0 timeouts, 3.93 min/task (anchor 3.71); owner OK 2026-10-16 | archive 28ff3b548095d411f10f03c4e1197733b6cf593bceaeb20efa6df5f2cb80fc7e",
+      "date": "2026-10-16 17:44:10.693000"
+    }
+  ],
+  "maximum_upload_attempts": 1,
+  "exact_repeat": 4,
+  "members": {
+    "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "d37d437f5657003e1e3be0ea9ac83c05c899438f49e3718c6c6b8ad6bf57c9fb",
+    "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+    "SOURCE.md": "d0f8c5d9d50bc31a47485003c9742b2d0a75d7cdb84b5c99901dba0635c8eccc"
+  },
+  "earlier_refs": [
+    "57605562",
+    "57787070",
+    "57821241",
+    "57890111"
+  ]
+}

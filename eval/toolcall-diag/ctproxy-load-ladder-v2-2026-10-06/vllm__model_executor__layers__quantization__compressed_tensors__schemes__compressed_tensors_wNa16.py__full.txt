@@ -1,0 +1,191 @@
+6: import torch
+7: from compressed_tensors.quantization import ActivationOrdering
+8: 
+9: from vllm.logger import init_logger
+10: from vllm.model_executor.kernels.linear import (
+11:     MarlinLinearKernel,
+12:     MPLinearLayerConfig,
+13:     choose_mp_linear_kernel,
+14: )
+15: from vllm.model_executor.layers.quantization.compressed_tensors.schemes import (
+16:     CompressedTensorsScheme,
+17: )
+18: from vllm.model_executor.layers.quantization.utils.marlin_utils import (
+19:     get_marlin_input_dtype,
+20:     marlin_repeat_scales_on_all_ranks,
+21: )
+22: from vllm.model_executor.parameter import (
+23:     BasevLLMParameter,
+24:     ChannelQuantScaleParameter,
+25:     GroupQuantScaleParameter,
+26:     PackedColumnParameter,
+27:     PackedvLLMParameter,
+28:     RowvLLMParameter,
+29: )
+30: from vllm.scalar_type import scalar_types
+31: 
+32: logger = init_logger(__name__)
+33: 
+34: __all__ = ["CompressedTensorsWNA16"]
+35: WNA16_SUPPORTED_TYPES_MAP = {4: scalar_types.uint4b8, 8: scalar_types.uint8b128}
+36: WNA16_ZP_SUPPORTED_TYPES_MAP = {4: scalar_types.uint4, 8: scalar_types.uint8}
+37: WNA16_SUPPORTED_BITS = list(WNA16_SUPPORTED_TYPES_MAP.keys())
+38: 
+39: 
+40: class CompressedTensorsWNA16(CompressedTensorsScheme):
+41:     _kernel_backends_being_used: set[str] = set()
+42: 
+43:     def __init__(
+44:         self,
+45:         strategy: str,
+46:         num_bits: int,
+47:         group_size: int | None = None,
+48:         symmetric: bool | None = True,
+49:         actorder: ActivationOrdering | None = None,
+50:         layer_name: str | None = None,
+51:     ):
+52:         self.pack_factor = 32 // num_bits
+53:         self.strategy = strategy
+54:         self.symmetric = symmetric
+55:         self.group_size = -1 if group_size is None else group_size
+56:         self.has_g_idx = actorder == ActivationOrdering.GROUP
+57:         self.layer_name = layer_name
+58: 
+59:         if self.group_size == -1 and self.strategy != "channel":
+60:             raise ValueError(
+61:                 "Marlin kernels require group quantization or "
+62:                 "channelwise quantization, but found no group "
+63:                 "size and strategy is not channelwise."
+64:             )
+65: 
+66:         if num_bits not in WNA16_SUPPORTED_TYPES_MAP:
+67:             raise ValueError(
+68:                 f"Unsupported num_bits = {num_bits}. "
+69:                 f"Supported num_bits = {WNA16_SUPPORTED_TYPES_MAP.keys()}"
+70:             )
+71: 
+72:         self.quant_type = (
+73:             WNA16_ZP_SUPPORTED_TYPES_MAP[num_bits]
+74:             if not self.symmetric
+75:             else WNA16_SUPPORTED_TYPES_MAP[num_bits]
+76:         )
+77: 
+78:     @classmethod
+79:     def get_min_capability(cls) -> int:
+80:         # Turing and up
+81:         return 75
+82: 
+83:     def create_weights(
+84:         self,
+85:         layer: torch.nn.Module,
+86:         output_size: int,
+87:         input_size: int,
+88:         output_partition_sizes: list[int],
+89:         input_size_per_partition: int,
+90:         params_dtype: torch.dtype,
+91:         weight_loader: Callable,
+92:         **kwargs,
+93:     ):
+94:         output_size_per_partition = sum(output_partition_sizes)
+95: 
+96:         mp_linear_kernel_config = MPLinearLayerConfig(
+97:             full_weight_shape=(input_size, output_size),
+98:             partition_weight_shape=(
+99:                 input_size_per_partition,
+100:                 output_size_per_partition,
+101:             ),
+102:             weight_type=self.quant_type,
+103:             act_type=params_dtype,
+104:             group_size=self.group_size,
+105:             zero_points=not self.symmetric,
+106:             has_g_idx=self.has_g_idx,
+107:         )
+108: 
+109:         kernel_type = choose_mp_linear_kernel(mp_linear_kernel_config)
+110: 
+111:         if kernel_type.__name__ not in self._kernel_backends_being_used:
+112:             logger.info("Using %s for CompressedTensorsWNA16", kernel_type.__name__)
+113:             self._kernel_backends_being_used.add(kernel_type.__name__)
+114: 
+115:         if kernel_type is MarlinLinearKernel:
+116:             input_dtype = get_marlin_input_dtype(self.layer_name)
+117:             if input_dtype is not None:
+118:                 mp_linear_kernel_config.act_type = input_dtype
+119: 
+120:         # If group_size is -1, we are in channelwise case.
+121:         group_size = self.group_size if self.group_size != -1 else input_size
+122:         row_parallel = input_size != input_size_per_partition
+123:         partition_scales = not marlin_repeat_scales_on_all_ranks(
+124:             self.has_g_idx, self.group_size, row_parallel
+125:         )
+126: 
+127:         scales_and_zp_size = input_size // group_size
+128: 
+129:         if partition_scales:
+130:             assert input_size_per_partition % group_size == 0
+131:             scales_and_zp_size = input_size_per_partition // group_size
+132: 
+133:         weight = PackedvLLMParameter(
+134:             input_dim=1,
+135:             output_dim=0,
+136:             weight_loader=weight_loader,
+137:             packed_factor=self.pack_factor,
+138:             packed_dim=1,
+139:             data=torch.empty(
+140:                 output_size_per_partition,
+141:                 input_size_per_partition // self.pack_factor,
+142:                 dtype=torch.int32,
+143:             ),
+144:         )
+145: 
+146:         weight_scale_args = {
+147:             "weight_loader": weight_loader,
+148:             "data": torch.empty(
+149:                 output_size_per_partition,
+150:                 scales_and_zp_size,
+151:                 dtype=params_dtype,
+152:             ),
+153:         }
+154: 
+155:         zeros_args = {
+156:             "weight_loader": weight_loader,
+157:             "data": torch.zeros(
+158:                 output_size_per_partition // self.pack_factor,
+159:                 scales_and_zp_size,
+160:                 dtype=torch.int32,
+161:             ),
+162:         }
+163: 
+164:         if not partition_scales:
+165:             weight_scale = ChannelQuantScaleParameter(output_dim=0, **weight_scale_args)
+166: 
+167:             if not self.symmetric:
+168:                 qzeros = PackedColumnParameter(
+169:                     output_dim=0,
+170:                     packed_dim=0,
+171:                     packed_factor=self.pack_factor,
+172:                     **zeros_args,
+173:                 )
+174:         else:
+175:             weight_scale = GroupQuantScaleParameter(
+176:                 output_dim=0, input_dim=1, **weight_scale_args
+177:             )
+178:             if not self.symmetric:
+179:                 qzeros = PackedvLLMParameter(
+180:                     input_dim=1,
+181:                     output_dim=0,
+182:                     packed_dim=0,
+183:                     packed_factor=self.pack_factor,
+184:                     **zeros_args,
+217:             w_gidx_param_name="weight_g_idx",
+218:         )
+219: 
+220:     # Checkpoints are serialized in compressed-tensors format, which is
+221:     # different from the format the kernel may want. Handle repacking here.
+222:     def process_weights_after_loading(self, layer: torch.nn.Module) -> None:
+223:         self.kernel.process_weights_after_loading(layer)
+224: 
+225:     def apply_weights(
+226:         self, layer: torch.nn.Module, x: torch.Tensor, bias: torch.Tensor | None
+227:     ) -> torch.Tensor:
+228:         return self.kernel.apply_weights(layer, x, bias)

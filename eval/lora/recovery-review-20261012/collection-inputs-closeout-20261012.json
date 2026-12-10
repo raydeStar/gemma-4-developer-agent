@@ -1,0 +1,54 @@
+{
+  "at_utc": "2026-10-12T21:51:46.947590+00:00",
+  "state": "FROZEN_PILOT_INPUTS_STAGED_AND_SEPARATED",
+  "previous_goal_turn": "PROGRESS: strict verifier and four CPU tests; upstream false-positive paths reproduced.",
+  "source": {
+    "revision": "d8db20390a936bbda9c96d88b97cc4778dff1481",
+    "sha256": "44246e123df9ebfc6799c81326b638429e6200a793dc81615c7a0d101ef786c1",
+    "bytes": 983654383,
+    "rows": 20181
+  },
+  "cohort": {
+    "tasks": 16,
+    "repositories": 8,
+    "selected_bodies_decoded": 16,
+    "unselected_bodies_decoded": 0,
+    "bodies_displayed_to_model": 0,
+    "metadata_guard_tests_passed": 4,
+    "stored_files_hash_checked": 64,
+    "retained_bytes": 5474160
+  },
+  "test_metadata": {
+    "f2p": 54,
+    "p2p": 2154,
+    "within_task_f2p_p2p_overlap": 0,
+    "tasks_with_f2p_and_p2p": 16
+  },
+  "input_separation": {
+    "agent": "Identity/base/workdir/problem_statement only.",
+    "evaluator": "Reference patch, added test patch, synthetic test script and exact F2P/P2P IDs; not sent to model.",
+    "setup": "Image/base/workdir/pre_commands; no evaluation patches."
+  },
+  "opaque_root": "/home/raydestar/gemma4-recon/recovery-pilot-inputs-20261012",
+  "setup_template_matching_tasks": 16,
+  "source_hashes": {
+    "dev/lora/stage_collection_inputs.py": "16c34453bee2495acfa9a1b637b984dd53d73584b0dd181e40b02a0404bb3772",
+    "dev/lora/test_stage_collection_inputs.py": "abf5ea4c8a682d8a6619e52795b4e9ee3f72e0551b7b4b3dac52a2364b4fab5d",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/plan.json": "b171525a8c6c0c7f1d0307c7af67f376f1e6439c2cff4dd09505d69117633005",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/result.json": "2ac15e213c078c8e5761c9a131402d35f99fac10d380aa97f50e8c1672872165",
+    "eval/lora/recovery-review-20261012/prospective-roster/input-staging/setup-template-review.json": "428aa734effdf3b3fbdb4c62678a2acb6971ee18a13339286b962be5b61e816a"
+  },
+  "remaining": [
+    "CPU initial environment/empty/reference controls have not run.",
+    "Thirteen published images available, three reconstruction plans needed.",
+    "Agent tool paths and snapshot/restore must bind actual repository workdirs and full environments.",
+    "Teacher/provider, exact engine/tokenizer, total compute/cost and launch admission."
+  ],
+  "owner_gpu_hold": true,
+  "model_calls": 0,
+  "paid_calls": 0,
+  "task_containers": 0,
+  "environment_controls_passed": 0,
+  "training_admitted": false,
+  "campaign_launchable": false
+}

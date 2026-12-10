@@ -1,0 +1,30 @@
+{
+  "mode": "bench",
+  "task_source": "heldout",
+  "bench_dataset": "raydestar/gemma-day-20261014",
+  "heldout_work": "/content/heldout-runtime",
+  "concurrency": 2,
+  "task_parallel": 1,
+  "time_scale": 1.0,
+  "model_handle": "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+  "tasks": [
+    "marshmallow_1524",
+    "pvlib_1140",
+    "pydicom_1000",
+    "sqlfluff_2419",
+    "marshmallow_1702",
+    "pvlib_1154",
+    "pydicom_1033",
+    "sqlfluff_2509",
+    "marshmallow_1810",
+    "pvlib_1160",
+    "pydicom_1050",
+    "sqlfluff_2573"
+  ],
+  "bundles": [
+    "v5a-guardplus",
+    "v5b-g4edit"
+  ],
+  "max_bench_minutes": 140,
+  "note": "12 exposed development tasks, three per repository. More solves, fewer timeouts, lower measured wall; exact tie favors v5a. No promotion."
+}

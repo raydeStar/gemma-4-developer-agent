@@ -1,0 +1,97 @@
+{
+  "artifact_bytes": 1033894752,
+  "automatic_retry": false,
+  "container_receipts": [
+    {
+      "id": "7dc02bc98fd01dfedc891e7256eb53a8e7913e619a0ab8bdb4fa15e4d5e593e5",
+      "owner": "synthetic-cpu-probe-builder",
+      "removal_attempted": true,
+      "removed": true
+    },
+    {
+      "id": "4cb9b531f9f010e8e3e36a522b0c6b74eeed34cc903c755cf1b7b6742111a4e0",
+      "owner": "recovery-episode-c385f8a7-290e-4cfe-9927-c912c81ef6bd",
+      "removal_attempted": true,
+      "removed": true
+    },
+    {
+      "id": "a05cdaa2efa729a88b789c58e7df1733d54453008fec73c8f8f483188d403ded",
+      "owner": "recovery-episode-c385f8a7-290e-4cfe-9927-c912c81ef6bd-resumed",
+      "removal_attempted": true,
+      "removed": true
+    },
+    {
+      "id": "5bc571810de21e729afcbfb0fb3b3bf75eae1fba7c3cbdf4c9a9ad5c20cb3169",
+      "owner": "final-c385f8a7-290e-4cfe-9927-c912c81ef6bd",
+      "removal_attempted": true,
+      "removed": true
+    }
+  ],
+  "elapsed_seconds": 75.854,
+  "episode_state": "EPISODE_COLLECTED",
+  "export_files": [
+    {
+      "bytes": 1033320448,
+      "path": "episode/capsule/image.tar",
+      "sha256": "ff78db77476d8b84ed0f43afb1d77ff7bef2ef3bd0b0bf21d58873c2cdcd9620"
+    }
+  ],
+  "f2p_passed": 1,
+  "final_host_observation": {
+    "free_bytes": 98238619648,
+    "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c"
+  },
+  "gpu_devices": 0,
+  "host_observations": [
+    {
+      "at_utc": "2026-10-13T02:58:47.156217+00:00",
+      "free_bytes": 100313427968,
+      "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+      "phase": "before-container-0"
+    },
+    {
+      "at_utc": "2026-10-13T02:59:01.294764+00:00",
+      "free_bytes": 100312510464,
+      "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+      "phase": "before-container-1"
+    },
+    {
+      "at_utc": "2026-10-13T02:59:42.991681+00:00",
+      "free_bytes": 98238799872,
+      "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+      "phase": "before-container-2"
+    },
+    {
+      "at_utc": "2026-10-13T02:59:59.025182+00:00",
+      "free_bytes": 98238111744,
+      "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+      "phase": "before-verification"
+    },
+    {
+      "at_utc": "2026-10-13T03:00:03.195987+00:00",
+      "free_bytes": 98237906944,
+      "host_mapping_sha256": "6fe385d06a8fedc86b53fc1589dd540fd16fcb278a41473246d7856fa938fd4c",
+      "phase": "before-container-3"
+    }
+  ],
+  "images_deleted": 0,
+  "owned_containers_removed": true,
+  "p2p_passed": 1,
+  "paid_calls": 0,
+  "physical_delta_includes_unrelated_host_activity": true,
+  "prepared_image_id": "sha256:5e467827dad3bc10076e02dba31ee9dd6176eb0af8af3ad19c114c60e2c3aa1a",
+  "real_model_calls": 0,
+  "real_tasks_consumed": 0,
+  "scripted_dispatches": [
+    2,
+    1,
+    3
+  ],
+  "source_image": "aweaiteam/scaleswe@sha256:1fe354f0c7e0e3d953f61aed44eb76bd0546362d4fcaef11e2c6b3d7b7e9e550",
+  "state": "SYNTHETIC_DOCKER_RECOVERY_AND_VERIFICATION_PASSED",
+  "synthetic_only": true,
+  "synthetic_repair_verified": true,
+  "training_admission": false,
+  "verification_state": "INDEPENDENT_VERIFICATION_FINISHED",
+  "working_allowance_is_not_a_hard_docker_quota": true
+}

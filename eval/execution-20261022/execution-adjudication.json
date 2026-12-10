@@ -1,0 +1,258 @@
+{
+  "at_utc": "2026-10-22T14:38:17.050689+00:00",
+  "decision": "HOLD_30_CALL_COMPARISON_NO_POSITIVE_REPLAY_SIGNAL",
+  "new_paid_jobs": 0,
+  "new_model_calls": 0,
+  "kaggle_competition_submissions": 0,
+  "audit": {
+    "eligible_tasks": 202,
+    "runs": 404,
+    "repositories": 20,
+    "denied_calls": 176,
+    "runs_with_denials": 121,
+    "runs_with_any_denied_mutation": 79,
+    "any_denied_mutation_tasks": 61,
+    "any_denied_mutation_repositories": 15,
+    "denied_mutation_runs_originally_unsolved": 75,
+    "denied_mutation_runs_originally_solved": 4,
+    "first_rejected_call_is_mutation_runs": 54,
+    "first_rejected_call_is_mutation_tasks": 48,
+    "first_rejected_call_is_mutation_repositories": 14,
+    "first_rejected_call_typed_edit_runs": 49,
+    "first_rejected_call_unverified_shell_mutation_runs": 5,
+    "mutation_after_prior_denial_runs": 25
+  },
+  "replay": {
+    "frozen_cases": 7,
+    "source_patch_equality": 7,
+    "source_patch_mismatch": 0,
+    "mutation_applied": 6,
+    "mutation_failed": 1,
+    "observed_rescues": 0,
+    "solved_controls_preserved": 2,
+    "worker_seconds_total": 66.311130034,
+    "cases": [
+      {
+        "task": "click_2397",
+        "arm": "a",
+        "adjudication": "NO_NEW_PASS_OBSERVED_EXIT1",
+        "original_exit": 1,
+        "source_patch_matches_recorded": true,
+        "verdicts": [
+          {
+            "label": "reconstructed_cutoff",
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "seconds": 1.7737797979999996,
+            "test_output_sha256": "a396734772b4e75e7098be5409eed6553ed41473e8476eb16b415d6c12aa3704"
+          },
+          {
+            "label": "first_denied_mutation",
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "seconds": 1.7808988370000023,
+            "test_output_sha256": "92813e514b7fa038795308fa8b55663e799a3167a5cb61fa4ef80af6df384d98"
+          }
+        ],
+        "mutation_status": "ok",
+        "mutation_seconds": 0.0028100509999973156,
+        "read_observation_status_mismatches": [],
+        "maximum_replayed_tool_seconds": 0.0030808710000016504
+      },
+      {
+        "task": "narwhals_2106",
+        "arm": "a",
+        "adjudication": "DENIED_EDIT_WOULD_NOT_APPLY",
+        "original_exit": 1,
+        "source_patch_matches_recorded": true,
+        "verdicts": [],
+        "mutation_status": "error",
+        "mutation_seconds": 0.002463782999996056,
+        "read_observation_status_mismatches": [
+          7,
+          8
+        ],
+        "maximum_replayed_tool_seconds": 0.0063845859999958066
+      },
+      {
+        "task": "wtforms_592",
+        "arm": "a",
+        "adjudication": "EVALUATION_FLAG_EXIT4_BOTH_ARMS",
+        "original_exit": 4,
+        "source_patch_matches_recorded": true,
+        "verdicts": [
+          {
+            "label": "reconstructed_cutoff",
+            "resolved": false,
+            "test_exit_code": 4,
+            "has_error": false,
+            "seconds": 1.6080629009999967,
+            "test_output_sha256": "14f28412db402e2b878360070f846821c2eb297634406b5f2d520dcc1485689d"
+          },
+          {
+            "label": "first_denied_mutation",
+            "resolved": false,
+            "test_exit_code": 4,
+            "has_error": false,
+            "seconds": 1.5951690619999965,
+            "test_output_sha256": "ce4b41d4f9cd564dfef4c34635917b27bafbc7dda8ef0ee20b0099982f5c544e"
+          }
+        ],
+        "mutation_status": "ok",
+        "mutation_seconds": 0.0014351129999994328,
+        "read_observation_status_mismatches": [
+          6,
+          7
+        ],
+        "maximum_replayed_tool_seconds": 0.00334228000000536
+      },
+      {
+        "task": "cfn-lint_3947",
+        "arm": "b",
+        "adjudication": "NO_NEW_PASS_OBSERVED_EXIT1",
+        "original_exit": 1,
+        "source_patch_matches_recorded": true,
+        "verdicts": [
+          {
+            "label": "reconstructed_cutoff",
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "seconds": 4.738365943000005,
+            "test_output_sha256": "577f89b2c23acd9750fc80209167ed52273d216b6b0ac44e0c5731d3669ed8e7"
+          },
+          {
+            "label": "first_denied_mutation",
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "seconds": 4.309325852000001,
+            "test_output_sha256": "c60886e449dc9c3ae36f5965e82509eda72192ead7758dfd8a78b2c3d33fe50a"
+          }
+        ],
+        "mutation_status": "ok",
+        "mutation_seconds": 0.0007780429999968419,
+        "read_observation_status_mismatches": [],
+        "maximum_replayed_tool_seconds": 0.020599979000003543
+      },
+      {
+        "task": "pystac_984",
+        "arm": "b",
+        "adjudication": "BASELINE_EXIT_DRIFT_MINUS1_TO1",
+        "original_exit": -1,
+        "source_patch_matches_recorded": true,
+        "verdicts": [
+          {
+            "label": "reconstructed_cutoff",
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "seconds": 1.9383998639999973,
+            "test_output_sha256": "d865f479b66ab2a11e1df4816f064e82d9fc9418cc8e1a318484f4c07f3a18e7"
+          },
+          {
+            "label": "first_denied_mutation",
+            "resolved": false,
+            "test_exit_code": 1,
+            "has_error": false,
+            "seconds": 1.8668493050000023,
+            "test_output_sha256": "989911d8daaaca0322c3fbb187a89c0baf00a6cef03aecf64d96615bb4bc23a4"
+          }
+        ],
+        "mutation_status": "ok",
+        "mutation_seconds": 0.0020712009999996894,
+        "read_observation_status_mismatches": [
+          8,
+          9,
+          13
+        ],
+        "maximum_replayed_tool_seconds": 0.0043060539999970615
+      },
+      {
+        "task": "werkzeug_2692",
+        "arm": "a",
+        "adjudication": "SOLVED_CONTROL_PRESERVED",
+        "original_exit": 0,
+        "source_patch_matches_recorded": true,
+        "verdicts": [
+          {
+            "label": "reconstructed_cutoff",
+            "resolved": true,
+            "test_exit_code": 0,
+            "has_error": false,
+            "seconds": 2.173595821999996,
+            "test_output_sha256": "61ac9a7eaeef1b70825add2bbe44bee8a6c59aabab01bf9de5d7e7ee00c8969a"
+          },
+          {
+            "label": "first_denied_mutation",
+            "resolved": true,
+            "test_exit_code": 0,
+            "has_error": false,
+            "seconds": 2.1489216299999967,
+            "test_output_sha256": "9b6ddd6e4c3a9a5238e239825d2036236e1b71dc81a1321e45d66d598bb7efe5"
+          }
+        ],
+        "mutation_status": "ok",
+        "mutation_seconds": 0.0010918480000015052,
+        "read_observation_status_mismatches": [],
+        "maximum_replayed_tool_seconds": 0.08606136200000236
+      },
+      {
+        "task": "cfn-lint_4023",
+        "arm": "b",
+        "adjudication": "SOLVED_CONTROL_PRESERVED",
+        "original_exit": 0,
+        "source_patch_matches_recorded": true,
+        "verdicts": [
+          {
+            "label": "reconstructed_cutoff",
+            "resolved": true,
+            "test_exit_code": 0,
+            "has_error": false,
+            "seconds": 4.090204575000001,
+            "test_output_sha256": "2edcd6d7d1d6532a3d04a499ccd3933e5e95366ba3a1e7d0bd7664e8ed3dd2c8"
+          },
+          {
+            "label": "first_denied_mutation",
+            "resolved": true,
+            "test_exit_code": 0,
+            "has_error": false,
+            "seconds": 4.450917905000011,
+            "test_output_sha256": "a5ba06b05523e74da758b2d084cf9ed28039e7dbe65be7fbcf1f17a219cc686a"
+          }
+        ],
+        "mutation_status": "ok",
+        "mutation_seconds": 0.0008619970000012245,
+        "read_observation_status_mismatches": [],
+        "maximum_replayed_tool_seconds": 0.48310897700000055
+      }
+    ]
+  },
+  "limits": [
+    "Selection was based on reconstructability and is not random or broad improvement evidence.",
+    "Original generation used a 768-second cap and six concurrent groups; no direct eight-minute scorer transfer is claimed.",
+    "All seven reconstructed submitted patches equal the saved patches. This establishes source patch equivalence, not byte-for-byte original full process state.",
+    "Three traces had read_file argument-binding differences in the replay adapter. Recorded model outputs were replayed, not regenerated.",
+    "Replay command/verifier limit was 120 seconds versus 240 seconds in the original bundle. No recorded replay command approached the cap (maximum below 0.5 seconds); verifier calls finished below 5 seconds. This deviation is retained.",
+    "The verifier consumed task specifications opaquely. Only verdict metadata and output hashes were retained. Exit1 alone does not independently establish test collection completeness.",
+    "WTForms original and replay both exited4; Pystac original exited-1 but local replay exited1. These are inconclusive, not clean negative efficacy observations.",
+    "Preflight v1 incorrectly let inherited duplicate distribution metadata override active versions. V2 uses importlib.metadata.version; all seven active package sets match their locks. V1 retained, no task execution preceded the corrected preflight.",
+    "No automatic retries or candidate edits occurred. No model inference was used."
+  ],
+  "next_resource_order": [
+    "Local CPU diagnostics",
+    "Free Kaggle API allowance or local RTX4090 for bounded mechanism comparisons, with a control on the same backend",
+    "Free Kaggle GPU quota for official-runtime development checks",
+    "Vertex only when justified and cheaper resources cannot answer the question"
+  ],
+  "evidence": {
+    "training-audit-eligibility.json": "1825479521f26829667a98ee593b4b87d5602ea15206d35d82954c798d79c9b3",
+    "rejected-edit-summary.json": "67017bfab7d9196b0a3bdbd74cc3de6dd1554bb674147164b150385f0d3c9b54",
+    "replay-plan.json": "f7ad2094a65a9d325bfcdcf7509df241b41c89f7e8a2be5788b4266591835b46",
+    "replay-results.json": "6f57fb3bbc3e1b60852eff44b726f242bbe5ea25214325f6a7e4cec54e04e275",
+    "billing-observation.json": "dfc941c873a6379411fe4bc0df8ad6aad7f405ce658f95a4b624ae55936e01f2",
+    "resource-inventory.json": "caf292c08c8da321c74fac42802e5c5fbc08ebfeac5bf92b8215915b569e0955"
+  }
+}

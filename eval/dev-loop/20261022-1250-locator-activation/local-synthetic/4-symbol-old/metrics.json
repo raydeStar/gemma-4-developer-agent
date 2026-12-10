@@ -1,0 +1,88 @@
+{
+ "task": "synthetic_activation_symbol",
+ "arm": "old",
+ "state": "PASS",
+ "attempt": 1,
+ "packages": {
+  "swegemma": "0.2.11",
+  "adk-submission": "0.2.13",
+  "adk-eval-core": "0.1.0",
+  "google-adk": "1.36.1",
+  "litellm": "1.82.4"
+ },
+ "agent_seconds": 19.118790918000002,
+ "agent_error": null,
+ "patch_sha256": "e252d2120c05190200ab472ded994f5e6c5fb68a5fc1d0ecb280d727ab4cd3c0",
+ "patch_nonempty": true,
+ "verdict": {
+  "resolved": true,
+  "test_exit_code": 0,
+  "has_error": false,
+  "summary_counts": [
+   "2 passed"
+  ],
+  "collection_error": false,
+  "test_output_sha256": "0c5a6b683fc4d0edb2d15eceb21bc72fe161acb66c6518704318140b00a8812c"
+ },
+ "seconds": 20.666101002000005,
+ "physical_model_calls": 8,
+ "output_tokens": 935,
+ "input_tokens": 39018,
+ "cost_usd": 0.0,
+ "transport_errors": 0,
+ "protocol_errors": 0,
+ "tool_calls": 7,
+ "first_edit_call": 4,
+ "locator_call": null,
+ "locator_before_edit": false,
+ "first_three": [
+  {
+   "name": "run_command",
+   "args": {
+    "command": "grep -r \"bounded_level\" /workspace"
+   },
+   "observation": {
+    "status": "ok",
+    "stdout": "[removed: competition task data]",
+    "stderr": "",
+    "exit_code": 0
+   }
+  },
+  {
+   "name": "read_file",
+   "args": {
+    "filepath": "library/levels.py"
+   },
+   "observation": {
+    "status": "ok",
+    "filepath": "library/levels.py",
+    "content": "def bounded_level(value):\n    return value",
+    "start_line": 1,
+    "end_line": 2,
+    "total_lines": 2,
+    "is_truncated": false
+   }
+  },
+  {
+   "name": "read_file",
+   "args": {
+    "filepath": "tests/test_bounds.py"
+   },
+   "observation": {
+    "status": "ok",
+    "filepath": "tests/test_bounds.py",
+    "content": "from library.levels import bounded_level\n\ndef test_inside():\n    assert bounded_level(5) == 5",
+    "start_line": 1,
+    "end_line": 4,
+    "total_lines": 4,
+    "is_truncated": false
+   }
+  }
+ ],
+ "startup_sequence": false,
+ "locator_install_success": false,
+ "fixture": "symbol",
+ "exitcode": 0,
+ "transport_failure": null,
+ "activation_pass": false
+}

@@ -1,0 +1,111 @@
+{
+ "inputs": [
+  "eval/lora/own_clean_v3.jsonl",
+  "eval/lora/nebius_clean_v3.jsonl",
+  "eval/lora/oswe_clean.jsonl",
+  "eval/lora/scale_clean.jsonl"
+ ],
+ "judgments": [
+  "eval/lora/judgments.jsonl",
+  "eval/lora/judgments_v2.jsonl",
+  "eval/lora/judgments_v3.jsonl",
+  "eval/lora/judgments_public.jsonl"
+ ],
+ "include_unjudged": false,
+ "public_unjudged_ok": false,
+ "public_per_repo": 1,
+ "public_max": 300,
+ "max_per_task": 3,
+ "train": {
+  "examples": 324,
+  "tasks": 288,
+  "repos": 264,
+  "by_source": {
+   "own": 62,
+   "oswe": 106,
+   "scale": 149,
+   "nebius": 7
+  },
+  "by_engine": {
+   "local": 44,
+   "kaggle": 18,
+   "public": 262
+  },
+  "est_tokens": 847069
+ },
+ "val": {
+  "examples": 55,
+  "tasks": 45,
+  "repos": 40,
+  "by_source": {
+   "own": 17,
+   "oswe": 16,
+   "scale": 22
+  },
+  "by_engine": {
+   "local": 16,
+   "kaggle": 1,
+   "public": 38
+  },
+  "est_tokens": 284787
+ },
+ "excluded": {
+  "judge overall 1": 3,
+  "judge overall 2": 106,
+  "unjudged": 2372,
+  "judge: missing context": 9,
+  "over per-task cap": 11,
+  "over public per-repo cap": 4,
+  "over public cap": 202
+ },
+ "val_tasks_own": [
+  "fastapi_14419",
+  "fastapi_14873",
+  "fastapi_5624",
+  "fastapi_9425",
+  "rich_3052",
+  "rich_3468",
+  "rich_3777"
+ ],
+ "val_repos_public": [
+  "ActiveState/appdirs",
+  "adbar/py3langid",
+  "asottile/add-trailing-comma",
+  "behave/behave",
+  "bluesky/event-model",
+  "canonical/operator",
+  "cleder/pygeoif",
+  "contentful/rich-text-renderer.py",
+  "darvid/python-hyperscan",
+  "delgan/loguru",
+  "durandtibo/feu",
+  "eerkunt/terraform-compliance",
+  "facelessuser/soupsieve",
+  "fsspec/filesystem_spec",
+  "godatadriven/pydantic-avro",
+  "googleapis/python-db-dtypes-pandas",
+  "hgrecco/pint",
+  "hynek/argon2-cffi-bindings",
+  "iterative/dvc-data",
+  "jazzband/django-smart-selects",
+  "jschneier/django-storages",
+  "kellyjonbrazil/jc",
+  "lukecyca/pyzabbix",
+  "matrix-org/matrix-python-sdk",
+  "microformats/mf2py",
+  "mongodb/mongo-python-driver",
+  "networkx/networkx",
+  "onnx/tensorflow-onnx",
+  "orsinium/textdistance",
+  "philpep/testinfra",
+  "py-bson/bson",
+  "pydron/ifaddr",
+  "pytest-dev/pytest-variables",
+  "pytransitions/transitions",
+  "rossumai/rossum",
+  "sethmlarson/truststore",
+  "tianocore/edk2-pytool-library",
+  "your-tools/python-cli-ui"
+ ],
+ "unjudged_kept": []
+}
